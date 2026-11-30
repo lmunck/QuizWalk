@@ -1,0 +1,1196 @@
+{
+  "claims": {
+    "Q104643339": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1804-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q104762401": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1738-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q104829447": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1783-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q105495562": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 10,
+                "time": "+2013-04-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q105999777": {},
+    "Q106581634": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+2014-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q1094251": {
+      "P1619": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 11,
+                "time": "+2019-09-29T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q109554982": {},
+    "Q112821537": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1758-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q115478126": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1803-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q1172291": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+2000-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q11956901": {},
+    "Q11957655": {},
+    "Q11962760": {},
+    "Q12053961": {},
+    "Q12307255": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1884-01-01T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q12315125": {},
+    "Q12317289": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1906-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q12323264": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1850-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q12329915": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+2016-01-01T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q12337357": {},
+    "Q124552088": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1794-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ],
+      "P84": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "id": "Q710132"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q129608": {
+      "P149": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "id": "Q54111"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ],
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1802-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ],
+      "P84": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "id": "Q7174648"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q1589941": {},
+    "Q17111245": {},
+    "Q17492339": {},
+    "Q1880894": {
+      "P1619": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 11,
+                "time": "+2002-10-19T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ],
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 11,
+                "time": "+2002-10-19T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q1880954": {
+      "P1619": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 11,
+                "time": "+2002-10-19T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ],
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 11,
+                "time": "+2002-10-19T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q211053": {
+      "P149": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "id": "Q122960"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ],
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1760-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ],
+      "P84": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "id": "Q962029"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q21660023": {},
+    "Q21660131": {},
+    "Q21685989": {},
+    "Q21686001": {},
+    "Q21698059": {},
+    "Q21698617": {},
+    "Q21750212": {},
+    "Q21768476": {},
+    "Q23890131": {},
+    "Q25042736": {
+      "P1619": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 11,
+                "time": "+1889-05-09T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ],
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1889-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q25535": {},
+    "Q26073": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 11,
+                "time": "+2007-01-01T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q27429963": {},
+    "Q28225788": {
+      "P149": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "id": "Q840829"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ],
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1760-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ],
+      "P84": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "id": "Q962029"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q28225871": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1874-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ],
+      "P84": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "id": "Q12341049"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q28225876": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1776-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q28225909": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1700-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q28225913": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1696-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q30587660": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1754-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q30621563": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1757-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q3121408": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1755-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ],
+      "P84": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "id": "Q3121487"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q3272284": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 11,
+                "time": "+1976-09-01T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        },
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1956-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "preferred"
+        }
+      ]
+    },
+    "Q3365803": {},
+    "Q3380402": {},
+    "Q34057957": {},
+    "Q3424549": {
+      "P2048": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "amount": "+12",
+                "unit": "http://www.wikidata.org/entity/Q11573"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ],
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1768-01-01T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q3429049": {},
+    "Q3429066": {},
+    "Q3430235": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1750-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q3432062": {},
+    "Q3434243": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1983-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q3489755": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1978-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q4568402": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+2008-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ],
+      "P84": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "id": "Q6704138"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q4862177": {},
+    "Q48815962": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1700-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q48816067": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1698-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q4972772": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1760-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q504125": {},
+    "Q5219714": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1975-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q5308340": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1958-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ],
+      "P84": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "id": "Q984344"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q5308343": {},
+    "Q5399045": {},
+    "Q56277532": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1788-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q56277640": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1793-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q56279852": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1783-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q57316321": {},
+    "Q57655930": {},
+    "Q60429608": {},
+    "Q60441877": {},
+    "Q61884583": {},
+    "Q63457430": {},
+    "Q65084170": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1787-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q67087482": {},
+    "Q7591041": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1877-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ],
+      "P84": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "id": "Q6216645"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q7628092": {},
+    "Q77262434": {},
+    "Q7728870": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 11,
+                "time": "+2012-04-23T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q7814120": {},
+    "Q78598475": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1960-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ],
+      "P84": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "id": "Q13473105"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        },
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "id": "Q12004331"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q834603": {
+      "P1619": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1895-01-01T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ],
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1907-01-01T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q84511108": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1912-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q85632919": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1700-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q85821721": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1782-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q87320843": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1740-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q88965328": {
+      "P1619": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 11,
+                "time": "+2020-03-28T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ],
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 11,
+                "time": "+2020-03-28T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q93500871": {
+      "P571": [
+        {
+          "mainsnak": {
+            "datavalue": {
+              "value": {
+                "precision": 9,
+                "time": "+1877-00-00T00:00:00Z"
+              }
+            },
+            "snaktype": "value"
+          },
+          "rank": "normal"
+        }
+      ]
+    },
+    "Q943946": {},
+    "Q95697793": {}
+  },
+  "labels": {
+    "Q12004331": "Svenn Eske Kristensen",
+    "Q122960": "Rococo",
+    "Q12341049": "Vilhelm Tvede",
+    "Q13473105": "Thorvald Dreyer",
+    "Q173782": "Art Deco",
+    "Q176483": "Gothic architecture",
+    "Q186363": "Gothic Revival",
+    "Q236122": "Renaissance architecture",
+    "Q245188": "modern architecture",
+    "Q3121487": "Vilhelm Dahlerup",
+    "Q34636": "Art Nouveau",
+    "Q46261": "Romanesque architecture",
+    "Q54111": "Neoclassical architecture",
+    "Q6216645": "Johannes Emil Gnudtzmann",
+    "Q6704138": "Lundgaard & Tranberg",
+    "Q710132": "Caspar Frederik Harsdorff",
+    "Q7174648": "Peter Hersleb Classen",
+    "Q840829": "baroque architecture",
+    "Q962029": "Nicolai Eigtved",
+    "Q984344": "Kay Fisker",
+    "Q994776": "brutalist architecture"
+  },
+  "recorded": "2026-11-29"
+}
