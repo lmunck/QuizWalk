@@ -79,12 +79,16 @@ service cloud.firestore {
       allow read, write: if false;
     }
 
-    // Functions' own bookkeeping: spend, top-up locks, rate limits.
+    // Functions' own bookkeeping: spend, top-up and place-writing locks, rate limits.
     match /bankMeta/{docId} {
       allow read, write: if false;
     }
 
     match /bankTopUps/{poolKey} {
+      allow read, write: if false;
+    }
+
+    match /placeWrites/{placeKey} {
       allow read, write: if false;
     }
 

@@ -12,6 +12,7 @@ import {
   similarQuestions,
   type BankQuestionDoc,
   type Difficulty,
+  type PlaceFact,
   type PoolRef,
   type ProposedQuestion,
   type Rng,
@@ -77,9 +78,10 @@ export function triviaDoc(
   };
 }
 
+/** A place question, written from its article or built from a Wikidata fact (`q.fact`). */
 export function placeDoc(
   placeKey: string,
-  q: WrittenQuestion,
+  q: WrittenQuestion & { fact?: PlaceFact },
   source: { title: string; url: string },
   meta: NewQuestionMeta,
 ): BankQuestionDoc & { id: string } {
@@ -95,6 +97,7 @@ export function placeDoc(
     wrong: q.wrong,
     explanation: q.explanation,
     source,
+    ...(q.fact ? { fact: q.fact } : {}),
     status: 'active',
     stats: EMPTY_STATS,
     model: meta.models.writer,

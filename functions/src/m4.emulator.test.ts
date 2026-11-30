@@ -6,6 +6,7 @@ import {
   allPools,
   decodePolyline,
   distanceM,
+  namingPoints,
   poolKey,
   routeKey,
   seededRng,
@@ -23,6 +24,8 @@ import { requestTopUp, runTopUp, TOP_UPS_PER_DAY } from './bank/topup';
 import { duplicateWalk, publishWalk } from './core';
 import { generateWalk } from './generate';
 import { fakeLlm } from './llm/fake';
+import { FACTS_ENOUGH } from './places/facts';
+import { PLACE_WRITES_PER_DAY, requestPlaceWrite, runPlaceWrite } from './places/local';
 import { checkRateLimit } from './rateLimit';
 import { applyReport, countAnswer, countStopChange } from './reports';
 import { reroute } from './routing/reroute';
@@ -186,6 +189,30 @@ describe('generateWalk', () => {
     expect((await walk.get()).data()!.distanceM).toBe(route.distanceM);
   });
 
+  it('names stops from what the phone found, without asking OpenStreetMap', async () => {
+    await seedBank(pools('history'), 5);
+    const walk = await makeWalk({ categories: ['history'], difficulty: 'mixed' });
+    const points = namingPoints(routePoints, 8);
+    const overpass = recordedOverpass();
+    await generateWalk(services({ overpass }), OWNER, {
+      walkId: walk.id,
+      questionCount: 8,
+      nearby: {
+        places: [
+          { name: 'Phone Statue', location: points[3]!, kind: 'MKPOICategoryLandmark' },
+          { name: 'Phone Café', location: points[5]!, kind: 'MKPOICategoryCafe' },
+        ],
+        streets: points.map((p, i) => ({ name: `Phone Street ${i}`, location: p })),
+      },
+    });
+    expect(overpass.queries).toEqual([]);
+    const names = (await stopsOf(walk.id)).map((s) => s.placeName as string);
+    expect(names).toContain('Phone Statue');
+    expect(names).not.toContain('Phone Café');
+    expect(names.some((n) => n.startsWith('Phone Street'))).toBe(true);
+    expect(names.every((n) => n !== '')).toBe(true);
+  });
+
   it('leaves out questions the creator has used before', async () => {
     await seedBank(pools('history'), 3);
     const a = await makeWalk({ categories: ['history'] });
@@ -197,50 +224,75 @@ describe('generateWalk', () => {
     expect(ids.filter((id) => again.includes(id))).toEqual([]);
   });
 
-  it('writes Local questions for new places, records the places, and reuses them next time', async () => {
+  it('gives new places questions from Wikidata at once, and writes the rest in the background', async () => {
     await seedBank(mixedPools(), 2);
     const svc = services();
     const walk = await makeWalk({ categories: ['local'] });
     const res = await generateWalk(svc, OWNER, { walkId: walk.id, questionCount: 8 });
 
+    // No model was asked while the walk was made.
+    expect(svc.llm.calls).toHaveLength(0);
     const job = (await db.doc(`generationJobs/${walk.id}`).get()).data()!;
-    expect(job.steps).toEqual(['naming', 'picking', 'writing']);
-    expect(job.step).toBe(3);
+    expect(job.steps).toEqual(['naming', 'picking']);
     expect(res.localCount).toBeGreaterThanOrEqual(2);
-    expect(res.localCount).toBeLessThanOrEqual(4);
     expect(res.title).toMatch(/^Local walk from /);
 
     const stops = await stopsOf(walk.id);
     const local = stops.filter((s) => s.warnings.includes('unverified'));
     expect(local).toHaveLength(res.localCount);
+    const facts = new Map<string, number>();
     for (const s of local) {
       const q = await bankDoc(s.bankQuestionId);
-      expect(q.kind).toBe('place');
-      expect(s.source.url).toMatch(/^https:\/\/(en|da)\.wikipedia\.org\/wiki\//);
+      expect(q).toMatchObject({ kind: 'place', model: 'wikidata', checkModel: 'none' });
+      facts.set(q.fact!, (facts.get(q.fact!) ?? 0) + 1);
+      expect(s.source).toEqual({
+        title: 'Wikidata',
+        url: expect.stringMatching(/^https:\/\/www\.wikidata\.org\/wiki\/Q\d+$/),
+      });
       expect(s.placeName).toBeTruthy();
     }
+    // At most two questions built from the same kind of fact.
+    expect(Math.max(...facts.values())).toBeLessThanOrEqual(2);
     // Every other stop got trivia, so nothing blocks publishing.
     expect(stops.every((s) => s.question && s.bankQuestionId)).toBe(true);
 
-    const places = await db.collection('places').get();
-    expect(places.size).toBeGreaterThanOrEqual(res.localCount);
-    expect(places.docs.some((p) => p.get('questionCount') > 0)).toBe(true);
+    // Places short of fact questions are queued for the writer, at most four.
+    const queued = await db.collection('placeWrites').get();
+    expect(queued.size).toBeGreaterThan(0);
+    expect(queued.size).toBeLessThanOrEqual(4);
+    expect(queued.docs.every((d) => d.get('status') === 'queued')).toBe(true);
+
+    // The trigger writes them from their articles.
+    for (const d of queued.docs) await runPlaceWrite(svc, d.id);
+    expect(svc.llm.calls.length).toBeGreaterThan(0);
+    const after = await db.collection('placeWrites').get();
+    expect(after.docs.every((d) => d.get('status') === 'done')).toBe(true);
+    const written = await db.collection('places').where('writtenAt', '!=', null).get();
+    expect(written.size).toBe(queued.size);
+    expect(written.docs.some((p) => p.get('questionCount') > (p.get('facts') ?? 0))).toBe(true);
     const spend = await db.doc('bankMeta/spend').get();
     expect(spend.get('place.calls')).toBeGreaterThan(0);
 
-    // A second walk on the same route uses the stored questions: places that already have
-    // questions are not written again (only those the first walk's limit of 4 left out are).
-    const ready = places.docs.filter((p) => p.get('questionCount') > 0).map((p) => p.get('name'));
-    const writerCalls = svc.llm.calls.length;
+    // A second walk on the same route uses the stored questions and queues nothing new for
+    // the places written.
     const again = await makeWalk({ categories: ['local'] });
     const res2 = await generateWalk(svc, OWNER, { walkId: again.id, questionCount: 8 });
     expect(res2.localCount).toBeGreaterThan(0);
     const reused = (await stopsOf(again.id)).filter((s) => s.warnings.includes('unverified'));
     const firstIds = local.map((s) => s.bankQuestionId);
     expect(reused.every((s) => !firstIds.includes(s.bankQuestionId))).toBe(true);
-    const newPrompts = svc.llm.calls.slice(writerCalls).map((c) => c.prompt);
-    for (const name of ready) {
-      expect(newPrompts.some((p) => p.includes(`about the place "${name}"`))).toBe(false);
+    const requeued = await db.collection('placeWrites').where('status', '==', 'queued').get();
+    expect(requeued.docs.filter((d) => queued.docs.some((q) => q.id === d.id))).toHaveLength(0);
+  });
+
+  it('leaves to Wikidata a place with enough fact questions', async () => {
+    await seedBank(mixedPools(), 2);
+    const walk = await makeWalk({ categories: ['local'] });
+    await generateWalk(services(), OWNER, { walkId: walk.id, questionCount: 8 });
+    const places = await db.collection('places').get();
+    const queued = new Set((await db.collection('placeWrites').get()).docs.map((d) => d.id));
+    for (const p of places.docs) {
+      if ((p.get('facts') ?? 0) >= FACTS_ENOUGH) expect(queued.has(p.id)).toBe(false);
     }
   });
 
@@ -460,17 +512,42 @@ describe('swapQuestion', () => {
     expect([docs[1]!.id, docs[2]!.id]).toContain(res.proposal!.bankQuestionId);
   });
 
-  it('suggests a Local question for a new stop next to a documented place (G2)', async () => {
+  it('suggests a Local question from Wikidata for a new stop next to a documented place (G2)', async () => {
     await seedBank(mixedPools(), 1);
     const walk = await makeWalk();
-    // Next to Kongens Nytorv, which has a Wikipedia article in the recorded answers.
-    const res = await swapQuestion(services(), OWNER, {
+    const overpass = recordedOverpass();
+    const svc = services({ overpass });
+    // At Amalienborg, which has a Wikipedia article and facts in the recorded answers.
+    const res = await swapQuestion(svc, OWNER, {
       walkId: walk.id,
-      location: { latitude: 55.6805, longitude: 12.5862 },
+      location: { latitude: 55.683564, longitude: 12.594593 },
     });
-    expect(res.proposal).toMatchObject({ kind: 'place', warnings: ['unverified'] });
+    expect(res.proposal).toMatchObject({
+      kind: 'place',
+      warnings: ['unverified'],
+      source: { title: 'Wikidata' },
+    });
     expect(res.proposal!.placeName).toBeTruthy();
     expect((await db.collection('places').get()).size).toBe(1);
+    // Only Wikipedia was asked, and nothing was written by a model.
+    expect(overpass.queries).toEqual([]);
+    expect(svc.llm.calls).toHaveLength(0);
+  });
+
+  it('suggests trivia next to a place Wikidata knows nothing about, and has it written for next time', async () => {
+    await seedBank(mixedPools(), 1);
+    const walk = await makeWalk();
+    // At Ofelia Plads, with Wikidata knowing nothing about it.
+    const svc = services({ wiki: { ...recordedWiki(), claims: async () => ({}) } });
+    const location = { latitude: 55.680685, longitude: 12.59485 };
+    const res = await swapQuestion(svc, OWNER, { walkId: walk.id, location });
+    expect(res.proposal!.kind).toBe('trivia');
+    const queued = await db.collection('placeWrites').get();
+    expect(queued.docs.map((d) => d.id)).toEqual(['wikidata:Q12329915']);
+
+    await runPlaceWrite(svc, 'wikidata:Q12329915');
+    const next = await swapQuestion(svc, OWNER, { walkId: walk.id, location });
+    expect(next.proposal).toMatchObject({ kind: 'place', placeName: 'Ofelia Plads' });
   });
 
   it('refuses once the walk is open, and a stop that is gone', async () => {
@@ -700,6 +777,49 @@ describe('topping up', () => {
       runTopUp(db, fakeLlm({ failWriter: true }), models, poolKey(pool)),
     ).rejects.toThrow();
     expect((await db.doc(`bankTopUps/${poolKey(pool)}`).get()).get('status')).toBe('failed');
+  });
+});
+
+describe('writing places in the background', () => {
+  const place = {
+    id: 'enwiki/1',
+    name: 'Ofelia Plads',
+    location: { latitude: 55.680685, longitude: 12.59485 },
+    score: 4,
+    wikidata: 'Q12329915',
+    wikipedia: 'en:Ofelia Plads',
+    notable: true,
+  };
+
+  it('queues a place once at a time, never again once written, and caps the day', async () => {
+    let t = Date.parse('2026-11-29T10:00:00Z');
+    const svc = services({ now: () => t });
+    expect(await requestPlaceWrite(svc, place)).toBe(true);
+    expect(await requestPlaceWrite(svc, place)).toBe(false);
+    // A queued write that never ran is taken over after 15 minutes.
+    t += 16 * 60_000;
+    expect(await requestPlaceWrite(svc, place)).toBe(true);
+    await runPlaceWrite(svc, 'wikidata:Q12329915');
+    t += 24 * 3600_000;
+    expect(await requestPlaceWrite(svc, place)).toBe(false);
+
+    for (let i = 0; i < PLACE_WRITES_PER_DAY + 2; i++) {
+      await requestPlaceWrite(svc, { ...place, wikidata: `Q9${i}` });
+    }
+    const queued = await db.collection('placeWrites').where('status', '==', 'queued').get();
+    expect(queued.size).toBe(PLACE_WRITES_PER_DAY);
+  });
+
+  it('records a failed write so a later walk can try again', async () => {
+    let t = Date.parse('2026-11-29T10:00:00Z');
+    const svc = services({ llm: fakeLlm({ failWriter: true }), now: () => t });
+    await requestPlaceWrite(svc, place);
+    await expect(runPlaceWrite(svc, 'wikidata:Q12329915')).rejects.toThrow();
+    const doc = (await db.doc('placeWrites/wikidata:Q12329915').get()).data()!;
+    expect(doc.status).toBe('failed');
+    expect((await db.doc('places/wikidata:Q12329915').get()).exists).toBe(false);
+    t += 16 * 60_000;
+    expect(await requestPlaceWrite(svc, place)).toBe(true);
   });
 });
 

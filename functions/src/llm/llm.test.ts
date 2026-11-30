@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import { applyVerdicts, screen, writePlace, writeTrivia } from '../bank/write';
+import { answerInArticle, applyVerdicts, screen, writePlace, writeTrivia } from '../bank/write';
 import { fakeFetch, fixture } from '../testing';
 import { fakeLlm } from './fake';
 import { geminiLlm, parseJsonReply } from './gemini';
@@ -146,11 +146,50 @@ describe('writing and checking', () => {
 
   it('writes place questions only from the article, with a difficulty each', async () => {
     const llm = fakeLlm();
-    const res = await writePlace(llm, models, { name: 'Nyhavn', text: 'A canal.', lang: 'da' }, 5);
+    const text = 'Nyhavn er en kanal i København, gravet af svenske krigsfanger fra 1671 til 1673.';
+    const res = await writePlace(llm, models, { name: 'Nyhavn', text, lang: 'da' }, 5);
     expect(llm.calls[0]!.prompt).toContain('Use only facts stated in the Wikipedia article');
     expect(llm.calls[0]!.prompt).toContain('write the questions in English');
-    expect(llm.calls[1]!.prompt).toContain('A canal.');
+    expect(llm.calls[1]!.prompt).toContain(text);
     expect(res.kept.length).toBe(4);
     expect(res.kept.every((q) => q.difficulty)).toBe(true);
+  });
+
+  it('drops answers the article doesn’t state before checking, and skips the check if none is left', async () => {
+    // The article is too short for the fake to answer from it: "Answer 1" … aren't in it.
+    const llm = fakeLlm();
+    const res = await writePlace(llm, models, { name: 'Nyhavn', text: 'A canal.', lang: 'en' }, 5);
+    expect(llm.calls.map((c) => c.model)).toEqual(['gemini-3.8-flash']);
+    expect(res.kept).toHaveLength(0);
+    expect(res.dropped.map((d) => d.reason)).toEqual(Array(5).fill('answer not in the article'));
+  });
+
+  it('leaves out of the writing a place’s questions so far', async () => {
+    const text = 'Nyhavn er en kanal i København, gravet af svenske krigsfanger fra 1671 til 1673.';
+    const first = await writePlace(fakeLlm(), models, { name: 'Nyhavn', text, lang: 'da' }, 5);
+    const again = await writePlace(fakeLlm(), models, { name: 'Nyhavn', text, lang: 'da' }, 5, [
+      ...first.kept,
+    ]);
+    expect(again.dropped.filter((d) => d.reason === 'repeat').length).toBeGreaterThan(0);
+  });
+});
+
+describe('answerInArticle', () => {
+  const text =
+    'Rosenborg Castle was built by Christian IV from 1606 to 1624 in the Dutch Renaissance style. It is 1,200 m from the harbour.';
+  it('needs every number of the answer in the article', () => {
+    expect(answerInArticle('1606', text, 'en')).toBe(true);
+    expect(answerInArticle('1,200 metres', text, 'en')).toBe(true);
+    expect(answerInArticle('1607', text, 'en')).toBe(false);
+    expect(answerInArticle('1606 and 1650', text, 'da')).toBe(false);
+  });
+  it('needs one longer word of the answer in an English article, allowing for endings', () => {
+    expect(answerInArticle('King Christian IV', text, 'en')).toBe(true);
+    expect(answerInArticle('Castles', text, 'en')).toBe(true);
+    expect(answerInArticle('Frederik', text, 'en')).toBe(false);
+    expect(answerInArticle('Yes', text, 'en')).toBe(true);
+  });
+  it('doesn’t compare words in other languages, where the answer is a translation', () => {
+    expect(answerInArticle('Frederik', text, 'da')).toBe(true);
   });
 });

@@ -12,6 +12,8 @@ import {
 import type { Difficulty, TimestampLike, LatLng } from './types';
 
 export type BankQuestionKind = 'trivia' | 'place';
+/** The Wikidata fact a place question was built from (m4-generation-design §14). */
+export type PlaceFact = 'year' | 'height' | 'style' | 'architect';
 /** `flagged` waits for review and is not picked; `blocked` is never picked again. */
 export type BankQuestionStatus = 'active' | 'flagged' | 'blocked';
 export type ReportReason = 'wrong' | 'offensive' | 'confusing';
@@ -63,6 +65,8 @@ export interface BankQuestionDoc {
   wrong: string[];
   explanation: string;
   source?: { title: string; url: string };
+  /** Set on place questions built from a Wikidata fact; those written by a model have none. */
+  fact?: PlaceFact;
   status: BankQuestionStatus;
   stats: BankStats;
   /** The model that wrote it and the one that checked it. */
@@ -82,12 +86,20 @@ export interface BankQuestionDoc {
   rand: number;
 }
 
-/** places/{placeKey}. Functions only; recorded even when no good question came out. */
+/**
+ * places/{placeKey}. Functions only. Recorded when Wikidata gave a place questions, and when the
+ * writer has been at it, even if no good question came out.
+ */
 export interface PlaceDoc {
   name: string;
   location: LatLng;
   generatedAt: TimestampLike;
+  /** Its active and inactive questions, from Wikidata and from the writer. */
   questionCount: number;
+  /** How many of them were built from Wikidata facts. */
+  facts?: number;
+  /** When the writer wrote from its Wikipedia article. Places from before facts have none. */
+  writtenAt?: TimestampLike;
   source?: { title: string; url: string };
 }
 
@@ -360,7 +372,7 @@ export const TOP_UP_BELOW_UNUSED = 24;
 export const QUESTIONS_PER_CALL = 25;
 /** The fill script fills each pool to this many active questions. */
 export const FILL_TARGET_PER_POOL = 40;
-/** About five per place, written on its first walk. */
+/** The writer writes about five per place, in the background after the place's first walk. */
 export const QUESTIONS_PER_PLACE = 5;
 
 /** The place key for a Wikidata item: 'wikidata:Q12345'. */

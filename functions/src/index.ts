@@ -1,3 +1,4 @@
+import { isWarmUp } from '@qualk/shared';
 import { initializeApp } from 'firebase-admin/app';
 import { getAuth } from 'firebase-admin/auth';
 import { getFirestore } from 'firebase-admin/firestore';
@@ -26,6 +27,7 @@ import { runTopUp, TOP_UPS } from './bank/topup';
 import { generateWalk as generateWalkCore, requestTopUps } from './generate';
 import { geminiLlm } from './llm/gemini';
 import type { Models } from './llm/llm';
+import { PLACE_WRITES, runPlaceWrite } from './places/local';
 import { DEFAULT_OVERPASS_URLS, overpassClient } from './places/overpass';
 import { wikiClient } from './places/wiki';
 import {
@@ -160,6 +162,8 @@ export const deleteAccount = onCall(callable, (req) =>
 /** C2's Refresh: a walking loop fitted to the view. Writes nothing. */
 export const routeForView = onCall({ ...callable, secrets: [orsKey] }, (req) =>
   run(async () => {
+    // C2 wakes the server as it opens, so the first Refresh doesn't wait for a cold start.
+    if (isWarmUp(req.data)) return { warm: true };
     const uid = creatorUid(req);
     await checkRateLimit(db(), uid, 'routeForView');
     return routeForViewCore(orsRouter(orsKey.value()), req.data);
@@ -181,6 +185,7 @@ export const generateWalk = onCall(
   { ...callable, secrets: [geminiKey], timeoutSeconds: 300, memory: '512MiB' },
   (req) =>
     run(async () => {
+      if (isWarmUp(req.data)) return { warm: true };
       const uid = creatorUid(req);
       await checkRateLimit(db(), uid, 'generateWalk');
       return generateWalkCore(services({ gemini: true }), uid, req.data);
@@ -205,6 +210,16 @@ export const topUpQuestions = onDocumentWritten(
     const after = event.data?.after.data();
     if (after?.status !== 'queued' || event.data?.before.data()?.status === 'queued') return;
     await runTopUp(db(), geminiLlm(geminiKey.value()), models(), event.params.poolKey);
+  },
+);
+
+/** Writes a new place's questions from its Wikipedia article, after the walk that found it. */
+export const writePlaceQuestions = onDocumentWritten(
+  { document: `${PLACE_WRITES}/{placeKey}`, secrets: [geminiKey], timeoutSeconds: 300 },
+  async (event) => {
+    const after = event.data?.after.data();
+    if (after?.status !== 'queued' || event.data?.before.data()?.status === 'queued') return;
+    await runPlaceWrite(services({ gemini: true }), event.params.placeKey);
   },
 );
 

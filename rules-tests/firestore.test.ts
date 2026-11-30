@@ -689,6 +689,7 @@ describe('questionBank, places and function bookkeeping: no client access', () =
     'places/wikidata:Q1',
     'bankMeta/spend',
     'bankTopUps/history.medieval.kids',
+    'placeWrites/wikidata:Q1',
     `rateLimits/${OWNER}`,
   ];
 

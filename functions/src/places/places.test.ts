@@ -1,4 +1,11 @@
-import { decodePolyline, distanceM, lineLengthM, projectOntoLine, spaceStops } from '@qualk/shared';
+import {
+  decodePolyline,
+  distanceM,
+  lineLengthM,
+  PHONE_PLACES_MAX,
+  projectOntoLine,
+  spaceStops,
+} from '@qualk/shared';
 import { describe, expect, it } from 'vitest';
 
 import { fakeFetch, fixture, recordedWiki } from '../testing';
@@ -6,6 +13,7 @@ import { MIN_GAP_M, nameStops, streetNameAt } from './naming';
 import {
   featureScore,
   isNotable,
+  NAMING_DEADLINE_MS,
   namingQuery,
   overpassClient,
   parseSurroundings,
@@ -13,6 +21,8 @@ import {
   waterQuery,
   type OverpassElement,
 } from './overpass';
+import { appleKindScore, parsePhoneNearby, surroundingsFromPhone } from './phone';
+import { stopSurroundings } from './surroundings';
 import {
   chooseArticle,
   placeNameFromTitle,
@@ -102,6 +112,39 @@ describe('Overpass when busy', () => {
     expect(n).toBe(3);
   }, 20_000);
 
+  it('gives each server its share of the deadline, so a hung first server is skipped', async () => {
+    const calls: string[] = [];
+    const client = overpassClient(
+      ['https://hangs.example/api', 'https://ok.example/api'],
+      (url, init) => {
+        calls.push(url);
+        if (url.startsWith('https://ok')) {
+          return Promise.resolve(
+            new Response(JSON.stringify({ elements: water }), { status: 200 }),
+          );
+        }
+        // Never answers; only the timeout's abort ends it.
+        return new Promise<Response>((_, reject) =>
+          init?.signal?.addEventListener('abort', () => reject(new Error('aborted'))),
+        );
+      },
+    );
+    const t0 = Date.now();
+    expect(await client.query('[out:json];', { deadlineMs: 2000 })).toHaveLength(water.length);
+    expect(calls).toEqual(['https://hangs.example/api', 'https://ok.example/api']);
+    expect(Date.now() - t0).toBeLessThan(1800);
+  });
+
+  it('takes a deadline per query', async () => {
+    const client = overpassClient(
+      ['https://a.example/api'],
+      async () => new Response('at capacity', { status: 502 }),
+    );
+    const t0 = Date.now();
+    await expect(client.query('[out:json];', { deadlineMs: 300 })).rejects.toThrow('overpass');
+    expect(Date.now() - t0).toBeLessThan(1500);
+  });
+
   it('gives up at the deadline, so a walk never waits long for names', async () => {
     const client = overpassClient(
       ['https://a.example/api', 'https://b.example/api'],
@@ -160,6 +203,141 @@ describe('naming stops', () => {
     const bare = nameStops(route, planned, [], []);
     expect(bare.map((s) => s.placeName)).toEqual(new Array(8).fill(''));
     bare.forEach((s, i) => expect(distanceM(s.location, planned[i]!.location)).toBe(0));
+  });
+});
+
+describe('stop surroundings', () => {
+  const points = [{ latitude: 55.67985, longitude: 12.5906 }];
+
+  it('uses Overpass when it answers', async () => {
+    const env = await stopSurroundings(
+      { overpass: { query: async () => naming }, wiki: recordedWiki() },
+      points,
+    );
+    expect(env.from).toBe('overpass');
+    expect(env.streets.length).toBeGreaterThan(0);
+  });
+
+  it('asks Wikipedia at the same time and uses it when Overpass fails', async () => {
+    const wiki = recordedWiki();
+    let askedWikiFirst = false;
+    const nearby = wiki.nearby.bind(wiki);
+    let wikiCalls = 0;
+    wiki.nearby = (p, r) => {
+      wikiCalls++;
+      return nearby(p, r);
+    };
+    const env = await stopSurroundings(
+      {
+        overpass: {
+          async query(_ql, opts) {
+            askedWikiFirst = wikiCalls > 0;
+            expect(opts?.deadlineMs).toBe(NAMING_DEADLINE_MS);
+            throw new Error('overpass: timed out');
+          },
+        },
+        wiki,
+      },
+      points,
+    );
+    expect(askedWikiFirst).toBe(true);
+    expect(env.from).toBe('wikipedia');
+    expect(env.features.length).toBeGreaterThan(0);
+  });
+
+  it("takes the phone's places and streets with Wikipedia, and leaves Overpass alone", async () => {
+    let asked = 0;
+    const env = await stopSurroundings(
+      {
+        overpass: {
+          query: async () => {
+            asked++;
+            return naming;
+          },
+        },
+        wiki: recordedWiki(),
+      },
+      points,
+      {},
+      {
+        places: [
+          { name: 'Ludvig Holberg', location: points[0]!, kind: 'MKPOICategoryLandmark' },
+          { name: 'Café August B', location: points[0]!, kind: 'MKPOICategoryCafe' },
+        ],
+        streets: [{ name: 'Kongens Nytorv', location: points[0]! }],
+      },
+    );
+    expect(asked).toBe(0);
+    expect(env.from).toBe('phone');
+    expect(env.features.map((f) => f.name)).toContain('Ludvig Holberg');
+    expect(env.features.map((f) => f.name)).not.toContain('Café August B');
+    expect(env.features.some((f) => f.wikidata)).toBe(true);
+    expect(streetNameAt(points[0]!, env.streets)).toBe('Kongens Nytorv');
+  });
+
+  it('names nothing when neither answers', async () => {
+    const env = await stopSurroundings(
+      {
+        overpass: {
+          query: async () => {
+            throw new Error('overpass: timed out');
+          },
+        },
+        wiki: { ...recordedWiki(), nearby: async () => Promise.reject(new Error('down')) },
+      },
+      points,
+    );
+    expect(env).toEqual({ features: [], streets: [], from: 'none' });
+  });
+});
+
+describe("the phone's findings", () => {
+  it("scores Apple's categories like the OpenStreetMap tags, and drops shops and cafés", () => {
+    expect(appleKindScore('MKPOICategoryLandmark')).toBe(5);
+    expect(appleKindScore('MKPOICategoryPark')).toBe(3);
+    // Apple files small businesses as museums and universities; Wikipedia's 4 wins over them.
+    expect(appleKindScore('MKPOICategoryMuseum')).toBeLessThan(4);
+    expect(appleKindScore('MKPOICategoryUniversity')).toBeLessThan(4);
+    expect(appleKindScore('MKPOICategoryCafe')).toBe(0);
+    expect(appleKindScore('')).toBe(0);
+  });
+
+  it('reads only well-formed places and streets, within the limits', () => {
+    const at = { latitude: 55.68, longitude: 12.58 };
+    const parsed = parsePhoneNearby({
+      places: [
+        { name: '  Rosenborg   Castle ', location: at, kind: 'MKPOICategoryLandmark' },
+        { name: '', location: at, kind: 'MKPOICategoryLandmark' },
+        { name: 'Nowhere', location: { latitude: 200, longitude: 0 }, kind: 'x' },
+        { name: 'x'.repeat(200), location: at },
+      ],
+      streets: [{ name: 'Bredgade', location: at }, { name: 7, location: at }, 'junk'],
+    });
+    expect(parsed?.places.map((p) => p.name)).toEqual(['Rosenborg Castle', 'x'.repeat(80)]);
+    expect(parsed?.places[1]!.kind).toBe('');
+    expect(parsed?.streets).toEqual([{ name: 'Bredgade', location: at }]);
+    expect(parsePhoneNearby(undefined)).toBeUndefined();
+    expect(parsePhoneNearby('nope')).toBeUndefined();
+    const many = Array.from({ length: PHONE_PLACES_MAX + 50 }, () => ({
+      name: 'A',
+      location: at,
+      kind: '',
+    }));
+    expect(parsePhoneNearby({ places: many })?.places).toHaveLength(PHONE_PLACES_MAX);
+  });
+
+  it('keeps one of each landmark Apple lists twice', () => {
+    const at = { latitude: 55.6858, longitude: 12.577 };
+    const env = surroundingsFromPhone({
+      places: [
+        { name: 'Rosenborg Castle', location: at, kind: 'MKPOICategoryLandmark' },
+        { name: 'Rosenborg Castle', location: at, kind: 'MKPOICategoryCastle' },
+        { name: 'Kings Collection', location: at, kind: 'MKPOICategoryMuseum' },
+      ],
+      streets: [],
+    });
+    expect(env.features.map((f) => f.name)).toEqual(['Rosenborg Castle', 'Kings Collection']);
+    expect(env.features.every((f) => !f.wikidata)).toBe(true);
   });
 });
 

@@ -1,10 +1,13 @@
 /**
  * Writing questions and checking them (spec §8 "Question bank"): the writer model writes a
  * batch, simple rules drop malformed or time-bound ones and repeats, and a different, stronger
- * model checks the rest. A question that fails is dropped, not rewritten.
+ * model checks the rest. A question that fails is dropped, not rewritten. Place questions whose
+ * answer isn't in the article are dropped before the check, which costs about four times the
+ * writing.
  */
 import {
   cleanWrittenQuestion,
+  normaliseText,
   repeatsExisting,
   writtenQuestionProblem,
   type PoolRef,
@@ -79,12 +82,34 @@ export function applyVerdicts(questions: WrittenQuestion[], res: Verdicts) {
   return { kept, dropped };
 }
 
+/**
+ * Whether an article states an answer, roughly: every number in the answer is in the article,
+ * or, for an answer without numbers in an English article, one of its longer words is (or a
+ * word starting the same way: "castles" finds "castle"). Rough on purpose, so it only drops
+ * questions the checker would fail anyway. In other languages the answer is a translation, so
+ * only numbers are compared.
+ */
+export function answerInArticle(answer: string, text: string, lang: string): boolean {
+  const a = normaliseText(answer);
+  const numbers = a.match(/\d+/g) ?? [];
+  if (numbers.length > 0) {
+    const inText = new Set(text.match(/\d+/g) ?? []);
+    return numbers.every((n) => inText.has(n));
+  }
+  if (lang !== 'en') return true;
+  const words = a.split(' ').filter((w) => w.length >= 4);
+  if (words.length === 0) return true;
+  const t = ` ${normaliseText(text)}`;
+  return words.some((w) => t.includes(` ${w.slice(0, Math.max(4, w.length - 2))}`));
+}
+
 async function writeAndCheck(
   llm: Llm,
   models: Models,
   write: { prompt: string; withDifficulty: boolean },
   check: (qs: WrittenQuestion[]) => string,
   existing: Pick<WrittenQuestion, 'question' | 'correct'>[],
+  grounded: (q: WrittenQuestion) => boolean = () => true,
 ): Promise<WriteResult> {
   const usage: LlmUsage[] = [];
   const written = await llm.json<{ questions?: WrittenQuestion[] }>({
@@ -96,18 +121,24 @@ async function writeAndCheck(
   });
   usage.push(written.usage);
   const screened = screen(written.data.questions ?? [], existing);
-  if (screened.ok.length === 0) return { kept: [], dropped: screened.dropped, usage };
+  const toCheck: WrittenQuestion[] = [];
+  const dropped = [...screened.dropped];
+  for (const q of screened.ok) {
+    if (grounded(q)) toCheck.push(q);
+    else dropped.push({ question: q.question, reason: 'answer not in the article' });
+  }
+  if (toCheck.length === 0) return { kept: [], dropped, usage };
 
   const checked = await llm.json<Verdicts>({
     model: models.checker,
     system: CHECKER_SYSTEM,
-    prompt: check(screened.ok),
+    prompt: check(toCheck),
     schema: checkerSchema,
     thinking: 'low',
   });
   usage.push(checked.usage);
-  const verdicts = applyVerdicts(screened.ok, checked.data);
-  return { kept: verdicts.kept, dropped: [...screened.dropped, ...verdicts.dropped], usage };
+  const verdicts = applyVerdicts(toCheck, checked.data);
+  return { kept: verdicts.kept, dropped: [...dropped, ...verdicts.dropped], usage };
 }
 
 /** One batch of trivia for a pool. `existing` are the pool's questions, so none is repeated. */
@@ -128,19 +159,24 @@ export function writeTrivia(
   );
 }
 
-/** About five questions about a place, only from its Wikipedia text. */
+/**
+ * About five questions about a place, only from its Wikipedia text. `existing` are the place's
+ * questions so far (from Wikidata's facts), so none is repeated.
+ */
 export async function writePlace(
   llm: Llm,
   models: Models,
   place: { name: string; text: string; lang: string },
   count: number,
+  existing: Pick<WrittenQuestion, 'question' | 'correct'>[] = [],
 ): Promise<WriteResult> {
   const res = await writeAndCheck(
     llm,
     models,
     { prompt: placePrompt(place.name, place.text, place.lang, count), withDifficulty: true },
     (qs) => placeCheckPrompt(place.name, place.text, qs),
-    [],
+    existing,
+    (q) => answerInArticle(q.correct, place.text, place.lang),
   );
   return { ...res, kept: res.kept.slice(0, count) };
 }

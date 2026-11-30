@@ -1,6 +1,7 @@
 /**
  * A fake writer and checker, for tests and for trying the fill script without spending
- * anything (`--fake`). Writes numbered questions; the checker fails every fifth.
+ * anything (`--fake`). Writes numbered questions; the checker fails every fifth. A place
+ * question's answer is a word from its article, unless the article has too few words.
  */
 import type { Llm, LlmRequest, LlmResult } from './llm';
 
@@ -39,11 +40,20 @@ export function fakeLlm(opts: FakeLlmOptions = {}): Llm & { calls: LlmRequest[] 
       if (opts.failWriter) throw new Error('writer failed');
       const n = Number(/Write (\d+) questions/.exec(req.prompt)?.[1] ?? 5);
       const place = /about the place "([^"]+)"/.exec(req.prompt)?.[1];
+      // A place question's answer is a word from its article, so it passes answerInArticle.
+      const article = /Article:\n"""\n([\s\S]*?)\n"""/.exec(req.prompt)?.[1] ?? '';
+      const taken = new Set(
+        `${place ?? ''} which fake fact number true`.toLowerCase().split(/[^\p{L}]+/u),
+      );
+      const words = [
+        ...new Set((article.match(/\p{L}{5,}/gu) ?? []).filter((w) => !taken.has(w.toLowerCase()))),
+      ];
       const questions = Array.from({ length: n }, () => {
         serial++;
+        const word = place && words.length >= n ? words[serial % words.length] : undefined;
         return {
           question: `${place ? `At ${place}, which` : 'Which'} fake fact number ${serial} is true?`,
-          correct: `Answer ${serial}`,
+          correct: word ?? `Answer ${serial}`,
           wrong: [`Wrong ${serial}a`, `Wrong ${serial}b`, `Wrong ${serial}c`],
           explanation: `Fake fact ${serial}.`,
           ...(place ? { difficulty: ['kids', 'mixed', 'expert'][serial % 3] } : {}),

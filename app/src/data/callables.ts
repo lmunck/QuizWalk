@@ -10,6 +10,7 @@ import type {
   SwapQuestionResponse,
   WalkOpenFor,
   WalkProblem,
+  WarmUpRequest,
 } from '@qualk/shared';
 import { httpsCallable } from '@react-native-firebase/functions';
 
@@ -43,6 +44,16 @@ export function duplicateWalk(walkId: string) {
 /** C2's Refresh (m4-generation-design §11). Writes nothing. */
 export function routeForView(req: RouteForViewRequest) {
   return call<RouteForViewRequest, RouteForViewResponse>('routeForView', req);
+}
+
+/**
+ * Wakes routeForView's and generateWalk's servers as C2 opens, so Refresh and Next don't wait
+ * the 2–3 seconds a server takes to start after a quiet spell. Failures don't matter.
+ */
+export function warmUp(): void {
+  for (const name of ['routeForView', 'generateWalk']) {
+    void call<WarmUpRequest, { warm: true }>(name, { warmUp: true }).catch(() => undefined);
+  }
 }
 
 /** C2's Next and C3's Try again. Progress is in generationJobs/{walkId}. */

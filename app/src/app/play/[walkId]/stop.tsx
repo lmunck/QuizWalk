@@ -313,9 +313,13 @@ export default function WalkToStop() {
               importantForAccessibility="no-hide-descendants"
             >
               {arrowUsable && heading.bearingToTarget !== undefined ? (
-                <CompassArrow bearingDeg={heading.bearingToTarget} size={34} color={colors.white} />
+                <CompassArrow
+                  bearingDeg={heading.bearingToTarget}
+                  size={ARROW_SIZE}
+                  color={colors.white}
+                />
               ) : (
-                <Icon name="pin" size={30} color={colors.white} />
+                <Icon name="pin" size={ARROW_SIZE - 16} color={colors.white} />
               )}
             </View>
             <View style={styles.flex} accessible accessibilityLiveRegion="polite">
@@ -397,6 +401,10 @@ export default function WalkToStop() {
   );
 }
 
+/** The arrow is the screen's main signal, so it is big enough to read at arm's length. */
+const ARROW_SIZE = 76;
+const ARROW_WELL = 112;
+
 const styles = StyleSheet.create({
   root: { flex: 1, backgroundColor: colors.mapBase },
   center: { alignItems: 'center', justifyContent: 'center' },
@@ -430,9 +438,9 @@ const styles = StyleSheet.create({
   cardRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.md },
   cardRowStacked: { flexDirection: 'column', alignItems: 'flex-start' },
   arrowWell: {
-    width: 64,
-    height: 64,
-    borderRadius: 32,
+    width: ARROW_WELL,
+    height: ARROW_WELL,
+    borderRadius: ARROW_WELL / 2,
     backgroundColor: colors.inkRaised,
     alignItems: 'center',
     justifyContent: 'center',

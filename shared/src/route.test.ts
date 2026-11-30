@@ -10,6 +10,7 @@ import {
   isOffPath,
   lineLengthM,
   minLoopLengthM,
+  namingPoints,
   pointAlongLine,
   pointInPolygon,
   projectOntoLine,
@@ -134,6 +135,15 @@ describe('along a line', () => {
     ]);
     expect(distanceM(stops[1]!.location, at(500, 0))).toBeLessThan(1);
     expect(distanceM(stops[7]!.location, o)).toBeLessThan(1);
+  });
+
+  it('names the start and the spaced stops, the points the phone looks up', () => {
+    const route = square(500);
+    const points = namingPoints(route, 8);
+    expect(points).toHaveLength(9);
+    expect(points[0]).toEqual(route[0]);
+    expect(points.slice(1)).toEqual(spaceStops(route, 8).map((s) => s.location));
+    expect(namingPoints([], 8)).toEqual([]);
   });
 
   it('projects a point onto the nearest part of the line', () => {

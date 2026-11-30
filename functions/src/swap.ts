@@ -24,7 +24,6 @@ import { logger } from 'firebase-functions';
 
 import {
   BANK,
-  PLACES,
   pickFromPool,
   placeQuestionsFor,
   toProposal,
@@ -35,9 +34,11 @@ import {
 import { ownedWalk } from './core';
 import { QualkError } from './errors';
 import { pickTrivia, requestTopUps } from './generate';
-import { writeNewPlaces } from './places/local';
+import { within } from './net';
+import { preparePlaces, queueWriter } from './places/local';
 import { PLACE_MAX_DISTANCE_M } from './places/naming';
-import { surroundings, type OsmFeature } from './places/overpass';
+import type { OsmFeature } from './places/overpass';
+import { WIKI_DEADLINE_MS } from './places/surroundings';
 import { surroundingsFromWikipedia } from './places/wiki';
 import type { Services } from './services';
 
@@ -63,35 +64,38 @@ export function parseSwap(data: unknown) {
   return { walkId: req.walkId, stopId, location, exclude };
 }
 
-/** The nearest documented place to a point, from one small Overpass query. */
+/**
+ * The nearest documented place to a point, from Wikipedia's GeoSearch. Only documented places
+ * get Local questions, so OpenStreetMap, slow as it often is, isn't asked.
+ */
 async function placeNear(svc: Services, p: LatLng): Promise<OsmFeature | undefined> {
   try {
-    const env = await surroundings(svc.overpass, [p]).catch(() =>
-      surroundingsFromWikipedia(svc.wiki, [p]),
-    );
-    return env.features
+    const env = await within(surroundingsFromWikipedia(svc.wiki, [p]), WIKI_DEADLINE_MS);
+    return (env?.features ?? [])
       .filter((f) => f.wikidata && f.notable)
       .map((f) => ({ f, d: distanceM(f.location, p) }))
       .filter(({ d }) => d <= PLACE_MAX_DISTANCE_M)
       .sort((a, b) => b.f.score - a.f.score || a.d - b.d)[0]?.f;
   } catch (err) {
-    logger.warn('Overpass failed', { err: String(err) });
+    logger.warn('Wikipedia GeoSearch failed', { err: String(err) });
     return undefined;
   }
 }
 
-/** Another question about a place, writing its questions first if no walk has used it. */
+/**
+ * A question about a place. A place no walk has used gets questions from Wikidata's facts at
+ * once, and its article goes to the writer in the background, so a later Swap finds more.
+ */
 async function placeProposal(
   svc: Services,
-  place: { key: string; name: string; feature?: OsmFeature },
+  feature: OsmFeature,
   difficulty: Difficulty,
   exclude: Set<string>,
 ): Promise<BankQuestion | undefined> {
-  const known = await svc.db.collection(PLACES).doc(place.key).get();
-  if (!known.exists && place.feature) {
-    await writeNewPlaces(svc, [place.feature]);
-  }
-  return (await placeQuestionsFor(svc.db, place.key, difficulty, exclude, svc.rng))[0];
+  const infos = await preparePlaces(svc, [feature]);
+  await queueWriter(svc, [feature], infos);
+  const key = placeKeyFor(feature.wikidata as string);
+  return (await placeQuestionsFor(svc.db, key, difficulty, exclude, svc.rng))[0];
 }
 
 export async function swapQuestion(
@@ -143,12 +147,7 @@ export async function swapQuestion(
   if (!stop && req.location) {
     const feature = await placeNear(svc, req.location);
     if (feature) {
-      const q = await placeProposal(
-        svc,
-        { key: placeKeyFor(feature.wikidata as string), name: feature.name, feature },
-        difficulty,
-        exclude,
-      );
+      const q = await placeProposal(svc, feature, difficulty, exclude);
       if (q) return { proposal: toProposal(q, svc.rng, feature.name) };
     }
   }

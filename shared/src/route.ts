@@ -288,6 +288,15 @@ export function spaceStops(route: LatLng[], count: number): SpacedStop[] {
   return stops;
 }
 
+/**
+ * The points generateWalk names: the route's start, then each stop as spaceStops places it. The
+ * phone looks up the same points after Refresh, so its names line up with the server's.
+ */
+export function namingPoints(route: LatLng[], count: number): LatLng[] {
+  if (route.length === 0) return [];
+  return [route[0] as LatLng, ...spaceStops(route, count).map((s) => s.location)];
+}
+
 export interface Projection {
   /** The nearest point on the line. */
   point: LatLng;

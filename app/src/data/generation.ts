@@ -21,6 +21,8 @@ import {
   where,
 } from '@react-native-firebase/firestore';
 
+import { nearbyFor } from '@/location/nearby';
+
 import { generateWalk } from './callables';
 import { db } from './firebase';
 import { useLiveDoc, useLiveQuery, type Live, type WithId } from './hooks';
@@ -125,12 +127,27 @@ function setRun(walkId: string, run: GenerationRun | undefined) {
 
 /**
  * Starts generateWalk for a walk, once. Leaving C3 doesn't cancel it: the work carries on on
- * the server and the job records the outcome (spec §3 C3).
+ * the server and the job records the outcome (spec §3 C3). With the walk's route, it first
+ * collects what the phone found around the stops (location/nearby.ts), which C2 usually has
+ * ready, so the server needn't ask OpenStreetMap.
  */
-export function startGeneration(walkId: string, questionCount: number): void {
+export function startGeneration(
+  walkId: string,
+  questionCount: number,
+  routePolyline?: string,
+): void {
   if (runs.get(walkId)?.inFlight) return;
   setRun(walkId, { inFlight: true });
-  generateWalk({ walkId, questionCount }).then(
+  const call = async () => {
+    const nearby = routePolyline
+      ? await nearbyFor(routePolyline, questionCount).catch(() => undefined)
+      : undefined;
+    // Nothing found at all (no geocoder, no permission on Android): let the server try
+    // OpenStreetMap rather than name the stops from Wikipedia alone.
+    const found = nearby && nearby.places.length + nearby.streets.length > 0;
+    return generateWalk({ walkId, questionCount, ...(found ? { nearby } : {}) });
+  };
+  call().then(
     () => setRun(walkId, undefined),
     (error: unknown) => setRun(walkId, { inFlight: false, error }),
   );

@@ -52,10 +52,11 @@ import { Icon } from '@/components/Icon';
 import { MapAttribution, QMap, type QMapRef } from '@/components/MapPieces';
 import { Txt } from '@/components/Txt';
 import { Segmented, Stepper } from '@/components/ui';
-import { errorDetails, routeForView } from '@/data/callables';
+import { errorDetails, routeForView, warmUp } from '@/data/callables';
 import { errorMessage } from '@/data/errors';
 import { createGeneratedDraft, setNewRoute } from '@/data/generation';
 import { useStops, useWalk, type Walk } from '@/data/walks';
+import { prefetchNearby } from '@/location/nearby';
 import { currentPlace, FALLBACK_LOCATION, labelFor } from '@/location/places';
 import { colors, fonts, radius, spacing } from '@/theme/tokens';
 
@@ -151,6 +152,8 @@ function MapScreen({ walk, stopCount }: { walk?: Walk; stopCount: number }) {
     }
   };
 
+  useEffect(() => warmUp(), []);
+
   // Place the map once the sheet's height is known: the creator's location under the Start
   // pin, or the walk's route inside the usable area.
   useEffect(() => {
@@ -200,6 +203,14 @@ function MapScreen({ walk, stopCount }: { walk?: Walk; stopCount: number }) {
     () => (result && !nextTooShort ? spaceStops(result.points, result.count) : []),
     [result, nextTooShort],
   );
+
+  // Look up street names and landmarks around the drawn stops while the creator decides, so
+  // Next doesn't wait for them (location/nearby.ts).
+  const drawn = result && !nextTooShort ? result.route.polyline : undefined;
+  const drawnCount = result?.count;
+  useEffect(() => {
+    if (drawn && drawnCount) prefetchNearby(drawn, drawnCount);
+  }, [drawn, drawnCount]);
 
   const refresh = async () => {
     if (!view || !check?.ok) return;

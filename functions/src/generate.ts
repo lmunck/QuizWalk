@@ -1,7 +1,9 @@
 /**
  * generateWalk: C2's Next (spec §8 "Generated walks", m4-generation-design §4). Names the
- * stops, picks questions from the bank, writes Local questions for places no walk has used,
- * titles the walk and writes its stops. Progress goes to generationJobs/{walkId} for C3.
+ * stops, picks questions from the bank, gives places no walk has used questions from Wikidata's
+ * facts, titles the walk and writes its stops. Questions from the places' Wikipedia articles
+ * are written in the background afterwards, for the next walk (§14). Progress goes to
+ * generationJobs/{walkId} for C3.
  */
 import {
   allPools,
@@ -11,6 +13,7 @@ import {
   DIFFICULTIES,
   GENERATION_STALE_MS,
   generatedWalkTitle,
+  namingPoints,
   normaliseCategories,
   placeKeyFor,
   planTriviaPools,
@@ -27,6 +30,8 @@ import {
   type GenerateWalkResponse,
   type GenerationStep,
   type LatLng,
+  type PhoneNearby,
+  type PlaceFact,
   type PoolRef,
   type ProposedQuestion,
   type StopWarning,
@@ -52,15 +57,16 @@ import {
 import { requestTopUp } from './bank/topup';
 import { ownedWalk } from './core';
 import { QualkError } from './errors';
-import { writeNewPlaces, placeStates } from './places/local';
+import { preparePlaces, queueWriter, type PlaceInfo } from './places/local';
 import { nameStops, streetNameAt, type NamedStop } from './places/naming';
-import { surroundings, type OsmFeature, type OsmSurroundings } from './places/overpass';
-import { surroundingsFromWikipedia } from './places/wiki';
+import type { OsmFeature, OsmSurroundings } from './places/overpass';
+import { parsePhoneNearby } from './places/phone';
+import { stopSurroundings } from './places/surroundings';
 import type { Services } from './services';
 
-/** New places written per walk, so C3 stays a short wait. */
-export const MAX_NEW_PLACES_PER_WALK = 4;
 export const JOBS = 'generationJobs';
+/** No more than this many questions built from the same kind of fact in one walk. */
+export const MAX_SAME_FACT = 2;
 
 /** The question part of a stop, from the bank or kept from the walk's earlier stops. */
 interface StopQuestion {
@@ -93,8 +99,12 @@ function fromProposal(p: ProposedQuestion): StopQuestion {
   };
 }
 
-export function parseGenerateWalk(data: unknown): { walkId: string; questionCount: number } {
-  const req = (data ?? {}) as { walkId?: unknown; questionCount?: unknown };
+export function parseGenerateWalk(data: unknown): {
+  walkId: string;
+  questionCount: number;
+  nearby?: PhoneNearby;
+} {
+  const req = (data ?? {}) as { walkId?: unknown; questionCount?: unknown; nearby?: unknown };
   if (typeof req.walkId !== 'string' || !req.walkId || req.walkId.includes('/')) {
     throw new QualkError('invalid-argument', 'No walk given.');
   }
@@ -109,7 +119,8 @@ export function parseGenerateWalk(data: unknown): { walkId: string; questionCoun
       `Choose ${QUESTION_COUNT_MIN} to ${QUESTION_COUNT_MAX} questions.`,
     );
   }
-  return { walkId: req.walkId, questionCount: n as number };
+  const nearby = parsePhoneNearby(req.nearby);
+  return { walkId: req.walkId, questionCount: n as number, ...(nearby ? { nearby } : {}) };
 }
 
 /** The questions of a walk's current stops worth keeping on New route: all but Local ones. */
@@ -231,7 +242,7 @@ export async function generateWalk(
   uid: string,
   data: unknown,
 ): Promise<GenerateWalkResponse> {
-  const { walkId, questionCount: n } = parseGenerateWalk(data);
+  const { walkId, questionCount: n, nearby } = parseGenerateWalk(data);
   const { db } = svc;
   const { ref: walkRef, walk } = await ownedWalk(db, uid, walkId);
   if (walk.status !== 'draft' && walk.status !== 'ready') {
@@ -288,23 +299,22 @@ export async function generateWalk(
     // ---------------------------------------------------------------- 1. naming
     const planned = spaceStops(points, n);
     const start = points[0] as LatLng;
-    let env: OsmSurroundings = { features: [], streets: [] };
-    const around = [start, ...planned.map((s) => s.location)];
-    try {
-      env = await surroundings(svc.overpass, around);
-    } catch (err) {
-      // Wikipedia's GeoSearch still names stops after documented places and finds Local
-      // ones; without either, stops keep their place on the route and go unnamed.
-      logger.warn('Overpass failed', { walkId, err: String(err) });
-      try {
-        env = await surroundingsFromWikipedia(svc.wiki, around);
-      } catch (err2) {
-        logger.warn('Wikipedia GeoSearch failed', { walkId, err: String(err2) });
-      }
-    }
+    // The phone looked up the same points after Refresh (`nearby`). Without its names or
+    // Overpass, Wikipedia still names stops after documented places and finds Local ones;
+    // without any, stops keep their place on the route and go unnamed.
+    const around = namingPoints(points, n);
+    const namingStarted = svc.now();
+    const env = await stopSurroundings(svc, around, { walkId }, nearby);
     const named = nameStops(points, planned, env.features, env.streets);
     const startLabel = startLabelFor(start, named, env, walk.startLabel ?? '');
     const namedCount = named.filter((s) => s.placeName).length;
+    logger.info('Named stops', {
+      walkId,
+      from: env.from,
+      ms: svc.now() - namingStarted,
+      named: namedCount,
+      stops: n,
+    });
     stepDetail.push(`${plural(n, 'stop')} along the route, ${namedCount} named`);
     await setJob(jobRef, { step: 2, stepDetail });
 
@@ -327,40 +337,30 @@ export async function generateWalk(
       .map((s, i) => ({ s, i }))
       .filter((c): c is { s: NamedStop & { place: OsmFeature }; i: number } => !!c.s.place)
       .sort((a, b) => b.s.place.score - a.s.place.score);
-    const states =
-      localTarget > 0
-        ? await placeStates(
-            svc,
-            candidates.map((c) => c.s.place),
-          )
-        : new Map();
-    const queued: { i: number; place: OsmFeature }[] = [];
+    const places = candidates.map((c) => c.s.place);
+    // New places get questions from Wikidata's facts now, which costs nothing.
+    const infos = localTarget > 0 ? await preparePlaces(svc, places) : new Map<string, PlaceInfo>();
+    const factUses = new Map<PlaceFact, number>();
     let localCount = 0;
     for (const c of candidates) {
-      if (localCount + queued.length >= localTarget) break;
+      if (localCount >= localTarget) break;
       const key = placeKeyFor(c.s.place.wikidata as string);
-      const state = states.get(key);
-      if (state === 'ready') {
-        const qs = await placeQuestionsFor(db, key, difficulty, exclude, svc.rng);
-        const q = qs[0];
-        if (q) {
-          exclude.add(q.id);
-          questions[c.i] = fromProposal(toProposal(q, svc.rng, c.s.place.name));
-          localCount++;
-        }
-      } else if (state === 'unknown' && svc.llm && queued.length < MAX_NEW_PLACES_PER_WALK) {
-        queued.push({ i: c.i, place: c.s.place });
-      }
+      if (infos.get(key)?.state !== 'ready') continue;
+      const qs = await placeQuestionsFor(db, key, difficulty, exclude, svc.rng);
+      // Not "Which year does … date from?" at every stop.
+      const q = qs.find((x) => !x.fact || (factUses.get(x.fact) ?? 0) < MAX_SAME_FACT);
+      if (!q) continue;
+      exclude.add(q.id);
+      if (q.fact) factUses.set(q.fact, (factUses.get(q.fact) ?? 0) + 1);
+      questions[c.i] = fromProposal(toProposal(q, svc.rng, c.s.place.name));
+      localCount++;
     }
 
     // Trivia for every other stop: kept questions first, in their order, then fresh ones.
-    const queuedSlots = new Set(queued.map((q) => q.i));
-    const triviaSlots = questions
-      .map((q, i) => (q === undefined && !queuedSlots.has(i) ? i : -1))
-      .filter((i) => i >= 0);
+    const triviaSlots = questions.map((q, i) => (q === undefined ? i : -1)).filter((i) => i >= 0);
     for (const q of kept) if (q.bankQuestionId) exclude.add(q.bankQuestionId);
     const keptQueue = [...kept];
-    const needFresh = Math.max(0, triviaSlots.length - keptQueue.length) + queued.length;
+    const needFresh = Math.max(0, triviaSlots.length - keptQueue.length);
     // Never two questions about the same thing in one walk.
     const avoid: Avoid = [
       ...kept.map((q) => ({ question: q.question, correct: q.options[q.correctIndex] ?? '' })),
@@ -372,7 +372,7 @@ export async function generateWalk(
     const freshQueue = trivia.picked.map((q) => fromProposal(toProposal(q, svc.rng)));
     for (const i of triviaSlots) questions[i] = keptQueue.shift() ?? freshQueue.shift();
 
-    if (questions.every((q) => q === undefined) && queued.length === 0) {
+    if (questions.every((q) => q === undefined)) {
       throw new QualkError(
         'failed-precondition',
         'There are no questions for this walk yet. Try other categories, or add stops by hand.',
@@ -381,34 +381,7 @@ export async function generateWalk(
     }
     const pickedCount = questions.filter(Boolean).length;
     stepDetail.push(`${plural(pickedCount, 'question')} picked`);
-
-    // ---------------------------------------------------------------- 3. writing
-    if (queued.length > 0) {
-      steps.push('writing');
-      await setJob(jobRef, { steps, step: 3, stepDetail });
-      const { states: written } = await writeNewPlaces(
-        svc,
-        queued.map((q) => q.place),
-      );
-      let wroteFor = 0;
-      for (const { i, place } of queued) {
-        const key = placeKeyFor(place.wikidata as string);
-        if (written.get(key) === 'ready') {
-          const q = (await placeQuestionsFor(db, key, difficulty, exclude, svc.rng))[0];
-          if (q) {
-            exclude.add(q.id);
-            questions[i] = fromProposal(toProposal(q, svc.rng, place.name));
-            localCount++;
-            wroteFor++;
-            continue;
-          }
-        }
-        questions[i] = freshQueue.shift();
-      }
-      stepDetail.push(`Wrote questions about ${plural(wroteFor, 'place')}`);
-    } else {
-      await setJob(jobRef, { stepDetail });
-    }
+    await setJob(jobRef, { stepDetail });
 
     // ---------------------------------------------------------------- write the walk
     const batch = db.batch();
@@ -456,6 +429,8 @@ export async function generateWalk(
     await batch.commit();
     await setJob(jobRef, { status: 'done', step: steps.length, stepDetail });
 
+    // The best places still short of questions are written from Wikipedia for the next walk.
+    if (localTarget > 0) await queueWriter(svc, places, infos);
     await requestTopUps(svc, trivia.low);
     return { jobId: walkId, title, stopCount: n, localCount };
   }

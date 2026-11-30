@@ -128,7 +128,42 @@ export interface GenerateWalkRequest {
   walkId: string;
   /** 4–12, the same number routeForView spaced the stops for. */
   questionCount: number;
+  /**
+   * What the phone found around `namingPoints(route, questionCount)`. With it, generateWalk
+   * names the stops from these and Wikipedia and doesn't ask OpenStreetMap. Builds from before
+   * 2026-11-29 leave it out.
+   */
+  nearby?: PhoneNearby;
 }
+
+/**
+ * What the creator's phone found around the stops (m4-generation-design §13): landmarks from
+ * Apple's map search on iPhone, and street names from the phone's geocoder on both platforms.
+ */
+export interface PhoneNearby {
+  places: PhonePlace[];
+  streets: PhoneStreet[];
+}
+
+export interface PhonePlace {
+  /** As the map shows it, in the phone's language. */
+  name: string;
+  location: LatLng;
+  /** Apple's point-of-interest category, for example 'MKPOICategoryMuseum'. */
+  kind: string;
+}
+
+export interface PhoneStreet {
+  /** The street at `location`, as the phone's geocoder names it. */
+  name: string;
+  location: LatLng;
+}
+
+/** The most places and streets generateWalk reads from `nearby`; the rest are ignored. */
+export const PHONE_PLACES_MAX = 400;
+export const PHONE_STREETS_MAX = 20;
+/** How far around each point the phone looks for landmarks. */
+export const PHONE_PLACE_SEARCH_M = 100;
 
 export interface GenerateWalkResponse {
   jobId: string;
@@ -138,6 +173,10 @@ export interface GenerateWalkResponse {
   localCount: number;
 }
 
+/**
+ * 'writing' is from builds before 2026-11-29, when Local questions for new places were written
+ * during generation. They are now written in the background (m4-generation-design §14).
+ */
 export type GenerationStep = 'naming' | 'picking' | 'writing';
 
 /** C3's step labels (spec §3 C3). */
@@ -149,6 +188,20 @@ export const GENERATION_STEP_LABELS: Record<GenerationStep, string> = {
 
 /** A running job whose `updatedAt` is older than this has failed (the function timed out). */
 export const GENERATION_STALE_MS = 6 * 60 * 1000;
+
+// ------------------------------------------------------------------ warming up
+
+/**
+ * Sent to routeForView and generateWalk as C2 opens, so Refresh and Next don't wait for a
+ * server to start. The function answers `{ warm: true }` at once and does nothing else.
+ */
+export interface WarmUpRequest {
+  warmUp: true;
+}
+
+export function isWarmUp(data: unknown): data is WarmUpRequest {
+  return (data as Partial<WarmUpRequest> | null | undefined)?.warmUp === true;
+}
 
 // ------------------------------------------------------------------ swapQuestion (C5, G2)
 

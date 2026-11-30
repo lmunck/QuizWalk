@@ -71,12 +71,15 @@ export default function Generating() {
   const [playing, setPlaying] = useState(false);
   const count = n ? Number(n) : undefined;
 
-  // C2's Next lands here with start=1: the job is subscribed to first, then the call starts.
+  // C2's Next lands here with start=1: the job is subscribed to first, then the call starts,
+  // with the route so the phone's names for the stops go along (data/generation.ts).
   useEffect(() => {
-    if (start === '1' && count && !job.loading) startGeneration(walkId, count);
+    if (start === '1' && count && !job.loading && !walk.loading) {
+      startGeneration(walkId, count, walk.data?.route?.polyline);
+    }
     // Once per visit: startGeneration ignores a second call while one is in flight.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [start, walkId, job.loading]);
+  }, [start, walkId, job.loading, walk.loading]);
 
   const j = job.data;
   let state: State;
@@ -130,7 +133,7 @@ export default function Generating() {
   const canPlay = state === 'done' && walkProblems(w, stops.data).blocking.length === 0;
 
   const review = () => router.dismissTo(`/walk/${walkId}/route`);
-  const retry = () => startGeneration(walkId, count ?? fallbackCount(w));
+  const retry = () => startGeneration(walkId, count ?? fallbackCount(w), w.route?.polyline);
 
   const playIt = async () => {
     if (!uid) return;

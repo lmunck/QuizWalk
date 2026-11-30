@@ -55,7 +55,7 @@ A Refresh costs one or two ORS calls and no tokens. ORS's free plan allows 2,000
 ### Two kinds
 
 - **Trivia** (History, Science, Animals…) doesn't depend on the place, so one bank serves every walk. It works just as well in a forest or a village as in a city centre.
-- **Place questions** are about the stop itself and are written from its Wikipedia text. They only help at that place, so they are stored under the place's Wikidata ID and reused by the next walk that passes it.
+- **Place questions** are about the stop itself: built from its Wikidata facts, and written from its Wikipedia text (§14). They only help at that place, so they are stored under the place's Wikidata ID and reused by the next walk that passes it.
 
 ### What the creator picks
 
@@ -72,11 +72,11 @@ Refresh only makes the route. Everything else waits for **Next**, so Refreshing 
 
 1. runs one Overpass query along the route and moves each stop to a named feature within about 50 m of the path, where there is one (a fountain, church, statue or playground). That gives "Stop 3 · The fountain" rather than "Stop 3 · Vesterbrogade". A stop with no feature nearby takes its street name;
 2. picks trivia questions from the bank (§5);
-3. for Local, finds each stop's nearest Wikidata place and uses its stored questions, or writes them if it's the place's first walk (§5);
+3. for Local, finds each stop's nearest Wikidata place and uses its stored questions. A place no walk has used gets questions from its Wikidata facts at once, and its Wikipedia article goes to the writer in the background, for the next walk (§14);
 4. titles the walk "{Category} walk from {start}", or "Quiz walk from {start}" for Auto or several categories, for example "History walk from Kongens Nytorv". The creator can change it in C4;
 5. writes the stops.
 
-For trivia this takes a few seconds. Only a place that no walk has used before adds LLM time.
+This takes a few seconds, and since 2026-11-29 it never waits for an LLM (§14).
 
 Trivia doesn't depend on the route, so a creator who goes back to the map and refreshes keeps the trivia questions. Only Local questions are picked again.
 
@@ -98,7 +98,7 @@ At the spec's expected ~50 walks a month, writing every walk's questions fresh w
 - **Each LLM call writes 20–25 questions.** Longer lists drift and repeat themselves.
 - **It is topped up in the background.** When a creator has fewer than about twice a walk's worth of unused questions left for one subcategory and difficulty, a background function adds 20–25 more. Each pool gets at most one top-up at a time. The prompt includes the pool's existing correct answers, so the new questions don't repeat them.
 - **Only questions that stay true.** The prompt rules out "current" facts, such as who holds an office or a record. Each question stores which model wrote it and when, so an old batch can be re-checked or retired.
-- **About 5 questions per place**, written on its first walk. One Wikipedia article supports a handful of good facts, not 50. The place is recorded even when nothing good came out of it, so it isn't tried again on every walk.
+- **About 5 questions per place**, written in the background after its first walk, on top of any from its Wikidata facts (§14). One Wikipedia article supports a handful of good facts, not 50. The place is recorded even when nothing good came out of it, so it isn't tried again on every walk.
 
 ### Picking questions
 
@@ -165,7 +165,8 @@ walks/{walkId}/stops/{stopId}
 | Function | Type | Purpose |
 |---|---|---|
 | `routeForView` | callable | Refresh: four points → ORS loop fitted to the view, with stop positions and the spacing check. Writes nothing. About 30 per creator per hour. |
-| `generateWalk` | callable | Next: names the stops, picks questions, writes place questions for places no walk has used before, writes the stops. The spec's limit of 20 per creator per day stays. |
+| `generateWalk` | callable | Next: names the stops, picks questions, builds fact questions for places no walk has used before, writes the stops, and queues the writer for those places (§14). The spec's limit of 20 per creator per day stays. |
+| `writePlaceQuestions` | background | Writes one place's questions from its Wikipedia article, after the walk that found it (§14). |
 | `swapQuestion` | callable | *Swap* in C5 and *Suggest a question* in G2: another bank question for one stop. Replaces `suggestQuestion`. |
 | `onQuestionReported` | Firestore trigger | Updates the question's counts and status (§6). |
 | `topUpQuestions` | background | Adds 20–25 questions to one pool (§5). |
@@ -211,11 +212,12 @@ The app's M4 screens are built against these. The types are in `shared/`: callab
 - **Before Refresh.** Each time the map stops moving, `refreshCheck(view, questionCount)` says whether Refresh is enabled. When it isn't, its `message` ("Zoom out, or choose fewer questions") goes under the button. The stepper's default is `defaultQuestionCount(straightLineLoopM(view))`, until the creator changes it, within 4–12 (`QUESTION_COUNT_MIN`, `QUESTION_COUNT_MAX`).
 - **Refresh** calls `routeForView({ view, corners, questionCount, variant })`. `variant` is 0 for the first Refresh on a view and goes up by 1 on each Refresh while the view and the count stay the same; it goes back to 0 when either changes. The response has `route` (`polyline`, `distanceM`, `durationS`), `start` (the Start pin moved onto a path), the `stops` (`location`, `alongM`; the last is back at the start) and `fitsView`. Draw `decodePolyline(route.polyline)` and the stops, and the summary line `walkSummaryLine(questionCount, route.distanceM)`.
 - **Refresh errors.** `tooShort` keeps the previous route on screen with the message ("Couldn't fit 8 stops here. Zoom out a little."). `unroutable`, `tooBig` and `unavailable` say what to do. `rateLimited` comes after about 30 Refreshes in an hour, with `retryAfterS`.
+- **Waking the servers.** As C2 opens, the app calls `routeForView` and `generateWalk` with `{ warmUp: true }` (`WarmUpRequest`). Each answers `{ warm: true }` at once, before the sign-in check and the rate limit, so the first Refresh and Next don't wait 2–3 s for a server to start (§14).
 - **Next** creates the draft, or updates it for *New route*, with `route` from the last Refresh, `start` from its response, `categories` (empty for Auto), `difficulty`, `shape: 'loop'` and a placeholder title (the rules need one; generateWalk replaces it on a new walk). Then it subscribes to `generationJobs/{walkId}` and calls `generateWalk({ walkId, questionCount })` with the count the drawn stops have: the one the route was made for, or the stepper's value when the creator changed it after the Refresh. The phone then spaces the dots again with `spaceStops`, as generateWalk does, and disables Next when the loop is shorter than `minLoopLengthM` (decided 2026-11-28, `m4-app-delivery.md`).
 
 ### C3: generating
 
-- `generationJobs/{walkId}` (`GenerationJobDoc`): `status` (`running`, `done`, `failed`), `steps` (`naming`, `picking`, and `writing` only when a *Local* place is new), `step` (1-based, the step running now; equal to `steps.length` when done), `stepDetail` (one line per finished step) and `error`. The labels are `GENERATION_STEP_LABELS`. No question text is written, so *Play it myself* has no spoilers.
+- `generationJobs/{walkId}` (`GenerationJobDoc`): `status` (`running`, `done`, `failed`), `steps` (`naming` and `picking`; builds from before 2026-11-29 also had `writing` when a *Local* place was new), `step` (1-based, the step running now; equal to `steps.length` when done), `stepDetail` (one line per finished step) and `error`. The labels are `GENERATION_STEP_LABELS`. No question text is written, so *Play it myself* has no spoilers.
 - The job can be read before it exists, so C3 subscribes first. The call returns `{ jobId, title, stopCount, localCount }` once the walk is written; if the app leaves C3, the work carries on and the job records the outcome. A job still `running` more than `GENERATION_STALE_MS` (6 minutes) after `updatedAt` has failed.
 - *Try again* calls `generateWalk` again. Home finds walks being generated with `generationJobs` where `ownerUid == uid` and `status == 'running'`.
 - `noQuestions` means the bank has nothing for the choice yet; C3 offers *Add stops manually*.
@@ -245,7 +247,7 @@ Made on 2026-11-27 while the user was away, each with its reason. The spec has t
 2. **OpenRouteService moved** to `api.heigit.org/openrouteservice` on 2026-11-24; the old address answers 410. Same key and header.
 3. **Reroute doesn't move pins.** The creator put them there, and the spec says nothing changes silently. A pin is *Off path* when the nearest walkable path is further than its radius less 10 m, because a team on that path might not unlock it; *on water* when an Overpass `is_in` query finds it inside water. Open sea outside the coastline isn't a polygon in OpenStreetMap, so a pin far out at sea is only *Off path*.
 4. **Overpass is asked about each stop, not the whole route**, so a 40 km walk costs one bounded query like a short one. A stop moves to a landmark within 50 m of the path and 80 m along it, sits on the path next to it, and stays 120 m from the next stop (two 60 m unlock circles). Shops, offices, hotels and commercial galleries don't name stops.
-5. **Local questions.** Auto uses them at up to half the stops; *Local* with other categories gets its share; *Local* alone every stop with a place. At most 4 new places are written per walk, and a place needs at least 800 characters of Wikipedia text. Each place question has its own difficulty (about 2 kids, 2 mixed, 1 expert), and picks prefer the walk's. They carry `unverified`, so the creator checks them in C4.
+5. **Local questions.** Auto uses them at up to half the stops; *Local* with other categories gets its share; *Local* alone every stop with a place. At most 4 new places are written per walk (in the background since 2026-11-29, §14), and a place needs at least 800 characters of Wikipedia text. Each place question has its own difficulty (about 2 kids, 2 mixed, 1 expert), and picks prefer the walk's. They carry `unverified`, so the creator checks them in C4.
 6. **The job id is the walk id**, so C3 and Home can find a walk's job without being told, and the rules let a job be read before it exists. generateWalk does the work inside the callable, which keeps running if the app leaves; its timeout is 5 minutes.
 7. **Picking** leaves out every bank question in the creator's walks (read from their stops), reads a window of up to 60 questions from a random point in each pool, falls back to other pools of the same categories and then Auto's, and shuffles the answers.
 8. **Top-ups** start when a pick sees fewer than 24 unused questions in a pool (twice a 12-question walk). A `bankTopUps/{poolKey}` document is the lock, with a 6-hour cooldown per pool and at most 20 top-ups a day, so a bug can't run up a bill.
@@ -258,4 +260,26 @@ Made on 2026-11-27 while the user was away, each with its reason. The spec has t
 15. **The seed bank is Claude-written and imported** (the user's decision, 2026-11-28; it reached this session after the Gemini fill had run). The import maps the files' category and subcategory ids onto the live ones, skips duplicates of bank questions, keeps the files' ids as document ids and never overwrites stats. Four subcategories were added for it (Nordic history, Europe, maths, dinosaurs), and every subcategory now has a pool at every difficulty: 210 pools.
 16. **The Gemini fill is tagged**, `seedBatch: 'gemini-2026-11-27'`, and stays active; `review-bank.ts flag-batch` hides the whole batch in one step and `unflag-batch` brings it back.
 17. **The fill is breadth first**, every pool getting a batch before any gets a second, so a run stopped by the cap leaves no category empty. Ids are a hash of the pool and the question text, so a repeated batch can't make duplicates. All spend is in `bankMeta/spend` by source (`fill`, `topUp`, `place`); the $10 cap counts the fill's own spend across runs.
+
+## 13. Naming stops on the phone
+
+Added 2026-11-29, after the first device test. Every walk generated in production on 28–29 November took 26–29 seconds, and almost all of it was the Overpass naming query: the public servers answered slowly or not at all, the function waited its full 25 s, then fell back to Wikipedia. Picking questions from the bank took about a second.
+
+- **The phone names the stops.** After each Refresh, C2 looks up `namingPoints(route, count)` (the start and the stops as `spaceStops` places them, the same points generateWalk names): the street from the phone's geocoder (`expo-location`, Apple's on iPhone and Google's on Android), and on iPhone the landmarks within 100 m from Apple Maps (`MKLocalPointsOfInterestRequest`, in `app/modules/qualk-places`). Lookups run one at a time, since Apple throttles bursts, and a new Refresh drops the old route's lookups that haven't started. They usually finish while the creator looks at the map; Next waits at most 4 s more.
+- **C3 sends them** with `generateWalk` as `nearby` (`PhoneNearby` in `shared/src/callables.ts`). The server scores Apple's categories on the same scale as the OpenStreetMap tags (`functions/src/places/phone.ts`), drops shops and cafés, and adds Wikipedia's documented places, waited for at most 5 s. It doesn't ask Overpass. A street is the single point the phone asked about, so a stop that stays where it was planned takes that street's name.
+- **Android has no free landmark search.** Google's Places API needs a key, costs money past a monthly allowance, and its terms limit keeping place names beyond 30 days, while walks keep their stop names. So Android walks get street names from the phone and landmarks only where Wikipedia has an article.
+- **Apple's categories are uneven.** Landmarks, castles and monuments are reliable ("Rosenborg Castle", "Equestrian statue of Christian V"), but Apple also files small businesses as museums, theatres, libraries, universities and marinas: in the first test "Bloom Bloom" came back as a museum and "Anna Schiøler Holding" as a university. Those categories score below a Wikipedia article, so they name a stop only when nothing better is near. Wikipedia has its own noise (articles about a restaurant or an institute at an address); filtering those by their Wikidata type is a possible next step.
+- **Without `nearby`** (builds from before this change, a phone whose lookups all failed) the server asks Overpass as before, but waits at most 8 s with Wikipedia asked at the same time. The water check in `reroute` waits at most 6 s.
+- **Names come in the phone's language.** That suits Danish walks ([`languages-design.md`](languages-design.md)), but a creator whose phone is in English gets Apple's English names for some landmarks ("Rosenborg Castle").
+
+## 14. Local questions without the wait, and with fewer tokens
+
+Added 2026-11-29. With stops named on the phone (§13), a walk past places no walk had used would have waited 10–30 s for Gemini to write and check their questions, at 2–3 cents a place. Four changes:
+
+- **Questions from Wikidata's facts** (`functions/src/places/facts.ts`), built from patterns with no model writing or checking them: the year a place dates from (`P571`) or opened (`P1619`), who designed it (`P84`), its style (`P149`) and its height in metres (`P2048`). Two Wikidata calls cover every new place on the walk, waited for at most 4 s. They are stored like any place question, with `fact` set, `model: 'wikidata'`, `source` the Wikidata page, and the `unverified` warning. Wrong answers come from the fact itself (years and heights in a row either side, with the right one at a random place in the row), from eleven common styles, or from the other new places' architects; a question is left out when there aren't three fair ones. Years that Wikidata marks approximate, gives only to the decade, or disagrees about are left out, and so is a year question about a place a few years old, whose right answer would always be the latest. A walk has at most two questions built from the same kind of fact. On the test route near Nyhavn most places have a year, about one in eight an architect, and a few a style or a height.
+- **The writer works in the background.** A place with fewer than two fact questions (`FACTS_ENOUGH`) goes to the writer after the walk is written: generateWalk queues up to four in `placeWrites/{placeKey}`, and the `writePlaceQuestions` trigger writes about five from the article as before, leaving out repeats of the fact questions. The queue document is the lock, as for top-ups: one write per place at a time, a failed one tried again after 15 minutes by a later walk, and at most 100 a day. So the first walk past a place gets its fact questions or trivia, and the next walk gets the writer's. Places with two or more fact questions never cost tokens.
+- **Answers are checked against the article before the checker runs** (`answerInArticle` in `bank/write.ts`). The checker costs about four times the writer. A written question whose answer's numbers aren't in the article, or, in an English article, none of whose longer words are, is dropped without being checked. The check is rough on purpose, so it only drops questions the checker would fail anyway; it saves little, because the checker reads the article once for the whole batch, unless every question fails.
+- **C2 wakes the servers as it opens** (§11), and **Swap's Local lookup asks Wikipedia only**, not Overpass, which could make it wait up to 8 s. Swap next to a new place builds its fact questions and queues the writer, as generateWalk does.
+
+`places/{placeKey}` now records `facts` (how many of its questions are fact questions) and `writtenAt` (when the writer ran). Places recorded before this change were all written by the writer and are left as they are.
 

@@ -46,8 +46,11 @@ export interface OsmSurroundings {
 }
 
 export interface Overpass {
-  /** Runs a query and returns its elements. Throws ServiceError. */
-  query(ql: string): Promise<OverpassElement[]>;
+  /**
+   * Runs a query and returns its elements. Throws ServiceError, at the latest when
+   * `deadlineMs` (default: the client's) has passed.
+   */
+  query(ql: string, opts?: { deadlineMs?: number }): Promise<OverpassElement[]>;
 }
 
 export interface OverpassElement {
@@ -60,15 +63,23 @@ export interface OverpassElement {
   tags?: Record<string, string>;
 }
 
-/** The longest a walk waits for Overpass before it carries on without names. */
+/** The longest any Overpass query waits before giving up. */
 export const OVERPASS_DEADLINE_MS = 25_000;
+/**
+ * The longest generateWalk waits for the naming query. The public servers often take
+ * 30 s or more, or don't answer; Wikipedia, asked at the same time, names the stops instead.
+ */
+export const NAMING_DEADLINE_MS = 8_000;
+/** The longest reroute waits for the water check; without it a pin is marked "Off path". */
+export const WATER_DEADLINE_MS = 6_000;
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 /**
  * Tries the servers in turn until one answers or the deadline passes. A busy server answers
  * 429 or 502 at once ("at capacity"), so those are retried after a short wait; a server that
- * doesn't answer is given up on for this query.
+ * doesn't answer is given up on for this query. Each server gets its share of the deadline, so
+ * a server that hangs doesn't use up the time the next one could have answered in.
  */
 export function overpassClient(
   urls: string[],
@@ -76,8 +87,10 @@ export function overpassClient(
   deadlineMs = OVERPASS_DEADLINE_MS,
 ): Overpass {
   return {
-    async query(ql: string) {
-      const until = Date.now() + deadlineMs;
+    async query(ql: string, opts?: { deadlineMs?: number }) {
+      const deadline = opts?.deadlineMs ?? deadlineMs;
+      const until = Date.now() + deadline;
+      const share = Math.ceil(deadline / Math.max(1, urls.length));
       const dead = new Set<string>();
       let last: unknown;
       for (let attempt = 0; Date.now() < until; attempt++) {
@@ -98,7 +111,7 @@ export function overpassClient(
             },
             {
               service: 'overpass',
-              timeoutMs: Math.max(1000, Math.min(15_000, until - Date.now())),
+              timeoutMs: Math.max(1000, Math.min(15_000, share, until - Date.now())),
               fetch: fetchImpl,
             },
           );
@@ -107,7 +120,7 @@ export function overpassClient(
           last = err;
           const busy = err instanceof ServiceError && err.status !== undefined && err.transient;
           if (!busy) dead.add(url);
-          else await sleep(Math.min(4000, 1000 * 2 ** Math.min(attempt, 2)));
+          else await sleep(Math.min(4000, 1000 * 2 ** Math.min(attempt, 2), until - Date.now()));
         }
       }
       throw last instanceof ServiceError
@@ -247,8 +260,12 @@ export function parseSurroundings(elements: OverpassElement[]): OsmSurroundings 
   return { features: [...features.values()], streets: [...streets.values()] };
 }
 
-export async function surroundings(overpass: Overpass, points: LatLng[]): Promise<OsmSurroundings> {
-  return parseSurroundings(await overpass.query(namingQuery(points)));
+export async function surroundings(
+  overpass: Overpass,
+  points: LatLng[],
+  deadlineMs = NAMING_DEADLINE_MS,
+): Promise<OsmSurroundings> {
+  return parseSurroundings(await overpass.query(namingQuery(points), { deadlineMs }));
 }
 
 // ------------------------------------------------------------------ water
@@ -285,5 +302,8 @@ export function parseWater(elements: OverpassElement[], count: number): boolean[
 
 export async function inWater(overpass: Overpass, points: LatLng[]): Promise<boolean[]> {
   if (points.length === 0) return [];
-  return parseWater(await overpass.query(waterQuery(points)), points.length);
+  return parseWater(
+    await overpass.query(waterQuery(points), { deadlineMs: WATER_DEADLINE_MS }),
+    points.length,
+  );
 }

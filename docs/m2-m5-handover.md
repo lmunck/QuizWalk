@@ -12,10 +12,15 @@ Each milestone's delivery notes have the details and the reasons for each decisi
 - **Code:** everything is on `m2-m5`, which stacks on `m1-play-and-make` (PR #5). Seven PRs were
   merged into it: #7 M2 wrap-up and M3, #8 M4 backend, #9 the seed question bank, #10 M5 privacy,
   #11 M4 app screens, #12 store paperwork, #13 final pass. CI was green on each.
-- **Production (`qualk-a173e`):** all 20 functions, the rules, the indexes and hosting
-  (`qualk.dk/privacy`) are deployed from `m2-m5` as it is now.
-- **Builds:** new `preview` builds for iPhone and Android were started from `m2-m5` on EAS. The
-  older builds don't have M4 or M5, because preview builds carry their own JavaScript.
+- **Production (`qualk-a173e`):** all 21 functions, the rules and the indexes were deployed on
+  2026-11-30 from `m2-m5`, with the phone-side naming, Wikidata fact questions and background
+  place writing (`m4-generation-design.md` §13–14). Hosting (`qualk.dk/privacy`) followed the
+  same day, with the privacy page's line on the phone's own map lookups.
+- **Builds:** `preview` builds from the same code, made 2026-11-30:
+  [iPhone](https://expo.dev/accounts/lmunck/projects/qualk/builds/28ef629f-9ce0-4895-9b26-8551f5eea44e)
+  and [Android](https://expo.dev/accounts/lmunck/projects/qualk/builds/93e8f1bd-f6f9-4af0-a17c-ab5ea96ef8eb).
+  Older builds don't have the warm-up call or the phone-side naming, because preview builds
+  carry their own JavaScript.
 - **Question bank:** 10,429 active questions, and 42 blocked after review.
   - 8,305 were written by Gemini (`seedBatch: gemini-2026-11-27`).
   - 2,166 were written by Claude, with Sonnet writing and Opus reviewing

@@ -1,6 +1,7 @@
 /**
  * Wikidata and Wikipedia (spec §8 Next, step 2): a place's questions are written only from its
  * Wikipedia text, in English where there is an article, otherwise in the local language.
+ * Wikidata's statements also give questions of their own (facts.ts).
  */
 import type { LatLng } from '@qualk/shared';
 
@@ -31,6 +32,16 @@ export interface WikiNearby {
   wikidata?: string;
 }
 
+/** One Wikidata statement, as wbgetentities returns it. */
+export interface WikidataStatement {
+  rank?: 'preferred' | 'normal' | 'deprecated';
+  mainsnak?: { snaktype?: string; datavalue?: { value?: unknown } };
+  qualifiers?: Record<string, unknown>;
+}
+
+/** An item's statements, by property: `{ P571: [...] }`. */
+export type WikidataClaims = Record<string, WikidataStatement[]>;
+
 export interface Wiki {
   /** English Wikipedia articles within `radiusM` of a point (the GeoSearch API). */
   nearby(p: LatLng, radiusM: number): Promise<WikiNearby[]>;
@@ -38,9 +49,21 @@ export interface Wiki {
   sitelinks(ids: string[]): Promise<Record<string, Record<string, string>>>;
   /** A page's plain text, or undefined when it has none. */
   extract(lang: string, title: string): Promise<string | undefined>;
+  /** Wikidata statements for items, only the properties asked for. */
+  claims(ids: string[], props: readonly string[]): Promise<Record<string, WikidataClaims>>;
+  /** Items' English labels, or their language-neutral ones. Items with neither are left out. */
+  labels(ids: string[]): Promise<Record<string, string>>;
 }
 
 const headers = { 'User-Agent': USER_AGENT, Accept: 'application/json' };
+
+/** wbgetentities takes at most 50 ids a call. */
+function chunks(ids: string[]): string[][] {
+  const unique = [...new Set(ids)];
+  const out: string[][] = [];
+  for (let i = 0; i < unique.length; i += 50) out.push(unique.slice(i, i + 50));
+  return out;
+}
 
 export function wikiClient(fetchImpl?: Fetch): Wiki {
   return {
@@ -116,6 +139,49 @@ export function wikiClient(fetchImpl?: Fetch): Wiki {
       );
       const text = res.query?.pages?.[0]?.extract?.trim();
       return text ? text : undefined;
+    },
+
+    async claims(ids, props) {
+      const out: Record<string, WikidataClaims> = {};
+      for (const batch of chunks(ids)) {
+        const url =
+          'https://www.wikidata.org/w/api.php?action=wbgetentities&props=claims' +
+          `&format=json&formatversion=2&ids=${batch.join('|')}`;
+        const res = await requestJson<{
+          entities?: Record<string, { claims?: WikidataClaims }>;
+        }>(
+          url,
+          { headers },
+          { service: 'wikidata', timeoutMs: 10_000, retries: 1, fetch: fetchImpl },
+        );
+        for (const [id, entity] of Object.entries(res.entities ?? {})) {
+          const kept: WikidataClaims = {};
+          for (const p of props) if (entity.claims?.[p]) kept[p] = entity.claims[p];
+          out[id] = kept;
+        }
+      }
+      return out;
+    },
+
+    async labels(ids) {
+      const out: Record<string, string> = {};
+      for (const batch of chunks(ids)) {
+        const url =
+          'https://www.wikidata.org/w/api.php?action=wbgetentities&props=labels&languages=en%7Cmul' +
+          `&format=json&formatversion=2&ids=${batch.join('|')}`;
+        const res = await requestJson<{
+          entities?: Record<string, { labels?: Record<string, { value: string }> }>;
+        }>(
+          url,
+          { headers },
+          { service: 'wikidata', timeoutMs: 10_000, retries: 1, fetch: fetchImpl },
+        );
+        for (const [id, entity] of Object.entries(res.entities ?? {})) {
+          const label = entity.labels?.en?.value ?? entity.labels?.mul?.value;
+          if (label) out[id] = label;
+        }
+      }
+      return out;
     },
   };
 }
