@@ -1,7 +1,7 @@
 # Quiz languages: Danish first, room for more
 
-Status: **Decided and built** · 2026-11-30 (proposal 2026-11-29). The Danish question bank is
-being written.
+Status: **Live** · 2026-12-01 (decided and built 2026-11-30, proposal 2026-11-29). Production
+has the Danish bank: 2,831 questions from 24 files, next to 10,531 English ones.
 
 From the device test on 2026-11-29: "Quizzes will have to support multi-language in future. The
 generation is only English now, and Danish should be added for now, with room for more languages
@@ -50,6 +50,9 @@ in future."
 
 ## Going live, in order
 
+Done on 2026-12-01 in this order, from commit `f4c3ba7`, with `preview` builds started the same
+day.
+
 1. Run the backfill on production (`npx tsx scripts/backfill-bank-lang.ts --project
    qualk-a173e`). Old functions ignore the field, so this is safe at any time.
 2. Deploy the indexes and wait until the new `questionBank` index is built (minutes).
@@ -58,6 +61,10 @@ in future."
    `LANG_CATEGORIES` if that changed.
 5. New app builds (the language choice and expo-localization are in the app). Older builds make
    English walks as before.
+
+Four Danish subcategories have no questions yet: History's everyday life, Geography's rivers,
+lakes and seas, Nature's how animals live, and Words' word meanings. A walk that draws one of
+them fills the gap from the category's other Danish pools, since top-ups fill English pools only.
 
 ## A third language
 
