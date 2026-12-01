@@ -1,0 +1,1163 @@
+{
+  "category": "geography",
+  "subcategory": "europe",
+  "lang": "da",
+  "questions": [
+    {
+      "id": "da.geography.europe.kids.01",
+      "difficulty": "kids",
+      "question": "Hvilket land ligger øst for Danmark, på den anden side af Øresund?",
+      "correct": "Sverige",
+      "wrong": ["Norge", "Finland", "Tyskland"],
+      "explanation": "Sverige er Danmarks nabo mod øst. Man kan køre over Øresund på en bro eller sejle med færge.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.02",
+      "difficulty": "kids",
+      "question": "Hvilket land ligger direkte syd for Danmark og grænser op til Jylland?",
+      "correct": "Tyskland",
+      "wrong": ["Polen", "Holland", "Sverige"],
+      "explanation": "Danmarks eneste landgrænse går mellem Jylland og Tyskland. Den er omkring 68 kilometer lang.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.03",
+      "difficulty": "kids",
+      "question": "Hvilken af disse byer ligger midt i Jylland, langt fra kysten?",
+      "correct": "Herning",
+      "wrong": ["Skagen", "Tønder", "Frederikshavn"],
+      "explanation": "Herning ligger i Midtjylland. Skagen og Frederikshavn ligger ved kysten, og Tønder ligger helt nede ved grænsen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.04",
+      "difficulty": "kids",
+      "question": "Hvilken by er Danmarks nordligste, helt oppe på spidsen af Jylland?",
+      "correct": "Skagen",
+      "wrong": ["Aalborg", "Randers", "Esbjerg"],
+      "explanation": "Skagen ligger yderst i Nordjylland, hvor Jylland smalner ind til en spids. Byen er kendt for sit lys og sine kunstnere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.05",
+      "difficulty": "kids",
+      "question": "Hvilken af disse byer ligger ved Jyllands østkyst?",
+      "correct": "Aarhus",
+      "wrong": ["Esbjerg", "Holstebro", "Thisted"],
+      "explanation": "Aarhus ligger ved Aarhus Bugt på østkysten. De tre andre byer ligger i den vestlige del af Jylland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.06",
+      "difficulty": "kids",
+      "question": "Hvilken stor havneby ligger ved Jyllands vestkyst og vender mod Nordsøen?",
+      "correct": "Esbjerg",
+      "wrong": ["Aarhus", "Kolding", "Randers"],
+      "explanation": "Esbjerg ligger helt ude mod Nordsøen. Byen er Danmarks vigtigste havn mod vest.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.07",
+      "difficulty": "kids",
+      "question": "Hvilken af disse byer ligger i Nordjylland?",
+      "correct": "Aalborg",
+      "wrong": ["Kolding", "Esbjerg", "Vejle"],
+      "explanation": "Aalborg ligger i Nordjylland ved Limfjorden. De andre tre byer ligger længere mod syd i Jylland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.08",
+      "difficulty": "kids",
+      "question": "Hvilken af disse byer ligger tættest på grænsen til Tyskland?",
+      "correct": "Tønder",
+      "wrong": ["Skagen", "Thisted", "Randers"],
+      "explanation": "Tønder ligger i Sønderjylland, få kilometer fra den tyske grænse. Skagen ligger helt i den modsatte ende af Jylland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.09",
+      "difficulty": "kids",
+      "question": "Hvad hedder landsdelen, hvor byerne Tønder, Aabenraa og Haderslev ligger?",
+      "correct": "Sønderjylland",
+      "wrong": ["Vendsyssel", "Djursland", "Midtjylland"],
+      "explanation": "Sønderjylland ligger nederst i Jylland og grænser op til Tyskland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.10",
+      "difficulty": "kids",
+      "question": "Hvilken af disse byer ligger på Fyn?",
+      "correct": "Svendborg",
+      "wrong": ["Vejle", "Horsens", "Kolding"],
+      "explanation": "Svendborg ligger på det sydlige Fyn ved Svendborgsund. De tre andre byer ligger på Jyllands østkyst.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.11",
+      "difficulty": "kids",
+      "question": "Hvilken af disse byer ligger på Lolland?",
+      "correct": "Nakskov",
+      "wrong": ["Næstved", "Slagelse", "Holbæk"],
+      "explanation": "Nakskov ligger på det vestlige Lolland. De andre tre byer ligger på Sjælland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.12",
+      "difficulty": "kids",
+      "question": "Hvilken af disse byer ligger tættest på Sverige?",
+      "correct": "Helsingør",
+      "wrong": ["Esbjerg", "Skive", "Svendborg"],
+      "explanation": "Helsingør ligger yderst på Nordsjælland, hvor Øresund er smallest. Derfra er der kun få kilometer til Sverige.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.13",
+      "difficulty": "kids",
+      "question": "Hvad kalder man et åbent landskab med lyng og sandet jord, som findes mange steder i Jylland?",
+      "correct": "Hede",
+      "wrong": ["Regnskov", "Ørken", "Savanne"],
+      "explanation": "Heden dækkede engang store dele af Jylland, men det meste er siden blevet til marker og plantager.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.14",
+      "difficulty": "kids",
+      "question": "Hvilket land ligger vest for Sverige?",
+      "correct": "Norge",
+      "wrong": ["Finland", "Polen", "Tyskland"],
+      "explanation": "Norge og Sverige deler en lang grænse over fjeldene. Finland ligger derimod øst for Sverige.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.15",
+      "difficulty": "kids",
+      "question": "Hvilket land ligger mellem Sverige og Rusland?",
+      "correct": "Finland",
+      "wrong": ["Island", "Estland", "Polen"],
+      "explanation": "Finland har grænse til både Sverige og Rusland. Estland ligger på den anden side af Finskebugten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.16",
+      "difficulty": "kids",
+      "question": "Hvilken by i Finlands Lappland siges at være julemandens hjemby?",
+      "correct": "Rovaniemi",
+      "wrong": ["Tampere", "Turku", "Oulu"],
+      "explanation": "Rovaniemi ligger lige ved polarcirklen. Her kan man besøge julemandens landsby året rundt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.17",
+      "difficulty": "kids",
+      "question": "Hvilken slags klima har Danmark?",
+      "correct": "Tempereret klima",
+      "wrong": ["Tropisk klima", "Arktisk klima", "Ørkenklima"],
+      "explanation": "Danmark har tempereret klima med milde somre, kølige vintre og regn hele året. Havet gør det mildere end andre steder så langt mod nord.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.18",
+      "difficulty": "kids",
+      "question": "På hvilket kontinent ligger Danmark?",
+      "correct": "Europa",
+      "wrong": ["Asien", "Afrika", "Nordamerika"],
+      "explanation": "Danmark ligger i Nordeuropa mellem Nordsøen og Østersøen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.19",
+      "difficulty": "kids",
+      "question": "Hvilket europæisk land har form som en støvle?",
+      "correct": "Italien",
+      "wrong": ["Spanien", "Frankrig", "Grækenland"],
+      "explanation": "Italien ligger på en lang halvø, der stikker ud i Middelhavet og ligner en støvle.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.20",
+      "difficulty": "kids",
+      "question": "Hvilket land er kendt for tulipaner, vindmøller og flade enge?",
+      "correct": "Holland",
+      "wrong": ["Schweiz", "Norge", "Spanien"],
+      "explanation": "Meget af Holland er helt fladt, og store dele ligger under havets overflade. Derfor har hollænderne bygget diger og vindmøller.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.21",
+      "difficulty": "kids",
+      "question": "Hvilket af disse europæiske lande har ingen kyst, men er fuldt af bjerge?",
+      "correct": "Schweiz",
+      "wrong": ["Belgien", "Norge", "Grækenland"],
+      "explanation": "Schweiz ligger midt i Europa og har ingen kyst. Landet er kendt for Alperne, ost og chokolade.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.22",
+      "difficulty": "kids",
+      "question": "I hvilket land ligger byen Barcelona?",
+      "correct": "Spanien",
+      "wrong": ["Italien", "Portugal", "Frankrig"],
+      "explanation": "Barcelona ligger i Spanien ved Middelhavet. Byen er hovedstad i regionen Catalonien.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.23",
+      "difficulty": "kids",
+      "question": "I hvilket land ligger byen Venedig?",
+      "correct": "Italien",
+      "wrong": ["Grækenland", "Frankrig", "Spanien"],
+      "explanation": "Venedig i Italien er bygget på små øer i en lagune. Her er der kanaler i stedet for gader.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.24",
+      "difficulty": "kids",
+      "question": "I hvilket land ligger byen Hamborg?",
+      "correct": "Tyskland",
+      "wrong": ["Holland", "Danmark", "Polen"],
+      "explanation": "Hamborg er en stor havneby i det nordlige Tyskland. Man kan komme dertil fra Danmark på kun få timer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.25",
+      "difficulty": "kids",
+      "question": "I hvilket land ligger havnebyen Rotterdam?",
+      "correct": "Holland",
+      "wrong": ["Belgien", "Tyskland", "Danmark"],
+      "explanation": "Rotterdam ligger i Holland tæt på Nordsøen. Byens havn er en af Europas travleste.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.26",
+      "difficulty": "kids",
+      "question": "Hvilket land ligger lige nord for Spanien?",
+      "correct": "Frankrig",
+      "wrong": ["Portugal", "Italien", "Tyskland"],
+      "explanation": "Frankrig og Spanien er naboer, og bjergkæden Pyrenæerne ligger imellem dem.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.27",
+      "difficulty": "kids",
+      "question": "Hvilket land ligger vest for Spanien, helt ud til Atlanterhavet?",
+      "correct": "Portugal",
+      "wrong": ["Italien", "Frankrig", "Grækenland"],
+      "explanation": "Portugal har en lang kyst mod Atlanterhavet, og Spanien er landets eneste nabo.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.28",
+      "difficulty": "kids",
+      "question": "Hvilket land ligger øst for Tyskland?",
+      "correct": "Polen",
+      "wrong": ["Frankrig", "Holland", "Belgien"],
+      "explanation": "Polen grænser op til Tyskland mod vest. Frankrig, Holland og Belgien ligger vest for Tyskland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.29",
+      "difficulty": "kids",
+      "question": "Hvilket af disse lande ligger i Sydeuropa?",
+      "correct": "Grækenland",
+      "wrong": ["Finland", "Estland", "Norge"],
+      "explanation": "Grækenland ligger helt nede i det sydøstlige Europa og har mange øer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.30",
+      "difficulty": "kids",
+      "question": "I hvilket land ligger havnebyen Marseille?",
+      "correct": "Frankrig",
+      "wrong": ["Italien", "Spanien", "Grækenland"],
+      "explanation": "Marseille ligger i det sydlige Frankrig ved Middelhavet. Byen er en af Frankrigs vigtigste havne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.31",
+      "difficulty": "kids",
+      "question": "Hvad kaldes det trælose, kolde landskab helt oppe mod nord i Europa?",
+      "correct": "Tundra",
+      "wrong": ["Steppe", "Ørken", "Regnskov"],
+      "explanation": "Tundraen findes i de nordligste dele af Norge, Finland og Rusland. Jorden er frosset det meste af året, og der vokser kun mos og små buske.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.32",
+      "difficulty": "kids",
+      "question": "Hvordan er sommeren typisk i lande ved Middelhavet, som Italien og Grækenland?",
+      "correct": "Varm og tør",
+      "wrong": ["Kold og mørk", "Kold og snefuld", "Fugtig og tropisk"],
+      "explanation": "Ved Middelhavet er somrene varme og solrige med lidt regn. Vintrene er milde og lidt mere regnfulde.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.33",
+      "difficulty": "kids",
+      "question": "I hvilket land ligger byen Porto?",
+      "correct": "Portugal",
+      "wrong": ["Spanien", "Italien", "Frankrig"],
+      "explanation": "Porto ligger i det nordlige Portugal. Byen har givet landet sit navn.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.34",
+      "difficulty": "kids",
+      "question": "Hvilken af disse byer ligger i Spanien?",
+      "correct": "Valencia",
+      "wrong": ["Lyon", "Antwerpen", "Zürich"],
+      "explanation": "Valencia ligger i Spanien ved Middelhavet. Lyon ligger i Frankrig, Antwerpen i Belgien og Zürich i Schweiz.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.35",
+      "difficulty": "kids",
+      "question": "Hvilken af disse byer ligger i Tyskland?",
+      "correct": "Köln",
+      "wrong": ["Antwerpen", "Torino", "Marseille"],
+      "explanation": "Köln ligger i det vestlige Tyskland. Antwerpen er belgisk, Torino italiensk og Marseille fransk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.36",
+      "difficulty": "kids",
+      "question": "Hvilken af disse byer ligger i Italien?",
+      "correct": "Napoli",
+      "wrong": ["Lyon", "Zürich", "Antwerpen"],
+      "explanation": "Napoli ligger i det sydlige Italien. Byen er kendt for pizza, og vulkanen Vesuv ligger lige ved siden af.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.37",
+      "difficulty": "kids",
+      "question": "I hvilket land ligger byen Zürich?",
+      "correct": "Schweiz",
+      "wrong": ["Østrig", "Tyskland", "Italien"],
+      "explanation": "Zürich ligger ved Zürichsøen i den nordlige del af Schweiz.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.38",
+      "difficulty": "kids",
+      "question": "I hvilket land ligger byen Bergen?",
+      "correct": "Norge",
+      "wrong": ["Sverige", "Finland", "Island"],
+      "explanation": "Bergen er omgivet af fjelde og er kendt for meget regn.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.kids.39",
+      "difficulty": "kids",
+      "question": "Hvilken af disse byer ligger i Sverige?",
+      "correct": "Malmö",
+      "wrong": ["Bergen", "Aarhus", "Tampere"],
+      "explanation": "Malmö ligger i det sydlige Sverige lige over Øresund fra København. Bergen ligger i Norge, Aarhus i Danmark og Tampere i Finland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.mixed.01",
+      "difficulty": "mixed",
+      "question": "Hvilken landsdel i Nordjylland har byerne Hjørring og Frederikshavn?",
+      "correct": "Vendsyssel",
+      "wrong": ["Thy", "Himmerland", "Salling"],
+      "explanation": "Vendsyssel er den nordligste del af Jylland, nord for Limfjorden. Skagen ligger helt yderst i Vendsyssel.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.mixed.02",
+      "difficulty": "mixed",
+      "question": "I hvilken landsdel ligger Thisted?",
+      "correct": "Thy",
+      "wrong": ["Vendsyssel", "Himmerland", "Djursland"],
+      "explanation": "Thisted er den største by i Thy, på Jyllands nordvestkyst. Landsdelen er kendt for vilde klitter og Nationalpark Thy.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.mixed.03",
+      "difficulty": "mixed",
+      "question": "Hvilken landsdel på Jyllands østkyst har byen Grenaa?",
+      "correct": "Djursland",
+      "wrong": ["Himmerland", "Salling", "Thy"],
+      "explanation": "Djursland er den store halvø nordøst for Aarhus. Grenaa ligger på dens østkyst.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.mixed.04",
+      "difficulty": "mixed",
+      "question": "Hvilken by er Bornholms hovedby og ligger på øens vestkyst?",
+      "correct": "Rønne",
+      "wrong": ["Nexø", "Svaneke", "Gudhjem"],
+      "explanation": "Rønne har øens største havn og har længe været Bornholms hovedby.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.mixed.05",
+      "difficulty": "mixed",
+      "question": "På hvilken ø ligger byen Sønderborg?",
+      "correct": "Als",
+      "wrong": ["Ærø", "Langeland", "Falster"],
+      "explanation": "Sønderborg ligger på Als i Sønderjylland. Broer over Alssund forbinder øen med Jylland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.mixed.06",
+      "difficulty": "mixed",
+      "question": "På hvilket kontinent ligger Grønland geografisk?",
+      "correct": "Nordamerika",
+      "wrong": ["Europa", "Asien", "Antarktis"],
+      "explanation": "Grønland ligger på den nordamerikanske kontinentalplade og er tæt på Canada. Politisk hører det dog til Kongeriget Danmark.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.mixed.07",
+      "difficulty": "mixed",
+      "question": "Hvilken af disse byer ligger på Grønland?",
+      "correct": "Ilulissat",
+      "wrong": ["Akureyri", "Tromsø", "Klaksvík"],
+      "explanation": "Ilulissat ligger på Grønlands vestkyst, ved Diskobugten. Akureyri ligger på Island, Tromsø i Norge og Klaksvík på Færøerne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.mixed.08",
+      "difficulty": "mixed",
+      "question": "Hvilken af disse byer ligger på Færøerne?",
+      "correct": "Klaksvík",
+      "wrong": ["Sisimiut", "Akureyri", "Tromsø"],
+      "explanation": "Klaksvík ligger på øen Borðoy i det nordlige Færøerne. Sisimiut ligger på Grønland og Akureyri på Island.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.mixed.09",
+      "difficulty": "mixed",
+      "question": "I hvilket land ligger landskabet Skåne?",
+      "correct": "Sverige",
+      "wrong": ["Norge", "Finland", "Tyskland"],
+      "explanation": "Skåne er Sveriges sydligste landskab og ligger lige over Øresund fra Sjælland. Byerne Malmö og Lund ligger her.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.mixed.10",
+      "difficulty": "mixed",
+      "question": "Hvilken svensk by ligger ved Kattegat på Sveriges vestkyst?",
+      "correct": "Göteborg",
+      "wrong": ["Uppsala", "Linköping", "Örebro"],
+      "explanation": "Göteborg ligger ved Kattegat, ud mod Danmark. De tre andre byer ligger inde i landet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.mixed.11",
+      "difficulty": "mixed",
+      "question": "Hvilken af disse norske byer ligger længst mod nord?",
+      "correct": "Tromsø",
+      "wrong": ["Bergen", "Stavanger", "Kristiansand"],
+      "explanation": "Tromsø ligger langt nord for polarcirklen. De tre andre byer ligger i det sydlige Norge.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.mixed.12",
+      "difficulty": "mixed",
+      "question": "Hvilke lande deler området Lappland?",
+      "correct": "Norge, Sverige og Finland",
+      "wrong": [
+        "Danmark, Norge og Sverige",
+        "Sverige, Finland og Estland",
+        "Norge, Island og Finland"
+      ],
+      "explanation": "Lappland strækker sig over de nordligste dele af Norge, Sverige og Finland, for det meste nord for polarcirklen. Ofte regnes Kolahalvøen i Rusland med.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.mixed.13",
+      "difficulty": "mixed",
+      "question": "Hvilket land hører til Norden, men ligger uden for Skandinavien i snæver forstand?",
+      "correct": "Finland",
+      "wrong": ["Norge", "Sverige", "Danmark"],
+      "explanation": "Skandinavien er normalt Danmark, Norge og Sverige. Norden omfatter også Finland, Island, Færøerne, Grønland og Åland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.mixed.14",
+      "difficulty": "mixed",
+      "question": "Hvilken tysk by ligger tættest på grænsen til Danmark?",
+      "correct": "Flensborg",
+      "wrong": ["Kiel", "Lübeck", "Hamborg"],
+      "explanation": "Flensborg ligger kun få kilometer syd for grænsen, ved bunden af Flensborg Fjord. Her bor også et dansk mindretal.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.mixed.15",
+      "difficulty": "mixed",
+      "question": "Hvilken af disse byer ligger tættest på Vadehavet?",
+      "correct": "Ribe",
+      "wrong": ["Aarhus", "Viborg", "Randers"],
+      "explanation": "Ribe ligger i Sydvestjylland, få kilometer fra Vadehavet. De andre byer ligger langt fra Nordsøkysten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.mixed.16",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes det flade, lave land langs Vadehavet, som er dannet af havets aflejringer?",
+      "correct": "Marsk",
+      "wrong": ["Hede", "Klit", "Morænebakke"],
+      "explanation": "Marsken er opstået af mudder og ler, som havet har lagt af. Det meste af den danske marsk er inddiget og bruges til græsning og landbrug.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.mixed.17",
+      "difficulty": "mixed",
+      "question": "Hvilke tre lande udgør Benelux?",
+      "correct": "Belgien, Holland og Luxembourg",
+      "wrong": [
+        "Belgien, Holland og Tyskland",
+        "Holland, Luxembourg og Schweiz",
+        "Belgien, Frankrig og Luxembourg"
+      ],
+      "explanation": "Benelux er sammensat af landenes navne: Belgien, Nederlandene og Luxembourg. De tre lande ligger side om side nord for Frankrig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.mixed.18",
+      "difficulty": "mixed",
+      "question": "Hvilke tre lande kalder man Baltikum?",
+      "correct": "Estland, Letland og Litauen",
+      "wrong": [
+        "Estland, Finland og Letland",
+        "Letland, Litauen og Polen",
+        "Estland, Litauen og Hviderusland"
+      ],
+      "explanation": "De tre baltiske lande ligger langs Østersøens østkyst. Estland er nordligst og Litauen sydligst.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.mixed.19",
+      "difficulty": "mixed",
+      "question": "Hvilken af disse byer ligger i delstaten Bayern?",
+      "correct": "München",
+      "wrong": ["Hamborg", "Köln", "Bremen"],
+      "explanation": "München ligger i det sydlige Tyskland, ved foden af Alperne. De tre andre byer ligger i det nordlige og vestlige Tyskland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.mixed.20",
+      "difficulty": "mixed",
+      "question": "Hvilken af disse byer ligger i Toscana?",
+      "correct": "Pisa",
+      "wrong": ["Napoli", "Venedig", "Torino"],
+      "explanation": "Pisa ligger i Toscana i Mellemitalien, ikke langt fra Firenze. Napoli ligger længere sydpå og Venedig og Torino i nord.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.mixed.21",
+      "difficulty": "mixed",
+      "question": "I hvilken italiensk region ligger Milano?",
+      "correct": "Lombardiet",
+      "wrong": ["Lazio", "Sardinien", "Umbrien"],
+      "explanation": "Milano er hovedby i Lombardiet i det nordlige Italien. Regionen grænser op til Schweiz.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.mixed.22",
+      "difficulty": "mixed",
+      "question": "Hvilken fransk region ligger som en halvø yderst mod nordvest?",
+      "correct": "Bretagne",
+      "wrong": ["Normandiet", "Alsace", "Provence"],
+      "explanation": "Bretagne stikker ud i Atlanterhavet. Regionen har sit eget keltiske kulturpræg.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.mixed.23",
+      "difficulty": "mixed",
+      "question": "I hvilken spansk region ligger Sevilla?",
+      "correct": "Andalusien",
+      "wrong": ["Catalonien", "Galicien", "Baskerlandet"],
+      "explanation": "Andalusien ligger i det sydlige Spanien og er kendt for flamenco og varme somre. Regionens hovedby er Sevilla.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.mixed.24",
+      "difficulty": "mixed",
+      "question": "I hvilken landsdel af Belgien ligger Antwerpen?",
+      "correct": "Flandern",
+      "wrong": ["Vallonien", "Bruxelles", "Ardennerne"],
+      "explanation": "Antwerpen ligger i Flandern i det nordlige Belgien. Flandern er den del af landet, hvor man taler hollandsk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.mixed.25",
+      "difficulty": "mixed",
+      "question": "Hvilket land hører området Kaliningrad til, selv om det ligger adskilt fra landets øvrige dele?",
+      "correct": "Rusland",
+      "wrong": ["Polen", "Litauen", "Tyskland"],
+      "explanation": "Kaliningrad ligger ved Østersøen og har ingen landforbindelse til resten af Rusland. Byen hed tidligere Königsberg.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.mixed.26",
+      "difficulty": "mixed",
+      "question": "Hvilket af disse lande ligger på Balkanhalvøen?",
+      "correct": "Bulgarien",
+      "wrong": ["Portugal", "Østrig", "Polen"],
+      "explanation": "Bulgarien ligger i det sydøstlige Europa ved Sortehavet. Balkan omfatter også bl.a. Serbien, Albanien og Grækenland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.mixed.27",
+      "difficulty": "mixed",
+      "question": "Hvilke to store lande deler Den Iberiske Halvø?",
+      "correct": "Spanien og Portugal",
+      "wrong": ["Italien og Grækenland", "Frankrig og Italien", "Portugal og Marokko"],
+      "explanation": "Spanien og Portugal fylder næsten hele halvøen. Også lille Andorra og britiske Gibraltar ligger her.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.mixed.28",
+      "difficulty": "mixed",
+      "question": "Hvilken stat ligger helt inde i Rom og er omgivet af Italien?",
+      "correct": "Vatikanstaten",
+      "wrong": ["Monaco", "San Marino", "Liechtenstein"],
+      "explanation": "Vatikanstaten ligger inde i Rom og er verdens mindste land. Her bor og arbejder paven.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.mixed.29",
+      "difficulty": "mixed",
+      "question": "Hvilken lille stat ligger i Pyrenæerne mellem Frankrig og Spanien?",
+      "correct": "Andorra",
+      "wrong": ["Monaco", "Liechtenstein", "San Marino"],
+      "explanation": "Andorra er et lille bjergland uden kyst. Det har kun Frankrig og Spanien som naboer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.mixed.30",
+      "difficulty": "mixed",
+      "question": "Hvilken lille stat ligger mellem Schweiz og Østrig?",
+      "correct": "Liechtenstein",
+      "wrong": ["Monaco", "Andorra", "Luxembourg"],
+      "explanation": "Liechtenstein er et lille land i Alperne, helt uden kyst. Kun to lande grænser op til det: Schweiz og Østrig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.mixed.31",
+      "difficulty": "mixed",
+      "question": "Hvilken bjergkæde regnes for grænsen mellem Europa og Asien?",
+      "correct": "Uralbjergene",
+      "wrong": ["Alperne", "Pyrenæerne", "Karpaterne"],
+      "explanation": "Uralbjergene løber nord-syd gennem Rusland. De er den almindelige grænse mellem Europa og Asien.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.mixed.32",
+      "difficulty": "mixed",
+      "question": "Hvilket land ligger mellem Belgien, Frankrig og Tyskland?",
+      "correct": "Luxembourg",
+      "wrong": ["Holland", "Schweiz", "Østrig"],
+      "explanation": "Luxembourg er et lille land uden kyst. Det grænser op til tre lande: Belgien, Frankrig og Tyskland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.mixed.33",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes de store, flade græssletter i Østeuropa?",
+      "correct": "Steppe",
+      "wrong": ["Tundra", "Marsk", "Hede"],
+      "explanation": "Stepperne strækker sig fra Ukraine og Rusland videre østpå. Der vokser græs, men næsten ingen træer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.mixed.34",
+      "difficulty": "mixed",
+      "question": "I hvilket land ligger byen Kraków?",
+      "correct": "Polen",
+      "wrong": ["Tjekkiet", "Slovakiet", "Ungarn"],
+      "explanation": "Kraków ligger i det sydlige Polen. Byen har en velbevaret middelalderlig bymidte.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.mixed.35",
+      "difficulty": "mixed",
+      "question": "I hvilket land ligger byen Glasgow?",
+      "correct": "Skotland",
+      "wrong": ["Wales", "England", "Nordirland"],
+      "explanation": "Glasgow ligger i det vestlige Skotland. Skotland er en del af Storbritannien.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.mixed.36",
+      "difficulty": "mixed",
+      "question": "Hvilket land grænser op til både Frankrig, Tyskland og Italien?",
+      "correct": "Schweiz",
+      "wrong": ["Østrig", "Belgien", "Spanien"],
+      "explanation": "Schweiz ligger midt i Alperne og har fem nabolande. Østrig grænser op til Tyskland og Italien, men ikke til Frankrig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.mixed.37",
+      "difficulty": "mixed",
+      "question": "Hvilket af disse lande har samme normaltid som Danmark?",
+      "correct": "Italien",
+      "wrong": ["Portugal", "Finland", "Storbritannien"],
+      "explanation": "Italien og Danmark har begge mellemeuropæisk tid. Det har de fleste lande på kontinentet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.01",
+      "difficulty": "expert",
+      "question": "Hvilken by har regionsrådet for Region Midtjylland?",
+      "correct": "Viborg",
+      "wrong": ["Aarhus", "Herning", "Silkeborg"],
+      "explanation": "Region Midtjyllands regionsråd sidder i Viborg, ikke i Aarhus, som er regionens største by.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.02",
+      "difficulty": "expert",
+      "question": "Hvilken by har regionsrådet for Region Syddanmark?",
+      "correct": "Vejle",
+      "wrong": ["Odense", "Esbjerg", "Kolding"],
+      "explanation": "Region Syddanmarks regionsråd sidder i Vejle. Odense, Esbjerg og Kolding er regionens øvrige store byer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.03",
+      "difficulty": "expert",
+      "question": "I hvilken landsdel ligger byen Skive?",
+      "correct": "Salling",
+      "wrong": ["Thy", "Djursland", "Vendsyssel"],
+      "explanation": "Skive ligger ved Skive Fjord i Salling, syd for Limfjorden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.04",
+      "difficulty": "expert",
+      "question": "Hvilken af disse byer ligger i Vendsyssel?",
+      "correct": "Sæby",
+      "wrong": ["Thisted", "Hobro", "Skive"],
+      "explanation": "Sæby ligger på Vendsyssels østkyst, syd for Frederikshavn. De andre byer ligger i andre landsdele.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.05",
+      "difficulty": "expert",
+      "question": "Hvilken af disse byer ligger i Himmerland?",
+      "correct": "Aars",
+      "wrong": ["Thisted", "Frederikshavn", "Grenaa"],
+      "explanation": "Aars ligger i Vesthimmerland, syd for Limfjorden. Himmerland er landsdelen mellem Limfjorden og Mariager Fjord.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.06",
+      "difficulty": "expert",
+      "question": "Hvilken naturtype er Store Vildmose i Vendsyssel?",
+      "correct": "Højmose",
+      "wrong": ["Lavmose", "Strandeng", "Marsk"],
+      "explanation": "Store Vildmose var engang Danmarks største højmose, men det meste er afvandet og dyrket. En højmose er bygget op af tørv og får kun vand fra regn.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.07",
+      "difficulty": "expert",
+      "question": "Hvilken af disse byer ligger på Bornholms østkyst?",
+      "correct": "Svaneke",
+      "wrong": ["Rønne", "Hasle", "Allinge"],
+      "explanation": "Svaneke ligger på Bornholms østkyst og er kendt for sine gamle huse. Rønne og Hasle ligger mod vest og Allinge mod nord.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.08",
+      "difficulty": "expert",
+      "question": "Hvilken af disse grønlandske byer ligger i Sydgrønland?",
+      "correct": "Qaqortoq",
+      "wrong": ["Ilulissat", "Sisimiut", "Upernavik"],
+      "explanation": "Qaqortoq ligger i det sydlige Grønland. De tre andre ligger langt længere mod nord på vestkysten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.09",
+      "difficulty": "expert",
+      "question": "Hvilken grønlandsk by ligger lige nord for polarcirklen?",
+      "correct": "Sisimiut",
+      "wrong": ["Qaqortoq", "Nuuk", "Narsaq"],
+      "explanation": "Sisimiut ligger lidt nord for polarcirklen på Grønlands vestkyst. Nuuk, Qaqortoq og Narsaq ligger syd for den.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.10",
+      "difficulty": "expert",
+      "question": "Hvilken af disse grønlandske byer ligger længst mod nord?",
+      "correct": "Qaanaaq",
+      "wrong": ["Ilulissat", "Sisimiut", "Qaqortoq"],
+      "explanation": "Qaanaaq ligger i Thule-området i det nordlige Grønland, langt nord for polarcirklen. De andre ligger længere sydpå.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.11",
+      "difficulty": "expert",
+      "question": "På hvilken af Færøernes øer ligger byen Tvøroyri?",
+      "correct": "Suðuroy",
+      "wrong": ["Borðoy", "Eysturoy", "Sandoy"],
+      "explanation": "Tvøroyri ligger på Suðuroy, den sydligste af de store færøske øer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.12",
+      "difficulty": "expert",
+      "question": "I hvilken norsk landsdel ligger Bergen?",
+      "correct": "Vestlandet",
+      "wrong": ["Østlandet", "Sørlandet", "Trøndelag"],
+      "explanation": "Bergen er den største by på Vestlandet, hvor fjordene skærer sig dybt ind i landet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.13",
+      "difficulty": "expert",
+      "question": "Hvilket svensk landskab ligger mellem Skåne og Göteborg langs Kattegat?",
+      "correct": "Halland",
+      "wrong": ["Blekinge", "Småland", "Dalarna"],
+      "explanation": "Halland ligger langs Sveriges vestkyst med lange sandstrande. Blekinge ligger øst for Skåne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.14",
+      "difficulty": "expert",
+      "question": "Hvilket spansk område ligger som en eksklave inde i Frankrig?",
+      "correct": "Llívia",
+      "wrong": ["Andorra", "Gibraltar", "Ceuta"],
+      "explanation": "Llívia er en lille spansk by, helt omgivet af fransk land. Den ligger i Pyrenæerne og hører til Catalonien.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.15",
+      "difficulty": "expert",
+      "question": "Hvilken tysk by ligger som en enklave helt omgivet af Schweiz?",
+      "correct": "Büsingen",
+      "wrong": ["Konstanz", "Lindau", "Freiburg"],
+      "explanation": "Büsingen am Hochrhein er en lille tysk by uden landforbindelse til resten af Tyskland. Den ligger tæt på Schaffhausen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.16",
+      "difficulty": "expert",
+      "question": "Hvilken by ligger delvis i Holland og delvis i Belgien med en indviklet grænse?",
+      "correct": "Baarle",
+      "wrong": ["Maastricht", "Aachen", "Venlo"],
+      "explanation": "Baarle har hollandske og belgiske områder blandet sammen. Selv inde i byen går landegrænsen på kryds og tværs.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.17",
+      "difficulty": "expert",
+      "question": "Hvilke to lande omgiver Kaliningrad?",
+      "correct": "Polen og Litauen",
+      "wrong": ["Letland og Estland", "Polen og Tyskland", "Litauen og Hviderusland"],
+      "explanation": "Kaliningrad ligger mellem Polen mod syd og Litauen mod nord og øst. Mod vest ligger Østersøen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.18",
+      "difficulty": "expert",
+      "question": "Hvilket land ligger mellem Rumænien og Ukraine?",
+      "correct": "Moldova",
+      "wrong": ["Bulgarien", "Ungarn", "Serbien"],
+      "explanation": "Moldova er et lille land uden kyst. Det grænser op til Rumænien mod vest og Ukraine mod øst.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.19",
+      "difficulty": "expert",
+      "question": "I hvilket land ligger landskabet Transsylvanien?",
+      "correct": "Rumænien",
+      "wrong": ["Ungarn", "Bulgarien", "Slovakiet"],
+      "explanation": "Transsylvanien ligger i det centrale og nordvestlige Rumænien, omkranset af Karpaterne. Her ligger byer som Cluj og Brașov.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.20",
+      "difficulty": "expert",
+      "question": "Hvilke tre lande ligger i det sydlige Kaukasus?",
+      "correct": "Armenien, Aserbajdsjan og Georgien",
+      "wrong": [
+        "Armenien, Tyrkiet og Iran",
+        "Georgien, Rusland og Kasakhstan",
+        "Aserbajdsjan, Usbekistan og Iran"
+      ],
+      "explanation": "Kaukasus ligger mellem Sortehavet og Det Kaspiske Hav. De tre lande ligger syd for bjergkædens hovedkam.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.21",
+      "difficulty": "expert",
+      "question": "Hvad kaldes den tætte, stedsegrønne buskvegetation i middelhavslande som Korsika?",
+      "correct": "Maquis",
+      "wrong": ["Tundra", "Steppe", "Taiga"],
+      "explanation": "Maquis består af stedsegrønne buske som myrte og mastiks. Den er typisk for Korsika og andre middelhavskyster.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.22",
+      "difficulty": "expert",
+      "question": "Hvad kalder man de områder, som hollænderne har inddiget og tørlagt fra havet eller søer?",
+      "correct": "Poldere",
+      "wrong": ["Klitter", "Fjelde", "Moser"],
+      "explanation": "En polder er afvandet land beskyttet af diger. Store dele af Holland er poldere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.23",
+      "difficulty": "expert",
+      "question": "Hvilken nåleskov strækker sig gennem det nordlige Skandinavien, Finland og Rusland?",
+      "correct": "Taiga",
+      "wrong": ["Maquis", "Steppe", "Marsk"],
+      "explanation": "Taigaen er verdens største sammenhængende skovbælte. Her vokser mest gran, fyr og lærk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.24",
+      "difficulty": "expert",
+      "question": "Hvilken spansk region ligger i det nordvestlige hjørne, lige nord for Portugal?",
+      "correct": "Galicien",
+      "wrong": ["Andalusien", "Aragonien", "Murcia"],
+      "explanation": "Galicien ligger nord for Portugal og har kyst mod Atlanterhavet. Her ligger pilgrimsbyen Santiago de Compostela.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.25",
+      "difficulty": "expert",
+      "question": "Hvilket land har samme normaltid som Finland?",
+      "correct": "Grækenland",
+      "wrong": ["Tyskland", "Norge", "Polen"],
+      "explanation": "Finland og Grækenland har østeuropæisk tid, en time foran Danmark. Tyskland, Norge og Polen har samme tid som Danmark.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.26",
+      "difficulty": "expert",
+      "question": "Hvilket af disse lande har samme normaltid som Storbritannien?",
+      "correct": "Portugal",
+      "wrong": ["Spanien", "Frankrig", "Italien"],
+      "explanation": "Portugals fastland har vesteuropæisk tid ligesom Storbritannien. Spanien, Frankrig og Italien ligger en time foran.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.27",
+      "difficulty": "expert",
+      "question": "I hvilket land ligger Europas nordligste punkt på fastlandet?",
+      "correct": "Norge",
+      "wrong": ["Finland", "Rusland", "Sverige"],
+      "explanation": "Europas nordligste punkt på fastlandet er Kinnarodden på Nordkinnhalvøen i Norge.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.28",
+      "difficulty": "expert",
+      "question": "I hvilket land ligger Europas vestligste punkt på fastlandet?",
+      "correct": "Portugal",
+      "wrong": ["Spanien", "Frankrig", "Irland"],
+      "explanation": "Cabo da Roca vest for Lissabon er det vestligste punkt på det europæiske fastland. Det ligger i Portugal.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.29",
+      "difficulty": "expert",
+      "question": "Hvilket land uden kyst grænser op til Tyskland, Polen, Slovakiet og Østrig?",
+      "correct": "Tjekkiet",
+      "wrong": ["Ungarn", "Schweiz", "Slovenien"],
+      "explanation": "Tjekkiet har ingen kyst og er omgivet af fire lande. Ungarn grænser hverken op til Tyskland eller Polen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.30",
+      "difficulty": "expert",
+      "question": "Hvilken norditaliensk region har byen Torino?",
+      "correct": "Piemonte",
+      "wrong": ["Lombardiet", "Veneto", "Ligurien"],
+      "explanation": "Torino er hovedby i Piemonte i Norditalien, ved foden af Alperne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.31",
+      "difficulty": "expert",
+      "question": "Hvilken fransk landsdel har byerne Strasbourg og Colmar?",
+      "correct": "Alsace",
+      "wrong": ["Normandiet", "Bretagne", "Provence"],
+      "explanation": "Alsace ligger i det østlige Frankrig mod Tyskland. Regionen har haft både fransk og tysk præg.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.32",
+      "difficulty": "expert",
+      "question": "Hvilken mikrostat grænser kun op til ét land, nemlig Frankrig?",
+      "correct": "Monaco",
+      "wrong": ["Andorra", "Liechtenstein", "Luxembourg"],
+      "explanation": "Monaco ligger ved Middelhavet tæt på Nice, og grænsen mod Frankrig er kun få kilometer lang.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.33",
+      "difficulty": "expert",
+      "question": "Hvilken lille stat uden for Rom er helt omsluttet af Italien?",
+      "correct": "San Marino",
+      "wrong": ["Monaco", "Andorra", "Liechtenstein"],
+      "explanation": "San Marino ligger i Apenninerne tæt på Rimini. Landet har kun Italien som nabo.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.34",
+      "difficulty": "expert",
+      "question": "Hvilken af disse tyske byer er også en delstat?",
+      "correct": "Hamborg",
+      "wrong": ["München", "Köln", "Frankfurt"],
+      "explanation": "Hamborg er både by og delstat i Tyskland. Det samme gælder Bremen og Berlin.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.35",
+      "difficulty": "expert",
+      "question": "I hvilken tysk delstat ligger Rostock ved Østersøen?",
+      "correct": "Mecklenburg-Vorpommern",
+      "wrong": ["Slesvig-Holsten", "Niedersachsen", "Sachsen-Anhalt"],
+      "explanation": "Rostock er den største by i Mecklenburg-Vorpommern i det nordøstlige Tyskland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.36",
+      "difficulty": "expert",
+      "question": "I hvilken tysk delstat ligger Frankfurt am Main?",
+      "correct": "Hessen",
+      "wrong": ["Bayern", "Rheinland-Pfalz", "Nordrhein-Westfalen"],
+      "explanation": "Frankfurt am Main ligger i Hessen. Navnet adskiller byen fra Frankfurt an der Oder, som ligger ved den polske grænse.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.37",
+      "difficulty": "expert",
+      "question": "I hvilken italiensk region ligger Napoli?",
+      "correct": "Campania",
+      "wrong": ["Apulien", "Calabrien", "Lazio"],
+      "explanation": "Napoli er hovedby i Campania i Sydvestitalien. Regionen omfatter også Capri og vulkanen Vesuv.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.europe.expert.38",
+      "difficulty": "expert",
+      "question": "Hvilken italiensk region danner støvlens hæl?",
+      "correct": "Apulien",
+      "wrong": ["Calabrien", "Lazio", "Toscana"],
+      "explanation": "Apulien ligger i det sydøstlige Italien, i støvlens hæl. Calabrien er derimod støvlens tå.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    }
+  ]
+}

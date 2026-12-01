@@ -4,11 +4,13 @@
  */
 import {
   autoCategories,
+  langHasCategory,
   subcategoriesFor,
   type CategoryId,
   type PoolRef,
   type TriviaCategoryId,
 } from './categories';
+import { DEFAULT_QUIZ_LANG, type QuizLang } from './langs';
 import type { Difficulty, TimestampLike, LatLng } from './types';
 
 export type BankQuestionKind = 'trivia' | 'place';
@@ -54,10 +56,15 @@ export const EMPTY_STATS: BankStats = {
 /** questionBank/{questionId}. Functions only. */
 export interface BankQuestionDoc {
   kind: BankQuestionKind;
+  /**
+   * The language the question is in. English questions from before languages got 'en' in one
+   * backfill (scripts/backfill-bank-lang.ts), so every pool query can ask for a language.
+   */
+  lang: QuizLang;
   category: CategoryId;
   subcategory: string;
   difficulty: Difficulty;
-  /** 'wikidata:Q12345', place questions only. */
+  /** 'wikidata:Q12345' (or 'wikidata:Q12345:da'), place questions only. */
   placeKey?: string;
   question: string;
   correct: string;
@@ -187,10 +194,20 @@ export const EXPLANATION_MAX_CHARS = 300;
 /** Words that mark a fact that may not stay true (spec §8: no "current" facts). */
 const TIME_BOUND =
   /\b(current(ly)?|nowadays|as of|this year|last year|latest|most recent|recently|today'?s?|reigning|incumbent|so far|to date|still holds?)\b/i;
+/** The same in Danish. `\b` doesn't see æ, ø and å as letters, so words end at a non-letter. */
+const TIME_BOUND_DA =
+  /(^|[^\p{L}])(nuværende|nutidens|for tiden|i øjeblikket|lige nu|i dag|dagens|i år|sidste år|seneste|senest|for nylig|indtil videre|til dato|stadig|regerende|siddende|rekordholder|har rekorden|holder rekorden)(?![\p{L}])/iu;
+const timeBound = (s: string) => TIME_BOUND.test(s) || TIME_BOUND_DA.test(s);
+/** "All of the above", in English or Danish. */
+const ABOVE =
+  /\b(all|none|both) of the (above|these)\b|(alle|ingen|begge) (af )?(ovenstående|disse)/i;
 
+/** æ and ø don't come apart in NFKD, so they are spelt out; å becomes a. */
 const norm = (s: string) =>
   s
     .toLowerCase()
+    .replace(/æ/g, 'ae')
+    .replace(/ø/g, 'oe')
     .normalize('NFKD')
     .replace(/[̀-ͯ]/g, '')
     .replace(/[^a-z0-9]+/g, ' ')
@@ -209,20 +226,18 @@ export function writtenQuestionProblem(q: WrittenQuestion): string | undefined {
   if (question.length < 10) return 'question too short';
   if (question.length > QUESTION_MAX_CHARS) return 'question too long';
   if (!question.endsWith('?')) return 'not a question';
-  if (TIME_BOUND.test(question) || TIME_BOUND.test(correct)) return 'time-bound fact';
+  if (timeBound(question) || timeBound(correct)) return 'time-bound fact';
   if (correct.length === 0 || correct.length > ANSWER_MAX_CHARS) return 'bad correct answer';
   if (wrong.length !== 3) return 'needs three wrong answers';
   if (wrong.some((w) => w.length === 0 || w.length > ANSWER_MAX_CHARS)) return 'bad wrong answer';
   const all = [correct, ...wrong].map(norm);
   if (new Set(all).size !== 4) return 'repeated answer';
-  if (/\b(all|none|both) of the (above|these)\b/i.test([correct, ...wrong].join(' '))) {
-    return 'all/none of the above';
-  }
+  if (ABOVE.test([correct, ...wrong].join(' '))) return 'all/none of the above';
   if ((q.explanation?.trim().length ?? 0) > EXPLANATION_MAX_CHARS) return 'explanation too long';
   if (/&(#\d+|[a-z]+);/i.test([question, correct, ...wrong, q.explanation ?? ''].join(' '))) {
     return 'html entity';
   }
-  const answer = norm(correct).replace(/^(the|a|an) /, '');
+  const answer = norm(correct).replace(/^(the|a|an|en|et) /, '');
   if (answer.length >= 4 && ` ${norm(question)} `.includes(` ${answer} `)) {
     return 'answer in question';
   }
@@ -342,9 +357,13 @@ export function planTriviaPools(
   difficulty: Difficulty,
   count: number,
   rng: Rng,
+  lang: QuizLang = DEFAULT_QUIZ_LANG,
 ): PoolRef[] {
-  const trivia = categories.filter((c): c is TriviaCategoryId => c !== 'local');
-  const cats = shuffled(trivia.length > 0 ? trivia : autoCategories(difficulty), rng);
+  const trivia = categories.filter(
+    (c): c is TriviaCategoryId => c !== 'local' && langHasCategory(lang, c),
+  );
+  const cats = shuffled(trivia.length > 0 ? trivia : autoCategories(difficulty, lang), rng);
+  if (cats.length === 0) return [];
   const queues = new Map<TriviaCategoryId, string[]>();
   const nextSub = (c: TriviaCategoryId): string | undefined => {
     let q = queues.get(c);
@@ -361,7 +380,14 @@ export function planTriviaPools(
   for (let i = 0; pools.length < count && i < count * 4; i++) {
     const category = cats[i % cats.length] as TriviaCategoryId;
     const subcategory = nextSub(category);
-    if (subcategory) pools.push({ category, subcategory, difficulty });
+    if (subcategory) {
+      pools.push({
+        category,
+        subcategory,
+        difficulty,
+        ...(lang === DEFAULT_QUIZ_LANG ? {} : { lang }),
+      });
+    }
   }
   return pools;
 }
@@ -375,7 +401,11 @@ export const FILL_TARGET_PER_POOL = 40;
 /** The writer writes about five per place, in the background after the place's first walk. */
 export const QUESTIONS_PER_PLACE = 5;
 
-/** The place key for a Wikidata item: 'wikidata:Q12345'. */
-export function placeKeyFor(wikidataId: string): string {
-  return `wikidata:${wikidataId}`;
+/**
+ * The place key for a Wikidata item in a quiz language: 'wikidata:Q12345', or
+ * 'wikidata:Q12345:da' for its questions in Danish. Each language has its own questions, its
+ * own places/{placeKey} record and its own background write.
+ */
+export function placeKeyFor(wikidataId: string, lang: QuizLang = DEFAULT_QUIZ_LANG): string {
+  return lang === DEFAULT_QUIZ_LANG ? `wikidata:${wikidataId}` : `wikidata:${wikidataId}:${lang}`;
 }

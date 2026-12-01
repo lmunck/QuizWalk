@@ -3,7 +3,8 @@
  * stops, picks questions from the bank, gives places no walk has used questions from Wikidata's
  * facts, titles the walk and writes its stops. Questions from the places' Wikipedia articles
  * are written in the background afterwards, for the next walk (§14). Progress goes to
- * generationJobs/{walkId} for C3.
+ * generationJobs/{walkId} for C3. Everything a player reads is in the walk's quiz language
+ * (docs/languages-design.md): its pools, its place questions and the places' names.
  */
 import {
   allPools,
@@ -19,8 +20,10 @@ import {
   planTriviaPools,
   plural,
   poolKey,
+  poolLang,
   QUESTION_COUNT_MAX,
   QUESTION_COUNT_MIN,
+  quizLangOf,
   routeKey,
   shuffled,
   spaceStops,
@@ -34,6 +37,7 @@ import {
   type PlaceFact,
   type PoolRef,
   type ProposedQuestion,
+  type QuizLang,
   type StopWarning,
 } from '@qualk/shared';
 import {
@@ -61,7 +65,7 @@ import { preparePlaces, queueWriter, type PlaceInfo } from './places/local';
 import { nameStops, streetNameAt, type NamedStop } from './places/naming';
 import type { OsmFeature, OsmSurroundings } from './places/overpass';
 import { parsePhoneNearby } from './places/phone';
-import { stopSurroundings } from './places/surroundings';
+import { localisePlaces, stopSurroundings } from './places/surroundings';
 import type { Services } from './services';
 
 export const JOBS = 'generationJobs';
@@ -123,24 +127,30 @@ export function parseGenerateWalk(data: unknown): {
   return { walkId: req.walkId, questionCount: n as number, ...(nearby ? { nearby } : {}) };
 }
 
-/** The questions of a walk's current stops worth keeping on New route: all but Local ones. */
-async function keptQuestions(db: Firestore, walkRef: DocumentReference) {
+/**
+ * The questions of a walk's current stops worth keeping on New route: all but Local ones, and
+ * none from the bank in another language (the creator changed it).
+ */
+async function keptQuestions(db: Firestore, walkRef: DocumentReference, lang: QuizLang) {
   const snap = await walkRef.collection('stops').get();
   const stops = snap.docs.map((d) => d.data()).sort((a, b) => a.order - b.order);
   const ids = stops
     .map((s) => s.bankQuestionId)
     .filter((id): id is string => typeof id === 'string');
-  const kinds = new Map<string, string>();
+  const kinds = new Map<string, { kind: string; lang: QuizLang }>();
   if (ids.length > 0) {
     const bank = await db.getAll(...ids.map((id) => db.collection(BANK).doc(id)), {
-      fieldMask: ['kind'],
+      fieldMask: ['kind', 'lang'],
     });
-    bank.forEach((b) => kinds.set(b.id, String(b.get('kind') ?? 'trivia')));
+    bank.forEach((b) =>
+      kinds.set(b.id, { kind: String(b.get('kind') ?? 'trivia'), lang: quizLangOf(b.data()) }),
+    );
   }
   const kept: StopQuestion[] = [];
   for (const s of stops) {
     if (typeof s.question !== 'string' || s.question.trim() === '') continue;
-    if (s.bankQuestionId && kinds.get(s.bankQuestionId) === 'place') continue;
+    const from = s.bankQuestionId ? kinds.get(s.bankQuestionId) : undefined;
+    if (from && (from.kind === 'place' || from.lang !== lang)) continue;
     kept.push({
       question: s.question,
       options: s.options ?? [],
@@ -165,8 +175,9 @@ export interface TriviaPick {
 }
 
 /**
- * `count` trivia questions spread over the categories' subcategories, leaving out `exclude`.
- * A pool that runs dry is made up from other pools of the same categories, then from Auto's.
+ * `count` trivia questions in a quiz language, spread over the categories' subcategories,
+ * leaving out `exclude`. A pool that runs dry is made up from other pools of the same
+ * categories, then from Auto's. Categories the language has no questions in are left out.
  */
 export async function pickTrivia(
   svc: Services,
@@ -175,9 +186,10 @@ export async function pickTrivia(
   count: number,
   exclude: Set<string>,
   avoid: Avoid = [],
+  lang: QuizLang = 'en',
 ): Promise<TriviaPick> {
   if (count <= 0) return { picked: [], low: [] };
-  const plan = planTriviaPools(categories, difficulty, count, svc.rng);
+  const plan = planTriviaPools(categories, difficulty, count, svc.rng, lang);
   const want = new Map<string, { pool: PoolRef; n: number }>();
   for (const p of plan) {
     const k = poolKey(p);
@@ -199,16 +211,16 @@ export async function pickTrivia(
 
   if (short > 0) {
     const trivia = categories.filter((c) => c !== 'local');
-    const own = trivia.length > 0 ? trivia : autoCategories(difficulty);
+    const auto = autoCategories(difficulty, lang);
+    const own = trivia.length > 0 ? trivia : auto;
+    const pools = allPools(lang).filter((p) => p.difficulty === difficulty);
     const spare = [
       ...shuffled(
-        allPools().filter((p) => p.difficulty === difficulty && own.includes(p.category)),
+        pools.filter((p) => own.includes(p.category)),
         svc.rng,
       ),
       ...shuffled(
-        allPools().filter(
-          (p) => p.difficulty === difficulty && autoCategories(difficulty).includes(p.category),
-        ),
+        pools.filter((p) => auto.includes(p.category)),
         svc.rng,
       ),
     ].filter((p) => !seen.has(poolKey(p)));
@@ -304,7 +316,10 @@ export async function generateWalk(
     // without any, stops keep their place on the route and go unnamed.
     const around = namingPoints(points, n);
     const namingStarted = svc.now();
-    const env = await stopSurroundings(svc, around, { walkId }, nearby);
+    const lang = quizLangOf(walk);
+    const found = await stopSurroundings(svc, around, { walkId }, nearby);
+    // Wikipedia's names are English; a Danish walk calls places by their Danish names.
+    const env = { ...found, features: await localisePlaces(svc.wiki, found.features, lang) };
     const named = nameStops(points, planned, env.features, env.streets);
     const startLabel = startLabelFor(start, named, env, walk.startLabel ?? '');
     const namedCount = named.filter((s) => s.placeName).length;
@@ -323,7 +338,7 @@ export async function generateWalk(
     const difficulty: Difficulty = DIFFICULTIES.includes(walk.difficulty)
       ? walk.difficulty
       : 'mixed';
-    const { kept, hadStops, oldIds } = await keptQuestions(db, walkRef);
+    const { kept, hadStops, oldIds } = await keptQuestions(db, walkRef, lang);
     const exclude = await usedByCreator(db, uid);
     const questions: (StopQuestion | undefined)[] = new Array(n).fill(undefined);
 
@@ -339,12 +354,13 @@ export async function generateWalk(
       .sort((a, b) => b.s.place.score - a.s.place.score);
     const places = candidates.map((c) => c.s.place);
     // New places get questions from Wikidata's facts now, which costs nothing.
-    const infos = localTarget > 0 ? await preparePlaces(svc, places) : new Map<string, PlaceInfo>();
+    const infos =
+      localTarget > 0 ? await preparePlaces(svc, places, lang) : new Map<string, PlaceInfo>();
     const factUses = new Map<PlaceFact, number>();
     let localCount = 0;
     for (const c of candidates) {
       if (localCount >= localTarget) break;
-      const key = placeKeyFor(c.s.place.wikidata as string);
+      const key = placeKeyFor(c.s.place.wikidata as string, lang);
       if (infos.get(key)?.state !== 'ready') continue;
       const qs = await placeQuestionsFor(db, key, difficulty, exclude, svc.rng);
       // Not "Which year does … date from?" at every stop.
@@ -368,7 +384,7 @@ export async function generateWalk(
         q ? [{ question: q.question, correct: q.options[q.correctIndex] ?? '' }] : [],
       ),
     ];
-    const trivia = await pickTrivia(svc, categories, difficulty, needFresh, exclude, avoid);
+    const trivia = await pickTrivia(svc, categories, difficulty, needFresh, exclude, avoid, lang);
     const freshQueue = trivia.picked.map((q) => fromProposal(toProposal(q, svc.rng)));
     for (const i of triviaSlots) questions[i] = keptQueue.shift() ?? freshQueue.shift();
 
@@ -430,15 +446,20 @@ export async function generateWalk(
     await setJob(jobRef, { status: 'done', step: steps.length, stepDetail });
 
     // The best places still short of questions are written from Wikipedia for the next walk.
-    if (localTarget > 0) await queueWriter(svc, places, infos);
+    if (localTarget > 0) await queueWriter(svc, places, infos, lang);
     await requestTopUps(svc, trivia.low);
     return { jobId: walkId, title, stopCount: n, localCount };
   }
 }
 
-/** Asks for top-ups of pools running low. A failure here never fails the caller. */
+/**
+ * Asks for top-ups of English pools running low. A failure here never fails the caller. Other
+ * languages' banks are written by Claude and imported (content/question-bank/da), so the
+ * Gemini top-ups leave them alone.
+ */
 export async function requestTopUps(svc: Services, pools: PoolRef[]): Promise<void> {
-  const unique = [...new Map(pools.map((p) => [poolKey(p), p])).values()];
+  const english = pools.filter((p) => poolLang(p) === 'en');
+  const unique = [...new Map(english.map((p) => [poolKey(p), p])).values()];
   await Promise.allSettled(
     unique.map((pool) =>
       requestTopUp(svc.db, pool, svc.now()).catch((err) =>

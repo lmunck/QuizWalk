@@ -1,0 +1,1137 @@
+{
+  "category": "words",
+  "subcategory": "word-origins",
+  "lang": "da",
+  "questions": [
+    {
+      "id": "da.words.word-origins.kids.01",
+      "difficulty": "kids",
+      "question": "Torsdag har navn efter en nordisk gud med en hammer. Hvilken?",
+      "correct": "Thor",
+      "wrong": ["Odin", "Tyr", "Loke"],
+      "explanation": "Torsdag er ”Thors dag”. Thor var tordenguden og slog med hammeren Mjølner.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.kids.02",
+      "difficulty": "kids",
+      "question": "Hvilket himmellegeme er mandag opkaldt efter?",
+      "correct": "Månen",
+      "wrong": ["Solen", "Mars", "Jorden"],
+      "explanation": "Mandag er ”månedag”, altså månens dag. Navnet er oversat fra latin, hvor dagen hed dies lunae.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.kids.03",
+      "difficulty": "kids",
+      "question": "Onsdag har navn efter en nordisk gud. Hvilken?",
+      "correct": "Odin",
+      "wrong": ["Thor", "Tyr", "Balder"],
+      "explanation": "Onsdag er ”Odins dag”. Odin var den øverste af de nordiske guder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.kids.04",
+      "difficulty": "kids",
+      "question": "Navnet LEGO er dannet af to danske ord. Hvilke?",
+      "correct": "Leg godt",
+      "wrong": ["Lav godt", "Lær godt", "Lyt godt"],
+      "explanation": "LEGO kommer af ”leg godt”. Navnet blev fundet på af snedkeren Ole Kirk Christiansen fra Billund i 1930’erne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.kids.05",
+      "difficulty": "kids",
+      "question": "Fra hvilket sprog har vi lånt ordet kajak?",
+      "correct": "Grønlandsk",
+      "wrong": ["Samisk", "Islandsk", "Norsk"],
+      "explanation": "Kajak kommer af grønlandsk qajaq. Fangerne brugte kajakken, når de jagede sæler på havet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.kids.06",
+      "difficulty": "kids",
+      "question": "Ordet chokolade kommer fra et folk i Mellemamerika. Hvilket?",
+      "correct": "Aztekerne",
+      "wrong": ["Inkaerne", "Egypterne", "Vikingerne"],
+      "explanation": "Ordet kom via spansk fra nahuatl, aztekernes sprog. Aztekerne drak chokolade, længe før europæerne smagte den.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.kids.07",
+      "difficulty": "kids",
+      "question": "Hvilket sprog kommer ordet pizza fra?",
+      "correct": "Italiensk",
+      "wrong": ["Fransk", "Spansk", "Tysk"],
+      "explanation": "Pizza er et italiensk ord, som mange andre sprog også har lånt sammen med retten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.kids.08",
+      "difficulty": "kids",
+      "question": "Ordet computer er lånt fra et andet sprog. Hvilket?",
+      "correct": "Engelsk",
+      "wrong": ["Tysk", "Fransk", "Japansk"],
+      "explanation": "Computer er engelsk. Ordet går tilbage til latin computare, ”at regne sammen”.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.kids.09",
+      "difficulty": "kids",
+      "question": "Hvem er årets syvende måned opkaldt efter?",
+      "correct": "Julius Cæsar",
+      "wrong": ["Napoleon", "Alexander den Store", "Kleopatra"],
+      "explanation": "Juli hed før Quintilis. Måneden fik navn efter Julius Cæsar, som blev født i den.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.kids.10",
+      "difficulty": "kids",
+      "question": "Hvad betyder endelsen -sen i efternavne som Hansen og Pedersen?",
+      "correct": "Søn af",
+      "wrong": ["Fra byen", "Bonde hos", "Ven af"],
+      "explanation": "Hansen er ”Hans’ søn”, og Pedersen er ”Peders søn”. Navnene viste oprindelig, hvem ens far var.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.kids.11",
+      "difficulty": "kids",
+      "question": "Hvad betyder det tyske ord Volkswagen på dansk?",
+      "correct": "Folkevogn",
+      "wrong": ["Hurtig vogn", "Sort vogn", "Lille vogn"],
+      "explanation": "Volk betyder folk, og Wagen betyder vogn. Det skulle være en bil, som almindelige familier havde råd til.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.kids.12",
+      "difficulty": "kids",
+      "question": "Haribo er dannet af grundlæggerens navn og hans by. Hvad står HA-RI-BO for?",
+      "correct": "Hans Riegel, Bonn",
+      "wrong": ["Hans Richter, Berlin", "Hermann Rosen, Bremen", "Heinrich Roth, Bonn"],
+      "explanation": "Hans Riegel grundlagde firmaet i Bonn i 1920. Navnet består af de to første bogstaver i hans fornavn, efternavn og by.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.kids.13",
+      "difficulty": "kids",
+      "question": "Pokémon er en japansk kortform af to engelske ord. Hvilke?",
+      "correct": "Pocket Monsters",
+      "wrong": ["Power Monsters", "Pika Monsters", "Pocket Money"],
+      "explanation": "Spillet hed oprindelig Pocket Monsters i Japan. På dansk kunne det hedde ”lommemonstre”.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.kids.14",
+      "difficulty": "kids",
+      "question": "Bluetooth er opkaldt efter en dansk konge. Hvem?",
+      "correct": "Harald Blåtand",
+      "wrong": ["Gorm den Gamle", "Knud den Store", "Svend Tveskæg"],
+      "explanation": "Bluetooth er engelsk for Blåtand. Ligesom kongen samlede Danmark, skulle teknologien samle telefoner og computere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.kids.15",
+      "difficulty": "kids",
+      "question": "Hvad betyder det græske tele i ordene telefon og television?",
+      "correct": "Fjern",
+      "wrong": ["Lyd", "Hurtig", "Lille"],
+      "explanation": "Tele betyder fjern. En telefon er altså ”fjern lyd”, og television er ”fjernsyn”.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.kids.16",
+      "difficulty": "kids",
+      "question": "Det græske ord, som kilo kommer af, betyder et tal. Hvilket?",
+      "correct": "Tusind",
+      "wrong": ["Hundrede", "Ti", "Million"],
+      "explanation": "Kilo kommer af græsk chilioi, tusind. Derfor er et kilogram tusind gram.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.kids.17",
+      "difficulty": "kids",
+      "question": "Cirkus er et latinsk ord. Hvad betød det oprindelig?",
+      "correct": "Ring",
+      "wrong": ["Telt", "Klovn", "Dyr"],
+      "explanation": "Latin circus betyder ring eller kreds. Romernes store væddeløbsbaner hed også circus.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.kids.18",
+      "difficulty": "kids",
+      "question": "Ordet lektie kommer fra latin. Hvad betød det oprindelig?",
+      "correct": "Læsning",
+      "wrong": ["Skrivning", "Regning", "Straf"],
+      "explanation": "Latin lectio betyder læsning. En lektie var oprindelig det, man skulle læse til næste gang.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.kids.19",
+      "difficulty": "kids",
+      "question": "Dinosaur er dannet af to græske ord. Hvad betyder det?",
+      "correct": "Frygtelig øgle",
+      "wrong": ["Gammelt firben", "Flyvende øgle", "Grøn øgle"],
+      "explanation": "Græsk deinos betyder frygtelig, og sauros betyder øgle. Navnet blev fundet på af den engelske naturforsker Richard Owen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.kids.20",
+      "difficulty": "kids",
+      "question": "En snes er et gammelt dansk tal. Hvor mange er en snes?",
+      "correct": "20",
+      "wrong": ["10", "12", "100"],
+      "explanation": "En snes er tyve. At man talte i tyvere, kan man også se i tallene tres, firs og halvtreds.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.kids.21",
+      "difficulty": "kids",
+      "question": "Akvarium kommer af latin aqua. Hvad betyder aqua?",
+      "correct": "Vand",
+      "wrong": ["Fisk", "Glas", "Sø"],
+      "explanation": "Aqua betyder vand. Et akvarium er en beholder med vand, hvor man kan holde fisk og planter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.kids.22",
+      "difficulty": "kids",
+      "question": "Hvad betyder det græske mikro i ordet mikroskop?",
+      "correct": "Lille",
+      "wrong": ["Hurtig", "Lys", "Fjern"],
+      "explanation": "Mikro betyder lille, og skopein betyder at se. Et mikroskop er et redskab til at se det helt små.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.kids.23",
+      "difficulty": "kids",
+      "question": "Fotografi betyder ordret ”at skrive med …”. Hvad mangler?",
+      "correct": "Lys",
+      "wrong": ["Kamera", "Papir", "Farve"],
+      "explanation": "Græsk phos betyder lys, og graphein betyder at skrive eller tegne. Et fotografi er altså tegnet med lys.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.kids.24",
+      "difficulty": "kids",
+      "question": "Bus er kort for omnibus. Hvad betyder det latinske omnibus?",
+      "correct": "For alle",
+      "wrong": ["Med motor", "På hjul", "I byen"],
+      "explanation": "Omnibus er latin og betyder ”for alle”. En omnibus var en vogn, som alle kunne køre med.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.kids.25",
+      "difficulty": "kids",
+      "question": "Navnet Peter kommer fra græsk. Hvad betyder det?",
+      "correct": "Klippe",
+      "wrong": ["Konge", "Hest", "Gave"],
+      "explanation": "Peter kommer af græsk petros, som betyder klippe eller sten. Samme græske rod findes i petroleum, ”stenolie”.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.kids.26",
+      "difficulty": "kids",
+      "question": "Hvilket dansk ord for en rar og tryg stemning er blevet lånt ind i engelsk?",
+      "correct": "Hygge",
+      "wrong": ["Lykke", "Gemyt", "Fred"],
+      "explanation": "Hygge blev et modeord i Storbritannien omkring 2016 og kom derefter med i engelske ordbøger.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.kids.27",
+      "difficulty": "kids",
+      "question": "Fra hvilket folks sprog har fuglen kiwi sit navn?",
+      "correct": "Maorierne",
+      "wrong": ["Aboriginerne", "Inuitterne", "Hawaiianerne"],
+      "explanation": "Kiwi er et maori-ord. Maorierne er New Zealands oprindelige folk, og frugten er senere opkaldt efter fuglen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.kids.28",
+      "difficulty": "kids",
+      "question": "Yoghurt er et låneord. Hvilket sprog har vi det fra?",
+      "correct": "Tyrkisk",
+      "wrong": ["Græsk", "Fransk", "Spansk"],
+      "explanation": "Yoghurt er lånt fra tyrkisk yoğurt. Mange sprog har ordet fra tyrkisk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.kids.29",
+      "difficulty": "kids",
+      "question": "Hvad betyder geo i ordene geografi og geologi?",
+      "correct": "Jord",
+      "wrong": ["Kort", "Hav", "Himmel"],
+      "explanation": "Græsk ge betyder jord. Geografi er ”jordbeskrivelse”, og geologi er læren om jorden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.kids.30",
+      "difficulty": "kids",
+      "question": "Ordet astronaut er sat sammen af to græske ord. Hvad betyder det ordret?",
+      "correct": "Stjernesejler",
+      "wrong": ["Månemand", "Rumsoldat", "Raketfører"],
+      "explanation": "Astron betyder stjerne, og nautes betyder sejler. En astronaut er altså en ”stjernesejler”.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.kids.31",
+      "difficulty": "kids",
+      "question": "Traktor kommer af et latinsk ord. Hvad betyder det?",
+      "correct": "At trække",
+      "wrong": ["At pløje", "At så", "At høste"],
+      "explanation": "Latin trahere betyder at trække. En traktor er en maskine, der trækker redskaber og vogne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.kids.32",
+      "difficulty": "kids",
+      "question": "Origami er et japansk ord. Hvad betyder det ordret?",
+      "correct": "Foldet papir",
+      "wrong": ["Klippet papir", "Malet papir", "Rullet papir"],
+      "explanation": "Ori betyder at folde, og kami betyder papir. Origami er altså kunsten at folde papir.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.kids.33",
+      "difficulty": "kids",
+      "question": "Ordet tsunami bruges om en kæmpebølge. Hvilket sprog kommer det fra?",
+      "correct": "Japansk",
+      "wrong": ["Kinesisk", "Hawaiiansk", "Filippinsk"],
+      "explanation": "Tsunami er japansk og betyder ordret ”havnebølge”.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.kids.34",
+      "difficulty": "kids",
+      "question": "Ud over hval gemmer ordet hvalros på et gammelt ord for et dyr. Hvilket?",
+      "correct": "Hest",
+      "wrong": ["Ko", "Svin", "Hund"],
+      "explanation": "Hvalros går tilbage til oldnordisk hrosshvalr, ”hestehval”, med delene byttet om. Ros er et gammelt ord for hest.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.kids.35",
+      "difficulty": "kids",
+      "question": "Fra hvilket sprog har vi ordet sauna?",
+      "correct": "Finsk",
+      "wrong": ["Svensk", "Russisk", "Tysk"],
+      "explanation": "Sauna er et finsk ord, og saunabadet er en gammel finsk tradition.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.kids.36",
+      "difficulty": "kids",
+      "question": "Spaghetti kommer af et italiensk ord for noget tyndt. Hvad?",
+      "correct": "Snor",
+      "wrong": ["Pind", "Rør", "Strå"],
+      "explanation": "Spaghetti er en formindskelsesform af italiensk spago, snor. Pastaen er altså ”små snore”.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.01",
+      "difficulty": "mixed",
+      "question": "Tirsdag har navn efter en nordisk krigsgud med kun én hånd. Hvilken?",
+      "correct": "Tyr",
+      "wrong": ["Odin", "Thor", "Balder"],
+      "explanation": "Tirsdag er ”Tyrs dag”. Tyr mistede sin ene hånd, da guderne bandt Fenrisulven.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.02",
+      "difficulty": "mixed",
+      "question": "Vanilje kommer af et spansk ord. Hvad betyder det?",
+      "correct": "Lille bælg",
+      "wrong": ["Sød blomst", "Hvidt krydderi", "Sort stang"],
+      "explanation": "Spansk vainilla er en formindskelsesform af vaina, bælg eller skede. Vaniljen vokser nemlig i lange bælge.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.03",
+      "difficulty": "mixed",
+      "question": "Hvilken romersk kejser har årets ottende måned sit navn efter?",
+      "correct": "Augustus",
+      "wrong": ["Nero", "Trajan", "Konstantin"],
+      "explanation": "August hed før Sextilis, men blev omdøbt til ære for kejser Augustus.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.04",
+      "difficulty": "mixed",
+      "question": "Hvilken romersk gud er årets tredje måned opkaldt efter?",
+      "correct": "Mars, krigens gud",
+      "wrong": ["Jupiter, himlens gud", "Neptun, havets gud", "Merkur, handelens gud"],
+      "explanation": "Marts er Mars’ måned. Mars var romernes krigsgud, og marts var den første måned i den gamle romerske kalender.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.05",
+      "difficulty": "mixed",
+      "question": "Januar har navn efter en romersk gud med to ansigter. Hvad var han gud for?",
+      "correct": "Døre og begyndelser",
+      "wrong": ["Høst og sol", "Krig og sejr", "Hav og storm"],
+      "explanation": "Janus var guden for døre, porte og begyndelser. Han kunne se både frem og tilbage, og derfor passer han til årets første måned.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.06",
+      "difficulty": "mixed",
+      "question": "Tallene tres og firs bygger på en gammel måde at tælle på. Hvilken?",
+      "correct": "Man talte i tyvere",
+      "wrong": ["Man talte i tiere", "Man talte i dusiner", "Man talte i femmere"],
+      "explanation": "Tres er kort for tresindstyve, tre gange tyve, og firs er kort for firsindstyve, fire gange tyve.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.07",
+      "difficulty": "mixed",
+      "question": "Vindue går tilbage til oldnordisk vindauga. Hvilken kropsdel gemmer sig i ordet?",
+      "correct": "Øjet",
+      "wrong": ["Øret", "Munden", "Næsen"],
+      "explanation": "Vindauga betød ”vindøje”, et øje for vinden. Det engelske window kommer af samme oldnordiske ord.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.08",
+      "difficulty": "mixed",
+      "question": "Sovs er lånt fra fransk. Hvad hedder det på fransk?",
+      "correct": "Sauce",
+      "wrong": ["Salsa", "Soupe", "Sel"],
+      "explanation": "Sovs er en fordanskning af fransk sauce. Mange danske køkkenord kom fra fransk i 1700- og 1800-tallet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.09",
+      "difficulty": "mixed",
+      "question": "Hvilket sprog har vi ordet kusine fra?",
+      "correct": "Fransk",
+      "wrong": ["Græsk", "Hollandsk", "Svensk"],
+      "explanation": "Kusine kommer af fransk cousine, som går tilbage til latin consobrina.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.10",
+      "difficulty": "mixed",
+      "question": "Hvilken af disse endelser kom til dansk fra nedertysk i hansetiden?",
+      "correct": "-hed (som i godhed)",
+      "wrong": ["-dom (som i visdom)", "-ing (som i dronning)", "-sk (som i dansk)"],
+      "explanation": "Endelsen -hed kom fra middelnedertysk -heit med de tyske købmænd. De andre er gamle nordiske endelser.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.11",
+      "difficulty": "mixed",
+      "question": "Bank kommer af et italiensk ord. Hvad betyder det?",
+      "correct": "Bænk",
+      "wrong": ["Skab", "Pung", "Kiste"],
+      "explanation": "Italiensk banca betyder bænk. De italienske pengevekslere drev deres forretning ved en bænk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.12",
+      "difficulty": "mixed",
+      "question": "Giraf er lånt via italiensk. Hvilket sprog kommer ordet oprindelig fra?",
+      "correct": "Arabisk",
+      "wrong": ["Swahili", "Græsk", "Hindi"],
+      "explanation": "Giraf går tilbage til arabisk zarafa, som på italiensk blev til giraffa.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.13",
+      "difficulty": "mixed",
+      "question": "Pyjamas er lånt via engelsk. Fra hvilket land fik englænderne ordet?",
+      "correct": "Indien",
+      "wrong": ["Kina", "Japan", "Egypten"],
+      "explanation": "Pyjamas kommer af hindi og urdu pajama, ”benklæder”. Ordet er oprindelig persisk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.14",
+      "difficulty": "mixed",
+      "question": "Safari er et swahili-ord. Hvad betyder det?",
+      "correct": "Rejse",
+      "wrong": ["Jagt", "Løve", "Savanne"],
+      "explanation": "Swahili safari betyder rejse. Ordet kom oprindelig fra arabisk safar.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.15",
+      "difficulty": "mixed",
+      "question": "Iglo kommer af et ord i inuitternes sprog. Hvad betyder det?",
+      "correct": "Hus",
+      "wrong": ["Sne", "Is", "Telt"],
+      "explanation": "Iglu betyder bare hus, og på grønlandsk hedder hus illu. Huset kan være bygget af sne, men også af tørv eller sten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.16",
+      "difficulty": "mixed",
+      "question": "Karaoke er japansk og betyder ordret ”tomt …”. Hvad mangler?",
+      "correct": "Orkester",
+      "wrong": ["Hus", "Studie", "Rum"],
+      "explanation": "Kara betyder tom, og oke er kort for okesutora, orkester. Der er altså ingen musikere, kun sangeren.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.17",
+      "difficulty": "mixed",
+      "question": "Hvem har sandwichen sit navn efter?",
+      "correct": "En engelsk jarl",
+      "wrong": ["En fransk kok", "En amerikansk bager", "En dansk købmand"],
+      "explanation": "Sandwich er opkaldt efter John Montagu, jarl af Sandwich. Jarlen fik sin titel efter byen Sandwich i Kent.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.18",
+      "difficulty": "mixed",
+      "question": "Nikotin har fået navn efter en mand fra 1500-tallet. Hvem?",
+      "correct": "En fransk diplomat",
+      "wrong": ["En fransk læge", "En spansk søfarer", "En portugisisk købmand"],
+      "explanation": "Nikotin har navn efter tobaksplanten Nicotiana, opkaldt efter Jean Nicot. Som fransk gesandt i Lissabon sendte han omkring 1560 tobak til Katarina af Medici.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.19",
+      "difficulty": "mixed",
+      "question": "Hvad er dieselmotoren opkaldt efter?",
+      "correct": "Motorens opfinder",
+      "wrong": ["En tysk by", "Et gammelt ord for olie", "Et græsk stof"],
+      "explanation": "Dieselmotoren er opkaldt efter ingeniøren Rudolf Diesel, som opfandt den i 1890’erne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.20",
+      "difficulty": "mixed",
+      "question": "Sportsmærket Nike har navn efter en græsk gudinde. Hvad betyder hendes navn?",
+      "correct": "Sejr",
+      "wrong": ["Jagt", "Høst", "Kærlighed"],
+      "explanation": "Nike betyder sejr på græsk. Gudinden Nike blev ofte afbildet med vinger.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.21",
+      "difficulty": "mixed",
+      "question": "Bilmærket Volvo er latin. Hvad betyder det?",
+      "correct": "Jeg ruller",
+      "wrong": ["Jeg sejler", "Jeg flyver", "Jeg bygger"],
+      "explanation": "Volvo betyder ”jeg ruller” på latin. Navnet blev registreret af kuglelejefabrikken SKF i 1915, før der kom biler.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.22",
+      "difficulty": "mixed",
+      "question": "Elektronikfirmaet Samsung har navn efter koreanske ord. Hvad betyder det?",
+      "correct": "Tre stjerner",
+      "wrong": ["Tusind veje", "Stor sol", "Ny tid"],
+      "explanation": "På koreansk betyder sam tre og sung stjerne. Samsung begyndte i 1938 som et lille handelsfirma.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.23",
+      "difficulty": "mixed",
+      "question": "Kaffe går i sidste ende tilbage til et ord i hvilket sprog?",
+      "correct": "Arabisk",
+      "wrong": ["Græsk", "Spansk", "Kinesisk"],
+      "explanation": "Kaffe kommer af arabisk qahwa. Ordet kom via tyrkisk kahve til Europa.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.24",
+      "difficulty": "mixed",
+      "question": "Piano er kort for pianoforte. Hvad betyder det ordret på italiensk?",
+      "correct": "Svagt og stærkt",
+      "wrong": ["Sort og hvidt", "Lille og stort", "Lyst og mørkt"],
+      "explanation": "Instrumentet kunne spille både svagt (piano) og stærkt (forte), hvilket cembaloet ikke kunne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.25",
+      "difficulty": "mixed",
+      "question": "Paraply kommer af fransk parapluie, ordret ”imod …”. Hvad mangler?",
+      "correct": "Regn",
+      "wrong": ["Sol", "Sne", "Torden"],
+      "explanation": "Para- kommer af italiensk parare, afværge, og pluie betyder regn. Parasol er dannet på samme måde med sol.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.26",
+      "difficulty": "mixed",
+      "question": "Hvilket af disse små engelske ord har englænderne lånt fra vikingernes sprog?",
+      "correct": "They",
+      "wrong": ["We", "You", "It"],
+      "explanation": "They, ”de”, kommer af oldnordisk þeir, og også them og their er nordiske. De andre er gamle engelske ord.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.27",
+      "difficulty": "mixed",
+      "question": "Det engelske husband kommer af oldnordisk húsbóndi. Hvad var det?",
+      "correct": "Husets overhoved",
+      "wrong": ["Husets tjener", "Husets gæst", "Husets snedker"],
+      "explanation": "Oldnordisk húsbóndi var manden, der stod for hus og gård. På dansk blev ordet til husbond.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.28",
+      "difficulty": "mixed",
+      "question": "Det danske navn Jens er en kortform af hvilket navn?",
+      "correct": "Johannes",
+      "wrong": ["Jakob", "Jonas", "Joachim"],
+      "explanation": "Jens kommer af Johannes, som igen er hebraisk og betyder ”Gud er nådig”.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.29",
+      "difficulty": "mixed",
+      "question": "Ferie kommer af latin feriae. Hvad betyder det?",
+      "correct": "Helligdage",
+      "wrong": ["Rejser", "Gaver", "Markeder"],
+      "explanation": "Feriae var romernes fest- og helligdage. Senere kom ordet til at betyde fri fra arbejde eller skole.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.30",
+      "difficulty": "mixed",
+      "question": "Museum kommer af græsk mouseion, et sted helliget nogle gudinder. Hvilke?",
+      "correct": "Muserne",
+      "wrong": ["Titanerne", "Oraklerne", "Heltene"],
+      "explanation": "Et mouseion var et tempel for muserne, gudinderne for kunst og videnskab. Det mest berømte lå i Alexandria.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.31",
+      "difficulty": "mixed",
+      "question": "Hvad betyder det græske ord demos i demokrati?",
+      "correct": "Folk",
+      "wrong": ["Stat", "Magt", "Lov"],
+      "explanation": "Demokrati er ”folkestyre”: demos er folk og kratos er magt eller styre.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.32",
+      "difficulty": "mixed",
+      "question": "Hvilket sprog har vi lånt sømandsordet matros fra?",
+      "correct": "Hollandsk",
+      "wrong": ["Spansk", "Portugisisk", "Russisk"],
+      "explanation": "Matros er hollandsk matroos. Mange sømandsord kom fra hollandsk, fordi Holland var en stor søfartsnation.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.33",
+      "difficulty": "mixed",
+      "question": "Hvilket af disse danske ord er lånt fra engelsk?",
+      "correct": "Job",
+      "wrong": ["Trottoir", "Garage", "Perron"],
+      "explanation": "Job er engelsk. Trottoir, garage og perron er franske lån.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.34",
+      "difficulty": "mixed",
+      "question": "Hvilket folks sprog har ananas sit navn fra?",
+      "correct": "Tupi-folket",
+      "wrong": ["Aztekerne", "Inkaerne", "Mayaerne"],
+      "explanation": "Ananas kommer af tupi-ordet nanas via portugisisk. Tupi-folkene levede i Brasilien.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.35",
+      "difficulty": "mixed",
+      "question": "Kamera kommer af et latinsk ord. Hvad betyder det?",
+      "correct": "Rum",
+      "wrong": ["Øje", "Lys", "Billede"],
+      "explanation": "Latin camera betyder kammer eller rum. Kameraet har navn efter camera obscura, ”det mørke rum”.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.36",
+      "difficulty": "mixed",
+      "question": "Karantæne kommer af et italiensk ord for et tal. Hvilket?",
+      "correct": "Fyrre",
+      "wrong": ["Tyve", "Tredive", "Tolv"],
+      "explanation": "Italiensk quaranta betyder fyrre. Så mange dage måtte skibe fra smittede havne vente, før folk gik i land.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.37",
+      "difficulty": "mixed",
+      "question": "Malaria kommer af to italienske ord. Hvad betyder de?",
+      "correct": "Dårlig luft",
+      "wrong": ["Giftigt vand", "Varm vind", "Myggestik"],
+      "explanation": "Italiensk mala aria betyder dårlig luft. Man troede, at sygdommen kom af dårlig luft fra sumpe.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.38",
+      "difficulty": "mixed",
+      "question": "Atom kommer af græsk atomos. Hvad betyder det?",
+      "correct": "Udelelig",
+      "wrong": ["Lille", "Usynlig", "Rund"],
+      "explanation": "Den græske filosof Demokrit mente, at alt bestod af små dele, som ikke kunne deles. Atomos betyder ”som ikke kan skæres over”.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.39",
+      "difficulty": "mixed",
+      "question": "Bilmærket Mercedes har navn efter en pige. Hvem var hun?",
+      "correct": "En forhandlers datter",
+      "wrong": ["Grundlæggerens datter", "En skuespillerinde", "Grundlæggerens kone"],
+      "explanation": "Mercedes var datter af Emil Jellinek, som solgte Daimlers biler. Han kaldte sine racerbiler Mercedes efter hende.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.mixed.40",
+      "difficulty": "mixed",
+      "question": "Hvilket sprog kommer musikudtryk som allegro, adagio og sopran fra?",
+      "correct": "Italiensk",
+      "wrong": ["Fransk", "Tysk", "Spansk"],
+      "explanation": "Mange musikudtryk er italienske, fordi italienerne var førende i musikken i 1600- og 1700-tallet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.expert.01",
+      "difficulty": "expert",
+      "question": "Lørdag er et gammelt nordisk ord. Hvad var dagen oprindelig?",
+      "correct": "Badedag",
+      "wrong": ["Hviledag", "Markedsdag", "Offerdag"],
+      "explanation": "Lørdag kommer af oldnordisk laugardagr, af laug, bad. Det var dagen, man vaskede sig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.expert.02",
+      "difficulty": "expert",
+      "question": "Skak går tilbage til et persisk ord. Hvad betyder det?",
+      "correct": "Konge",
+      "wrong": ["Hær", "Slot", "Slag"],
+      "explanation": "Skak kommer af persisk shah, konge. Spillet er altså opkaldt efter sin vigtigste brik.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.expert.03",
+      "difficulty": "expert",
+      "question": "Hvilken af disse forstavelser kom til dansk fra nedertysk i hansetiden?",
+      "correct": "be- (som i begynde)",
+      "wrong": ["u- (som i uvejr)", "sam- (som i samtale)", "van- (som i vanmagt)"],
+      "explanation": "Forstavelsen be- kom fra middelnedertysk. Ord som begynde, beholde og betale kom ind med de tyske købmænd.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.expert.04",
+      "difficulty": "expert",
+      "question": "Ordet bonde er afledt af et gammelt nordisk udsagnsord. Hvilket?",
+      "correct": "At bo",
+      "wrong": ["At pløje", "At så", "At eje"],
+      "explanation": "Oldnordisk bóndi er afledt af búa, bo, og betød ”den, der bor”, nemlig på en gård.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.expert.05",
+      "difficulty": "expert",
+      "question": "Ordet lov går tilbage til oldnordisk. Hvad betød det oprindelig?",
+      "correct": "Noget, der er lagt fast",
+      "wrong": ["Noget, der er arvet", "Noget, der er skrevet ned", "Noget, der er hugget i sten"],
+      "explanation": "Lov kommer af oldnordisk lög, af leggja, lægge: det, der er lagt fast. Det engelske law er samme ord.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.expert.06",
+      "difficulty": "expert",
+      "question": "Det engelske ord for himlen kommer fra oldnordisk. Hvad betød det oprindelig?",
+      "correct": "Sky",
+      "wrong": ["Fugl", "Stjerne", "Storm"],
+      "explanation": "Det engelske sky kommer af oldnordisk ský, sky. I engelsk kom ordet senere til at betyde himmel.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.expert.07",
+      "difficulty": "expert",
+      "question": "Hvad betyder sinde i tresindstyve og firsindstyve?",
+      "correct": "Gange",
+      "wrong": ["Dage", "Tal", "Stykker"],
+      "explanation": "Sinde er et gammelt ord for gang, som man også kender fra nogensinde. Firsindstyve er altså fire gange tyve.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.expert.08",
+      "difficulty": "expert",
+      "question": "Orangutang kommer fra malajisk. Hvad betyder det ordret?",
+      "correct": "Skovmenneske",
+      "wrong": ["Træabe", "Rød abe", "Junglekonge"],
+      "explanation": "Malajisk orang betyder menneske, og hutan betyder skov. Aben blev altså kaldt ”skovens menneske”.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.expert.09",
+      "difficulty": "expert",
+      "question": "Appelsin betyder egentlig ”æble fra …”. Hvorfra?",
+      "correct": "Kina",
+      "wrong": ["Spanien", "Persien", "Indien"],
+      "explanation": "Appelsin betyder ”æble fra Sina”, og Sina er et gammelt navn for Kina.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.expert.10",
+      "difficulty": "expert",
+      "question": "Kartoffel kom via tysk fra et italiensk ord. Hvad betød det?",
+      "correct": "Trøffel",
+      "wrong": ["Champignon", "Løg", "Valnød"],
+      "explanation": "Italiensk tartufolo betyder lille trøffel. Kartoflen fik navnet, fordi den ligesom trøflen vokser under jorden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.expert.11",
+      "difficulty": "expert",
+      "question": "Lakrids kommer via latin af et græsk ord. Hvad betyder det?",
+      "correct": "Sød rod",
+      "wrong": ["Bitter rod", "Sort saft", "Sød tang"],
+      "explanation": "Græsk glykyrrhiza er ”sød rod”. Lakridsrod indeholder et stof, der smager sødt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.expert.12",
+      "difficulty": "expert",
+      "question": "Skole kommer af græsk skholē. Hvad betød det oprindelig?",
+      "correct": "Fritid",
+      "wrong": ["Straf", "Orden", "Tavle"],
+      "explanation": "Skholē betød fritid og senere det, man brugte fritiden på: studier og lærdom. Via latin schola kom ordet til dansk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.expert.13",
+      "difficulty": "expert",
+      "question": "Kirke går tilbage til et græsk ord. Hvad betyder det?",
+      "correct": "Herrens hus",
+      "wrong": ["Fælles hus", "Sted for bøn", "Hellig bygning"],
+      "explanation": "Græsk kyriakon doma betyder ”Herrens hus”. Det tyske Kirche og det engelske church er samme ord.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.expert.14",
+      "difficulty": "expert",
+      "question": "Præst kommer af græsk presbyteros. Hvad betyder det?",
+      "correct": "Ældste",
+      "wrong": ["Hyrde", "Lærer", "Tjener"],
+      "explanation": "Presbyteros betyder ældste. Menighedernes ledere var oprindelig de ældste.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.expert.15",
+      "difficulty": "expert",
+      "question": "Planet kommer af græsk planētēs. Hvad betyder det?",
+      "correct": "Vandrer",
+      "wrong": ["Lysende", "Rund", "Fjern"],
+      "explanation": "Planētēs betyder vandrer. Planeterne blev kaldt vandrende stjerner, fordi de flytter sig mellem de faste stjerner.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.expert.16",
+      "difficulty": "expert",
+      "question": "Kalender kommer af latin calendae. Hvad var det?",
+      "correct": "Månedens første dag",
+      "wrong": ["Årets sidste dag", "Fuldmånens dag", "Ugens første dag"],
+      "explanation": "Calendae var den første dag i hver måned i Rom. Gæld skulle betales den dag, og regnskabsbogen hed calendarium.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.expert.17",
+      "difficulty": "expert",
+      "question": "Ciffer går tilbage til et arabisk ord. Hvad betød det?",
+      "correct": "Tom",
+      "wrong": ["Fuld", "Én", "Uendelig"],
+      "explanation": "Arabisk sifr betød tom og blev brugt om nul. Det engelske zero kommer af samme arabiske ord.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.expert.18",
+      "difficulty": "expert",
+      "question": "Magasin kommer ad omveje af et arabisk ord. Hvad betød det oprindelig?",
+      "correct": "Lager",
+      "wrong": ["Marked", "Værksted", "Vagt"],
+      "explanation": "Arabisk makhāzin betyder lagre. Ordet gik via italiensk og fransk til dansk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.expert.19",
+      "difficulty": "expert",
+      "question": "Kiosk er lånt fra tyrkisk köşk. Hvad var det oprindelig?",
+      "correct": "Havepavillon",
+      "wrong": ["Lille butik", "Vagthus", "Bedested"],
+      "explanation": "Tyrkisk köşk var en åben pavillon i haven. Ordet kom via fransk til dansk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.expert.20",
+      "difficulty": "expert",
+      "question": "Restaurant kommer af et fransk udsagnsord. Hvad betyder det?",
+      "correct": "Genoprette kræfterne",
+      "wrong": ["Betjene gæster", "Lave mad", "Sælge mad"],
+      "explanation": "Fransk restaurer betyder genoprette eller styrke. Ordet blev først brugt om en styrkende bouillon.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.expert.21",
+      "difficulty": "expert",
+      "question": "Chauffør kommer af fransk chauffer. Hvad betyder det?",
+      "correct": "Varme op",
+      "wrong": ["Styre", "Fragte", "Køre hurtigt"],
+      "explanation": "Fransk chauffer betyder varme op. En chauffeur var oprindelig en fyrbøder, og senere gik ordet over på bilførere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.expert.22",
+      "difficulty": "expert",
+      "question": "Frisør går tilbage til fransk friser. Hvad betyder det?",
+      "correct": "Krølle",
+      "wrong": ["Klippe", "Farve", "Vaske"],
+      "explanation": "Friser betyder at krølle håret. På fransk hedder en frisør derimod coiffeur.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.expert.23",
+      "difficulty": "expert",
+      "question": "Navnet Google er en leg med navnet på et stort tal. Hvilket?",
+      "correct": "1 med 100 nuller",
+      "wrong": ["1 med 10 nuller", "1 med 50 nuller", "1 med 1.000 nuller"],
+      "explanation": "Tallet hedder googol. Ordet blev fundet på af en amerikansk matematikers niårige nevø.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.expert.24",
+      "difficulty": "expert",
+      "question": "IKEA er dannet af Ingvar Kamprads initialer og to stednavne. Hvad står E og A for?",
+      "correct": "Elmtaryd og Agunnaryd",
+      "wrong": ["Eslöv og Alvesta", "Eskilstuna og Arvika", "Enköping og Avesta"],
+      "explanation": "Ingvar Kamprad voksede op på gården Elmtaryd ved landsbyen Agunnaryd i Småland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.expert.25",
+      "difficulty": "expert",
+      "question": "Navnet Søren er en dansk form af et latinsk navn. Hvilket?",
+      "correct": "Severinus",
+      "wrong": ["Sebastianus", "Silvanus", "Simplicius"],
+      "explanation": "Søren kommer af Severin, latin Severinus, af severus, alvorlig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.expert.26",
+      "difficulty": "expert",
+      "question": "Bungalow kommer af hindi bangla. Hvad betyder det?",
+      "correct": "Bengalsk",
+      "wrong": ["Enetages", "Tilbygget", "Tropisk"],
+      "explanation": "Hindi bangla betyder ”fra Bengalen”. Briterne brugte ordet om de lave enetages huse i Indien.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.expert.27",
+      "difficulty": "expert",
+      "question": "Shampoo kommer af et ord på hindi. Hvad betyder det?",
+      "correct": "Massere",
+      "wrong": ["Skumme", "Vaske", "Dufte"],
+      "explanation": "Hindi chāmpo betyder ”tryk, ælt”. Shampoo betød først massage og blev senere navnet på hårvask.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.expert.28",
+      "difficulty": "expert",
+      "question": "Hvem har ordet boykot sit navn efter?",
+      "correct": "En godsforvalter i Irland",
+      "wrong": ["En præst i Irland", "En købmand i Irland", "En skolelærer i Irland"],
+      "explanation": "Englænderen Charles Boycott forvaltede en godsejers jord i Irland. I 1880 nægtede egnens folk at arbejde for ham og handle med ham.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.expert.29",
+      "difficulty": "expert",
+      "question": "Det engelske anger, vrede, kommer af oldnordisk angr. Hvad betød angr?",
+      "correct": "Sorg",
+      "wrong": ["Sult", "Hævn", "Kamp"],
+      "explanation": "Oldnordisk angr betød sorg. Det er samme ord som dansk anger.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.expert.30",
+      "difficulty": "expert",
+      "question": "Orkester kommer af græsk orkhēstra. Hvad var det?",
+      "correct": "Dansepladsen",
+      "wrong": ["Scenebygningen", "Tilskuerrækkerne", "Indgangen"],
+      "explanation": "Orkhēstra var det runde område foran scenen, hvor koret dansede og sang.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.expert.31",
+      "difficulty": "expert",
+      "question": "Paradis kommer via græsk af et gammelt persisk ord. Hvad betød det?",
+      "correct": "Indhegnet have",
+      "wrong": ["Højt bjerg", "Lyst sted", "Frugtbar dal"],
+      "explanation": "Det persiske ord betød en indhegnet park eller have. Grækerne gjorde det til paradeisos.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.expert.32",
+      "difficulty": "expert",
+      "question": "Ski kommer af et oldnordisk ord. Hvad betød det oprindelig?",
+      "correct": "Kløvet stykke træ",
+      "wrong": ["Glat is", "Hurtig kælk", "Lang sti"],
+      "explanation": "Oldnordisk skíð betød et kløvet stykke træ. Ordet kom via norsk til dansk og mange andre sprog.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.expert.33",
+      "difficulty": "expert",
+      "question": "Bilmærket Audi er latin. Hvad betyder det?",
+      "correct": "Lyt",
+      "wrong": ["Kør", "Se", "Vent"],
+      "explanation": "August Horch måtte ikke bruge sit eget navn til sit nye bilfirma. Horch betyder ”lyt!” på tysk, og audi betyder det samme på latin.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.expert.34",
+      "difficulty": "expert",
+      "question": "Sirup kommer af et arabisk ord. Hvad betyder det?",
+      "correct": "Drik",
+      "wrong": ["Sødme", "Honning", "Krydderi"],
+      "explanation": "Arabisk sharab betyder drik. Ordet kom via middelalderlatin til dansk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.expert.35",
+      "difficulty": "expert",
+      "question": "Teater kommer af græsk theatron. Hvad betyder det?",
+      "correct": "Sted at se fra",
+      "wrong": ["Sted at synge", "Sted at danse", "Sted at tale"],
+      "explanation": "Theatron kommer af theasthai, at se. Det var tilskuernes plads i det græske teater.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.expert.36",
+      "difficulty": "expert",
+      "question": "Biskop kommer af græsk episkopos. Hvad betyder det?",
+      "correct": "Tilsynsmand",
+      "wrong": ["Fader", "Lærer", "Dommer"],
+      "explanation": "Episkopos betyder en, der ser efter, altså en tilsynsmand. Det engelske bishop er samme ord.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.word-origins.expert.37",
+      "difficulty": "expert",
+      "question": "Februar kommer af latin februa. Hvad var det?",
+      "correct": "Renselsesfest",
+      "wrong": ["Høstfest", "Sejrsfest", "Nytårsfest"],
+      "explanation": "Februa var en romersk renselsesfest, som blev holdt i måneden. Februar betyder altså ”renselsesmåneden”.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    }
+  ]
+}

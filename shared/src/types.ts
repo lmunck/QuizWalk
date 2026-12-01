@@ -7,6 +7,7 @@
 
 import type { GenerationStep } from './callables';
 import type { CategoryId } from './categories';
+import type { QuizLang } from './langs';
 
 export interface LatLng {
   latitude: number;
@@ -62,6 +63,8 @@ export interface WalkDoc {
   title: string;
   /** Generated walks: the chosen categories. Missing or empty means Auto. */
   categories?: CategoryId[];
+  /** The quiz language of its questions (langs.ts). Missing means English. */
+  lang?: QuizLang;
   difficulty?: Difficulty;
   status: WalkStatus;
   joinCode?: string;

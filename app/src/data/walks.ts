@@ -24,6 +24,8 @@ import {
 } from '@react-native-firebase/firestore';
 import { useEffect, useState } from 'react';
 
+import { phoneQuizLang } from '@/lib/quizLang';
+
 import { failed } from './errors';
 import { db } from './firebase';
 import { fromFirestore, readDoc, useLiveDoc, useLiveQuery, type Live, type WithId } from './hooks';
@@ -123,6 +125,8 @@ export function createDraft(input: {
     maxPlayers: 6,
     start: geo(input.start),
     startLabel: input.startLabel,
+    // Swap and Suggest a question propose questions in it; the phone's language decides.
+    lang: phoneQuizLang(),
     shape: 'oneway',
     route: null,
     stopCount: 0,

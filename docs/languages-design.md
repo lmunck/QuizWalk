@@ -1,51 +1,67 @@
 # Quiz languages: Danish first, room for more
 
-Status: **Proposal** · 2026-11-29 · needs the three decisions at the end before any building
+Status: **Decided and built** · 2026-11-30 (proposal 2026-11-29). The Danish question bank is
+being written.
 
 From the device test on 2026-11-29: "Quizzes will have to support multi-language in future. The
 generation is only English now, and Danish should be added for now, with room for more languages
 in future."
 
-## Where things are today
+## Decisions (2026-11-30)
 
-- **The bank** holds 10,429 active questions, all English. A pool is
-  `category.subcategory.difficulty`, and nothing records a language.
-- **Local questions** are written per place from Wikipedia: the English article where there is
-  one, otherwise the local one. The questions are always in English.
-- **The app's screens** are all English. Strings are written in the components, with no
-  translation library.
-- **Words & language** is about English words ("where English words come from"). It can't be
-  translated; Danish needs its own subcategories there.
+- **A. Quiz content only; the screens stay English.** A walk's questions, answers and
+  explanations are in its quiz language. Buttons, instructions and store listings stay English.
+- **B. The Danish bank is written fresh, not translated.** It suits Danish players: more Danish
+  history, places and language, with the English subcategories as its frame.
+- **C. Claude writes it,** in Claude Code sessions, a Sonnet writer and an Opus reviewer per
+  subcategory, as for the English seed bank. Gemini isn't used for it.
 
-## Proposal
+## What was built
 
-1. **A walk has a quiz language** (`lang`, `'en'` or `'da'` to begin with). C2 gets a language
-   choice beside the categories, defaulting to the phone's language when it is one we have, else
-   English. It is set once per walk; players see the walk in its language.
-2. **Bank questions carry `lang`.** Pools become `lang.category.subcategory.difficulty`. Every
-   existing question is `'en'`. Picking, Swap, top-ups, reports and the correct-rate checks work
-   per language with no other change, since each language's questions are their own documents.
-3. **The Danish bank starts as a translation of the English one**, made the way the seed bank was:
-   one model translates, a different one reviews that the Danish reads naturally and the fact
-   still holds. Questions that only work in English (puns, spelling, English word origins) are
-   dropped, not translated. Danish Words & language subcategories are written fresh.
-4. **Local questions are written in the walk's language**, preferring that language's Wikipedia
-   article. Danish Wikipedia is often the better source for Danish places anyway. A place stores
-   its questions per language.
-5. **The language list is typed code in `shared/`**, like the categories, so a third language is
-   a new entry, its bank and (if decision A says so) its screen texts.
+1. **A walk has a quiz language,** `lang: 'en' | 'da'` on `walks/{walkId}`; missing means
+   English. C2 has **Questions in: English | Danish** above the categories. A new walk starts in
+   the phone's language when the app has questions in it (expo-localization), else English; New
+   route keeps the walk's. *Build it myself* takes the phone's language too, for *Swap* and
+   *Suggest a question*. C4's summary line ends "· Danish questions" on a Danish walk. The rules
+   allow only `en` and `da`.
+2. **Bank questions carry `lang`.** Every pool query asks for one, so each language's pools are
+   separate with no other change to picking, Swap, reports or the correct-rate checks. A Danish
+   pool's key is `da.history.medieval.kids`; English keys are unchanged. The bank's composite
+   index starts with `lang`. The English questions got `lang: 'en'` in one backfill
+   (`scripts/backfill-bank-lang.ts`).
+3. **Categories per language** (`LANG_CATEGORIES` in `shared/src/categories.ts`). English has
+   them all; Danish has History, Geography, Nature and Words & language for now, the categories
+   being written. C2 offers only those (plus Local), Auto mixes only those, and a Danish walk
+   never falls back to English trivia. Add a category there when its Danish files are imported.
+4. **Local questions per language.** A place has a key per language (`wikidata:Q123:da`), with
+   its own `places` record, questions and background write. Danish fact questions use Danish
+   patterns ("Hvilket år er Rundetårn fra?", "Hvem tegnede Amalienborg?") and fixed Danish names
+   for the architectural styles. The background writer writes Danish from the Danish article
+   where there is one, and the checker also fails unclear Danish. A Danish walk names places by
+   their Danish Wikipedia title ("Rosenborg Slot"), one Wikidata call while naming.
+5. **New route in another language** drops the walk's kept bank questions; the creator's own
+   questions stay. *Swap* proposes only questions in the walk's language.
+6. **Gemini top-ups fill English pools only.** The Danish pools are filled by importing the
+   Claude-written files.
+7. **The Danish bank's format and rules** are in `content/question-bank/da/README.md`.
+   `content/question-bank/check.mjs --lang da` checks Danish files (Danish time words, "IKKE"
+   questions, æ/ø in repeats), and `scripts/import-question-bank.ts --dir
+   content/question-bank/da --batch claude-da-2026-11-30` imports them.
 
-## Decisions for you
+## Going live, in order
 
-- **A. Quiz content only, or the app's screens in Danish too?** Content only is the smaller job,
-  but a Danish walk then has English buttons and instructions around Danish questions. Screens
-  too means moving every string into a translation file (mechanical, but it touches most files),
-  and the store listings in two languages.
-- **B. Translate the English bank, or write Danish questions fresh?** Translating is faster and
-  gives Danish the same coverage at once. Writing fresh fits Danish players better (more Danish
-  history and geography) but takes as long as the English bank did. A middle way: translate now,
-  and add Danish-only subcategories over time.
-- **C. Who does the work?** The Claude-written seed bank took a night and stopped at the usage
-  limit after 2,166 questions. Translating is cheaper than writing, but 10,000 questions with a
-  review pass is still several sessions. Gemini could do it in one run for a few dollars, but you
-  asked not to use Gemini at volume.
+1. Run the backfill on production (`npx tsx scripts/backfill-bank-lang.ts --project
+   qualk-a173e`). Old functions ignore the field, so this is safe at any time.
+2. Deploy the indexes and wait until the new `questionBank` index is built (minutes).
+3. Deploy the functions and rules. From here pool queries ask for a language.
+4. Import the Danish files once they are reviewed, and list their categories in
+   `LANG_CATEGORIES` if that changed.
+5. New app builds (the language choice and expo-localization are in the app). Older builds make
+   English walks as before.
+
+## A third language
+
+A new entry in `QUIZ_LANGS` and `QUIZ_LANG_LABELS` (`shared/src/langs.ts`), its categories in
+`LANG_CATEGORIES`, its fact-question patterns in `functions/src/places/facts.ts`, its words in
+the checker and the bank screen, a rule in `firestore.rules`, and its bank in
+`content/question-bank/<lang>/`.

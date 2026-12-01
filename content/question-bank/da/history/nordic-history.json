@@ -1,0 +1,1209 @@
+{
+  "category": "history",
+  "subcategory": "nordic-history",
+  "lang": "da",
+  "questions": [
+    {
+      "id": "da.history.nordic-history.kids.01",
+      "difficulty": "kids",
+      "question": "Hvilken dronning styrede i praksis både Danmark, Norge og Sverige, efter at de blev samlet i 1397?",
+      "correct": "Margrete 1.",
+      "wrong": ["Dronning Thyra", "Dronning Dagmar", "Dronning Ingeborg"],
+      "explanation": "Unionen kaldes Kalmarunionen. Margrete regerede i navnet af sin adoptivsøn Erik af Pommern. Unionen holdt med afbrydelser, til Sverige gik sin egen vej i 1523.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.02",
+      "difficulty": "kids",
+      "question": "Hvilken konge lod fra 1606 Rosenborg Slot i København bygge, først som et lille sommerslot?",
+      "correct": "Christian 4.",
+      "wrong": ["Christian 9.", "Frederik 7.", "Valdemar Sejr"],
+      "explanation": "Christian 4. byggede meget i København, bl.a. Rundetårn og Børsen. Rosenborg ligger i Kongens Have og blev bygget som kongens private lysthus.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.03",
+      "difficulty": "kids",
+      "question": "Hvad var der øverst oppe i Rundetårn i København, da tårnet blev bygget?",
+      "correct": "Et observatorium",
+      "wrong": ["Et fængsel", "Et fyrtårn", "Et våbenlager"],
+      "explanation": "Christian 4. lod tårnet opføre i 1600-tallet sammen med Trinitatis Kirke. Øverst var der et observatorium, hvor man kunne følge stjernerne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.04",
+      "difficulty": "kids",
+      "question": "Hvad hed den by i Norge, som Christian 4. grundlagde i 1624 og opkaldte efter sig selv?",
+      "correct": "Christiania",
+      "wrong": ["Fredrikstad", "Christiansborg", "Kristiansund"],
+      "explanation": "Byen blev bygget op efter en brand i den gamle by Oslo. Den fik først sit gamle navn Oslo tilbage i 1925.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.05",
+      "difficulty": "kids",
+      "question": "Hvordan kom den svenske hær i 1658 over bælterne til Sjælland uden at bruge skibe?",
+      "correct": "Den gik over isen",
+      "wrong": ["Den byggede en bro", "Den svømmede over", "Den kørte i tog"],
+      "explanation": "Vinteren var så hård, at Lillebælt og Storebælt frøs til. Karl 10. Gustav førte sine soldater over isen, og det tvang Danmark til fred.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.06",
+      "difficulty": "kids",
+      "question": "Hvad kaldes det, når en konge styrer landet alene uden et valgt parlament?",
+      "correct": "Enevælde",
+      "wrong": ["Demokrati", "Republik", "Stammestyre"],
+      "explanation": "I Danmark var kongen enevældig fra 1660 til 1849. Han bestemte over love, skat og krig, og folket havde ingen stemmeret.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.07",
+      "difficulty": "kids",
+      "question": "På hvilken dato fejrer man Danmarks grundlovsdag?",
+      "correct": "5. juni",
+      "wrong": ["17. maj", "1. maj", "9. april"],
+      "explanation": "Grundloven blev underskrevet den 5. juni 1849. Den gjorde en ende på enevælden, så kongen skulle dele magten med en folkevalgt rigsdag.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.08",
+      "difficulty": "kids",
+      "question": "Hvilken dato er Norges nationaldag?",
+      "correct": "17. maj",
+      "wrong": ["5. juni", "6. juni", "6. december"],
+      "explanation": "Den 17. maj 1814 underskrev nordmændene deres egen grundlov på Eidsvoll. Dagen fejres med børnetog og flag overalt i Norge.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.09",
+      "difficulty": "kids",
+      "question": "Hvilken tysk munk startede reformationen i 1517 ved at kritisere kirken?",
+      "correct": "Martin Luther",
+      "wrong": ["Johannes Gutenberg", "Karl den Store", "Hans Tausen"],
+      "explanation": "Luther skrev 95 teser mod kirkens handel med afladsbreve, og hans tanker bredte sig til Norden. I Danmark blev kirken luthersk i 1536.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.10",
+      "difficulty": "kids",
+      "question": "Hvad skete der med den danske flåde, efter at englænderne havde beskudt København i 1807?",
+      "correct": "Englænderne tog den med",
+      "wrong": ["Den sank i en storm", "Den blev solgt til Sverige", "Den blev skænket til Norge"],
+      "explanation": "Briterne frygtede, at flåden ville komme på Napoleons side. Efter angrebet sejlede de næsten alle skibene med sig til England.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.11",
+      "difficulty": "kids",
+      "question": "Hvilken mølle blev et symbol på den tabte krig i 1864?",
+      "correct": "Dybbøl Mølle",
+      "wrong": ["Tønder Mølle", "Ribe Mølle", "Aarhus Mølle"],
+      "explanation": "Preusserne stormede Dybbøl Skanser den 18. april 1864, og møllen blev ødelagt. Mange danskere husker den som et minde om nederlaget.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.12",
+      "difficulty": "kids",
+      "question": "Hvad kaldte man i gamle dage en bonde, der lejede sin gård af en godsejer i stedet for at eje den?",
+      "correct": "Fæstebonde",
+      "wrong": ["Selvejer", "Vognmand", "Lavsmester"],
+      "explanation": "Fæstebønderne betalte for at bruge jorden og skulle også arbejde gratis for godsejeren. Efter landboreformerne i slutningen af 1700-tallet blev mange af dem selvejere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.13",
+      "difficulty": "kids",
+      "question": "Hvilken præst og salmedigter fik i 1800-tallet idéen til de danske folkehøjskoler?",
+      "correct": "N.F.S. Grundtvig",
+      "wrong": ["H.C. Ørsted", "Søren Kierkegaard", "Steen Steensen Blicher"],
+      "explanation": "Grundtvig ville have unge til at lære gennem samtale og sang, ikke kun ved at lære udenad. Hans tanker blev til højskolebevægelsen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.14",
+      "difficulty": "kids",
+      "question": "I hvilken by i Nordsjælland ligger Frederiksborg Slot, som Christian 4. byggede om til et prangende renæssanceslot?",
+      "correct": "Hillerød",
+      "wrong": ["Helsingør", "Roskilde", "Hørsholm"],
+      "explanation": "Slottet ligger på tre små øer i en sø. Det rummer Det Nationalhistoriske Museum.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.15",
+      "difficulty": "kids",
+      "question": "Hvilke dyr snoede halerne om hinanden i spiret på Børsen, som Christian 4. lod bygge i København?",
+      "correct": "Fire drager",
+      "wrong": ["Fire løver", "Fire ørne", "Fire heste"],
+      "explanation": "Spiret var lavet af fire dragehaler, der snoede sig om hinanden. Børsen blev bygget til købmændene i 1619–1640, og spiret styrtede sammen ved en brand i 2024.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.16",
+      "difficulty": "kids",
+      "question": "Hvem boede i Nyboders gule rækkehuse, da Christian 4. lod dem bygge i 1630'erne?",
+      "correct": "Søfolk fra flåden",
+      "wrong": ["Bønder", "Præster", "Bagere"],
+      "explanation": "Nyboder blev bygget til flådens folk, så de boede tæt på skibene. Husene står i gule rækker og bliver brugt som boliger.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.17",
+      "difficulty": "kids",
+      "question": "Hvad hedder slottet i Helsingør, som Frederik 2. lod bygge, og som er skueplads i Shakespeares Hamlet?",
+      "correct": "Kronborg",
+      "wrong": ["Frederiksborg", "Rosenborg", "Egeskov"],
+      "explanation": "Kronborg blev bygget i 1574–85 ved Øresunds smalleste sted, hvor skibe skulle betale told. Shakespeare kaldte stedet Elsinore.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.18",
+      "difficulty": "kids",
+      "question": "Hvad hed det svenske krigsskib, der sank på sin første sejltur i Stockholms havn i 1628?",
+      "correct": "Vasa",
+      "wrong": ["Victory", "Mary Rose", "Gustav Adolf"],
+      "explanation": "Skibet var for tungt foroven og kæntrede efter godt en kilometer. Det blev hævet i 1961 og kan ses på Vasamuseet i Stockholm.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.19",
+      "difficulty": "kids",
+      "question": "Hvilken konge underskrev Danmarks første grundlov i 1849 og opgav dermed enevælden?",
+      "correct": "Frederik 7.",
+      "wrong": ["Christian 4.", "Christian 9.", "Frederik 6."],
+      "explanation": "Frederik 7. var den sidste enevældige konge. Han tog imod folkets ønske om en forfatning og blev derefter konge i et folkestyre.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.20",
+      "difficulty": "kids",
+      "question": "Hvad blev ved en lov i 1814 en pligt for alle børn i Danmark?",
+      "correct": "At gå i skole",
+      "wrong": ["At arbejde på gården", "At lære at svømme", "At gå til tegneundervisning"],
+      "explanation": "Skoleanordningerne fra 1814 gav alle børn ret og pligt til at lære at læse, skrive og regne. Det var starten på den danske folkeskole.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.21",
+      "difficulty": "kids",
+      "question": "Hvilken svensk storby ligger lige over Øresund fra København og var dansk indtil 1658?",
+      "correct": "Malmø",
+      "wrong": ["Göteborg", "Stockholm", "Uppsala"],
+      "explanation": "Skåne var dansk i mange hundrede år. I Roskildefreden i 1658 måtte Danmark give landsdelen til Sverige, og Malmø har siden været svensk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.22",
+      "difficulty": "kids",
+      "question": "Hvilken dansk adelsmand i 1500-tallet, kendt for sine stjerneobservationer, fik efter en duel en kunstig næse?",
+      "correct": "Tycho Brahe",
+      "wrong": ["Ole Rømer", "Johannes Kepler", "Nikolaus Kopernikus"],
+      "explanation": "Tycho Brahe målte stjernernes og planeternes plads meget nøjagtigt. Han byggede sit observatorium på øen Hven i Øresund.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.23",
+      "difficulty": "kids",
+      "question": "Hvad ramte København i 1728 og lagde en stor del af byen i ruiner?",
+      "correct": "En stor brand",
+      "wrong": ["En oversvømmelse", "Et jordskælv", "En storm"],
+      "explanation": "Branden varede flere dage og ødelagde bl.a. Vor Frue Kirke og universitetet. Mange københavnere mistede deres hjem.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.24",
+      "difficulty": "kids",
+      "question": "Hvilken sygdom ramte København i 1711 og dræbte mange tusinde indbyggere?",
+      "correct": "Pest",
+      "wrong": ["Kolera", "Kopper", "Mæslinger"],
+      "explanation": "Pesten spredte sig hurtigt i den tætte by. Omkring hver tredje københavner døde, og mange huse stod tomme bagefter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.25",
+      "difficulty": "kids",
+      "question": "Hvad fører op til toppen af Rundetårn i stedet for trapper?",
+      "correct": "En spiralformet rampe",
+      "wrong": ["En rulletrappe", "En elevator", "En stige"],
+      "explanation": "Rampen snor sig rundt om en hul midte. Det gjorde det muligt at komme op til observatoriet med bøger og instrumenter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.26",
+      "difficulty": "kids",
+      "question": "Hvad kaldes krigen om Slesvig, der varede fra 1848 til 1850?",
+      "correct": "Treårskrigen",
+      "wrong": ["Syvårskrigen", "Trediveårskrigen", "Hundredårskrigen"],
+      "explanation": "Danskerne kæmpede mod oprørere i Slesvig og Holsten, som fik hjælp af tyske tropper. Danmark vandt krigen, men striden om hertugdømmerne blev ikke løst.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.27",
+      "difficulty": "kids",
+      "question": "I hvilken domkirke ligger de fleste danske konger og dronninger begravet?",
+      "correct": "Roskilde Domkirke",
+      "wrong": ["Ribe Domkirke", "Viborg Domkirke", "Aarhus Domkirke"],
+      "explanation": "Kirken har været gravkirke for kongerne i over 500 år. Den står på UNESCOs liste over verdensarv.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.28",
+      "difficulty": "kids",
+      "question": "Hvilke to lande besejrede Danmark i krigen i 1864?",
+      "correct": "Preussen og Østrig",
+      "wrong": ["Sverige og Norge", "Frankrig og England", "Rusland og Polen"],
+      "explanation": "Krigen handlede om hertugdømmerne Slesvig og Holsten. Den endte med nederlag trods hård modstand ved Dybbøl og på Als.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.29",
+      "difficulty": "kids",
+      "question": "Hvilket land var Norge i union med i omkring 400 år, indtil 1814?",
+      "correct": "Danmark",
+      "wrong": ["Sverige", "Tyskland", "England"],
+      "explanation": "Norge havde samme konge som Danmark og blev styret fra København. Unionen sluttede ved freden i Kiel i 1814.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.30",
+      "difficulty": "kids",
+      "question": "Hvad kaldes tiden omkring 1800–1850, da kunst, litteratur og videnskab blomstrede i Danmark?",
+      "correct": "Guldalderen",
+      "wrong": ["Renæssancen", "Vikingetiden", "Stenalderen"],
+      "explanation": "I denne tid levede bl.a. H.C. Andersen, H.C. Ørsted og maleren Eckersberg. Københavns kulturliv havde sin store tid.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.31",
+      "difficulty": "kids",
+      "question": "Hvad kaldes en stor gård med meget jord, hvor godsejeren boede og fæstebønderne arbejdede?",
+      "correct": "Herregård",
+      "wrong": ["Husmandssted", "Fiskerleje", "Landsby"],
+      "explanation": "Herregårdene ejede store marker og skove. Mange herregårde har slotslignende bygninger med park og voldgrav.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.32",
+      "difficulty": "kids",
+      "question": "Hvem overtog i 1536 kirkens store jordejendomme og klostre i Danmark?",
+      "correct": "Kongen",
+      "wrong": ["Bønderne", "Paven", "Byerne"],
+      "explanation": "Under reformationen blev kirken underlagt kongen. Kongens indtægter voksede kraftigt, og klostrene blev lukket eller omdannet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.33",
+      "difficulty": "kids",
+      "question": "Hvad hed Danmarks folkevalgte forsamling, som grundloven af 1849 oprettede?",
+      "correct": "Rigsdagen",
+      "wrong": ["Altinget", "Stortinget", "Folkeforsamlingen"],
+      "explanation": "Rigsdagen havde to kamre, Folketinget og Landstinget. Den holdt til på Christiansborg.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.34",
+      "difficulty": "kids",
+      "question": "Hvilken fransk kejser var Danmark allieret med under krigene 1807–1814?",
+      "correct": "Napoleon",
+      "wrong": ["Ludvig 14.", "Karl den Store", "Vilhelm Erobreren"],
+      "explanation": "Danmark sluttede sig til Napoleon efter englændernes angreb på København. Det betød krig med både England og Sverige.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.35",
+      "difficulty": "kids",
+      "question": "Hvad var forbudt for en bonde, mens stavnsbåndet gjaldt i 1700-tallet?",
+      "correct": "At flytte væk fra godset",
+      "wrong": ["At blive gift", "At eje en hest", "At gå i kirke"],
+      "explanation": "Stavnsbåndet bandt drenge og mænd til det gods, hvor de var født. Så havde godsejeren folk til markarbejdet og kunne stille soldater til hæren.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.36",
+      "difficulty": "kids",
+      "question": "Hvilken konge sidder som romersk kejser på den store bronzehest midt på Kongens Nytorv?",
+      "correct": "Christian 5.",
+      "wrong": ["Christian 4.", "Frederik 3.", "Frederik 7."],
+      "explanation": "Statuen blev opstillet i 1688. Københavnerne kalder den bare for \"Hesten\".",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.37",
+      "difficulty": "kids",
+      "question": "Hvad hedder den stjerneformede fæstning med volde og grave ved Langelinie i København?",
+      "correct": "Kastellet",
+      "wrong": ["Kronborg", "Christiansborg", "Rosenborg"],
+      "explanation": "Kastellet blev anlagt i 1600-tallet for at forsvare København. Fæstningen har fem spidser, så den ligner en stjerne set oppefra.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.38",
+      "difficulty": "kids",
+      "question": "Hvilket land udvandrede de fleste danskere til i slutningen af 1800-tallet for at finde arbejde og jord?",
+      "correct": "USA",
+      "wrong": ["Rusland", "Australien", "Brasilien"],
+      "explanation": "Mange danske landarbejdere og håndværkere rejste over Atlanten. De slog sig ned i bl.a. Midtvesten og håbede på en bedre fremtid.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.kids.39",
+      "difficulty": "kids",
+      "question": "Hvilken bydel i København, med kanaler og Vor Frelsers Kirke, blev anlagt i 1617 på Amager?",
+      "correct": "Christianshavn",
+      "wrong": ["Frederiksberg", "Nørrebro", "Vesterbro"],
+      "explanation": "Christian 4. grundlagde byen for at få en ny og velbefæstet by ved havnen. Kanalerne minder om byer i Holland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.01",
+      "difficulty": "mixed",
+      "question": "I hvilken svensk by blev Erik af Pommern i 1397 kronet til konge over Danmark, Norge og Sverige?",
+      "correct": "Kalmar",
+      "wrong": ["Stockholm", "Uppsala", "Göteborg"],
+      "explanation": "Margrete 1. havde samlet de tre riger, og unionen fik navn efter byen, hvor kroningen fandt sted.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.02",
+      "difficulty": "mixed",
+      "question": "Hvilken konge lod i 1520 en række svenske adelsmænd og bisper henrette i Stockholm?",
+      "correct": "Christian 2.",
+      "wrong": ["Christian 1.", "Hans", "Frederik 1."],
+      "explanation": "Henrettelserne kaldes Stockholms blodbad. De vakte vrede i Sverige og førte til et oprør, der gjorde en ende på unionen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.03",
+      "difficulty": "mixed",
+      "question": "Hvem blev konge i Sverige i 1523 og sluttede dermed Kalmarunionen?",
+      "correct": "Gustav Vasa",
+      "wrong": ["Karl Knutsson", "Sten Sture", "Erik af Pommern"],
+      "explanation": "Gustav Vasa gjorde oprør efter Stockholms blodbad. Sverige var siden selvstændigt rige, og Vasa-slægten sad længe på tronen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.04",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes borgerkrigen i Danmark 1534–36, som endte med reformationen?",
+      "correct": "Grevens Fejde",
+      "wrong": ["Syvårskrigen", "Skånske Krig", "Kalmarkrigen"],
+      "explanation": "Krigen er opkaldt efter grev Christoffer af Oldenborg. Den endte med, at Christian 3. blev konge og indførte den lutherske kirke.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.05",
+      "difficulty": "mixed",
+      "question": "Hvilken præst i Viborg blev kaldt \"den danske Luther\", fordi han prædikede for reformationen?",
+      "correct": "Hans Tausen",
+      "wrong": ["Poul Helgesen", "Peder Palladius", "Jørgen Jensen Sadolin"],
+      "explanation": "Hans Tausen blev en vigtig stemme for den nye tro. Hans prædikener og skrifter bredte lutherdommen i Danmark.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.06",
+      "difficulty": "mixed",
+      "question": "I hvilket søslag mod svenskerne i 1644 blev Christian 4. såret og mistede synet på det ene øje?",
+      "correct": "Kolberger Heide",
+      "wrong": ["Slaget på Reden", "Slaget i Køge Bugt", "Slaget ved Isted"],
+      "explanation": "Kongen blev ramt af splinter, men rejste sig og ledede kampen videre. Slaget blev udødeliggjort i sangen Kong Christian stod ved højen mast.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.07",
+      "difficulty": "mixed",
+      "question": "Hvilken fred tvang i 1658 Danmark til at give Skåne, Halland og Blekinge til Sverige?",
+      "correct": "Roskildefreden",
+      "wrong": ["Freden i Kiel", "Freden i Lübeck", "Freden i Stralsund"],
+      "explanation": "Freden blev sluttet i februar 1658, efter at svenskerne var gået over isen. Bornholm gjorde senere oprør og blev dansk igen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.08",
+      "difficulty": "mixed",
+      "question": "Hvilken konge fik i 1660 arvelig enevælde, så adelens magt blev brudt?",
+      "correct": "Frederik 3.",
+      "wrong": ["Christian 4.", "Christian 5.", "Frederik 4."],
+      "explanation": "Efter svenskekrigene var staten dybt i gæld. Borgerskab og præster gav kongen arvelig magt på en rigsdag, og adelen stod svækket tilbage.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.09",
+      "difficulty": "mixed",
+      "question": "Hvad hed den lov fra 1665, der gjorde kongen enevældig og kun ansvarlig over for Gud?",
+      "correct": "Kongeloven",
+      "wrong": ["Danske Lov", "Grundloven", "Jyske Lov"],
+      "explanation": "Kongeloven var Danmarks grundlov under enevælden, helt til 1849. Den blev holdt hemmelig og først trykt i 1709.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.10",
+      "difficulty": "mixed",
+      "question": "Hvilken konge fik i 1683 samlet landets love i Danske Lov?",
+      "correct": "Christian 5.",
+      "wrong": ["Christian 4.", "Frederik 3.", "Frederik 4."],
+      "explanation": "Danske Lov afløste de gamle landskabslove, som f.eks. Jyske Lov. Dele af den var længe i brug.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.11",
+      "difficulty": "mixed",
+      "question": "Hvilken admiral besejrede i 1677 den svenske flåde i Køge Bugt?",
+      "correct": "Niels Juel",
+      "wrong": ["Peter Tordenskjold", "Olfert Fischer", "Cort Adeler"],
+      "explanation": "Sejren i Køge Bugt var en vigtig del af Den Skånske Krig. Niels Juel regnes for en af Danmarks største søhelte.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.12",
+      "difficulty": "mixed",
+      "question": "I hvilket år blev stavnsbåndet ophævet, så bønderne fik ret til at flytte?",
+      "correct": "1788",
+      "wrong": ["1733", "1814", "1849"],
+      "explanation": "Stavnsbåndet var indført i 1733. Ophævelsen var en af de vigtigste landboreformer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.13",
+      "difficulty": "mixed",
+      "question": "Hvilken tysk læge styrede fra 1770 til 1772 i praksis Danmark for den syge Christian 7.?",
+      "correct": "Johann Friedrich Struensee",
+      "wrong": ["A.P. Bernstorff", "Ove Høegh-Guldberg", "Peder Schumacher Griffenfeld"],
+      "explanation": "Struensee gennemførte en række reformer, bl.a. trykkefrihed. Han blev afsat ved et kup og henrettet i 1772.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.14",
+      "difficulty": "mixed",
+      "question": "Hvilken skæbne fik dronning Caroline Mathilde efter kuppet mod Struensee i 1772?",
+      "correct": "Hun blev forvist fra landet",
+      "wrong": ["Hun blev henrettet", "Hun blev regent for sin søn", "Hun blev abbedisse"],
+      "explanation": "Caroline Mathilde var datter af en engelsk prins. Hun måtte forlade Danmark og levede resten af sit liv i Celle i Tyskland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.15",
+      "difficulty": "mixed",
+      "question": "I hvilket år gik den danske stat bankerot efter krigene mod England?",
+      "correct": "1813",
+      "wrong": ["1807", "1814", "1848"],
+      "explanation": "Krigen og den britiske blokade havde ødelagt handelen og statens økonomi. Pengene blev næsten værdiløse.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.16",
+      "difficulty": "mixed",
+      "question": "Hvilken fred i 1814 tvang Danmark til at give Norge til Sverige?",
+      "correct": "Freden i Kiel",
+      "wrong": ["Freden i Wien", "Roskildefreden", "Freden i Brömsebro"],
+      "explanation": "Danmark havde kæmpet på Napoleons side og tabte. Norge fik samme år sin egen grundlov og forsøgte at blive selvstændigt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.17",
+      "difficulty": "mixed",
+      "question": "Hvilken dansk prins blev i 1814 valgt til konge af Norge, men opgav tronen samme år?",
+      "correct": "Christian Frederik",
+      "wrong": ["Frederik 6.", "Karl Johan", "Frederik 7."],
+      "explanation": "Han blev senere konge i Danmark som Christian 8. I Norge mødte han en svensk hær og opgav.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.18",
+      "difficulty": "mixed",
+      "question": "Hvilken fransk marskal blev i 1810 valgt til tronfølger i Sverige og blev senere konge?",
+      "correct": "Jean-Baptiste Bernadotte",
+      "wrong": ["Joachim Murat", "Michel Ney", "Louis Davout"],
+      "explanation": "Han tog navnet Karl Johan og grundlagde den slægt, som sad på den svenske trone efter ham.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.19",
+      "difficulty": "mixed",
+      "question": "Hvilket land erobrede Finland fra Sverige under krigen 1808–09?",
+      "correct": "Rusland",
+      "wrong": ["Danmark", "Preussen", "Polen"],
+      "explanation": "Finland blev et storfyrstendømme under den russiske kejser. Landet beholdt sine egne love og kirke.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.20",
+      "difficulty": "mixed",
+      "question": "Hvad hedder det finske nationalepos, som Elias Lönnrot samlede af gamle sange i 1800-tallet?",
+      "correct": "Kalevala",
+      "wrong": ["Edda", "Beowulf", "Kalevipoeg"],
+      "explanation": "Lönnrot rejste rundt og skrev sange og digte ned. Værket blev vigtigt for finnernes følelse af at være et folk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.21",
+      "difficulty": "mixed",
+      "question": "Hvem ledede Islands kamp for selvstyre over for Danmark i 1800-tallet?",
+      "correct": "Jón Sigurðsson",
+      "wrong": ["Snorre Sturluson", "Ingólfur Arnarson", "Leif Eriksson"],
+      "explanation": "Jón Sigurðsson boede i København og krævede, at islændingene fik mere at sige. Hans fødselsdag, 17. juni, er islandsk nationaldag.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.22",
+      "difficulty": "mixed",
+      "question": "Hvem havde stemmeret ved Folketingsvalg efter grundloven af 1849?",
+      "correct": "Mænd over 30 med egen husstand",
+      "wrong": [
+        "Alle voksne, både mænd og kvinder",
+        "Kun adelsmænd og godsejere",
+        "Alle mænd over 18 år"
+      ],
+      "explanation": "Kvinder og tjenestefolk kunne ikke stemme. Man måtte heller ikke modtage fattighjælp.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.23",
+      "difficulty": "mixed",
+      "question": "Hvilken politisk retning, ledet af bl.a. Orla Lehmann, krævede i 1848 en fri forfatning for Danmark?",
+      "correct": "Nationalliberale",
+      "wrong": ["Højre", "Socialdemokratiet", "Venstre"],
+      "explanation": "De nationalliberale ville have en forfatning og et Danmark med Ejderen som grænse mod syd. Martsministeriet fik stor betydning.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.24",
+      "difficulty": "mixed",
+      "question": "Hvilket slag i juli 1850 blev Treårskrigens store danske sejr?",
+      "correct": "Slaget ved Isted",
+      "wrong": ["Slaget ved Dybbøl", "Slaget ved Bov", "Slaget ved Lyrskov Hede"],
+      "explanation": "Slaget ved Isted blev udkæmpet den 24.–25. juli 1850 ved Slesvig by. De danske tropper slog de slesvig-holstenske styrker tilbage.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.25",
+      "difficulty": "mixed",
+      "question": "Hvad gjorde den danske hær i februar 1864 ved forsvarslinjen Danevirke?",
+      "correct": "Trak sig tilbage uden kamp",
+      "wrong": [
+        "Holdt stillingen i tre uger",
+        "Sprængte volden i luften",
+        "Overgav sig til preusserne"
+      ],
+      "explanation": "Beslutningen reddede hæren fra at blive omringet. Den vakte stor forbitrelse hos mange danskere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.26",
+      "difficulty": "mixed",
+      "question": "Hvilken ø blev i juni 1864 erobret af preusserne, i krigens sidste afgørende slag?",
+      "correct": "Als",
+      "wrong": ["Fyn", "Fanø", "Langeland"],
+      "explanation": "Preusserne sejlede over Als Sund natten til den 29. juni. Efter nederlaget på Als bad Danmark om våbenstilstand.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.27",
+      "difficulty": "mixed",
+      "question": "Hvilke landsdele afstod Danmark til Preussen og Østrig i freden i 1864?",
+      "correct": "Slesvig, Holsten og Lauenborg",
+      "wrong": ["Fyn og Langeland", "Skåne og Halland", "Bornholm og Gotland"],
+      "explanation": "Danmark mistede omkring 40 procent af sit areal, og mange dansksindede sønderjyder kom under tysk styre.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.28",
+      "difficulty": "mixed",
+      "question": "Hvilken konseilspræsident styrede i 1880'erne og 1890'erne uden flertal i Folketinget ved hjælp af provisoriske love?",
+      "correct": "J.B.S. Estrup",
+      "wrong": ["D.G. Monrad", "Orla Lehmann", "C.C. Hall"],
+      "explanation": "Perioden kaldes provisorietiden. Estrup lod regeringen styre, selv om Folketinget havde afvist budgetterne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.29",
+      "difficulty": "mixed",
+      "question": "Hvem grundlagde i 1866 Hedeselskabet for at gøre Jyllands hede til god landbrugsjord?",
+      "correct": "Enrico Dalgas",
+      "wrong": ["N.F.S. Grundtvig", "Christian Kold", "C.F. Tietgen"],
+      "explanation": "Dalgas var ingeniørofficer. Han mente, at hvad udad tabes, skal indad vindes, og hedens beplantning gav nye marker og skove.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.30",
+      "difficulty": "mixed",
+      "question": "I hvilken sønderjysk by åbnede den første danske folkehøjskole i 1844?",
+      "correct": "Rødding",
+      "wrong": ["Askov", "Ryslinge", "Vallekilde"],
+      "explanation": "Højskolen blev oprettet efter Grundtvigs tanker, i en landsdel hvor det danske sprog var under pres. Rødding lå dengang i hertugdømmet Slesvig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.31",
+      "difficulty": "mixed",
+      "question": "Hvad skiftede mange danske landmænd til i 1870'erne og 1880'erne, da kornpriserne faldt kraftigt?",
+      "correct": "Mælk, smør og bacon",
+      "wrong": ["Hvede til udlandet", "Fiskeri", "Skovhugst"],
+      "explanation": "Billigt korn fra Amerika og Rusland pressede priserne, så det betalte sig bedre at fodre køer og svin.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.32",
+      "difficulty": "mixed",
+      "question": "Hvilken svensk konge faldt ved Lützen i 1632 under Trediveårskrigen?",
+      "correct": "Gustav 2. Adolf",
+      "wrong": ["Karl 12.", "Gustav Vasa", "Karl 10. Gustav"],
+      "explanation": "Gustav 2. Adolf var en berømt feltherre. Hans død betød, at Sveriges rolle i krigen ændrede sig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.33",
+      "difficulty": "mixed",
+      "question": "Hvilken svensk konge faldt i 1718 under en belejring i Norge?",
+      "correct": "Karl 12.",
+      "wrong": ["Gustav 2. Adolf", "Karl 10. Gustav", "Gustav 3."],
+      "explanation": "Karl 12. blev dræbt ved fæstningen Fredriksten. Efter hans død var Sveriges tid som stormagt slut.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.34",
+      "difficulty": "mixed",
+      "question": "Hvilket land kom Norge i union med fra 1814, selv om nordmændene havde skrevet deres egen grundlov?",
+      "correct": "Sverige",
+      "wrong": ["Danmark", "Rusland", "England"],
+      "explanation": "Kongen af Sverige blev også konge af Norge, men Norge beholdt sin grundlov. Unionen varede til 1905.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.35",
+      "difficulty": "mixed",
+      "question": "Hvilken konge indførte i 1429 Øresundstolden, som skibe skulle betale ved Helsingør?",
+      "correct": "Erik af Pommern",
+      "wrong": ["Valdemar Atterdag", "Christian 4.", "Christian 1."],
+      "explanation": "Tolden gav kongen store indtægter i over 400 år. Den blev først afskaffet i 1857.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.36",
+      "difficulty": "mixed",
+      "question": "Hvad hed søhelten Tordenskjold i virkeligheden, før kongen gav ham navnet?",
+      "correct": "Peter Wessel",
+      "wrong": ["Niels Juel", "Cort Adeler", "Olfert Fischer"],
+      "explanation": "Peter Wessel blev født i Trondheim og blev berømt under Den Store Nordiske Krig. Han døde i en duel i 1720.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.37",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes de tyske nybyggere, som kongen fra omkring 1760 satte til at dyrke de jyske heder?",
+      "correct": "Kartoffeltyskere",
+      "wrong": ["Landsknægte", "Hansekøbmænd", "Søfolk"],
+      "explanation": "De fik jord at dyrke og dyrkede bl.a. kartofler, som var nyt i Jylland dengang.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.38",
+      "difficulty": "mixed",
+      "question": "I hvilket år brændte det første Christiansborg Slot, så kongefamilien flyttede til Amalienborg?",
+      "correct": "1794",
+      "wrong": ["1728", "1807", "1884"],
+      "explanation": "Branden var et hårdt slag for hoffet. Slottet blev genopført, men også det andet Christiansborg brændte i 1884.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.39",
+      "difficulty": "mixed",
+      "question": "Hvilken preussisk ministerpræsident ledede politikken i 1864 og samlede senere Tyskland?",
+      "correct": "Otto von Bismarck",
+      "wrong": ["Klemens von Metternich", "Napoleon 3.", "Paul von Hindenburg"],
+      "explanation": "Bismarck brugte krigen mod Danmark som første skridt mod et samlet Tyskland. Efter krigene i 1866 og 1870–71 var Tyskland samlet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.mixed.40",
+      "difficulty": "mixed",
+      "question": "Hvilken svensk dronning abdicerede i 1654 og flyttede senere til Rom?",
+      "correct": "Kristina",
+      "wrong": ["Ulrika Eleonora", "Hedvig Eleonora", "Désirée"],
+      "explanation": "Kristina var datter af Gustav 2. Adolf. Hun blev katolik og levede resten af livet i Rom.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.01",
+      "difficulty": "expert",
+      "question": "Hvilken fred i 1645 gav Sverige øerne Gotland og Øsel samt Halland for 30 år?",
+      "correct": "Freden i Brömsebro",
+      "wrong": ["Freden i Roskilde", "Freden i Knærød", "Freden i Lübeck"],
+      "explanation": "Freden fulgte efter Torstenssonkrigen. Danmark-Norge mistede også de norske landskaber Jämtland og Härjedalen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.02",
+      "difficulty": "expert",
+      "question": "Ved hvilket slag i 1626 blev Christian 4. slået af den kejserlige hær i Trediveårskrigen?",
+      "correct": "Lutter am Barenberge",
+      "wrong": ["Lützen", "Breitenfeld", "Nördlingen"],
+      "explanation": "Hæren under Tilly knuste den danske. Christian 4. måtte trække sig tilbage, og krigen kom til Jylland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.03",
+      "difficulty": "expert",
+      "question": "Hvilken svensk fæstning ved vestkysten erobrede Christian 4. i 1612 og gav tilbage mod en million rigsdaler?",
+      "correct": "Älvsborg",
+      "wrong": ["Vadstena", "Varberg", "Akershus"],
+      "explanation": "Kalmarkrigen sluttede i 1613 med freden i Knærød. Sverige betalte en høj løsesum for at få fæstningen igen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.04",
+      "difficulty": "expert",
+      "question": "Hvilken rigshofmester, svigersøn til Christian 4., gik over til svenskerne og blev dømt for landsforræderi?",
+      "correct": "Corfitz Ulfeldt",
+      "wrong": ["Griffenfeld", "Hannibal Sehested", "Jacob Ulfeldt"],
+      "explanation": "Ulfeldt var Danmarks mægtigste mand, men faldt i unåde i 1651. Han flygtede til Sverige og kæmpede mod Danmark.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.05",
+      "difficulty": "expert",
+      "question": "Hvilken magtfuld embedsmand blev i 1676 dømt til døden, men benådet på skafottet?",
+      "correct": "Peder Schumacher Griffenfeld",
+      "wrong": ["Corfitz Ulfeldt", "Hannibal Sehested", "Ove Høegh-Guldberg"],
+      "explanation": "Griffenfeld havde været kongens nærmeste rådgiver. Han sad i fængsel i 22 år, før han blev løsladt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.06",
+      "difficulty": "expert",
+      "question": "Hvilken konge indførte i 1733 stavnsbåndet, så bønderne blev bundet til godserne?",
+      "correct": "Christian 6.",
+      "wrong": ["Frederik 4.", "Christian 5.", "Frederik 5."],
+      "explanation": "Stavnsbåndet hang sammen med landmilitsen, som godsejerne skulle stille soldater til. Det sikrede dem også arbejdskraft til hoveriet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.07",
+      "difficulty": "expert",
+      "question": "Hvem greb i 1784 magten ved et kup og lod derefter landboreformerne gennemføre?",
+      "correct": "Kronprins Frederik",
+      "wrong": ["Arveprins Frederik", "Enkedronning Juliane Marie", "Kong Christian 7."],
+      "explanation": "Kronprinsen, senere Frederik 6., var kun 16 år. Han satte reformvenlige folk som A.P. Bernstorff og C.D. Reventlow til at lede reformerne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.08",
+      "difficulty": "expert",
+      "question": "Hvad kaldes den store ændring fra 1780'erne, hvor bønder flyttede ud fra landsbyfællesskabet til selvstændige marker?",
+      "correct": "Udskiftningen",
+      "wrong": ["Hoveriet", "Tiendeloven", "Stavnsbåndet"],
+      "explanation": "Før udskiftningen lå gårdene tæt i landsbyer, og jorden var delt i strimler. Nu fik hver gård sin egen jord samlet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.09",
+      "difficulty": "expert",
+      "question": "Hvem var kommandør for den danske flåde i slaget på Reden i 1801?",
+      "correct": "Olfert Fischer",
+      "wrong": ["Peter Willemoes", "Steen Bille", "Niels Juel"],
+      "explanation": "Fischer ledede det danske forsvar til søs ved København den 2. april 1801. Slaget endte med en våbenstilstand.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.10",
+      "difficulty": "expert",
+      "question": "Hvem overgav København til englænderne i 1807?",
+      "correct": "Ernst Peymann",
+      "wrong": ["Olfert Fischer", "Peter Willemoes", "Frederik 6."],
+      "explanation": "Peymann var kommandant i København. Efter flere dages bombardement overgav han byen i september 1807.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.11",
+      "difficulty": "expert",
+      "question": "Hvilken svensk-norsk konge lovede Danmark støtte før krigen i 1864, men svigtede løftet?",
+      "correct": "Karl 15.",
+      "wrong": ["Karl 14. Johan", "Oscar 1.", "Oscar 2."],
+      "explanation": "Karl 15. havde skandinavistiske drømme. Men politikerne i Stockholm sagde nej, og Danmark stod alene.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.12",
+      "difficulty": "expert",
+      "question": "Hvilken biskop og politiker var konseilspræsident, da krigen i 1864 brød ud, og udvandrede senere til New Zealand?",
+      "correct": "D.G. Monrad",
+      "wrong": ["Orla Lehmann", "C.C. Hall", "J.B.S. Estrup"],
+      "explanation": "Monrad forlod Danmark i 1865 efter nederlaget i krigen. Han vendte hjem nogle år senere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.13",
+      "difficulty": "expert",
+      "question": "Hvilken kommandør førte den danske flåde til sejr i søslaget ved Helgoland den 9. maj 1864?",
+      "correct": "Edouard Suenson",
+      "wrong": ["Niels Juel", "Olfert Fischer", "Peter Willemoes"],
+      "explanation": "Den lille danske eskadre holdt stand mod en østrigsk-preussisk flåde. Danskerne vandt slaget, men tabte alligevel krigen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.14",
+      "difficulty": "expert",
+      "question": "Hvilken general beordrede i 1864 den danske hær til at forlade Danevirke?",
+      "correct": "Christian Julius de Meza",
+      "wrong": ["Olaf Rye", "Frederik Bülow", "Peter Willemoes"],
+      "explanation": "De Meza frygtede, at hæren ville blive omringet. Efter beslutningen blev han afskediget som øverstkommanderende.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.15",
+      "difficulty": "expert",
+      "question": "Hvilken svensk konge blev afsat i 1809 efter nederlaget til Rusland?",
+      "correct": "Gustav 4. Adolf",
+      "wrong": ["Gustav 3.", "Karl 13.", "Karl 14. Johan"],
+      "explanation": "Officerer gennemførte et kup og tog kongen til fange. Sverige fik samme år en ny grundlov, Regeringsformen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.16",
+      "difficulty": "expert",
+      "question": "Hvilken by var hovedstad i Finland, før den russiske kejser i 1812 flyttede den til Helsinki?",
+      "correct": "Åbo",
+      "wrong": ["Vasa", "Viborg", "Tammerfors"],
+      "explanation": "Åbo er det svenske navn for Turku. Efter en stor brand i 1827 blev også universitetet flyttet til Helsinki.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.17",
+      "difficulty": "expert",
+      "question": "Hvilken finlandssvensk digter skrev teksten til Finlands nationalsang Vårt land?",
+      "correct": "Johan Ludvig Runeberg",
+      "wrong": ["Elias Lönnrot", "Aleksis Kivi", "Zacharias Topelius"],
+      "explanation": "Runeberg skrev digtet i 1840'erne. Musikken er af Fredrik Pacius, og sangen findes både på svensk og finsk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.18",
+      "difficulty": "expert",
+      "question": "I hvilken norsk by blev i 1814 aftalen om unionen med Sverige sluttet efter en kort krig?",
+      "correct": "Moss",
+      "wrong": ["Fredrikstad", "Halden", "Kongsvinger"],
+      "explanation": "Konventionen i Moss fra august 1814 gav Norge lov til at beholde sin grundlov. Til gengæld skulle kongen af Sverige også være konge af Norge.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.19",
+      "difficulty": "expert",
+      "question": "I hvilket år mødtes det genoprettede Altinget første gang i Reykjavik?",
+      "correct": "1845",
+      "wrong": ["1814", "1874", "1918"],
+      "explanation": "Altinget var forsvundet i 1800 og blev genoprettet som rådgivende forsamling. Det var et første skridt mod islandsk selvstyre.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.20",
+      "difficulty": "expert",
+      "question": "Hvilken konge grundlagde i 1448 den slægt, som sad på den danske trone i over 400 år?",
+      "correct": "Christian 1.",
+      "wrong": ["Christoffer af Bayern", "Hans", "Frederik 1."],
+      "explanation": "Han var af den oldenborgske slægt. Den sidste konge af denne linje var Frederik 7., som døde i 1863.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.21",
+      "difficulty": "expert",
+      "question": "Hvad lovede Christian 1. i 1460 om hertugdømmerne Slesvig og Holsten?",
+      "correct": "At de altid skulle forblive samlede",
+      "wrong": [
+        "At de skulle gives til Sverige",
+        "At de blev et selvstændigt rige",
+        "At de skulle deles mellem hans sønner"
+      ],
+      "explanation": "Løftet i Ribebrevet blev i 1800-tallet brugt af slesvig-holstenerne i striden om grænsen. \"Up ewig ungedeelt\" blev et kendt slagord.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.22",
+      "difficulty": "expert",
+      "question": "Ved hvilket slag i 1500 blev kong Hans' hær slået af bønder i Dithmarschen?",
+      "correct": "Hemmingstedt",
+      "wrong": ["Bornhøved", "Grathe Hede", "Lyrskov Hede"],
+      "explanation": "Bønderne åbnede digerne, så oversvømmelsen gjorde den danske hær hjælpeløs. Nederlaget kostede mange adelsmænd livet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.23",
+      "difficulty": "expert",
+      "question": "Hvilken konge gav i 1576 øen Hven til Tycho Brahe, så han kunne bygge sit observatorium?",
+      "correct": "Frederik 2.",
+      "wrong": ["Christian 3.", "Christian 4.", "Hans"],
+      "explanation": "Tycho Brahe byggede Uraniborg og Stjerneborg på øen. Efter kongens død mistede han støtten og forlod Danmark.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.24",
+      "difficulty": "expert",
+      "question": "Hvem åbnede i 1851 en højskole i Ryslinge på Fyn og lagde vægt på levende fortælling?",
+      "correct": "Christian Kold",
+      "wrong": ["Ludvig Schrøder", "Hans Christian Sonne", "Enrico Dalgas"],
+      "explanation": "Kold var inspireret af Grundtvig. Han boede selv sammen med eleverne og fortalte historier i stedet for at lade dem lære udenad.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.25",
+      "difficulty": "expert",
+      "question": "Hvilket år blev grundloven ændret, så godsejerne og de rigeste fik magten i Landstinget?",
+      "correct": "1866",
+      "wrong": ["1849", "1864", "1901"],
+      "explanation": "Ændringen styrkede godsejerne og Højre. En del af Landstinget blev udpeget af kongen, og resten blev valgt efter regler, der gav de rigeste mest magt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.26",
+      "difficulty": "expert",
+      "question": "Hvad hedder oprøret på Sankt Croix i 1878, hvor arbejderne satte ild til plantager?",
+      "correct": "Fireburn",
+      "wrong": ["Sukkeroprøret", "Plantageopstanden", "Julebranden"],
+      "explanation": "Den 1. oktober 1878 brød oprøret ud i Frederiksted. Det blev slået ned, og mange af oprørerne blev dømt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.27",
+      "difficulty": "expert",
+      "question": "Hvem blev i 1848 leder af Martsministeriet, Danmarks første regering efter enevælden?",
+      "correct": "A.W. Moltke",
+      "wrong": ["Orla Lehmann", "D.G. Monrad", "J.B.S. Estrup"],
+      "explanation": "Moltke blev premierminister, og Orla Lehmann og D.G. Monrad var ministre i regeringen. Titlen konseilspræsident kom først i 1855.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.28",
+      "difficulty": "expert",
+      "question": "Hvilken svensk konge blev skudt under et maskebal på Operaen i Stockholm i 1792?",
+      "correct": "Gustav 3.",
+      "wrong": ["Gustav 4. Adolf", "Karl 12.", "Gustav 2. Adolf"],
+      "explanation": "Gustav 3. var en kunstelskende konge. Han døde af skudsåret knap to uger senere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.29",
+      "difficulty": "expert",
+      "question": "Hvad kaldes tiden i Sverige fra 1718 til 1772, hvor rigsdagen havde mere magt end kongen?",
+      "correct": "Frihedstiden",
+      "wrong": ["Stormagtstiden", "Unionstiden", "Guldalderen"],
+      "explanation": "Efter Karl 12.s død blev kongemagten svækket. Gustav 3. gennemførte i 1772 et kup og genoprettede kongens magt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.30",
+      "difficulty": "expert",
+      "question": "Hvilket slag i 1709 svækkede Sveriges magt og gjorde Rusland til stormagt i Norden?",
+      "correct": "Poltava",
+      "wrong": ["Narva", "Lützen", "Nördlingen"],
+      "explanation": "Karl 12. blev slået af tsar Peter den Store. Sverige mistede mange områder i Østersøen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.31",
+      "difficulty": "expert",
+      "question": "Hvilken norsk lægprædikant blev fængslet i 1804 efter at have vakt bønderne til selvstændig tro?",
+      "correct": "Hans Nielsen Hauge",
+      "wrong": ["Henrik Wergeland", "Ole Bull", "Christian Magnus Falsen"],
+      "explanation": "Hauge rejste rundt og prædikede og startede virksomheder. Hans tilhængere kaldes haugianere og fik betydning for norsk landbrug.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.32",
+      "difficulty": "expert",
+      "question": "Hvilket vulkanudbrud i 1783–84 gav Island hungersnød og mørke skyer over Europa?",
+      "correct": "Laki",
+      "wrong": ["Hekla", "Katla", "Eyjafjallajökull"],
+      "explanation": "Udbruddet udsendte giftig gas, der dræbte dyr og afgrøder. Mange islændinge døde, og efterfølgende kolde somre ramte Europa.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.33",
+      "difficulty": "expert",
+      "question": "Hvilken dansk konge var den første, der i 1874 besøgte Island?",
+      "correct": "Christian 9.",
+      "wrong": ["Frederik 7.", "Christian 8.", "Frederik 6."],
+      "explanation": "Besøget faldt sammen med 1000-året for Islands bosættelse. Island fik samtidig sin første egen forfatning.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.34",
+      "difficulty": "expert",
+      "question": "Hvilket tilnavn fik Christian 2. i Sverige efter blodbadet i 1520?",
+      "correct": "Tyran",
+      "wrong": ["Den Gode", "Den Store", "Sejr"],
+      "explanation": "I Danmark kaldte nogle ham \"den Gode\" for hans reformer. I Sverige blev han husket som Kristian Tyrann.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.35",
+      "difficulty": "expert",
+      "question": "Hvad kaldes aftalen fra 1873, hvor Danmark og Sverige indførte kroner som fælles møntsystem?",
+      "correct": "Den Skandinaviske Møntunion",
+      "wrong": ["Kalmarunionen", "Øresundsunionen", "Hansaen"],
+      "explanation": "Norge sluttede sig til i 1875. Kronerne var baseret på guld, og unionen holdt til første verdenskrig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.36",
+      "difficulty": "expert",
+      "question": "Hvad hed aftalen fra 1852, hvor stormagterne anerkendte Danmark og hertugdømmerne som én samlet stat?",
+      "correct": "Londonprotokollen",
+      "wrong": ["Wienerkongressen", "Freden i Kiel", "Novemberforfatningen"],
+      "explanation": "Aftalen skulle løse spørgsmålet om arvefølgen. Prins Christian af Glücksborg blev udpeget som tronfølger.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.37",
+      "difficulty": "expert",
+      "question": "Hvilken dronning stod bag kuppet mod Struensee i 1772?",
+      "correct": "Juliane Marie",
+      "wrong": ["Caroline Mathilde", "Sophie Magdalene", "Louise"],
+      "explanation": "Juliane Marie var enkedronning og stedmor til kongen. Hendes søn arveprins Frederik og Ove Høegh-Guldberg fik derefter magten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.38",
+      "difficulty": "expert",
+      "question": "Hvilken konge gav i 1671 Det Vestindiske Kompagni eneret på handel og kolonisering i Caribien?",
+      "correct": "Christian 5.",
+      "wrong": ["Frederik 3.", "Christian 4.", "Frederik 4."],
+      "explanation": "Året efter kom de første danske nybyggere til Sankt Thomas. Kompagniet gik dog dårligt, og kronen overtog senere øerne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.39",
+      "difficulty": "expert",
+      "question": "Hvem ledte i december 1658 oprøret, der gav Bornholm tilbage til Danmark?",
+      "correct": "Jens Kofoed",
+      "wrong": ["Svend Poulsen", "Hans Nansen", "Niels Ebbesen"],
+      "explanation": "Bornholmerne gjorde oprør mod svenskerne, og den svenske guvernør Printzensköld blev skudt. Øen blev dansk igen, selv om Roskildefreden havde givet den til Sverige.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.nordic-history.expert.40",
+      "difficulty": "expert",
+      "question": "Hvilken svensk-norsk konge støttede skandinavismen og sendte i 1848 tropper til Fyn?",
+      "correct": "Oscar 1.",
+      "wrong": ["Karl 14. Johan", "Karl 15.", "Oscar 2."],
+      "explanation": "Tropperne skulle hjælpe Danmark under Treårskrigen. De greb dog ikke ind i kampene i Slesvig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    }
+  ]
+}

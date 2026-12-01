@@ -1,0 +1,1243 @@
+{
+  "category": "nature",
+  "subcategory": "insects",
+  "lang": "da",
+  "questions": [
+    {
+      "id": "da.nature.insects.kids.01",
+      "difficulty": "kids",
+      "question": "Hvor mange ben har et insekt?",
+      "correct": "Seks",
+      "wrong": ["Fire", "Otte", "Ti"],
+      "explanation": "Alle insekter har seks ben, og kroppen er delt i hoved, bryst og bagkrop. Benene sidder på brystet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.02",
+      "difficulty": "kids",
+      "question": "Hvor mange ben har en edderkop?",
+      "correct": "Otte",
+      "wrong": ["Seks", "Ti", "Tolv"],
+      "explanation": "Edderkopper har otte ben og er derfor ikke insekter. De har heller ikke vinger eller følehorn.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.03",
+      "difficulty": "kids",
+      "question": "Hvad kaldes sommerfuglens unge, som er langstrakt og æder blade?",
+      "correct": "Larve",
+      "wrong": ["Puppe", "Yngel", "Kylling"],
+      "explanation": "Larven er sommerfuglens første stadie efter ægget. Den æder og vokser, før den bliver til en puppe.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.04",
+      "difficulty": "kids",
+      "question": "Hvilket lille rødt insekt med sorte prikker er en god hjælper i haven?",
+      "correct": "Mariehøne",
+      "wrong": ["Skarnbasse", "Guldsmed", "Loppe"],
+      "explanation": "Mariehønen spiser mange bladlus, så haveejere er glade for den. Den røde farve advarer fugle om, at den smager dårligt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.05",
+      "difficulty": "kids",
+      "question": "Hvilket dyr har et spiralformet hus af kalk, som det kan trække sig ind i?",
+      "correct": "Snegl",
+      "wrong": ["Regnorm", "Bille", "Myre"],
+      "explanation": "Sneglehuset beskytter mod tørke og fjender og vokser med sneglen. Sneglen kravler på en muskuløs fod.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.06",
+      "difficulty": "kids",
+      "question": "Hvad kaldes frøens unger, der lever i vand og har hale?",
+      "correct": "Haletudser",
+      "wrong": ["Yngel", "Pupper", "Ællinger"],
+      "explanation": "Haletudsen trækker vejret med gæller og får efterhånden ben og lunger. Når halen er væk, er den en lille frø.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.07",
+      "difficulty": "kids",
+      "question": "Hvor lever myggenes larver?",
+      "correct": "I stillestående vand",
+      "wrong": ["Under sten i skoven", "I rådnende træ", "I fuglereder"],
+      "explanation": "Hunnen lægger sine æg i vandpytter, damme og regntønder. Larverne hænger under vandoverfladen og trækker luft gennem et rør.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.08",
+      "difficulty": "kids",
+      "question": "Hvad hedder den eneste giftige slange, der lever vildt i Danmark?",
+      "correct": "Hugorm",
+      "wrong": ["Snog", "Kobra", "Klapperslange"],
+      "explanation": "Hugormen er sky og bider kun, hvis man træder på den eller griber efter den. Snogen er ugiftig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.09",
+      "difficulty": "kids",
+      "question": "Hvilket krybdyr har et hårdt skjold på ryggen, som hovedet og benene kan trækkes ind i?",
+      "correct": "Skildpadde",
+      "wrong": ["Firben", "Krokodille", "Snog"],
+      "explanation": "Skjoldet er en del af skelettet, så skildpadden kan ikke tage det af. Nogle arter lever i vand, andre på land.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.10",
+      "difficulty": "kids",
+      "question": "Hvilket firben kan skifte farve og har en lang, klistret tunge?",
+      "correct": "Kamæleon",
+      "wrong": ["Gekko", "Leguan", "Basilisk"],
+      "explanation": "Kamæleonen skyder tungen ud på et splitsekund og fanger insekter, der sidder langt væk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.11",
+      "difficulty": "kids",
+      "question": "Hvad hedder det hurtige insekt med fire gennemsigtige vinger, der jager myg over søer?",
+      "correct": "Guldsmed",
+      "wrong": ["Humlebi", "Hveps", "Skarnbasse"],
+      "explanation": "Guldsmeden kan flyve hurtigt og endda baglæns. Larverne lever i vand, indtil de kravler op og bliver til voksne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.12",
+      "difficulty": "kids",
+      "question": "Hvordan fortæller en honningbi de andre bier, hvor der er blomster?",
+      "correct": "Ved at danse",
+      "wrong": ["Ved at brumme en melodi", "Ved at skrive i sandet", "Ved at stikke i blomsten"],
+      "explanation": "I bistaden danser bien en slags 8-tal. Dansen viser retning og afstand til blomsterne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.13",
+      "difficulty": "kids",
+      "question": "Hvad kaldes det hus af nåle og kviste, som skovmyrer bygger?",
+      "correct": "Myretue",
+      "wrong": ["Bikube", "Hvepsebo", "Fuglerede"],
+      "explanation": "En tue kan rumme titusindvis af myrer, som arbejder sammen. Under jorden er der mange gange og kamre.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.14",
+      "difficulty": "kids",
+      "question": "Hvad hedder det net af tråde, som en edderkop fanger fluer i?",
+      "correct": "Et spind",
+      "wrong": ["En kokon", "Et bo", "En hængekøje"],
+      "explanation": "Edderkoppens silketråd kommer ud af spindevorter bag på kroppen. Tråden er meget stærk i forhold til sin tykkelse.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.15",
+      "difficulty": "kids",
+      "question": "Hvilket lille dyr sidder i græs og buske og suger blod fra mennesker og dyr?",
+      "correct": "Skovflåt",
+      "wrong": ["Mariehøne", "Skarnbasse", "Ørentvist"],
+      "explanation": "Skovflåten klamrer sig til huden, når man går forbi, og bider sig fast. Man bør tjekke kroppen efter en tur i skoven.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.16",
+      "difficulty": "kids",
+      "question": "Hvad er regnormen god for i haven?",
+      "correct": "Den gøder og løsner jorden",
+      "wrong": [
+        "Den bestøver blomsterne om natten",
+        "Den spiser skadelige bladlus",
+        "Den holder mus væk fra bedene"
+      ],
+      "explanation": "Regnormen graver gange, så luft og vand kommer ned til rødderne. Den trækker døde blade ned og efterlader gødning.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.17",
+      "difficulty": "kids",
+      "question": "Hvad suger en sommerfugl op med sin lange, rullede tunge?",
+      "correct": "Nektar",
+      "wrong": ["Blod", "Mælk", "Grønt græs"],
+      "explanation": "Nektar er den søde saft i blomsterne. Når sommerfuglen flyver fra blomst til blomst, flytter den også pollen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.18",
+      "difficulty": "kids",
+      "question": "Hvilken lille grøn frø med sugeskiver på tæerne kan klatre i buske og træer?",
+      "correct": "Løvfrø",
+      "wrong": ["Skrubtudse", "Springfrø", "Strandtudse"],
+      "explanation": "Løvfrøen er kun nogle få centimeter lang. Sugeskiverne gør, at den kan sidde fast på glatte blade.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.19",
+      "difficulty": "kids",
+      "question": "Hvilken stor, vortet padde i danske haver går mere, end den hopper, og kommer frem i skumringen?",
+      "correct": "Skrubtudse",
+      "wrong": ["Springfrø", "Løvfrø", "Vandsalamander"],
+      "explanation": "Skrubtudsen er brun og vortet og æder snegle, orme og insekter. Den er en god gæst i haven.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.20",
+      "difficulty": "kids",
+      "question": "Hvorfor kvækker hanfrøerne højt om foråret?",
+      "correct": "For at lokke hunnerne til",
+      "wrong": ["Fordi de er sultne", "Fordi de fryser", "For at kalde på haletudserne"],
+      "explanation": "Hannerne samler sig ved vandet og kvækker i kor. Hunnerne finder en han og lægger æggene i vandet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.21",
+      "difficulty": "kids",
+      "question": "Hvilken lille padde med hale ligner et firben og lever i danske damme?",
+      "correct": "Salamander",
+      "wrong": ["Skildpadde", "Stålorm", "Haletudse"],
+      "explanation": "Vandsalamandre har glat, fugtig hud og lægger æg i vand. Uden for yngletiden lever de på land under sten og i løv.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.22",
+      "difficulty": "kids",
+      "question": "Hvad hedder den lille bille, hvis hunner lyser grønt i græsset en sommeraften?",
+      "correct": "Sankthansorm",
+      "wrong": ["Mariehøne", "Skarnbasse", "Eghjort"],
+      "explanation": "Sankthansormen er en bille, ikke en orm. Lyset kommer fra et stof i bagkroppen og lokker hannerne til.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.23",
+      "difficulty": "kids",
+      "question": "Hvilket insekt bygger sit bo af træfibre, som det tygger til papir?",
+      "correct": "Hveps",
+      "wrong": ["Honningbi", "Myre", "Mariehøne"],
+      "explanation": "Hvepsen skraber træ af brædder og stakitter og tygger det til en grå papirmasse. Heraf bygger den et bo med mange celler.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.24",
+      "difficulty": "kids",
+      "question": "Hvilket insekt dør som regel, efter at det har stukket et menneske?",
+      "correct": "Honningbi",
+      "wrong": ["Hveps", "Humlebi", "Gedehams"],
+      "explanation": "Honningbiens brod har modhager og sidder fast i huden. Når bien trækker sig væk, river den brodden og giftsækken ud.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.25",
+      "difficulty": "kids",
+      "question": "Hvilken slags bille ruller kugler af gødning, som larverne lever af?",
+      "correct": "Skarnbasse",
+      "wrong": ["Mariehøne", "Løbebille", "Vandkalv"],
+      "explanation": "Skarnbassen ruller en kugle af gødning hen til et sted, hvor den kan gemme den. Larven æder siden af kuglen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.26",
+      "difficulty": "kids",
+      "question": "Hvilken bille har store, takkede kæber, som hannerne bruger, når de kæmper mod hinanden?",
+      "correct": "Eghjort",
+      "wrong": ["Mariehøne", "Skarnbasse", "Løbebille"],
+      "explanation": "Eghjorten bor i gamle, rådnende egetræer. Kæberne ligner et hjortegevir og er størst hos hannerne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.27",
+      "difficulty": "kids",
+      "question": "Hvilket krybdyr kan smide halen, hvis en fjende griber fat i den?",
+      "correct": "Firben",
+      "wrong": ["Skildpadde", "Slange", "Krokodille"],
+      "explanation": "Halen vrikker videre og fanger fjendens opmærksomhed. Firbenet kan nå væk, og der vokser en ny hale.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.28",
+      "difficulty": "kids",
+      "question": "Hvilken giftig slange i Indien kan brede en hætte ud bag hovedet?",
+      "correct": "Kobra",
+      "wrong": ["Python", "Boa", "Anakonda"],
+      "explanation": "Når kobraen bliver truet, rejser den forkroppen og breder halsen ud. Hætten skal få den til at se større ud.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.29",
+      "difficulty": "kids",
+      "question": "Hvordan dræber en boa eller python sit bytte?",
+      "correct": "Ved at klemme det hårdt",
+      "wrong": ["Ved at bide med gift", "Ved at slå med halen", "Ved at stikke med en brod"],
+      "explanation": "Slangen slynger sig om byttet og strammer til, hver gang det ånder ud. Bagefter sluger den byttet helt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.30",
+      "difficulty": "kids",
+      "question": "Hvilke myg suger blod fra mennesker?",
+      "correct": "Kun hunnerne",
+      "wrong": ["Kun hannerne", "Både hanner og hunner", "Kun larverne"],
+      "explanation": "Hunnerne bruger blodet til at lave æg. Hannerne lever af nektar og saft fra planter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.31",
+      "difficulty": "kids",
+      "question": "Hvordan laver en græshoppe sin sang?",
+      "correct": "Den gnider benene mod vingerne",
+      "wrong": [
+        "Den bruger stemmebånd",
+        "Den slår vingerne i jorden",
+        "Den pibler luft ud af bagkroppen"
+      ],
+      "explanation": "Benet har en række små tænder, der skraber hen over vingen som en violinbue. Det er hannerne, der synger.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.32",
+      "difficulty": "kids",
+      "question": "Hvad skal de store øjepletter på dagpåfugleøjets vinger hjælpe med?",
+      "correct": "At skræmme fugle væk",
+      "wrong": ["At finde mad", "At se i mørke", "At tiltrække bier"],
+      "explanation": "Når sommerfuglen folder vingerne ud, ligner pletterne to store øjne. Det kan få en fugl til at give slip.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.33",
+      "difficulty": "kids",
+      "question": "Hvad gør en edderkop med et bytte, der er fanget i spindet?",
+      "correct": "Vikler det ind i silketråde",
+      "wrong": ["Skubber det ud af nettet", "Maler det med gift", "Gemmer det i jorden"],
+      "explanation": "Edderkoppen bider byttet og vikler det ind, så det ikke kan flygte. Siden suger den væske ud af det.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.34",
+      "difficulty": "kids",
+      "question": "Hvem lægger æggene i en myretue?",
+      "correct": "Dronningen",
+      "wrong": ["Arbejderne", "Hannerne", "Kongen"],
+      "explanation": "Dronningen kan leve i mange år. Arbejdsmyrerne passer æg, larver og tuen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.35",
+      "difficulty": "kids",
+      "question": "Hvilken dyregruppe hører slanger, firben og skildpadder til?",
+      "correct": "Krybdyr",
+      "wrong": ["Padder", "Insekter", "Pattedyr"],
+      "explanation": "Krybdyr har tør hud med skæl eller skjold og er vekselvarme. De fleste lægger æg på land.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.36",
+      "difficulty": "kids",
+      "question": "Hvilken dyregruppe hører frøer, tudser og salamandre til?",
+      "correct": "Padder",
+      "wrong": ["Krybdyr", "Fisk", "Insekter"],
+      "explanation": "Padder har fugtig, tynd hud. De fleste lægger æg med gelé i vand og lever som voksne på land.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.37",
+      "difficulty": "kids",
+      "question": "Hvilket insekt kan løbe hen over vandets overflade uden at synke?",
+      "correct": "Skøjteløber",
+      "wrong": ["Vandkalv", "Guldsmed", "Myg"],
+      "explanation": "Skøjteløberen er så let, at overfladehinden bærer den. Den jager insekter, der er faldet i vandet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.38",
+      "difficulty": "kids",
+      "question": "Hvilket lille insekt hopper langt i forhold til sin størrelse og suger blod fra hunde og katte?",
+      "correct": "Loppe",
+      "wrong": ["Bladlus", "Myre", "Myg"],
+      "explanation": "Loppen hopper med kraftige bagben og bider sig fast i pelsen. Kroppen er flad, så den kan gemme sig mellem hårene.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.39",
+      "difficulty": "kids",
+      "question": "Hvilket lille insekt suger saft fra plantestængler og sidder ofte i store flokke på roser?",
+      "correct": "Bladlus",
+      "wrong": ["Ørentvist", "Sølvfisk", "Skarnbasse"],
+      "explanation": "Bladlus lever af plantesaft. De afgiver sød honningdug, som myrer holder af at slikke.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.kids.40",
+      "difficulty": "kids",
+      "question": "Hvilket tykt, lodnet insekt brummer fra blomst til blomst i haven?",
+      "correct": "Humlebi",
+      "wrong": ["Hveps", "Bladlus", "Guldsmed"],
+      "explanation": "Humlebier har tæt, blød pels og kan flyve, selv når det er køligt. De bestøver mange planter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.01",
+      "difficulty": "mixed",
+      "question": "Hvilket mønster har en hugorm langs ryggen?",
+      "correct": "Et mørkt zigzagbånd",
+      "wrong": ["Rækker af runde prikker", "Tværgående ringe", "Lyse længdestriber"],
+      "explanation": "Zigzagbåndet gør hugormen let at kende fra snogen. Farven på resten af kroppen kan variere fra gråt til brunt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.02",
+      "difficulty": "mixed",
+      "question": "Hvilken ugiftig dansk slange har to lyse, halvmåneformede pletter bag hovedet?",
+      "correct": "Snog",
+      "wrong": ["Hugorm", "Stålorm", "Sandfirben"],
+      "explanation": "Snogen ses ofte nær vand, hvor den jager frøer. Den er ufarlig for mennesker.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.03",
+      "difficulty": "mixed",
+      "question": "Hvilket dansk firben har grønne sider hos hannerne i parringstiden og lever på sandede heder og klitter?",
+      "correct": "Sandfirben",
+      "wrong": ["Skovfirben", "Stålorm", "Murfirben"],
+      "explanation": "Sandfirbenet soler sig på sandede skråninger og lægger æg i løs jord. Hunnerne er brune.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.04",
+      "difficulty": "mixed",
+      "question": "Hvad kan en frø også trække vejret igennem, så den kan overvintre på bunden af en sø?",
+      "correct": "Huden",
+      "wrong": ["Tungen", "Øjnene", "Tæerne"],
+      "explanation": "Frøers tynde, fugtige hud optager ilt direkte fra vandet. Derfor kan nogle frøer ligge i dvale under isen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.05",
+      "difficulty": "mixed",
+      "question": "Hvilken sjælden dansk padde graver sig ned i sand og lugter skarpt, når den bliver forskrækket?",
+      "correct": "Løgfrø",
+      "wrong": ["Skrubtudse", "Løvfrø", "Springfrø"],
+      "explanation": "Løgfrøen har fået sit navn, fordi lugten minder om hvidløg. Lugten skræmmer rovdyr væk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.06",
+      "difficulty": "mixed",
+      "question": "Hvad har fluer kun to af, mens de fleste andre insekter har fire?",
+      "correct": "Vinger",
+      "wrong": ["Ben", "Øjne", "Følehorn"],
+      "explanation": "Fluers bagvinger er blevet til små kølleformede organer, som holder balancen under flugten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.07",
+      "difficulty": "mixed",
+      "question": "Hvad smager en sommerfugl føden med?",
+      "correct": "Fødderne",
+      "wrong": ["Vingerne", "Øjnene", "Bagkroppen"],
+      "explanation": "Sommerfuglen har smagsceller på fødderne. Den kan dermed mærke, om en plante er god at lægge æg på.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.08",
+      "difficulty": "mixed",
+      "question": "Hvilken orange sommerfugl trækker tusindvis af kilometer fra Canada til Mexico?",
+      "correct": "Monark",
+      "wrong": ["Admiral", "Tidselsommerfugl", "Citronsommerfugl"],
+      "explanation": "Det er ikke den samme sommerfugl, der flyver hele vejen. Flere generationer klarer rejsen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.09",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes hanbierne i en bikube?",
+      "correct": "Droner",
+      "wrong": ["Arbejdere", "Vagter", "Konger"],
+      "explanation": "Dronerne har ingen brod og samler ikke nektar. Deres eneste opgave er at parre sig med en ung dronning.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.10",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes de hvidlige insekter i tropiske egne, der kan ødelægge træhuse?",
+      "correct": "Termitter",
+      "wrong": ["Hvepse", "Tæger", "Bladlus"],
+      "explanation": "Termitter lever af træ og planter. Nogle arter bygger tårne af jord, der er flere meter høje.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.11",
+      "difficulty": "mixed",
+      "question": "Hvilket dyr spinder en kokon, som man har brugt til at lave silketråd?",
+      "correct": "Silkeormen",
+      "wrong": ["Bladlusen", "Vandkalven", "Hvepsen"],
+      "explanation": "Silkeormen er larven af silkesommerfuglen. Kokonens tråd kan være flere hundrede meter lang.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.12",
+      "difficulty": "mixed",
+      "question": "Hvilken er den største af de hvepse i Danmark, der lever i bo med en dronning?",
+      "correct": "Gedehams",
+      "wrong": ["Almindelig hveps", "Tysk hveps", "Skovhveps"],
+      "explanation": "Gedehamsens dronninger kan blive op til 3,5 cm lange. Den bygger bo i hule træer og udhuse og er mere rolig end sine mindre slægtninge.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.13",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes forvandlingen fra larve til voksen sommerfugl, hvor kroppen bygges om i en puppe?",
+      "correct": "Metamorfose",
+      "wrong": ["Dvale", "Svermning", "Gydning"],
+      "explanation": "Metamorfose betyder forvandling. Inde i puppen bygges larvens krop om til en voksen sommerfugl.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.14",
+      "difficulty": "mixed",
+      "question": "Hvilken edderkop bygger en klokke af luft mellem planterne i damme og bor i den?",
+      "correct": "Vandedderkop",
+      "wrong": ["Korsedderkop", "Springedderkop", "Krabbeedderkop"],
+      "explanation": "Den fylder klokken med luftbobler, som den henter ved overfladen. Den er verdens eneste edderkop, der lever næsten hele livet under vand.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.15",
+      "difficulty": "mixed",
+      "question": "Hvilket harmløst insekt ligner en hveps, men er en flue?",
+      "correct": "Svirreflue",
+      "wrong": ["Spyflue", "Stueflue", "Klæg"],
+      "explanation": "Svirrefluen har gule og sorte striber, så fuglene tror, at den kan stikke. Den kan stå stille i luften.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.16",
+      "difficulty": "mixed",
+      "question": "Hvilket lille, brunt insekt har en tang bagpå og bor gerne i blomsterpotter og under sten?",
+      "correct": "Ørentvist",
+      "wrong": ["Skarnbasse", "Sølvfisk", "Mariehøne"],
+      "explanation": "Tangen bruges til forsvar og under parring. Hunnen passer sine æg og unger, hvad få insekter gør.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.17",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes den væske hos insekter, der svarer til vores blod?",
+      "correct": "Hæmolymfe",
+      "wrong": ["Plasma", "Galde", "Serum"],
+      "explanation": "Hæmolymfen er ofte grønlig eller gullig og fører næring rundt. Den fører ikke ilt, som blodet gør hos os.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.18",
+      "difficulty": "mixed",
+      "question": "Hvordan får insekter ilt?",
+      "correct": "Gennem små luftrør",
+      "wrong": ["Med lunger i bagkroppen", "Med gæller", "Gennem huden alene"],
+      "explanation": "Luftrørene løber ud i hele kroppen og åbner sig i små huller i siderne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.19",
+      "difficulty": "mixed",
+      "question": "Hvilken sydamerikansk kvælerslange lever i floder og sumpe og kan blive flere meter lang?",
+      "correct": "Anakonda",
+      "wrong": ["Kobra", "Hugorm", "Mamba"],
+      "explanation": "Anakondaen tilbringer meget tid i vand og kan blive både tungere og længere end de fleste andre slanger.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.20",
+      "difficulty": "mixed",
+      "question": "Hvilken form har en alligators snude, set oppefra?",
+      "correct": "Bred og rund som et U",
+      "wrong": ["Spids som et V", "Smal som et rør", "Flad og firkantet"],
+      "explanation": "Krokodiller har en smallere, mere spids snude. Hos alligatoren er overkæben bredere end underkæben.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.21",
+      "difficulty": "mixed",
+      "question": "Hvad er særligt ved en kamæleons øjne?",
+      "correct": "De drejer uafhængigt af hinanden",
+      "wrong": ["De lukker kun ét ad gangen", "De skifter farve efter humør", "De lyser i mørket"],
+      "explanation": "Hvert øje kan se i sin retning, så kamæleonen kan holde øje med både bytte og fjende på samme tid.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.22",
+      "difficulty": "mixed",
+      "question": "Hvad har en gekko under tæerne, som gør, at den kan gå op ad glatte vægge?",
+      "correct": "Mikroskopiske hår",
+      "wrong": ["Sugekopper", "Klæbrigt slim", "Små kroge"],
+      "explanation": "Hårene klistrer sig til overfladen ved svage kræfter mellem molekyler. Gekkoen kan slippe taget igen lynhurtigt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.23",
+      "difficulty": "mixed",
+      "question": "Hvilken myre skærer stykker af blade og dyrker svamp i sin tue?",
+      "correct": "Bladskærermyre",
+      "wrong": ["Hærmyre", "Ildmyre", "Havemyre"],
+      "explanation": "Myrerne bærer bladstykkerne hjem og bruger dem som jord til en svamp, som de selv lever af. De findes i Mellem- og Sydamerika.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.24",
+      "difficulty": "mixed",
+      "question": "Hvilken alvorlig sygdom spredes af Anopheles-myggen i tropiske lande?",
+      "correct": "Malaria",
+      "wrong": ["Pest", "Kolera", "Mæslinger"],
+      "explanation": "Hunmyggen overfører en lille parasit, når den suger blod. Sygdommen giver høj feber.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.25",
+      "difficulty": "mixed",
+      "question": "Hvilken sygdom kan skovflåter overføre og give en rød ring på huden?",
+      "correct": "Borreliose",
+      "wrong": ["Malaria", "Tyfus", "Rabies"],
+      "explanation": "Borreliose skyldes en bakterie. Den røde ring breder sig og kan komme dage eller uger efter bidet. Sygdommen kan behandles med antibiotika.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.26",
+      "difficulty": "mixed",
+      "question": "Hvad er særligt ved regnormes køn?",
+      "correct": "Hver orm er både han og hun",
+      "wrong": ["Alle er hunner", "De skifter køn hvert år", "Kun hannerne graver"],
+      "explanation": "Regnorme er tvekønnede, men de parrer sig alligevel og befrugter hinanden. Bagefter lægger de æg i en kokon.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.27",
+      "difficulty": "mixed",
+      "question": "Hvilket blodsugende vanddyr brugte man tidligere til åreladning?",
+      "correct": "Igle",
+      "wrong": ["Flåt", "Rundorm", "Bændelorm"],
+      "explanation": "Iglen suger blod og afgiver et stof, der forhindrer, at blodet størkner. Man troede dengang, at sygdom kom af for meget blod.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.28",
+      "difficulty": "mixed",
+      "question": "Hvilken dansk padde får en takket kam på ryggen om foråret, hvis det er en han?",
+      "correct": "Stor vandsalamander",
+      "wrong": ["Skrubtudse", "Løgfrø", "Løvfrø"],
+      "explanation": "Kammen bruges til at imponere hunnerne. Efter parringstiden bliver den lavere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.29",
+      "difficulty": "mixed",
+      "question": "Hvad er det støvede lag på en sommerfugls vinger lavet af?",
+      "correct": "Små skæl",
+      "wrong": ["Pollen", "Voks", "Fjer"],
+      "explanation": "Skællene sidder som tagsten og giver vingerne deres farver. De falder af, hvis man rører ved dem.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.30",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes fluens larver?",
+      "correct": "Maddiker",
+      "wrong": ["Nymfer", "Kålorme", "Gnavere"],
+      "explanation": "Maddikerne har ingen ben og lever af rådnende stof. Når de er fuldvoksne, forpupper de sig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.31",
+      "difficulty": "mixed",
+      "question": "Hvad hedder de hårde forvinger, der dækker bagvingerne på en bille?",
+      "correct": "Dækvinger",
+      "wrong": ["Skjolde", "Skæl", "Kapper"],
+      "explanation": "Dækvingerne beskytter de bløde bagvinger, som billen flyver med. Mariehønens røde skjold er et eksempel.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.32",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes den insektlarve, der graver en tragt i sandet og fanger myrer?",
+      "correct": "Myreløve",
+      "wrong": ["Maddike", "Ørentvist", "Kålorm"],
+      "explanation": "Myreløven sidder i bunden af tragten og griber myrer, der glider ned. Senere bliver den til et insekt, der ligner en guldsmed.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.33",
+      "difficulty": "mixed",
+      "question": "Hvad gør bombarderbillen for at forsvare sig?",
+      "correct": "Sprøjter en varm væske mod angriberen",
+      "wrong": ["Stikker med en giftbrod", "Lyser skræmmende op", "Spinder et net omkring sig"],
+      "explanation": "Væsken opstår, når to stoffer blandes i billens bagkrop, og den kan være næsten kogende. Den svier hos fjender.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.34",
+      "difficulty": "mixed",
+      "question": "Hvilken edderkop bærer sine små unger rundt på ryggen?",
+      "correct": "Ulveedderkop",
+      "wrong": ["Korsedderkop", "Vandedderkop", "Husedderkop"],
+      "explanation": "Ulveedderkoppen jager uden spind. Hunnen bærer først ægkokonen bagpå og siden de nyudklækkede unger på ryggen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.35",
+      "difficulty": "mixed",
+      "question": "Hvilken plante lever larverne af dagpåfugleøje og mange andre sommerfugle ofte på?",
+      "correct": "Brændenælde",
+      "wrong": ["Syren", "Rose", "Lavendel"],
+      "explanation": "Nældens takvinge, dagpåfugleøje og admiral lægger æg på nælder. Larverne tåler de brændende hår.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.36",
+      "difficulty": "mixed",
+      "question": "Hvilken bille begraver små døde dyr og lægger sine æg ved dem?",
+      "correct": "Dødningegraver",
+      "wrong": ["Skarnbasse", "Eghjort", "Løbebille"],
+      "explanation": "Billerne graver jord væk under en død mus eller fugl, til den ligger under jorden. Larverne æder af ådslet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.37",
+      "difficulty": "mixed",
+      "question": "Hvilken kropsdel bruger en slange til at samle dufte op fra luften?",
+      "correct": "Tungen",
+      "wrong": ["Halen", "Øjnene", "Skællene"],
+      "explanation": "Den kløvede tunge fører duftstoffer til et organ i ganen. Slangen kan på den måde mærke, hvor byttet er.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.38",
+      "difficulty": "mixed",
+      "question": "Hvilke insekter kan samle sig i sværme på milliarder og æde afgrøder i Afrika og Asien?",
+      "correct": "Vandregræshopper",
+      "wrong": ["Døgnfluer", "Termitter", "Skarnbasser"],
+      "explanation": "Normalt lever de enkeltvis. Efter regn kan de skifte adfærd og samles i enorme sværme, der rejser langt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.39",
+      "difficulty": "mixed",
+      "question": "Hvilket lille dyr under sten og brædder er et krebsdyr, selv om det lever på land?",
+      "correct": "Bænkebider",
+      "wrong": ["Tusindben", "Ørentvist", "Skolopender"],
+      "explanation": "Bænkebideren trækker vejret med gællelignende organer, så den skal bo fugtigt. Nogle arter ruller sig sammen til en kugle.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.mixed.40",
+      "difficulty": "mixed",
+      "question": "Hvem af humlebierne overvintrer alene og starter et nyt bo om foråret?",
+      "correct": "Den unge dronning",
+      "wrong": ["Arbejderne", "Hannerne", "Hele bosamfundet"],
+      "explanation": "Resten af boet dør hen på efteråret. Dronningen finder et frostfrit skjul og begynder alene at lægge æg, når det bliver varmt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.01",
+      "difficulty": "expert",
+      "question": "Hvad kan stålormen i modsætning til en rigtig slange?",
+      "correct": "Blinke med øjnene",
+      "wrong": ["Skifte hud", "Bevæge sig uden ben", "Sluge sit bytte helt"],
+      "explanation": "Stålormen er et benløst firben, ikke en slange. Den har øjenlåg og kan smide halen, hvis en fjende griber den.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.02",
+      "difficulty": "expert",
+      "question": "Hvad skiller skovfirbenet fra sandfirbenet, når det gælder ungerne?",
+      "correct": "Det føder levende unger",
+      "wrong": [
+        "Det lægger æg i træstubbe",
+        "Det passer sine unger i et år",
+        "Det får kun én unge ad gangen"
+      ],
+      "explanation": "Skovfirbenet klarer sig godt i kolde egne, fordi ungerne udvikles i moderens krop. Sandfirbenet lægger æg.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.03",
+      "difficulty": "expert",
+      "question": "Hvor lægger snogen ofte sine æg, fordi det er varmt der?",
+      "correct": "I rådnende planter og gødning",
+      "wrong": ["Under vand", "I tætte reder i træer", "Inde i myretuer"],
+      "explanation": "Varmen fra den rådnende masse udruger æggene. Derfor finder man ofte snogeæg i komposthobe og møddinger.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.04",
+      "difficulty": "expert",
+      "question": "Hvilken dansk tudse har en gul stribe langs ryggen og løber hellere end at hoppe?",
+      "correct": "Strandtudse",
+      "wrong": ["Skrubtudse", "Grønbroget tudse", "Løgfrø"],
+      "explanation": "Strandtudsen lever på sandede strande, heder og klitter og graver sig ned om dagen. Hannens kvækken høres langt væk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.05",
+      "difficulty": "expert",
+      "question": "Hvor mange øjne har en bi i alt?",
+      "correct": "Fem",
+      "wrong": ["To", "Tre", "Syv"],
+      "explanation": "Bien har to store, sammensatte øjne og tre små prikøjne på issen. De små registrerer lysets styrke.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.06",
+      "difficulty": "expert",
+      "question": "Hvilken insektorden hører både bier, hvepse og myrer til?",
+      "correct": "Årevinger",
+      "wrong": ["Biller", "Rettevinger", "Sommerfugle"],
+      "explanation": "Navnet kommer af vingernes tynde, hindeagtige form med mange årer. De fleste har en smal talje mellem bryst og bagkrop.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.07",
+      "difficulty": "expert",
+      "question": "Hvad sker der med dronerne i bistaden hen på efteråret?",
+      "correct": "De bliver jaget ud af bistaden",
+      "wrong": ["De forvandles til arbejdere", "De rejser sydpå", "De bygger en ny bikube"],
+      "explanation": "Dronerne hjælper ikke med at samle mad, så arbejderne smider dem ud, når nektaren holder op med at komme. Udenfor dør de af sult og kulde.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.08",
+      "difficulty": "expert",
+      "question": "Hvad fodres en bilarve, der skal blive til dronning, med hele sin larvetid?",
+      "correct": "Gelé royale",
+      "wrong": ["Bivoks", "Kun pollen", "Rå nektar"],
+      "explanation": "Gelé royale laves i arbejdsbiernes kirtler. Det får dronningen til at vokse sig større og kunne lægge æg.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.09",
+      "difficulty": "expert",
+      "question": "Hvad er særligt ved de æg, der bliver til droner?",
+      "correct": "De er ikke befrugtede",
+      "wrong": [
+        "De er dobbelt så store",
+        "De lægges i dronningecellerne",
+        "De er befrugtet af to hanner"
+      ],
+      "explanation": "Dronningen kan selv bestemme, om et æg befrugtes. Befrugtede æg bliver til hunner, ubefrugtede til hanner.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.10",
+      "difficulty": "expert",
+      "question": "Hvilke insekter kommer i milliarder op af jorden i Nordamerika efter 13 eller 17 år?",
+      "correct": "Cikader",
+      "wrong": ["Døgnfluer", "Græshopper", "Skarnbasser"],
+      "explanation": "De voksne har levet som nymfer under jorden og kommer frem samtidig. Hannerne synger højt for at tiltrække hunnerne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.11",
+      "difficulty": "expert",
+      "question": "Hvordan formerer bladlus sig for det meste om sommeren?",
+      "correct": "Hunner føder unger uden parring",
+      "wrong": [
+        "Hannerne befrugter hundredvis af æg",
+        "De lægger æg i jorden",
+        "De deler sig som celler"
+      ],
+      "explanation": "Hunnerne føder levende hunner, så bestanden vokser lynhurtigt. Først om efteråret kommer der hanner.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.12",
+      "difficulty": "expert",
+      "question": "Hvor mange hoveddele består en edderkops krop af?",
+      "correct": "To",
+      "wrong": ["Tre", "Fire", "Fem"],
+      "explanation": "Hovedbrystet bærer øjne, kæber og otte ben. Bagkroppen rummer fordøjelsen og spindevorterne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.13",
+      "difficulty": "expert",
+      "question": "Hvilket krybdyr på New Zealand ligner et firben, men tilhører en helt anden gruppe?",
+      "correct": "Tuatara",
+      "wrong": ["Gekko", "Leguan", "Kamæleon"],
+      "explanation": "Tuataraen har et lille tredje øje på issen, som kan registrere lys.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.14",
+      "difficulty": "expert",
+      "question": "Hvilke små, farvestrålende frøer i Mellem- og Sydamerikas regnskove har kraftig hudgift?",
+      "correct": "Pilegiftfrøer",
+      "wrong": ["Løvfrøer", "Skrubtudser", "Haletudser"],
+      "explanation": "De skarpe farver advarer rovdyr. Nogle oprindelige folk i Colombia har brugt giften på spidsen af deres blæsepile.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.15",
+      "difficulty": "expert",
+      "question": "Hvilken mexicansk salamander beholder sine udvendige gæller hele livet?",
+      "correct": "Axolotl",
+      "wrong": ["Olm", "Brandsalamander", "Vandsalamander"],
+      "explanation": "Axolotlen kommer fra søer nær Mexico City og kan genvokse tabte lemmer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.16",
+      "difficulty": "expert",
+      "question": "Hvordan holder en python-hun sine æg varme?",
+      "correct": "Ved at ligge om dem og dirre",
+      "wrong": [
+        "Ved at grave dem ned i sand",
+        "Ved at dække dem med blade",
+        "Ved at lægge dem i solen"
+      ],
+      "explanation": "Dirren med musklerne laver varme, så æggene ligger varmere end omgivelserne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.17",
+      "difficulty": "expert",
+      "question": "Hvad gør hugormens lange giftige hugtænder, når munden er lukket?",
+      "correct": "De er foldet tilbage langs ganen",
+      "wrong": [
+        "De ligger skjult i underkæben",
+        "De stikker ud foran snuden",
+        "De er dækket af hornplader"
+      ],
+      "explanation": "Hugtænderne klapper frem, når ormen åbner munden. De er hule og leder giften ind i byttet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.18",
+      "difficulty": "expert",
+      "question": "Hvad er klappen på en klapperslanges hale lavet af?",
+      "correct": "Ringe af keratin, som vores negle",
+      "wrong": ["Små stykker af knogle", "Sammenklistrede sandkorn", "Stive, tætte hår"],
+      "explanation": "Hver gang slangen skifter hud, kommer der en ny ring til. De hule ringe slår mod hinanden, når halen ryster.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.19",
+      "difficulty": "expert",
+      "question": "Hvilken pupil har hugormens øjne?",
+      "correct": "En lodret spalte",
+      "wrong": ["Rund som en prik", "Firkantet", "Vandret som en gedes"],
+      "explanation": "Snogen har en rund pupil, hugormen en lodret spalte. Det kan hjælpe med at kende dem fra hinanden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.20",
+      "difficulty": "expert",
+      "question": "Hvor lægger en snylteveps ofte sine æg?",
+      "correct": "I larver af andre insekter",
+      "wrong": ["I hule træstammer", "I blomsterbægre", "I fuglereder"],
+      "explanation": "Hvepselarven æder værten indefra. Mange snyltehvepse er små og harmløse for mennesker.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.21",
+      "difficulty": "expert",
+      "question": "Hvilken gulsort sommerfugl har lange spidser på bagvingerne og findes i danske moser og enge?",
+      "correct": "Svalehale",
+      "wrong": ["Citronsommerfugl", "Admiral", "Nældens takvinge"],
+      "explanation": "Larven lever af skærmplanter og er grøn med sorte tværbånd og orange prikker.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.22",
+      "difficulty": "expert",
+      "question": "Hvordan overlever citronsommerfuglen vinteren?",
+      "correct": "Som voksen, gemt i bevoksning",
+      "wrong": ["Som puppe i jorden", "Som æg på nældeblade", "Den flyver til Afrika"],
+      "explanation": "Den kan tåle frost og er ofte en af de første sommerfugle, man ser om foråret.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.23",
+      "difficulty": "expert",
+      "question": "Hvor sidder fårekyllingens ører?",
+      "correct": "På forbenene",
+      "wrong": ["På hovedet", "På bagkroppen", "På følehornene"],
+      "explanation": "Ørerne er tynde hinder lige under knæene på forbenene. Hannerne synger ved at gnide vingerne mod hinanden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.24",
+      "difficulty": "expert",
+      "question": "Hvad kaldes de runde knopper på egeblade, som dannes, når en lille hveps lægger æg i bladet?",
+      "correct": "Galler",
+      "wrong": ["Pupper", "Bær", "Skaller"],
+      "explanation": "Planten reagerer ved at danne en kugle, der giver larven mad og læ. Før i tiden lavede man blæk af galæbler.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.25",
+      "difficulty": "expert",
+      "question": "Hvilken padde fra Kina og Japan kan blive over en meter lang?",
+      "correct": "Kæmpesalamander",
+      "wrong": ["Axolotl", "Olm", "Brandsalamander"],
+      "explanation": "Kæmpesalamanderen lever i kolde, hurtigt strømmende bjergbække og er en af de største padder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.26",
+      "difficulty": "expert",
+      "question": "Hvilken ø er hjemsted for en stor del af verdens kamæleoner?",
+      "correct": "Madagaskar",
+      "wrong": ["Sri Lanka", "Borneo", "Ny Guinea"],
+      "explanation": "Madagaskar er ikke bare kamæleonernes ø. De fleste af øens dyr findes ingen andre steder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.27",
+      "difficulty": "expert",
+      "question": "Hvilken skildpadde levede vildt i Danmark i stenalderen?",
+      "correct": "Europæisk sumpskildpadde",
+      "wrong": ["Leopardskildpadde", "Gopherskildpadde", "Græsk landskildpadde"],
+      "explanation": "Somrene var dengang varmere end senere, og skildpaddens knogler er fundet i danske moser.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.28",
+      "difficulty": "expert",
+      "question": "Hvordan strækker de fleste edderkopper deres ben ud?",
+      "correct": "Ved at presse blod ud i dem",
+      "wrong": ["Med strækmuskler", "Med luft fra luftrørene", "Med elastiske sener"],
+      "explanation": "Edderkopper har bøjemuskler, men mangler strækmuskler i flere led. Når de presser blod ind i benene, strækkes de.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.29",
+      "difficulty": "expert",
+      "question": "Hvad gør en mariehøne, hvis en fugl griber den?",
+      "correct": "Afgiver gul, stinkende væske",
+      "wrong": ["Lyser op i mørket", "Stikker med en brod", "Spinder en kokon"],
+      "explanation": "Væsken smager og lugter dårligt, og fuglen slipper den ofte igen. Farverne advarer allerede på forhånd.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.30",
+      "difficulty": "expert",
+      "question": "Hvad gør hugorme om vinteren?",
+      "correct": "Dvale under jorden, ofte flere sammen",
+      "wrong": [
+        "De rejser til Sydeuropa",
+        "De bliver i græsset og fryser",
+        "De overvintrer i fuglereder"
+      ],
+      "explanation": "Hugormene søger frostfri huller i jorden og ligger i dvale, til det bliver varmt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.31",
+      "difficulty": "expert",
+      "question": "Hvordan holder honningbierne varmen midt om vinteren?",
+      "correct": "I en klynge, hvor de ryster",
+      "wrong": ["Hver enkelt sover i jorden", "De flyver sydpå", "De graver gange i vokset"],
+      "explanation": "Klyngen holder dronningen i midten varm. Bierne bytter plads, så ingen fryser for længe ude i kanten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.32",
+      "difficulty": "expert",
+      "question": "Hvad er der særligt ved de voksne døgnfluers føde?",
+      "correct": "De spiser ikke noget",
+      "wrong": ["De lever kun af nektar", "De æder andre døgnfluer", "De drikker blod"],
+      "explanation": "De voksne har ikke fungerende munddele og lever kun få timer til dage. Larverne lever flere år i vand.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.33",
+      "difficulty": "expert",
+      "question": "Hvilken giftslange i Afrika har fået sit navn efter den sorte mundhule?",
+      "correct": "Sort mamba",
+      "wrong": ["Puffadder", "Kongekobra", "Boomslang"],
+      "explanation": "Slangen truer ved at åbne munden og vise den mørke mundhule. Selve huden er oftest grå eller olivenfarvet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.34",
+      "difficulty": "expert",
+      "question": "Hvordan kan visse kobraer forsvare sig mod fjender på afstand?",
+      "correct": "Ved at sprøjte gift mod fjendens øjne",
+      "wrong": [
+        "Ved at hvæse så højt, at fjenden flygter",
+        "Ved at slå med halen som en pisk",
+        "Ved at skyde torne ud"
+      ],
+      "explanation": "Giften rammer øjnene og giver stærke smerter. Slangen sigter efter ansigtet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.35",
+      "difficulty": "expert",
+      "question": "Hvilken gul- og sortstribet bille er et skadedyr på kartoffelplanter?",
+      "correct": "Coloradobille",
+      "wrong": ["Mariehøne", "Skarnbasse", "Eghjort"],
+      "explanation": "Både larver og biller æder kartoffelbladene. Den stammer fra Nordamerika, men har bredt sig over Europa.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.36",
+      "difficulty": "expert",
+      "question": "Hvilken dyregruppe tilhører regnormen?",
+      "correct": "Ledorme",
+      "wrong": ["Rundorme", "Fladorme", "Bløddyr"],
+      "explanation": "Ledorme har en krop delt i mange ringe eller led. Igler hører også til gruppen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.37",
+      "difficulty": "expert",
+      "question": "Hvad kaldes de bier, der bor hver for sig uden dronning og samfund?",
+      "correct": "Solitære bier",
+      "wrong": ["Honningbier", "Humlebier", "Vagtbier"],
+      "explanation": "Hver hun bygger sin egen rede, fx i hule stængler eller i jorden. Mange af dem er vigtige bestøvere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.38",
+      "difficulty": "expert",
+      "question": "Hvilken salamander har sort hud med store gule pletter og kan sprøjte gift mod fjender?",
+      "correct": "Brandsalamander",
+      "wrong": ["Axolotl", "Stor vandsalamander", "Olm"],
+      "explanation": "De gule farver advarer fjender. Giften sidder i kirtler bag øjnene og i huden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.39",
+      "difficulty": "expert",
+      "question": "Hvordan ligger skrubtudsens æg i vandet?",
+      "correct": "I lange gelésnore",
+      "wrong": ["I store klumper", "Enkeltvis", "I en flydende hinde"],
+      "explanation": "Frøer lægger æggene i klumper, tudser i snore. Snorene vikles om vandplanterne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.insects.expert.40",
+      "difficulty": "expert",
+      "question": "Hvilken sort sommerfugl med røde bånd og hvide pletter trækker hvert forår nordpå til Danmark?",
+      "correct": "Admiral",
+      "wrong": ["Dagpåfugleøje", "Citronsommerfugl", "Svalehale"],
+      "explanation": "De fleste admiraler her kommer fra Sydeuropa og Nordafrika. Nogle trækker sydpå igen om efteråret.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    }
+  ]
+}

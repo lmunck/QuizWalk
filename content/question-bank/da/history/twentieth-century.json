@@ -1,0 +1,1211 @@
+{
+  "category": "history",
+  "subcategory": "twentieth-century",
+  "lang": "da",
+  "questions": [
+    {
+      "id": "da.history.twentieth-century.kids.01",
+      "difficulty": "kids",
+      "question": "Hvilken måned i 1945 blev Danmark befriet efter besættelsen?",
+      "correct": "Maj",
+      "wrong": ["April", "August", "December"],
+      "explanation": "Befrielsen kom den 5. maj 1945, da de tyske tropper i Danmark havde overgivet sig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.02",
+      "difficulty": "kids",
+      "question": "Hvad satte danskerne i vinduerne den 4. maj 1945, da befrielsen blev meldt i radioen?",
+      "correct": "Levende lys",
+      "wrong": ["Blomster", "Julestjerner", "Fyrværkeri"],
+      "explanation": "Under krigen var vinduerne dækket til om aftenen. Den aften satte danskerne i stedet lys frem for at fejre, at krigen var ved at være slut.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.03",
+      "difficulty": "kids",
+      "question": "Hvilket land besatte Danmark den 9. april 1940?",
+      "correct": "Tyskland",
+      "wrong": ["Sovjetunionen", "Storbritannien", "Frankrig"],
+      "explanation": "Tyske tropper krydsede grænsen tidligt om morgenen. Samme dag opgav den danske regering at kæmpe videre, og besættelsen varede indtil maj 1945.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.04",
+      "difficulty": "kids",
+      "question": "Hvad kaldes de danskere, der under besættelsen kæmpede i det skjulte mod tyskerne?",
+      "correct": "Modstandsfolk",
+      "wrong": ["Hjemmeværnsfolk", "Livgardister", "Spejdere"],
+      "explanation": "Modstandsfolkene udgav forbudte aviser og saboterede fabrikker og jernbaner, som tyskerne brugte. Mange blev fanget, og nogle blev dræbt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.05",
+      "difficulty": "kids",
+      "question": "Hvilken dansk konge red ture gennem København uden livvagt under besættelsen?",
+      "correct": "Christian 10.",
+      "wrong": ["Frederik 9.", "Christian 9.", "Frederik 7."],
+      "explanation": "Kongen red uden livvagt gennem gaderne. Det blev et symbol på, at danskerne ikke havde opgivet håbet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.06",
+      "difficulty": "kids",
+      "question": "Hvilket år begyndte 2. verdenskrig?",
+      "correct": "1939",
+      "wrong": ["1914", "1929", "1945"],
+      "explanation": "Krigen begyndte i Europa i september 1939. Den varede i næsten seks år og kostede mange millioner mennesker livet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.07",
+      "difficulty": "kids",
+      "question": "Hvilket år blev en del af Sønderjylland igen dansk efter en folkeafstemning?",
+      "correct": "1920",
+      "wrong": ["1864", "1901", "1945"],
+      "explanation": "Efter 1. verdenskrig fik sønderjyderne lov til at stemme om, hvilket land de ville høre til. Området nord for en ny grænse blev dansk igen. Det kaldes genforeningen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.08",
+      "difficulty": "kids",
+      "question": "Hvilken tysk by blev i 1961 delt i to af en mur?",
+      "correct": "Berlin",
+      "wrong": ["München", "Hamborg", "Köln"],
+      "explanation": "Muren stod i 28 år og delte byen i en østlig og en vestlig del. Den skulle forhindre østtyskere i at flygte til vest.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.09",
+      "difficulty": "kids",
+      "question": "Hvad fik danske kvinder ret til for første gang i 1915?",
+      "correct": "At stemme til Folketinget",
+      "wrong": ["At køre bil", "At gå i skole", "At rejse til udlandet"],
+      "explanation": "Grundloven af 1915 gav kvinder og tjenestefolk valgret og ret til at stille op ved valg til Folketinget.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.10",
+      "difficulty": "kids",
+      "question": "Hvad kalder man tiden efter 2. verdenskrig, hvor to store magter truede hinanden med atomvåben uden at gå i krig?",
+      "correct": "Den kolde krig",
+      "wrong": ["Trediveårskrigen", "Hundredårskrigen", "Den sorte død"],
+      "explanation": "Den kolde krig varede fra 1940'erne til 1991. De to magter kæmpede aldrig direkte mod hinanden, men begge byggede mange atomvåben.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.11",
+      "difficulty": "kids",
+      "question": "Hvem var leder af nazisterne og styrede Tyskland, da 2. verdenskrig begyndte?",
+      "correct": "Adolf Hitler",
+      "wrong": ["Napoleon", "Kejser Wilhelm", "Otto von Bismarck"],
+      "explanation": "Hitler og nazisterne gjorde Tyskland til et diktatur og angreb flere af landets naboer. Han døde i 1945, da krigen var ved at være slut.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.12",
+      "difficulty": "kids",
+      "question": "Hvilken britisk premierminister ledede landet under det meste af 2. verdenskrig?",
+      "correct": "Winston Churchill",
+      "wrong": ["Margaret Thatcher", "David Lloyd George", "Oliver Cromwell"],
+      "explanation": "Churchill blev premierminister i 1940 og holdt modet oppe hos briterne med sine taler i radioen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.13",
+      "difficulty": "kids",
+      "question": "Hvad kaldes de lange grave, som soldaterne gemte sig i under 1. verdenskrig?",
+      "correct": "Skyttegrave",
+      "wrong": ["Voldgrave", "Brandgrave", "Vandgrave"],
+      "explanation": "Skyttegravene løb i lange rækker gennem Frankrig og Belgien. Her boede soldaterne i uger og måneder, ofte i mudder og kulde.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.14",
+      "difficulty": "kids",
+      "question": "Hvem ledte Indiens kamp for selvstændighed fra Storbritannien uden at bruge vold?",
+      "correct": "Mahatma Gandhi",
+      "wrong": ["Nelson Mandela", "Winston Churchill", "Martin Luther King"],
+      "explanation": "Gandhi opfordrede indierne til fredelige protester, fx at nægte at købe britiske varer og i stedet væve deres eget tøj.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.15",
+      "difficulty": "kids",
+      "question": "Hvem sad 27 år i fængsel i Sydafrika, før han blev landets præsident?",
+      "correct": "Nelson Mandela",
+      "wrong": ["Mahatma Gandhi", "Martin Luther King", "Barack Obama"],
+      "explanation": "Mandela kæmpede mod apartheid, hvor sorte og hvide blev holdt adskilt. Han blev løsladt i 1990 og blev præsident i 1994.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.16",
+      "difficulty": "kids",
+      "question": "Hvad kalder man et samfund, hvor staten via skatten betaler for fx sygehuse, skoler og pension?",
+      "correct": "En velfærdsstat",
+      "wrong": ["En enevældig stat", "En handelsstat", "En lensstat"],
+      "explanation": "Danmark udviklede sig til en velfærdsstat i 1900-tallet. Skatten gør, at alle kan få læge og skole uden selv at betale for det.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.17",
+      "difficulty": "kids",
+      "question": "Hvilken prinsesse blev i 1972 dronning af Danmark efter sin far?",
+      "correct": "Margrethe 2.",
+      "wrong": ["Ingrid", "Alexandrine", "Dagmar"],
+      "explanation": "Hendes far døde i januar 1972, og hun blev Danmarks første kvindelige regent siden Margrete 1.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.18",
+      "difficulty": "kids",
+      "question": "Hvad begyndte danske familier at lytte til derhjemme i 1920'erne for at høre nyheder og musik?",
+      "correct": "Radio",
+      "wrong": ["Fjernsyn", "Telegraf", "Biograf"],
+      "explanation": "De første faste radioudsendelser i Danmark begyndte i 1925. Familierne samledes om apparatet for at høre nyheder, musik og foredrag.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.19",
+      "difficulty": "kids",
+      "question": "Hvilket andet land end Danmark blev angrebet af Tyskland den 9. april 1940?",
+      "correct": "Norge",
+      "wrong": ["Sverige", "Finland", "Polen"],
+      "explanation": "Norge blev angrebet samme morgen som Danmark. Her kæmpede både landets hær og de allierede i to måneder mod de tyske tropper.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.20",
+      "difficulty": "kids",
+      "question": "Hvem var leder af Sovjetunionen under 2. verdenskrig?",
+      "correct": "Josef Stalin",
+      "wrong": ["Vladimir Lenin", "Mikhail Gorbatjov", "Boris Jeltsin"],
+      "explanation": "Stalin styrede Sovjetunionen som diktator fra 1920'erne til sin død i 1953. Landet kæmpede mod Tyskland sammen med USA og Storbritannien.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.21",
+      "difficulty": "kids",
+      "question": "Hvad hedder det legetøjsfirma, som tømreren Ole Kirk Christiansen grundlagde i Billund i 1930'erne?",
+      "correct": "Lego",
+      "wrong": ["Brio", "Playmobil", "Hasbro"],
+      "explanation": "Navnet kommer af de danske ord 'leg godt'. Først lavede firmaet legetøj af træ, og i 1949 begyndte det at lave plastikklodser.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.22",
+      "difficulty": "kids",
+      "question": "Hvad hed pigen, der skrev en berømt dagbog, mens hun gemte sig for nazisterne i Amsterdam?",
+      "correct": "Anne Frank",
+      "wrong": ["Astrid Lindgren", "Karen Blixen", "Marie Curie"],
+      "explanation": "Anne Frank var jøde og gemte sig med sin familie i et baghus i over to år. Dagbogen blev udgivet efter krigen og er læst over hele verden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.23",
+      "difficulty": "kids",
+      "question": "Hvilken kvinde nægtede i 1955 at give sin plads i en bus til en hvid mand i USA?",
+      "correct": "Rosa Parks",
+      "wrong": ["Anne Frank", "Marie Curie", "Florence Nightingale"],
+      "explanation": "Rosa Parks blev anholdt. Det førte til en lang busboykot i byen Montgomery og blev en vigtig begivenhed i kampen mod raceadskillelsen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.24",
+      "difficulty": "kids",
+      "question": "Hvad kaldte man den usynlige grænse, der delte Europa i øst og vest under den kolde krig?",
+      "correct": "Jerntæppet",
+      "wrong": ["Kobbergardinet", "Sølvmuren", "Stålporten"],
+      "explanation": "Navnet blev brugt i en tale i 1946. Bag jerntæppet lå landene med kommunistisk styre, fx Polen og Østtyskland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.25",
+      "difficulty": "kids",
+      "question": "Hvad begyndte de fleste danske familier at få i stuen i 1960'erne for at se levende billeder?",
+      "correct": "Fjernsyn",
+      "wrong": ["Radio", "Biograf", "Telefon"],
+      "explanation": "I 1950'erne begyndte de første udsendelser i Danmark, men først i 1960'erne fik de fleste familier et apparat.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.26",
+      "difficulty": "kids",
+      "question": "Hvor mange tyske stater fandtes der fra 1949 til 1990?",
+      "correct": "To",
+      "wrong": ["Én", "Tre", "Fire"],
+      "explanation": "Østtyskland var kommunistisk, og Vesttyskland var et demokrati. Landene blev samlet igen i 1990.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.27",
+      "difficulty": "kids",
+      "question": "Hvad blev 1. verdenskrig kaldt, før man begyndte at tælle verdenskrigene?",
+      "correct": "Den Store Krig",
+      "wrong": ["Den Lille Krig", "Den Lange Krig", "Den Hvide Krig"],
+      "explanation": "Krigen varede fra 1914 til 1918 og kostede millioner af mennesker livet. Først da 2. verdenskrig kom, blev det almindeligt at sige 1. verdenskrig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.28",
+      "difficulty": "kids",
+      "question": "Hvad kalder man en leder, der bestemmer alt og aldrig lader folket vælge andre?",
+      "correct": "En diktator",
+      "wrong": ["En borgmester", "En dommer", "En formand"],
+      "explanation": "I et demokrati vælger folket selv sine ledere, men i et diktatur bestemmer lederen næsten alt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.29",
+      "difficulty": "kids",
+      "question": "Hvilken fugl bar under 1. verdenskrig ofte beskeder mellem soldater og deres ledere?",
+      "correct": "Brevduen",
+      "wrong": ["Ørnen", "Papegøjen", "Svalen"],
+      "explanation": "Brevduer kan finde hjem over lange afstande. Soldaterne bandt små breve til deres ben.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.30",
+      "difficulty": "kids",
+      "question": "Hvad skulle man have for at købe fx kaffe og sukker i Danmark under besættelsen?",
+      "correct": "Rationeringsmærker",
+      "wrong": ["Frimærker", "Spillemærker", "Togbilletter"],
+      "explanation": "Mange varer var knappe. Hver familie fik et vist antal mærker, så alle kunne få en lille del.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.31",
+      "difficulty": "kids",
+      "question": "Hvem blev konge af Danmark i 1947, da Christian 10. døde?",
+      "correct": "Frederik 9.",
+      "wrong": ["Frederik 8.", "Frederik 7.", "Christian 9."],
+      "explanation": "Frederik 9. var konge i 25 år og var meget populær. Han havde tre døtre og ingen sønner.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.32",
+      "difficulty": "kids",
+      "question": "Hvilket land flygtede mange danske jøder til i små både i oktober 1943?",
+      "correct": "Sverige",
+      "wrong": ["Norge", "England", "Tyskland"],
+      "explanation": "Danskere hjalp næsten alle landets jøder over Øresund, fordi tyskerne ville arrestere dem. Sverige tog imod flygtningene.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.33",
+      "difficulty": "kids",
+      "question": "Hvad kaldte man det, når alle skulle tildække vinduerne om aftenen under krigen, så lyset var skjult udefra?",
+      "correct": "Mørklægning",
+      "wrong": ["Solformørkelse", "Lysfest", "Nattevagt"],
+      "explanation": "Lys fra byerne kunne vise bombefly vej. Derfor måtte der ikke være lys i vinduerne, og bilerne havde små lygter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.34",
+      "difficulty": "kids",
+      "question": "Hvad blev kastet over de japanske byer Hiroshima og Nagasaki i 1945?",
+      "correct": "Atombomber",
+      "wrong": ["Napalmbomber", "Giftgas", "Landminer"],
+      "explanation": "USA kastede to atombomber, og få dage efter overgav Japan sig. Det var første gang, atomvåben blev brugt i krig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.35",
+      "difficulty": "kids",
+      "question": "Hvad kaldes de unge i 1960'erne, der gik ind for fred og kærlighed og ofte havde langt hår?",
+      "correct": "Hippier",
+      "wrong": ["Vikinger", "Punkere", "Soldater"],
+      "explanation": "Hippierne var imod krig og elskede musik og frihed. Mange boede i fællesskaber og gik i farverigt tøj.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.36",
+      "difficulty": "kids",
+      "question": "Hvad hedder den fristad i København, som blev startet i 1971 på et gammelt militærområde?",
+      "correct": "Christiania",
+      "wrong": ["Nyboder", "Tivoli", "Amalienborg"],
+      "explanation": "Unge flyttede ind i de tomme kaserner på Christianshavn og lavede deres eget samfund med egne regler.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.37",
+      "difficulty": "kids",
+      "question": "Hvilket land byggede jagerflyet Spitfire, som var med i de store luftkampe i 1940?",
+      "correct": "Storbritannien",
+      "wrong": ["Japan", "Italien", "Sovjetunionen"],
+      "explanation": "Spitfire var et lille, hurtigt jagerfly. I 1940 forsvarede det Storbritannien mod tyske bombefly.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.38",
+      "difficulty": "kids",
+      "question": "Hvilken britisk dronning blev kronet i 1953 efter sin far Georg 6.?",
+      "correct": "Elizabeth 2.",
+      "wrong": ["Victoria", "Elizabeth 1.", "Anne"],
+      "explanation": "Hun blev dronning i 1952, da hendes far døde, og blev kronet i Westminster Abbey i 1953.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.39",
+      "difficulty": "kids",
+      "question": "Hvad kaldes det, når to parter i en krig aftaler at holde op med at skyde i en periode?",
+      "correct": "Våbenhvile",
+      "wrong": ["Krigserklæring", "Mobilisering", "Tilbagetog"],
+      "explanation": "Ved en våbenhvile holder man op med at kæmpe, men krigen er ikke nødvendigvis slut. En fredsaftale er den endelige afslutning.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.kids.40",
+      "difficulty": "kids",
+      "question": "Hvilket nordisk land blev i november 1939 angrebet af Sovjetunionen?",
+      "correct": "Finland",
+      "wrong": ["Norge", "Island", "Grønland"],
+      "explanation": "Finland forsvarede sig i over tre måneder, men måtte afgive landområder. Krigen kaldes Vinterkrigen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.01",
+      "difficulty": "mixed",
+      "question": "I hvilken by blev den østrigske tronfølger skudt i 1914, hvilket udløste 1. verdenskrig?",
+      "correct": "Sarajevo",
+      "wrong": ["Beograd", "Wien", "Berlin"],
+      "explanation": "Skuddene den 28. juni 1914 ramte Franz Ferdinand. Østrig-Ungarn gav Serbien skylden, og i løbet af få uger blev stormagterne trukket ind i krig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.02",
+      "difficulty": "mixed",
+      "question": "På hvilket slot ved Paris blev freden med Tyskland underskrevet i 1919?",
+      "correct": "Versailles",
+      "wrong": ["Fontainebleau", "Chambord", "Amboise"],
+      "explanation": "Fredsaftalen blev underskrevet i Spejlsalen den 28. juni 1919. Den gav Tyskland skylden for krigen og store krigserstatninger.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.03",
+      "difficulty": "mixed",
+      "question": "Hvem ledte bolsjevikkerne, da de tog magten i Rusland i 1917?",
+      "correct": "Vladimir Lenin",
+      "wrong": ["Josef Stalin", "Leon Trotskij", "Zar Nikolaj 2."],
+      "explanation": "Revolutionen i oktober 1917 væltede en midlertidig regering. Lenin blev leder af verdens første kommunistiske stat, som senere fik navnet Sovjetunionen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.04",
+      "difficulty": "mixed",
+      "question": "I hvilken måned i 1918 sluttede kampene i 1. verdenskrig ved en våbenhvile?",
+      "correct": "November",
+      "wrong": ["Marts", "Juli", "Februar"],
+      "explanation": "Våbenhvilen trådte i kraft den 11. november klokken 11. Freden blev først sluttet året efter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.05",
+      "difficulty": "mixed",
+      "question": "Hvad var Danmarks stilling under 1. verdenskrig?",
+      "correct": "Neutral",
+      "wrong": ["Allieret med Frankrig", "Allieret med Tyskland", "Besat af Tyskland"],
+      "explanation": "Danmark holdt sig uden for krigen. Men sønderjyder, der dengang var tyske statsborgere, måtte gøre tjeneste i den tyske hær.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.06",
+      "difficulty": "mixed",
+      "question": "Hvilken by lige syd for den nye grænse stemte i 1920 for at blive tysk?",
+      "correct": "Flensborg",
+      "wrong": ["Haderslev", "Aabenraa", "Sønderborg"],
+      "explanation": "I Flensborg stemte omkring tre ud af fire for Tyskland ved afstemningen den 14. marts 1920.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.07",
+      "difficulty": "mixed",
+      "question": "Hvilken farve hest red Christian 10. på, da han i 1920 red over den gamle grænse?",
+      "correct": "Hvid",
+      "wrong": ["Sort", "Brun", "Rød"],
+      "explanation": "Billedet af kongen på den hvide hest er blevet et symbol på genforeningen. Han red over grænsen den 10. juli 1920.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.08",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes de kvinder, der før 1. verdenskrig kæmpede for kvinders stemmeret i Storbritannien, ofte med demonstrationer?",
+      "correct": "Suffragetterne",
+      "wrong": ["Valkyrierne", "Amazonerne", "Vestalinderne"],
+      "explanation": "Kampen var hård, og nogle blev fængslet. I Storbritannien fik kvinder over 30 stemmeret i 1918.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.09",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes den influenzaepidemi, der spredte sig over hele verden i 1918?",
+      "correct": "Den spanske syge",
+      "wrong": ["Den russiske syge", "Den franske syge", "Den kinesiske syge"],
+      "explanation": "Den kostede mange millioner mennesker livet. Navnet kom af, at aviserne i det neutrale Spanien skrev åbent om den.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.10",
+      "difficulty": "mixed",
+      "question": "I hvilket år faldt aktiekurserne voldsomt på Wall Street og startede en verdensomspændende krise?",
+      "correct": "1929",
+      "wrong": ["1919", "1934", "1939"],
+      "explanation": "Krakket i oktober 1929 førte til den store depression i 1930'erne med arbejdsløshed i mange lande, også i Danmark.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.11",
+      "difficulty": "mixed",
+      "question": "I hvilket år blev Hitler udnævnt til Tysklands kansler?",
+      "correct": "1933",
+      "wrong": ["1923", "1929", "1938"],
+      "explanation": "Hitler blev kansler den 30. januar 1933 og gjorde hurtigt Tyskland til et diktatur.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.12",
+      "difficulty": "mixed",
+      "question": "Hvilket land angreb Tyskland den 1. september 1939 og udløste dermed 2. verdenskrig?",
+      "correct": "Polen",
+      "wrong": ["Frankrig", "Tjekkoslovakiet", "Holland"],
+      "explanation": "Storbritannien og Frankrig erklærede to dage senere Tyskland krig. Sovjetunionen angreb Polen fra øst den 17. september.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.13",
+      "difficulty": "mixed",
+      "question": "Hvilket land angreb den amerikanske flådebase Pearl Harbor i december 1941?",
+      "correct": "Japan",
+      "wrong": ["Tyskland", "Kina", "Sovjetunionen"],
+      "explanation": "Angrebet den 7. december 1941 på Hawaii fik USA med i krigen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.14",
+      "difficulty": "mixed",
+      "question": "Fra hvilken fransk havneby blev over 300.000 allierede soldater i 1940 bragt i sikkerhed til England?",
+      "correct": "Dunkerque",
+      "wrong": ["Calais", "Le Havre", "Marseille"],
+      "explanation": "Mange små både hjalp med at sejle soldaterne over Kanalen, mens tyskerne nærmede sig. Evakueringen varede fra 26. maj til 4. juni 1940.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.15",
+      "difficulty": "mixed",
+      "question": "I hvilken fransk region landede de allierede den 6. juni 1944, kaldet D-dag?",
+      "correct": "Normandiet",
+      "wrong": ["Bretagne", "Provence", "Alsace"],
+      "explanation": "Tusindvis af skibe og fly deltog i landgangen. Den blev starten på befrielsen af Frankrig og Vesteuropa.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.16",
+      "difficulty": "mixed",
+      "question": "Hvilken sovjetisk by ved Volga var skueplads for et afgørende slag i 1942–43, hvor Tyskland led et stort nederlag?",
+      "correct": "Stalingrad",
+      "wrong": ["Moskva", "Leningrad", "Kyiv"],
+      "explanation": "Slaget varede fra august 1942 til februar 1943 og regnes for et vendepunkt i krigen. Byen fik i 1961 navnet Volgograd.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.17",
+      "difficulty": "mixed",
+      "question": "Hvilken socialdemokrat var statsminister, da Tyskland besatte Danmark i 1940?",
+      "correct": "Thorvald Stauning",
+      "wrong": ["Erik Scavenius", "Hans Hedtoft", "Jens Otto Krag"],
+      "explanation": "Stauning var statsminister i 1924–26 og igen fra 1929 til sin død i 1942. Hans regering bøjede sig for tyskerne for at undgå krig i landet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.18",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes den politik, hvor Danmark under besættelsen forhandlede med tyskerne for at bevare selvstyret?",
+      "correct": "Samarbejdspolitikken",
+      "wrong": ["Neutralitetspolitikken", "Oprustningspolitikken", "Isolationspolitikken"],
+      "explanation": "Politikken betød, at regering og embedsmænd arbejdede videre under tysk opsyn. Den sluttede i august 1943, da regeringen gik af.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.19",
+      "difficulty": "mixed",
+      "question": "Hvad gjorde den danske flåde med de fleste af sine skibe den 29. august 1943?",
+      "correct": "Sænkede dem selv",
+      "wrong": ["Overgav dem til tyskerne", "Gemte dem i norske fjorde", "Solgte dem til USA"],
+      "explanation": "Da tyskerne greb magten, sænkede søfolkene det meste af flåden for at holde den ude af tyske hænder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.20",
+      "difficulty": "mixed",
+      "question": "Hvad hed den organisation, der i 1943 samlede de danske modstandsgrupper under én ledelse?",
+      "correct": "Frihedsrådet",
+      "wrong": ["Rigsrådet", "Landstinget", "Dansk Samling"],
+      "explanation": "Frihedsrådet blev stiftet i september 1943 og styrede modstandsbevægelsens arbejde i hemmelighed.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.21",
+      "difficulty": "mixed",
+      "question": "Hvilken britisk radiostation sendte nyheder på dansk til de besatte danskere?",
+      "correct": "BBC",
+      "wrong": ["Radio Moskva", "Radio Luxembourg", "Voice of America"],
+      "explanation": "Udsendelserne fra London gav nyheder, som tyskerne ikke havde censureret. Mange danskere samledes om radioen for at høre dem.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.22",
+      "difficulty": "mixed",
+      "question": "Hvilket land besatte Færøerne i 1940, efter at Tyskland havde besat Danmark?",
+      "correct": "Storbritannien",
+      "wrong": ["Tyskland", "Norge", "Island"],
+      "explanation": "Briterne frygtede, at tyskerne ville bruge øerne. De blev på Færøerne til krigens slutning, mens øerne i praksis styrede sig selv.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.23",
+      "difficulty": "mixed",
+      "question": "Hvilken gas, fremstillet af træ eller kul, brugte mange biler i stedet for benzin under besættelsen?",
+      "correct": "Gengas",
+      "wrong": ["Naturgas", "Brint", "Luftgas"],
+      "explanation": "Benzin var knap, så mange biler fik en gasgenerator bag på bilen. Den lavede brændbar gas af træ, kul eller tørv.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.24",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes USA's store økonomiske hjælp til Europa efter 2. verdenskrig, opkaldt efter en udenrigsminister?",
+      "correct": "Marshallplanen",
+      "wrong": ["Dawes-planen", "Schuman-planen", "Eisenhower-planen"],
+      "explanation": "Danmark modtog store summer, som hjalp med at genopbygge landet. Hjælpen blev givet fra 1948.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.25",
+      "difficulty": "mixed",
+      "question": "Hvilket forsvarsforbund blev Danmark medlem af i 1949?",
+      "correct": "NATO",
+      "wrong": ["Warszawapagten", "Folkeforbundet", "Nordisk Råd"],
+      "explanation": "NATO blev stiftet den 4. april 1949, og Danmark var en af de tolv stiftere. Medlemmerne lovede at hjælpe hinanden, hvis et land blev angrebet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.26",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes de mange flyvninger, der i 1948–49 forsynede Vestberlin med mad og kul?",
+      "correct": "Luftbroen",
+      "wrong": ["Flytoget", "Himmelstigen", "Fødevareruten"],
+      "explanation": "Sovjetunionen havde spærret vejene til Vestberlin. Vestmagterne fløj i næsten et år forsyninger ind, indtil blokaden ophørte.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.27",
+      "difficulty": "mixed",
+      "question": "I hvilket år faldt Berlinmuren?",
+      "correct": "1989",
+      "wrong": ["1979", "1985", "1991"],
+      "explanation": "Natten mellem 9. og 10. november 1989 åbnede Østtyskland grænsen, og folk dansede på muren. Tyskland blev samlet året efter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.28",
+      "difficulty": "mixed",
+      "question": "Hvilken caribisk ø fik i 1962 sovjetiske atommissiler, hvilket næsten udløste en atomkrig?",
+      "correct": "Cuba",
+      "wrong": ["Jamaica", "Haiti", "Puerto Rico"],
+      "explanation": "USA krævede missilerne fjernet og spærrede øen med krigsskibe. Efter tretten dage gik Sovjetunionen med til at trække dem tilbage.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.29",
+      "difficulty": "mixed",
+      "question": "Hvilken amerikansk præsident blev dræbt af skud i Dallas i 1963?",
+      "correct": "John F. Kennedy",
+      "wrong": ["Abraham Lincoln", "Franklin D. Roosevelt", "Richard Nixon"],
+      "explanation": "Kennedy blev skudt den 22. november 1963, mens han kørte i en åben bil. Han blev kun 46 år.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.30",
+      "difficulty": "mixed",
+      "question": "Hvilken borgerrettighedsleder holdt i 1963 talen 'I have a dream' i Washington?",
+      "correct": "Martin Luther King",
+      "wrong": ["Malcolm X", "Nelson Mandela", "Rosa Parks"],
+      "explanation": "Talen blev holdt foran Lincoln-monumentet for omkring 250.000 mennesker. King blev dræbt i 1968.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.31",
+      "difficulty": "mixed",
+      "question": "I hvilket asiatisk land udkæmpede USA en lang og blodig krig i 1960'erne og begyndelsen af 1970'erne?",
+      "correct": "Vietnam",
+      "wrong": ["Korea", "Japan", "Indien"],
+      "explanation": "Krigen skabte store protester i USA og Europa, også i Danmark.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.32",
+      "difficulty": "mixed",
+      "question": "Hvilken europæisk by var i maj 1968 centrum for store studenteroprør og en generalstrejke?",
+      "correct": "Paris",
+      "wrong": ["Rom", "Madrid", "Bruxelles"],
+      "explanation": "Studerende krævede mere frihed og indflydelse. Oprøret blev et symbol på tidens ungdomsoprør i mange lande.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.33",
+      "difficulty": "mixed",
+      "question": "Hvad hed den danske kvindebevægelse, der fra 1970 kæmpede for ligestilling?",
+      "correct": "Rødstrømperne",
+      "wrong": ["Hippierne", "Suffragetterne", "Husmoderforeningen"],
+      "explanation": "De krævede lige løn, flere børnepladser og ret til fri abort. Bevægelsen blev startet i København i 1970.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.34",
+      "difficulty": "mixed",
+      "question": "I hvilket år blev Danmark medlem af Det Europæiske Fællesskab, EF?",
+      "correct": "1973",
+      "wrong": ["1957", "1965", "1985"],
+      "explanation": "Danskerne stemte ja ved en folkeafstemning i oktober 1972. EF blev senere til EU.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.35",
+      "difficulty": "mixed",
+      "question": "Hvad var forbudt for de fleste danskere om søndagen i vinteren 1973–74 på grund af oliekrisen?",
+      "correct": "At køre i bil",
+      "wrong": ["At cykle", "At gå i biografen", "At gå i kirke"],
+      "explanation": "Olieproducenter i Mellemøsten havde skåret kraftigt ned på leverancerne, så regeringen indførte bilfri søndage.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.36",
+      "difficulty": "mixed",
+      "question": "Hvilken sovjetisk leder indførte i 1980'erne reformerne glasnost og perestrojka?",
+      "correct": "Mikhail Gorbatjov",
+      "wrong": ["Leonid Bresjnev", "Nikita Khrusjtjov", "Josef Stalin"],
+      "explanation": "Glasnost betyder åbenhed og perestrojka omstilling. Reformerne var med til at gøre en ende på den kolde krig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.37",
+      "difficulty": "mixed",
+      "question": "Hvilken atomulykke i 1986 spredte radioaktivt støv over store dele af Europa?",
+      "correct": "Tjernobyl",
+      "wrong": ["Fukushima", "Three Mile Island", "Windscale"],
+      "explanation": "Ulykken skete på et atomkraftværk i Ukraine, der dengang var en del af Sovjetunionen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.38",
+      "difficulty": "mixed",
+      "question": "I hvilket år blev Sovjetunionen opløst?",
+      "correct": "1991",
+      "wrong": ["1985", "1989", "1993"],
+      "explanation": "Landet delte sig i femten selvstændige lande, bl.a. Rusland, Ukraine og Estland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.39",
+      "difficulty": "mixed",
+      "question": "Hvilken EU-traktat sagde danskerne nej til ved en folkeafstemning den 2. juni 1992?",
+      "correct": "Maastricht-traktaten",
+      "wrong": ["Rom-traktaten", "Nice-traktaten", "Lissabon-traktaten"],
+      "explanation": "Nejet kom bag på mange politikere. Året efter blev der holdt en ny folkeafstemning, hvor flertallet sagde ja.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.mixed.40",
+      "difficulty": "mixed",
+      "question": "Hvad blev Nina Bang i 1924 som den første kvinde i Danmark?",
+      "correct": "Minister",
+      "wrong": ["Statsminister", "Borgmester", "Biskop"],
+      "explanation": "Hun var undervisningsminister i Staunings første regering. Det var første gang, en kvinde sad i en dansk regering.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.01",
+      "difficulty": "expert",
+      "question": "Ved hvilken fransk by stod et af krigens længste slag fra februar til december 1916?",
+      "correct": "Verdun",
+      "wrong": ["Ypres", "Amiens", "Reims"],
+      "explanation": "Slaget om Verdun kostede hundredtusinder af soldater livet på begge sider. Forsvaret af byen blev et nationalt symbol for Frankrig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.02",
+      "difficulty": "expert",
+      "question": "Hvilken å udgjorde det meste af grænsen mellem Danmark og Tyskland fra 1864 til 1920?",
+      "correct": "Kongeåen",
+      "wrong": ["Gudenåen", "Skjern Å", "Storåen"],
+      "explanation": "Grænsen fulgte stort set Kongeåen, men Ribe og egnen omkring blev ved med at være danske. Efter afstemningerne i 1920 flyttede grænsen sydpå.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.03",
+      "difficulty": "expert",
+      "question": "Hvad kaldes krisen i marts–april 1920, hvor Christian 10. afskedigede regeringen Zahle?",
+      "correct": "Påskekrisen",
+      "wrong": ["Telegramkrisen", "Kanslerkrisen", "Julekrisen"],
+      "explanation": "Krisen sluttede med et forlig og fastslog i praksis, at en regering skal have Folketingets tillid og ikke kongens.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.04",
+      "difficulty": "expert",
+      "question": "Hvad kaldes det store forlig fra januar 1933, som bl.a. banede vejen for Steinckes socialreform?",
+      "correct": "Kanslergadeforliget",
+      "wrong": ["Septemberforliget", "Påskeforliget", "Helgolandsforliget"],
+      "explanation": "Aftalen mellem regeringen og Venstre blev indgået i Staunings lejlighed i Kanslergade i København. Den gav også landbruget hjælp i krisen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.05",
+      "difficulty": "expert",
+      "question": "Hvem var Danmarks statsminister fra november 1942 til august 1943?",
+      "correct": "Erik Scavenius",
+      "wrong": ["Vilhelm Buhl", "Thorvald Stauning", "Knud Kristensen"],
+      "explanation": "Scavenius havde været udenrigsminister siden 1940 og førte samarbejdspolitikken videre. Efter krigen blev han kritiseret hårdt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.06",
+      "difficulty": "expert",
+      "question": "Hvad kaldes krisen i 1942, da Hitler blev vred over Christian 10.'s korte svar på en fødselsdagshilsen?",
+      "correct": "Telegramkrisen",
+      "wrong": ["Påskekrisen", "Augustkrisen", "Kanslerkrisen"],
+      "explanation": "Kongen svarede kun med et kort tak. Hitler kaldte sin udsending hjem, sendte en ny repræsentant og krævede en ny regering.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.07",
+      "difficulty": "expert",
+      "question": "Hvem var tysk rigsbefuldmægtiget i Danmark fra november 1942 til besættelsens slutning?",
+      "correct": "Werner Best",
+      "wrong": ["Cécil von Renthe-Fink", "Hermann Göring", "Joachim von Ribbentrop"],
+      "explanation": "Best var jurist og SS-officer. Efter krigen blev han dømt for sin rolle i Danmark.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.08",
+      "difficulty": "expert",
+      "question": "Hvilken skole ramte britiske fly ved en fejl, da de i marts 1945 angreb Gestapos hovedkvarter i København?",
+      "correct": "Den Franske Skole",
+      "wrong": ["Metropolitanskolen", "Sankt Petri Skole", "Efterslægten"],
+      "explanation": "Bomberne faldt den 21. marts 1945 på skolen på Frederiksberg og dræbte mange børn og voksne. Målet var Shellhuset.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.09",
+      "difficulty": "expert",
+      "question": "Hvilke to byer på Bornholm blev bombet af sovjetiske fly den 7. og 8. maj 1945?",
+      "correct": "Rønne og Nexø",
+      "wrong": ["Allinge og Svaneke", "Hasle og Aakirkeby", "Gudhjem og Østermarie"],
+      "explanation": "Tyskerne på Bornholm ville ikke overgive sig til russerne. Sovjetiske tropper besatte øen og blev der til april 1946.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.10",
+      "difficulty": "expert",
+      "question": "Hvilken britisk feltmarskal tog den 4. maj 1945 imod den tyske overgivelse i Nordvesttyskland, Holland og Danmark?",
+      "correct": "Bernard Montgomery",
+      "wrong": ["Alan Brooke", "Harold Alexander", "Bernard Freyberg"],
+      "explanation": "Overgivelsen skete på Lüneburger Heide. Den trådte i kraft næste morgen klokken 8, og dermed var Danmark befriet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.11",
+      "difficulty": "expert",
+      "question": "Hvilket dæknavn brugte modstandsmanden Bent Faurschou-Hviid?",
+      "correct": "Flammen",
+      "wrong": ["Citronen", "Ørnen", "Skyggen"],
+      "explanation": "Flammen og Citronen var en berømt duo i Holger Danske-gruppen og stod bag mange aktioner mod stikkere. Flammen faldt i oktober 1944.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.12",
+      "difficulty": "expert",
+      "question": "Hvilken præst og dramatiker fra Vedersø blev myrdet af en tysk terrorgruppe i januar 1944?",
+      "correct": "Kaj Munk",
+      "wrong": ["N.F.S. Grundtvig", "Martin A. Hansen", "Johannes V. Jensen"],
+      "explanation": "Munk skrev skuespil som Ordet og prædikede mod besættelsen. Hans lig blev fundet i en grøft ved Silkeborg den 5. januar 1944.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.13",
+      "difficulty": "expert",
+      "question": "Hvem var statsminister, da Danmark blev medlem af NATO i 1949?",
+      "correct": "Hans Hedtoft",
+      "wrong": ["Vilhelm Buhl", "Knud Kristensen", "H.C. Hansen"],
+      "explanation": "Hedtoft var socialdemokrat og statsminister fra 1947 til 1950 og igen fra 1953 til sin død i 1955.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.14",
+      "difficulty": "expert",
+      "question": "Hvilket kammer i Rigsdagen blev afskaffet ved grundlovsændringen i 1953?",
+      "correct": "Landstinget",
+      "wrong": ["Folketinget", "Højesteret", "Statsrådet"],
+      "explanation": "Fra 1953 har Danmark kun haft ét kammer, Folketinget.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.15",
+      "difficulty": "expert",
+      "question": "Hvad gjorde grundlovsændringen i 1953 muligt for kongehuset?",
+      "correct": "At en datter kan arve tronen",
+      "wrong": [
+        "At kongen kan afskedige regeringen",
+        "At kongen kan lave love selv",
+        "At Folketinget vælger kongen"
+      ],
+      "explanation": "Den nye tronfølgelov gav en datter ret til tronen, hvis kongen ingen sønner havde. Derfor kunne Margrethe 2. blive dronning i 1972.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.16",
+      "difficulty": "expert",
+      "question": "Hvilke to lande blev medlem af EF sammen med Danmark den 1. januar 1973?",
+      "correct": "Storbritannien og Irland",
+      "wrong": ["Norge og Sverige", "Spanien og Portugal", "Grækenland og Italien"],
+      "explanation": "Norge sagde nej ved en folkeafstemning i 1972, så kun tre nye medlemmer kom ind.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.17",
+      "difficulty": "expert",
+      "question": "Hvad kaldes folketingsvalget i december 1973, hvor mange vælgere pludselig skiftede parti?",
+      "correct": "Jordskredsvalget",
+      "wrong": ["Stormvalget", "Orkanvalget", "Flodbølgevalget"],
+      "explanation": "Valget den 4. december 1973 slog de gamle partier tilbage. Mogens Glistrups Fremskridtsparti blev landets næststørste.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.18",
+      "difficulty": "expert",
+      "question": "Hvilken statsminister trådte tilbage dagen efter folkeafstemningen om EF i 1972?",
+      "correct": "Jens Otto Krag",
+      "wrong": ["Anker Jørgensen", "Poul Hartling", "Viggo Kampmann"],
+      "explanation": "Krag havde ført kampen for et dansk medlemskab. Han gik overraskende af den 3. oktober 1972.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.19",
+      "difficulty": "expert",
+      "question": "Hvor mange forbehold fik Danmark ved EU-topmødet i Edinburgh i december 1992?",
+      "correct": "Fire",
+      "wrong": ["To", "Tre", "Seks"],
+      "explanation": "Forbeholdene gjaldt den fælles mønt, forsvaret, retspolitikken og unionsborgerskabet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.20",
+      "difficulty": "expert",
+      "question": "Hvilken polsk fagforening, ledet af Lech Wałęsa, opstod i 1980 ved værftet i Gdańsk?",
+      "correct": "Solidaritet",
+      "wrong": ["Frihed", "Enhed", "Brødre"],
+      "explanation": "Solidaritet blev den første frie fagforening i et kommunistisk land i Østeuropa. Den spillede en stor rolle for kommunismens fald.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.21",
+      "difficulty": "expert",
+      "question": "Hvilken by var centrum for oprøret mod sovjetstyret i 1956?",
+      "correct": "Budapest",
+      "wrong": ["Prag", "Warszawa", "Bukarest"],
+      "explanation": "Sovjetiske kampvogne slog oprøret ned i november 1956. Mange ungarere flygtede til Vesten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.22",
+      "difficulty": "expert",
+      "question": "Hvem ledte Tjekkoslovakiet under Pragerforåret i 1968?",
+      "correct": "Alexander Dubček",
+      "wrong": ["Václav Havel", "Lech Wałęsa", "Imre Nagy"],
+      "explanation": "Dubček ville give kommunismen et mere menneskeligt ansigt. I august 1968 rykkede tropper fra Sovjetunionen og flere andre østlande ind i landet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.23",
+      "difficulty": "expert",
+      "question": "Hvad hed den østeuropæiske militæralliance, som Sovjetunionen dannede i 1955 som svar på NATO?",
+      "correct": "Warszawapagten",
+      "wrong": ["Hansaforbundet", "Den Hellige Alliance", "Kalmarunionen"],
+      "explanation": "Pagten omfattede bl.a. Polen, Østtyskland og Tjekkoslovakiet. Den blev opløst i 1991.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.24",
+      "difficulty": "expert",
+      "question": "Ved hvilken breddegrad blev Korea i 1945 delt i en sovjetisk og en amerikansk zone?",
+      "correct": "38. breddegrad",
+      "wrong": ["17. breddegrad", "49. breddegrad", "60. breddegrad"],
+      "explanation": "Delingen førte til to koreanske stater. Koreakrigen begyndte i 1950, da Nordkorea angreb over grænsen, og varede til 1953.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.25",
+      "difficulty": "expert",
+      "question": "Hvilken kanal nationaliserede Egypten i 1956, hvilket førte til en krise med Storbritannien, Frankrig og Israel?",
+      "correct": "Suezkanalen",
+      "wrong": ["Panamakanalen", "Kielerkanalen", "Korinthkanalen"],
+      "explanation": "De tre lande angreb Egypten, men blev tvunget til at trække sig tilbage, bl.a. på grund af pres fra USA og Sovjetunionen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.26",
+      "difficulty": "expert",
+      "question": "Hvem blev i 1957 leder af Ghana, da landet blev uafhængigt af Storbritannien?",
+      "correct": "Kwame Nkrumah",
+      "wrong": ["Nelson Mandela", "Jomo Kenyatta", "Julius Nyerere"],
+      "explanation": "Ghana var den første britiske koloni syd for Sahara, der blev selvstændig. Nkrumah blev landets første leder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.27",
+      "difficulty": "expert",
+      "question": "Hvilket sted i Nordvietnam blev i 1954 skueplads for Frankrigs afgørende nederlag i Indokina?",
+      "correct": "Dien Bien Phu",
+      "wrong": ["Haiphong", "Hué", "Da Nang"],
+      "explanation": "Vietnamesiske tropper omringede den franske base og tvang den til at overgive sig. Frankrig trak sig derefter ud af Indokina.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.28",
+      "difficulty": "expert",
+      "question": "Hvem blev Congos første statsminister, da landet blev uafhængigt af Belgien i 1960?",
+      "correct": "Patrice Lumumba",
+      "wrong": ["Mobutu Sese Seko", "Jomo Kenyatta", "Haile Selassie"],
+      "explanation": "Lumumba blev afsat efter få måneder og dræbt i 1961. Mobutu kom senere til magten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.29",
+      "difficulty": "expert",
+      "question": "Hvem blev i 1923 første præsident i den nye Republik Tyrkiet?",
+      "correct": "Mustafa Kemal Atatürk",
+      "wrong": ["Sultan Abdul Hamid 2.", "Reza Shah", "Gamal Abdel Nasser"],
+      "explanation": "Atatürk betyder 'tyrkernes fader'. Han indførte bl.a. det latinske alfabet i 1928 og stemmeret for kvinder i 1934.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.30",
+      "difficulty": "expert",
+      "question": "Hvad kaldes begivenheden i oktober 1922, der førte Mussolini til magten i Italien?",
+      "correct": "Marchen mod Rom",
+      "wrong": ["Opstanden i Napoli", "Revolutionen i Milano", "Besættelsen af Venedig"],
+      "explanation": "Tusindvis af fascister marcherede mod hovedstaden. Kong Viktor Emanuel 3. udnævnte derefter Mussolini til regeringsleder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.31",
+      "difficulty": "expert",
+      "question": "Hvilken general vandt den spanske borgerkrig, der varede fra 1936 til 1939?",
+      "correct": "Francisco Franco",
+      "wrong": ["Benito Mussolini", "Miguel Primo de Rivera", "António Salazar"],
+      "explanation": "Franco fik hjælp af Tyskland og Italien, mens Sovjetunionen støttede regeringen. Han styrede Spanien som diktator til sin død i 1975.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.32",
+      "difficulty": "expert",
+      "question": "Hvad kaldes natten mellem 9. og 10. november 1938, hvor nazister angreb synagoger og jødiske forretninger i Tyskland?",
+      "correct": "Krystalnatten",
+      "wrong": ["Valborgsnatten", "De lange knives nat", "Sankthansnatten"],
+      "explanation": "Navnet kommer af alt det knuste glas på gaderne. Natten blev et vendepunkt i forfølgelsen af jøderne i Tyskland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.33",
+      "difficulty": "expert",
+      "question": "Hvilken tjekkoslovakisk region afstod stormagterne i 1938 til Tyskland ved Münchenaftalen?",
+      "correct": "Sudeterlandet",
+      "wrong": ["Slovakiet", "Alsace", "Sydtyrol"],
+      "explanation": "Storbritannien og Frankrig gik med til at afstå området for at undgå krig. Alligevel rykkede Tyskland ind i Prag i marts 1939.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.34",
+      "difficulty": "expert",
+      "question": "I hvilken by på Krim mødtes Churchill, Roosevelt og Stalin i februar 1945?",
+      "correct": "Jalta",
+      "wrong": ["Odessa", "Sevastopol", "Jerevan"],
+      "explanation": "De aftalte at dele Tyskland i besættelseszoner og at holde frie valg i Østeuropa. Det sidste blev aldrig overholdt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.35",
+      "difficulty": "expert",
+      "question": "Hvilket tysk luftskib brændte i 1937, da det skulle lande i New Jersey?",
+      "correct": "Hindenburg",
+      "wrong": ["Graf Zeppelin", "Norge", "Italia"],
+      "explanation": "Skibet var fyldt med brændbar brint. 36 mennesker omkom, og ulykken fik folk til at miste tilliden til luftskibe.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.36",
+      "difficulty": "expert",
+      "question": "Hvilken irsk by var skueplads for påskeopstanden i 1916?",
+      "correct": "Dublin",
+      "wrong": ["Cork", "Belfast", "Galway"],
+      "explanation": "Irske oprørere besatte vigtige bygninger i byen i en uge. Briterne slog opstanden ned og henrettede lederne, hvilket gjorde mange irere endnu mere vrede.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.37",
+      "difficulty": "expert",
+      "question": "I hvilket år fik kvinder stemmeret ved Schweiz' nationale valg?",
+      "correct": "1971",
+      "wrong": ["1921", "1946", "1989"],
+      "explanation": "Schweiz var et af de sidste lande i Europa, der gav kvinder stemmeret ved nationale valg.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.38",
+      "difficulty": "expert",
+      "question": "Hvilken rumænsk diktator blev afsat og henrettet i december 1989?",
+      "correct": "Nicolae Ceaușescu",
+      "wrong": ["Josip Broz Tito", "Enver Hoxha", "Todor Zjivkov"],
+      "explanation": "Folkelige protester spredte sig hurtigt, og hæren vendte sig mod ham. Han havde styret Rumænien siden 1965.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.39",
+      "difficulty": "expert",
+      "question": "Hvilket land overtog i 1941 beskyttelsen af Grønland efter en aftale med Danmarks gesandt i Washington?",
+      "correct": "USA",
+      "wrong": ["Canada", "Storbritannien", "Island"],
+      "explanation": "Grønland var afskåret fra Danmark under besættelsen. USA byggede baser og sikrede forsyninger til øen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.twentieth-century.expert.40",
+      "difficulty": "expert",
+      "question": "Hvilket amerikansk bombefly med atomvåben styrtede i 1968 ned på havisen ved Thule i Grønland?",
+      "correct": "B-52",
+      "wrong": ["B-17", "B-29", "F-16"],
+      "explanation": "Bombernes almindelige sprængstof eksploderede, men der kom ingen atomeksplosion. Plutonium blev spredt over isen, og et stort oprydningsarbejde fulgte.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    }
+  ]
+}

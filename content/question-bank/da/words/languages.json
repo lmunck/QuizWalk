@@ -1,0 +1,1175 @@
+{
+  "category": "words",
+  "subcategory": "languages",
+  "lang": "da",
+  "questions": [
+    {
+      "id": "da.words.languages.kids.01",
+      "difficulty": "kids",
+      "question": "Hvilket sprog taler man i Paris?",
+      "correct": "Fransk",
+      "wrong": ["Spansk", "Italiensk", "Tysk"],
+      "explanation": "Paris er Frankrigs hovedstad. Fransk er udviklet af latin, ligesom spansk og italiensk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.kids.02",
+      "difficulty": "kids",
+      "question": "Hvilket sprog taler man i Mexico?",
+      "correct": "Spansk",
+      "wrong": ["Portugisisk", "Italiensk", "Fransk"],
+      "explanation": "Spansk kom til Mexico med spanierne i 1500-tallet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.kids.03",
+      "difficulty": "kids",
+      "question": "Hvilket sprog taler man i Brasilien?",
+      "correct": "Portugisisk",
+      "wrong": ["Spansk", "Fransk", "Engelsk"],
+      "explanation": "Brasilien var en koloni under Portugal, og derfor taler brasilianerne portugisisk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.kids.04",
+      "difficulty": "kids",
+      "question": "Hvilket sprog taler man i Østrig?",
+      "correct": "Tysk",
+      "wrong": ["Fransk", "Spansk", "Polsk"],
+      "explanation": "Østrigerne taler tysk, men med en lidt anden udtale og nogle andre ord end i Tyskland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.kids.05",
+      "difficulty": "kids",
+      "question": "Hvilket sprog taler man i Rom?",
+      "correct": "Italiensk",
+      "wrong": ["Latin", "Græsk", "Spansk"],
+      "explanation": "Italiensk er udviklet af det latin, romerne talte, men latin selv tales ikke som dagligsprog.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.kids.06",
+      "difficulty": "kids",
+      "question": "Hvilket sprog taler man i Athen?",
+      "correct": "Græsk",
+      "wrong": ["Italiensk", "Spansk", "Fransk"],
+      "explanation": "Athen er Grækenlands hovedstad. Græsk har været et skriftsprog i over 3.000 år.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.kids.07",
+      "difficulty": "kids",
+      "question": "Hvilket sprog taler man i Tokyo?",
+      "correct": "Japansk",
+      "wrong": ["Koreansk", "Kinesisk", "Thai"],
+      "explanation": "Tokyo er Japans hovedstad. Japansk er ikke i familie med kinesisk, selv om det har lånt mange ord derfra.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.kids.08",
+      "difficulty": "kids",
+      "question": "Hvilket sprog taler man i Istanbul?",
+      "correct": "Tyrkisk",
+      "wrong": ["Græsk", "Russisk", "Italiensk"],
+      "explanation": "Istanbul ligger i Tyrkiet. Tyrkisk bygger ordene af små endelser, der sættes efter hinanden på stammen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.kids.09",
+      "difficulty": "kids",
+      "question": "Hvilket sprog taler man i Oslo?",
+      "correct": "Norsk",
+      "wrong": ["Svensk", "Finsk", "Islandsk"],
+      "explanation": "Oslo er Norges hovedstad. Norsk ligner dansk så meget, at mange danskere kan forstå det.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.kids.10",
+      "difficulty": "kids",
+      "question": "Hvilket sprog taler inuitterne i Nuuk?",
+      "correct": "Grønlandsk",
+      "wrong": ["Færøsk", "Islandsk", "Samisk"],
+      "explanation": "Nuuk er Grønlands hovedstad. Grønlandsk er et inuitsprog og ligner slet ikke dansk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.kids.11",
+      "difficulty": "kids",
+      "question": "Hvordan siger man ”tak” på tysk?",
+      "correct": "Danke",
+      "wrong": ["Merci", "Gracias", "Grazie"],
+      "explanation": "Danke betyder tak, og ordet ligner det danske ”tak”.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.kids.12",
+      "difficulty": "kids",
+      "question": "Hvordan siger man ”tak” på engelsk?",
+      "correct": "Thank you",
+      "wrong": ["Please", "Sorry", "Hello"],
+      "explanation": "Please betyder ”vær så venlig”, og sorry betyder ”undskyld”.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.kids.13",
+      "difficulty": "kids",
+      "question": "På hvilket sprog siger man ”gracias” for tak?",
+      "correct": "Spansk",
+      "wrong": ["Italiensk", "Tysk", "Fransk"],
+      "explanation": "Gracias er spansk. På italiensk siger man grazie, og på fransk merci.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.kids.14",
+      "difficulty": "kids",
+      "question": "Hvordan siger franskmænd ”goddag”?",
+      "correct": "Bonjour",
+      "wrong": ["Hola", "Ciao", "Guten Tag"],
+      "explanation": "Bonjour er sammensat af ord, der betyder ”god” og ”dag”.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.kids.15",
+      "difficulty": "kids",
+      "question": "På hvilket sprog siger man ”ciao” som hilsen?",
+      "correct": "Italiensk",
+      "wrong": ["Spansk", "Fransk", "Tysk"],
+      "explanation": "Ciao bruges både som hej og som farvel.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.kids.16",
+      "difficulty": "kids",
+      "question": "Hvad siger tyskerne for ”nej”?",
+      "correct": "Nein",
+      "wrong": ["Non", "Njet", "Nem"],
+      "explanation": "Nein lyder næsten som det danske nej. Non er fransk, njet er russisk, og nem er ungarsk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.kids.17",
+      "difficulty": "kids",
+      "question": "På hvilket sprog siger man ”tack” for tak?",
+      "correct": "Svensk",
+      "wrong": ["Finsk", "Tysk", "Fransk"],
+      "explanation": "Svenskerne siger tack, nordmændene takk og danskerne tak.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.kids.18",
+      "difficulty": "kids",
+      "question": "Hvad bruger mange døve til at tale med hinanden?",
+      "correct": "Tegnsprog",
+      "wrong": ["Morsekode", "Punktskrift", "Fløjtesprog"],
+      "explanation": "Tegnsprog bruger hænder, ansigt og krop og er et rigtigt sprog med egen grammatik.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.kids.19",
+      "difficulty": "kids",
+      "question": "Hvad kalder man det sprog, man først lærer som barn derhjemme?",
+      "correct": "Modersmål",
+      "wrong": ["Fremmedsprog", "Dialekt", "Tegnsprog"],
+      "explanation": "Et modersmål kan også være to sprog, hvis man vokser op med dem begge.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.kids.20",
+      "difficulty": "kids",
+      "question": "Hvad kalder man en lokal måde at tale på, fx jysk eller bornholmsk?",
+      "correct": "Dialekt",
+      "wrong": ["Ordsprog", "Kodesprog", "Stavelse"],
+      "explanation": "En dialekt har egne ord og en særlig udtale, men man kan som regel forstå hinanden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.kids.21",
+      "difficulty": "kids",
+      "question": "Hvad er særligt ved mange ord på grønlandsk?",
+      "correct": "De kan være meget lange",
+      "wrong": ["De har kun to bogstaver", "De er de samme som på dansk", "De har ingen vokaler"],
+      "explanation": "Grønlandsk sætter mange endelser på ét ord, så ét ord kan svare til en hel sætning på dansk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.kids.22",
+      "difficulty": "kids",
+      "question": "Hvilket af disse sprog blev opfundet af én bestemt person?",
+      "correct": "Esperanto",
+      "wrong": ["Latin", "Græsk", "Svensk"],
+      "explanation": "Esperanto blev lavet i 1887, så folk fra forskellige lande kunne tale sammen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.kids.23",
+      "difficulty": "kids",
+      "question": "Hvilke to sprog har Canada som officielle sprog?",
+      "correct": "Engelsk og fransk",
+      "wrong": ["Engelsk og spansk", "Fransk og tysk", "Engelsk og hollandsk"],
+      "explanation": "Fransk tales især i provinsen Quebec.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.kids.24",
+      "difficulty": "kids",
+      "question": "Hvad kalder man en person, der oversætter, hvad folk siger, til et andet sprog?",
+      "correct": "Tolk",
+      "wrong": ["Tolder", "Tandlæge", "Tegner"],
+      "explanation": "En tolk oversætter det, folk siger. En oversætter arbejder mest med skrevne tekster.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.kids.25",
+      "difficulty": "kids",
+      "question": "Hvad slår man op i for at finde ud af, hvad et svært udtryk betyder?",
+      "correct": "Ordbog",
+      "wrong": ["Atlas", "Kogebog", "Telefonbog"],
+      "explanation": "Der findes også ordbøger, der oversætter ord fra ét sprog til et andet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.kids.26",
+      "difficulty": "kids",
+      "question": "Hvordan siger man ”ja” på fransk?",
+      "correct": "Oui",
+      "wrong": ["Sí", "Da", "Yes"],
+      "explanation": "Oui udtales omtrent ”vi”.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.kids.27",
+      "difficulty": "kids",
+      "question": "Hvad hedder ”mor” på tysk?",
+      "correct": "Mutter",
+      "wrong": ["Madre", "Mère", "Moeder"],
+      "explanation": "Madre er spansk og italiensk, mère er fransk, og moeder er hollandsk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.kids.28",
+      "difficulty": "kids",
+      "question": "Hvad hedder ”hest” på engelsk?",
+      "correct": "Horse",
+      "wrong": ["Cow", "Pig", "Sheep"],
+      "explanation": "Cow er ko, pig er gris og sheep er får.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.kids.29",
+      "difficulty": "kids",
+      "question": "Hvilken hilsen bruger både danskere og svenskere?",
+      "correct": "Hej",
+      "wrong": ["Hola", "Bonjour", "Ciao"],
+      "explanation": "Svenskerne skriver og siger også hej.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.kids.30",
+      "difficulty": "kids",
+      "question": "Hvordan siger man ”godnat” på engelsk?",
+      "correct": "Good night",
+      "wrong": ["Good morning", "Good luck", "Goodbye"],
+      "explanation": "Night er nat, og morning er morgen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.kids.31",
+      "difficulty": "kids",
+      "question": "Hvad betyder det tyske ”Auf Wiedersehen”?",
+      "correct": "Farvel",
+      "wrong": ["Velkommen", "Tak", "Godnat"],
+      "explanation": "Auf Wiedersehen betyder egentlig ”på gensyn”.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.kids.32",
+      "difficulty": "kids",
+      "question": "Hvad hedder ”undskyld” på tysk?",
+      "correct": "Entschuldigung",
+      "wrong": ["Danke", "Tschüss", "Guten Tag"],
+      "explanation": "Entschuldigung bruges, når man vil sige undskyld eller henvende sig høfligt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.kids.33",
+      "difficulty": "kids",
+      "question": "Hvordan siger man ”hej” på spansk?",
+      "correct": "Hola",
+      "wrong": ["Bonjour", "Guten Tag", "Hello"],
+      "explanation": "Hola udtales med stum h.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.kids.34",
+      "difficulty": "kids",
+      "question": "Hvilket sprog taler man i Reykjavík?",
+      "correct": "Islandsk",
+      "wrong": ["Norsk", "Færøsk", "Dansk"],
+      "explanation": "Reykjavík er Islands hovedstad, og islændingene har deres eget sprog.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.kids.35",
+      "difficulty": "kids",
+      "question": "Hvilket sprog taler man i Amsterdam?",
+      "correct": "Hollandsk",
+      "wrong": ["Tysk", "Fransk", "Dansk"],
+      "explanation": "Hollandsk kaldes også nederlandsk. Det ligner både tysk og engelsk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.kids.36",
+      "difficulty": "kids",
+      "question": "Hvad hedder ”hund” på engelsk?",
+      "correct": "Dog",
+      "wrong": ["Cat", "Fox", "Cow"],
+      "explanation": "Cat er kat, og fox er ræv.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.kids.37",
+      "difficulty": "kids",
+      "question": "Hvilket sprog taler man i Egypten?",
+      "correct": "Arabisk",
+      "wrong": ["Hebraisk", "Italiensk", "Tyrkisk"],
+      "explanation": "Arabisk er også sproget i mange andre lande i Mellemøsten og Nordafrika.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.01",
+      "difficulty": "mixed",
+      "question": "Hvilket nordisk sprog ligner mest det sprog, som vikingerne talte?",
+      "correct": "Islandsk",
+      "wrong": ["Dansk", "Svensk", "Norsk"],
+      "explanation": "Islandsk har ændret sig forholdsvis lidt siden middelalderen, så islændinge kan læse de gamle sagaer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.02",
+      "difficulty": "mixed",
+      "question": "Hvad hedder de to norske skriftsprog?",
+      "correct": "Bokmål og nynorsk",
+      "wrong": ["Østnorsk og vestnorsk", "Højnorsk og lavnorsk", "Dansknorsk og svensknorsk"],
+      "explanation": "Bokmål og nynorsk er ligestillede skriftsprog. Nynorsk bygger på norske dialekter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.03",
+      "difficulty": "mixed",
+      "question": "Hvilket sprog var Norges skriftsprog i flere hundrede år og ligger til grund for bokmål?",
+      "correct": "Dansk",
+      "wrong": ["Svensk", "Tysk", "Islandsk"],
+      "explanation": "Norge var forenet med Danmark indtil 1814, og bokmål er udviklet af det danske skriftsprog.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.04",
+      "difficulty": "mixed",
+      "question": "Hvilket af disse sprog tilhører en anden sprogfamilie end dansk, svensk og norsk?",
+      "correct": "Finsk",
+      "wrong": ["Islandsk", "Færøsk", "Tysk"],
+      "explanation": "Finsk er finsk-ugrisk, mens de andre er germanske. Finnerne har et helt andet sprog, selv om Finland ligger i Norden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.05",
+      "difficulty": "mixed",
+      "question": "Hvilke to nabosprog kan mange danskere forstå uden at have lært dem som fremmedsprog?",
+      "correct": "Svensk og norsk",
+      "wrong": ["Finsk og islandsk", "Tysk og hollandsk", "Færøsk og grønlandsk"],
+      "explanation": "Dansk, svensk og norsk ligner hinanden så meget, at mange kan tale hver sit sprog og forstå en hel del.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.06",
+      "difficulty": "mixed",
+      "question": "Hvilket af disse sprog sætter ligesom dansk den bestemte artikel bag på ordet, fx ”huset”?",
+      "correct": "Svensk",
+      "wrong": ["Engelsk", "Fransk", "Tysk"],
+      "explanation": "Svensk, norsk og islandsk har artiklen bagpå. Engelsk, fransk og tysk sætter den foran: the house, das Haus.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.07",
+      "difficulty": "mixed",
+      "question": "Tysk har tre grammatiske køn. Hvor mange har dansk?",
+      "correct": "To",
+      "wrong": ["Tre", "Fire", "Ét"],
+      "explanation": "Dansk har fælleskøn (en) og intetkøn (et). Tysk har hankøn, hunkøn og intetkøn: der, die, das.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.08",
+      "difficulty": "mixed",
+      "question": "Hvad bruges ”æ” til foran navneord i vestjysk, fx ”æ hus”?",
+      "correct": "Det gør ordet bestemt (”huset”)",
+      "wrong": ["Det gør ordet til flertal", "Det betyder ”lille”", "Det er et ord for ”mit”"],
+      "explanation": "Vestjysk æ svarer til den bestemte artikel, og man siger også æ bil og æ hund.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.09",
+      "difficulty": "mixed",
+      "question": "Hvilket sprog står færøsk nærmest?",
+      "correct": "Islandsk",
+      "wrong": ["Dansk", "Svensk", "Finsk"],
+      "explanation": "Færøsk og islandsk nedstammer begge fra oldnordisk og har bevaret mange gamle bøjninger.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.10",
+      "difficulty": "mixed",
+      "question": "Grønlandsk er i familie med sprog hos folk i Canada og Alaska. Hvad kaldes disse folk?",
+      "correct": "Inuit",
+      "wrong": ["Samer", "Maorier", "Aboriginere"],
+      "explanation": "Inuitsprogene tales i et bælte fra Grønland over Canada til Alaska.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.11",
+      "difficulty": "mixed",
+      "question": "Hvad gør islændingene typisk, når de skal have et ord for noget nyt?",
+      "correct": "De laver et nyt ord af gamle rødder",
+      "wrong": [
+        "De overtager ordet fra engelsk",
+        "De overtager ordet fra dansk",
+        "De bruger det latinske ord"
+      ],
+      "explanation": "Islændingene danner gerne nye ord af islandske ord i stedet for at låne, fx tölva for computer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.12",
+      "difficulty": "mixed",
+      "question": "Hvilke to sprog er nationalsprog i Finland ifølge grundloven?",
+      "correct": "Finsk og svensk",
+      "wrong": ["Finsk og russisk", "Finsk og engelsk", "Finsk og estisk"],
+      "explanation": "Finland hørte til Sverige indtil 1809, og et mindretal af finnerne har svensk som modersmål.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.13",
+      "difficulty": "mixed",
+      "question": "Hvad kan man sige om dansk tegnsprog og amerikansk tegnsprog?",
+      "correct": "De er to forskellige sprog",
+      "wrong": [
+        "Det er det samme sprog",
+        "Det ene er en dialekt af det andet",
+        "Kun tegnene for tal er forskellige"
+      ],
+      "explanation": "Hvert land har typisk sit eget tegnsprog, og døve fra forskellige lande kan ikke uden videre forstå hinanden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.14",
+      "difficulty": "mixed",
+      "question": "Hvilket sprog er det eneste officielle i Flandern i det nordlige Belgien?",
+      "correct": "Nederlandsk",
+      "wrong": ["Fransk", "Tysk", "Luxembourgsk"],
+      "explanation": "I Wallonien i det sydlige Belgien tales der mest fransk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.15",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes de sprog, der er udviklet af latin, fx fransk, spansk og italiensk?",
+      "correct": "Romanske sprog",
+      "wrong": ["Germanske sprog", "Slaviske sprog", "Keltiske sprog"],
+      "explanation": "Navnet kommer af Rom. Også portugisisk og rumænsk hører til de romanske sprog.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.16",
+      "difficulty": "mixed",
+      "question": "Hvilket af disse sprog er slavisk?",
+      "correct": "Tjekkisk",
+      "wrong": ["Ungarsk", "Rumænsk", "Litauisk"],
+      "explanation": "Ungarsk er finsk-ugrisk, rumænsk er romansk, og litauisk er baltisk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.17",
+      "difficulty": "mixed",
+      "question": "Hvilket af disse sprog er keltisk?",
+      "correct": "Walisisk",
+      "wrong": ["Baskisk", "Maltesisk", "Islandsk"],
+      "explanation": "Walisisk tales i Wales og er i familie med irsk og bretonsk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.18",
+      "difficulty": "mixed",
+      "question": "Hvilket europæisk sprog er afrikaans udviklet fra?",
+      "correct": "Nederlandsk",
+      "wrong": ["Tysk", "Engelsk", "Portugisisk"],
+      "explanation": "Hollandske bosættere kom til Sydafrika i 1600-tallet, og deres sprog udviklede sig til afrikaans.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.19",
+      "difficulty": "mixed",
+      "question": "Hvad kalder man et sprog, som folk med forskellige modersmål bruger til at tale sammen, fx swahili i Østafrika?",
+      "correct": "Lingua franca",
+      "wrong": ["Modersmål", "Dialekt", "Fagsprog"],
+      "explanation": "Udtrykket er italiensk for ”frankisk sprog” og var oprindelig navnet på et handelssprog i Middelhavet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.20",
+      "difficulty": "mixed",
+      "question": "Hvad kalder man et sprog som kinesisk, hvor stemmens melodi kan ændre et ords betydning?",
+      "correct": "Et tonesprog",
+      "wrong": ["Et kunstsprog", "Et dødt sprog", "Et tegnsprog"],
+      "explanation": "I kinesisk kan den samme stavelse betyde forskellige ting alt efter tonen. Thai er også et tonesprog.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.21",
+      "difficulty": "mixed",
+      "question": "Hvilket gammelt indisk sprog er i familie med bl.a. latin, græsk og dansk?",
+      "correct": "Sanskrit",
+      "wrong": ["Tamil", "Hebraisk", "Arabisk"],
+      "explanation": "Ligheden mellem sanskrit, græsk og latin var et vigtigt spor, da sprogforskere opdagede den indoeuropæiske sprogfamilie.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.22",
+      "difficulty": "mixed",
+      "question": "Hvilket europæisk sprog er officielt i både Angola og Mozambique?",
+      "correct": "Portugisisk",
+      "wrong": ["Fransk", "Spansk", "Nederlandsk"],
+      "explanation": "Begge lande var portugisiske kolonier.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.23",
+      "difficulty": "mixed",
+      "question": "Hvilket sprog, der ligner tysk, har jøder i Østeuropa traditionelt talt?",
+      "correct": "Jiddisch",
+      "wrong": ["Hebraisk", "Polsk", "Ungarsk"],
+      "explanation": "Jiddisch er udviklet af middelalderens tysk og har lånt ord fra hebraisk og slaviske sprog.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.24",
+      "difficulty": "mixed",
+      "question": "Hvilket sprog tales i Barcelona ved siden af spansk?",
+      "correct": "Catalansk",
+      "wrong": ["Baskisk", "Portugisisk", "Fransk"],
+      "explanation": "Catalansk er et romansk sprog og tales også i Andorra.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.25",
+      "difficulty": "mixed",
+      "question": "Hvilket af disse sprog er tættest beslægtet med dansk?",
+      "correct": "Tysk",
+      "wrong": ["Fransk", "Polsk", "Ungarsk"],
+      "explanation": "Dansk og tysk er begge germanske. Fransk er romansk, polsk slavisk og ungarsk finsk-ugrisk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.26",
+      "difficulty": "mixed",
+      "question": "I hvilket af disse lande taler man et sprog, der er nært beslægtet med finsk?",
+      "correct": "Estland",
+      "wrong": ["Letland", "Litauen", "Polen"],
+      "explanation": "Estisk og finsk er nære slægtninge inden for den finsk-ugriske sprogfamilie.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.27",
+      "difficulty": "mixed",
+      "question": "Åland hører til Finland. Hvilket sprog er øernes eneste officielle sprog?",
+      "correct": "Svensk",
+      "wrong": ["Finsk", "Dansk", "Estisk"],
+      "explanation": "Åland har selvstyre, og de fleste ålændinge har svensk som modersmål.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.28",
+      "difficulty": "mixed",
+      "question": "Hvilken af disse er en dansk dialekt?",
+      "correct": "Sønderjysk",
+      "wrong": ["Færøsk", "Frisisk", "Plattysk"],
+      "explanation": "Sønderjysk tales i Sønderjylland og hører til de jyske dialekter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.29",
+      "difficulty": "mixed",
+      "question": "Hvad betyder det grønlandske ord ”qujanaq”?",
+      "correct": "Tak",
+      "wrong": ["Hej", "Farvel", "Undskyld"],
+      "explanation": "Vil man sige mange tak, siger man qujanarsuaq.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.30",
+      "difficulty": "mixed",
+      "question": "På hvilket sprog siger man ”kiitos” for tak?",
+      "correct": "Finsk",
+      "wrong": ["Estisk", "Islandsk", "Færøsk"],
+      "explanation": "Kiitos betyder tak på finsk, som ikke ligner de andre nordiske sprog.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.31",
+      "difficulty": "mixed",
+      "question": "På hvilket sprog siger man ”obrigado”?",
+      "correct": "Portugisisk",
+      "wrong": ["Spansk", "Italiensk", "Rumænsk"],
+      "explanation": "Obrigado betyder tak, og kvinder siger obrigada.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.32",
+      "difficulty": "mixed",
+      "question": "På hvilket sprog siger man ”sayonara” for farvel?",
+      "correct": "Japansk",
+      "wrong": ["Koreansk", "Kinesisk", "Thai"],
+      "explanation": "Sayonara kan bruges, når man ikke ved, hvornår man ses igen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.33",
+      "difficulty": "mixed",
+      "question": "På hvilket sprog betyder ”shalom” både hej og fred?",
+      "correct": "Hebraisk",
+      "wrong": ["Hindi", "Græsk", "Tyrkisk"],
+      "explanation": "Shalom er hebraisk og bruges både som hilsen og som farvel.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.34",
+      "difficulty": "mixed",
+      "question": "Hvilket svensk landskab har en dialekt, der ligner dansk, fordi området engang hørte til Danmark?",
+      "correct": "Skåne",
+      "wrong": ["Småland", "Dalarna", "Lappland"],
+      "explanation": "Skåne var dansk indtil 1658, og skånsk lyder tættere på dansk end andre svenske dialekter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.35",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes den lille ”hakken” i stemmen, der skiller ”hund” fra ”hun”?",
+      "correct": "Stød",
+      "wrong": ["Tryk", "Pause", "Tonehøjde"],
+      "explanation": "Stødet er et særligt dansk træk, som hverken svensk eller norsk har.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.36",
+      "difficulty": "mixed",
+      "question": "Hvad kalder man en forsker, der undersøger sprog?",
+      "correct": "Lingvist",
+      "wrong": ["Geolog", "Botaniker", "Zoolog"],
+      "explanation": "Lingvist og sprogforsker betyder det samme.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.37",
+      "difficulty": "mixed",
+      "question": "Hvordan taler man ”silbo gomero” på den spanske ø La Gomera?",
+      "correct": "Man fløjter ordene",
+      "wrong": ["Man tegner i luften", "Man banker på sten", "Man synger i kor"],
+      "explanation": "Silbo gomero er fløjtet spansk, som øens beboere har brugt til at tale sammen over dybe kløfter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.38",
+      "difficulty": "mixed",
+      "question": "Hvad kalder grønlænderne selv deres sprog?",
+      "correct": "Kalaallisut",
+      "wrong": ["Inuktitut", "Yupik", "Aleutisk"],
+      "explanation": "Inuktitut tales i Canada, mens kalaallisut er grønlændernes sprog.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.39",
+      "difficulty": "mixed",
+      "question": "Hvilket opfundet sprog er lavet til Star Trek?",
+      "correct": "Klingon",
+      "wrong": ["Na’vi", "Dothraki", "Sindarin"],
+      "explanation": "Sprogforskeren Marc Okrand udviklede klingon med egen grammatik, og der findes en ordbog over det.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.mixed.40",
+      "difficulty": "mixed",
+      "question": "Hvilket sprog tales i den sydlige schweiziske kanton Ticino?",
+      "correct": "Italiensk",
+      "wrong": ["Fransk", "Tysk", "Rætoromansk"],
+      "explanation": "Ticino er den eneste kanton i Schweiz, hvor italiensk er eneste officielle sprog.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.01",
+      "difficulty": "expert",
+      "question": "Hvem samlede i 1800-tallet norske dialekter og skabte grundlaget for nynorsk?",
+      "correct": "Ivar Aasen",
+      "wrong": ["Henrik Ibsen", "Knud Knudsen", "Bjørnstjerne Bjørnson"],
+      "explanation": "Aasen rejste rundt i Norge og skrev dialekterne ned. Knud Knudsen arbejdede derimod på at gøre det danske skriftsprog mere norsk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.02",
+      "difficulty": "expert",
+      "question": "Hvad hed nynorsk, før det fik sit navn i 1929?",
+      "correct": "Landsmål",
+      "wrong": ["Riksmål", "Bokmål", "Samnorsk"],
+      "explanation": "Landsmål blev omdøbt til nynorsk i 1929, og samme år blev riksmål til bokmål.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.03",
+      "difficulty": "expert",
+      "question": "Hvem fastlagde i 1840’erne det færøske skriftsprog?",
+      "correct": "V.U. Hammershaimb",
+      "wrong": ["Jens Christian Svabo", "Christian Matras", "Ivar Aasen"],
+      "explanation": "Hammershaimb byggede stavemåden på oldnordisk og ordenes oprindelse frem for på udtalen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.04",
+      "difficulty": "expert",
+      "question": "Hvad kalder man et sprog som grønlandsk, hvor ét ord kan svare til en hel sætning?",
+      "correct": "Polysyntetisk",
+      "wrong": ["Isolerende", "Tonalt", "Kreolsk"],
+      "explanation": "I et polysyntetisk sprog sætter man mange betydningsdele sammen i ét langt ord.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.05",
+      "difficulty": "expert",
+      "question": "Hvilken sprogfamilie hører grønlandsk til?",
+      "correct": "Eskimo-aleutisk",
+      "wrong": ["Uralisk", "Algonkinsk", "Tungusisk"],
+      "explanation": "Familien dækker bl.a. grønlandsk og de beslægtede sprog i Canada, Alaska og Sibirien.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.06",
+      "difficulty": "expert",
+      "question": "Hvilket af disse sprog hører ligesom ungarsk til de finsk-ugriske sprog?",
+      "correct": "Samisk",
+      "wrong": ["Tyrkisk", "Rumænsk", "Slovakisk"],
+      "explanation": "Ungarsk er fjernt i familie med finsk, estisk og samisk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.07",
+      "difficulty": "expert",
+      "question": "Hvilken sproggruppe hører maltesisk til, selv om Malta ligger i Sydeuropa?",
+      "correct": "Semitisk",
+      "wrong": ["Romansk", "Germansk", "Slavisk"],
+      "explanation": "Maltesisk er udviklet af arabisk, men har lånt mange ord fra italiensk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.08",
+      "difficulty": "expert",
+      "question": "Hvem regnes for hovedmanden bag, at hebraisk igen blev et talesprog?",
+      "correct": "Eliezer Ben-Yehuda",
+      "wrong": ["Ludwik Zamenhof", "Theodor Herzl", "David Ben-Gurion"],
+      "explanation": "Ben-Yehuda arbejdede i slutningen af 1800-tallet for at gøre hebraisk til dagligsprog og lavede nye ord.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.09",
+      "difficulty": "expert",
+      "question": "Schweiz har tysk, fransk og italiensk som nationalsprog. Hvad hedder det fjerde?",
+      "correct": "Rætoromansk",
+      "wrong": ["Provencalsk", "Sardinsk", "Friulisk"],
+      "explanation": "Rætoromansk tales i kantonen Graubünden og er et romansk sprog.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.10",
+      "difficulty": "expert",
+      "question": "Hvilke to nordiske sprog har bevaret fire kasus i navneord, ligesom tysk?",
+      "correct": "Islandsk og færøsk",
+      "wrong": ["Dansk og svensk", "Norsk og dansk", "Svensk og norsk"],
+      "explanation": "De fire kasus er nominativ, akkusativ, dativ og genitiv. Dansk og svensk har mistet de fleste.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.11",
+      "difficulty": "expert",
+      "question": "Sprogforskere regner dansk for østnordisk. Hvilket af disse sprog hører også dertil?",
+      "correct": "Svensk",
+      "wrong": ["Islandsk", "Færøsk", "Finsk"],
+      "explanation": "Islandsk og færøsk regnes for vestnordiske, ofte også norsk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.12",
+      "difficulty": "expert",
+      "question": "Bornholmsk hører til en af de tre dialektgrupper i dansk. Hvilken?",
+      "correct": "Østdansk",
+      "wrong": ["Ømål", "Jysk", "Rigsdansk"],
+      "explanation": "Dialekterne deles ofte i jysk, ømål og østdansk. Til østdansk regnes bornholmsk og traditionelt også dialekterne i Skåne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.13",
+      "difficulty": "expert",
+      "question": "Hvilket sprog på kontinentet regnes for engelsks nærmeste slægtning?",
+      "correct": "Frisisk",
+      "wrong": ["Nederlandsk", "Tysk", "Dansk"],
+      "explanation": "Frisisk tales langs Nordsøkysten i Holland og Tyskland, bl.a. i Nordfrisland syd for grænsen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.14",
+      "difficulty": "expert",
+      "question": "Hvilket kunstsprog skabte en tysk præst i 1870’erne, før esperanto kom til?",
+      "correct": "Volapük",
+      "wrong": ["Ido", "Interlingua", "Klingon"],
+      "explanation": "På dansk har ordet volapyk fået betydningen noget uforståeligt vrøvl.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.15",
+      "difficulty": "expert",
+      "question": "Hvilket af disse sprog er et tonesprog?",
+      "correct": "Vietnamesisk",
+      "wrong": ["Mongolsk", "Tamil", "Tagalog"],
+      "explanation": "På vietnamesisk kan en stavelse have seks forskellige toner, og hver tone giver en ny betydning.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.16",
+      "difficulty": "expert",
+      "question": "Belgien har nederlandsk og fransk som officielle sprog. Hvad er det tredje?",
+      "correct": "Tysk",
+      "wrong": ["Luxembourgsk", "Engelsk", "Vallonsk"],
+      "explanation": "Tysk tales i et lille område i det østlige Belgien ved grænsen til Tyskland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.17",
+      "difficulty": "expert",
+      "question": "Hvad hedder det engelskbaserede sprog, som bruges som fælles sprog i Papua Ny Guinea?",
+      "correct": "Tok Pisin",
+      "wrong": ["Hiri Motu", "Swahili", "Afrikaans"],
+      "explanation": "Tok Pisin er opstået af engelsk blandet med lokale sprog og er et af landets officielle sprog.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.18",
+      "difficulty": "expert",
+      "question": "Hvad betyder det finske ord ”hän”?",
+      "correct": "Både ”han” og ”hun”",
+      "wrong": ["Kun ”han”", "Kun ”hun”", "Både ”vi” og ”de”"],
+      "explanation": "Finsk har ikke grammatisk køn, så ét ord dækker både han og hun.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.19",
+      "difficulty": "expert",
+      "question": "Hvilke to køn blev i dansk slået sammen til fælleskøn?",
+      "correct": "Hankøn og hunkøn",
+      "wrong": ["Hankøn og intetkøn", "Hunkøn og intetkøn", "Ental og flertal"],
+      "explanation": "Gammeldansk havde tre køn. I middelalderen faldt han- og hunkøn sammen til fælleskøn, så der er to tilbage.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.20",
+      "difficulty": "expert",
+      "question": "Hvad kaldes det skriftsprog, man i 1900-tallet ville skabe ved at forene bokmål og nynorsk?",
+      "correct": "Samnorsk",
+      "wrong": ["Riksmål", "Landsmål", "Dansknorsk"],
+      "explanation": "Samnorsk var politisk støttet, men blev opgivet, da mange modsatte sig det.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.21",
+      "difficulty": "expert",
+      "question": "Hvilket romansk sprog bevarede sefardiske jøder, efter at de blev fordrevet fra Spanien?",
+      "correct": "Ladino",
+      "wrong": ["Jiddisch", "Catalansk", "Latin"],
+      "explanation": "Ladino bygger på spansk fra 1400-tallet og har lånt ord fra hebraisk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.22",
+      "difficulty": "expert",
+      "question": "Hvilket af Spaniens sprog ligger tættest på portugisisk?",
+      "correct": "Galicisk",
+      "wrong": ["Baskisk", "Catalansk", "Aragonesisk"],
+      "explanation": "Galicisk og portugisisk var oprindelig det samme sprog.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.23",
+      "difficulty": "expert",
+      "question": "Hvilket sprog er indonesisk i høj grad bygget på?",
+      "correct": "Malajisk",
+      "wrong": ["Javanesisk", "Thai", "Tagalog"],
+      "explanation": "Malajisk var længe et fælles handelssprog i området, og indonesisk og malaysisk ligner hinanden meget.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.24",
+      "difficulty": "expert",
+      "question": "Hvilket af disse sprog er i nær familie med tyrkisk?",
+      "correct": "Aserbajdsjansk",
+      "wrong": ["Persisk", "Arabisk", "Kurdisk"],
+      "explanation": "Tyrkisk, aserbajdsjansk og usbekisk hører alle til turksprogene.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.25",
+      "difficulty": "expert",
+      "question": "Hvilket af disse sprog er nærmest beslægtet med arabisk?",
+      "correct": "Hebraisk",
+      "wrong": ["Persisk", "Tyrkisk", "Kurdisk"],
+      "explanation": "Arabisk og hebraisk er begge semitiske sprog.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.26",
+      "difficulty": "expert",
+      "question": "Hvilken gruppe af sprog hører swahili til?",
+      "correct": "Bantusprog",
+      "wrong": ["Semitiske sprog", "Berbersprog", "Kreolsprog"],
+      "explanation": "Swahili er bantu, men har lånt mange ord fra arabisk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.27",
+      "difficulty": "expert",
+      "question": "Hvilken sproggruppe hører litauisk og lettisk til?",
+      "correct": "Baltiske sprog",
+      "wrong": ["Slaviske sprog", "Germanske sprog", "Finsk-ugriske sprog"],
+      "explanation": "Estisk hører derimod til de finsk-ugriske sprog.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.28",
+      "difficulty": "expert",
+      "question": "Hvilket romansk sprog sætter ligesom dansk den bestemte artikel efter navneordet?",
+      "correct": "Rumænsk",
+      "wrong": ["Spansk", "Fransk", "Italiensk"],
+      "explanation": "På rumænsk er ulven lupul, hvor -ul er den bestemte artikel.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.29",
+      "difficulty": "expert",
+      "question": "Hvad hedder det slaviske mindretalssprog, som tales i Lausitz i det østlige Tyskland?",
+      "correct": "Sorbisk",
+      "wrong": ["Tjekkisk", "Slovakisk", "Kasjubisk"],
+      "explanation": "Sorbisk er et lille slavisk sprog, som har status som mindretalssprog i Tyskland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.30",
+      "difficulty": "expert",
+      "question": "Hvilket oprindeligt sprog er officielt i Paraguay sammen med spansk?",
+      "correct": "Guarani",
+      "wrong": ["Quechua", "Aymara", "Mapudungun"],
+      "explanation": "Guarani tales i Paraguay af langt flere end landets oprindelige folk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.31",
+      "difficulty": "expert",
+      "question": "Hvilket af disse sprog har tre grammatiske køn?",
+      "correct": "Islandsk",
+      "wrong": ["Dansk", "Svensk", "Finsk"],
+      "explanation": "Islandsk har han-, hun- og intetkøn ligesom tysk. Dansk og svensk har fælleskøn og intetkøn.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.32",
+      "difficulty": "expert",
+      "question": "Hvilken dansk sprogforsker påviste i begyndelsen af 1800-tallet, at oldnordisk er i familie med andre europæiske sprog?",
+      "correct": "Rasmus Rask",
+      "wrong": ["Otto Jespersen", "Vilhelm Thomsen", "Louis Hjelmslev"],
+      "explanation": "Rask regnes for en af grundlæggerne af den sammenlignende sprogvidenskab.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.33",
+      "difficulty": "expert",
+      "question": "Hvad kaldes det, at svensk og norsk har to forskellige ordmelodier, som kan skille ord fra hinanden?",
+      "correct": "Toneaccent",
+      "wrong": ["Stød", "Vokalharmoni", "Omlyd"],
+      "explanation": "Dansk har stød i stedet for toneaccent.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.34",
+      "difficulty": "expert",
+      "question": "Hvad kaldes det, når selvlydene i et ord og dets endelser skal passe sammen, som i finsk og ungarsk?",
+      "correct": "Vokalharmoni",
+      "wrong": ["Omlyd", "Ablyd", "Stød"],
+      "explanation": "På finsk hedder ”i huset” talossa, men ”i skoven” metsässä. Tyrkisk har også vokalharmoni.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.35",
+      "difficulty": "expert",
+      "question": "Hvilket europæisk sprog er officielt i Surinam i Sydamerika?",
+      "correct": "Nederlandsk",
+      "wrong": ["Spansk", "Portugisisk", "Engelsk"],
+      "explanation": "Surinam var en hollandsk koloni, og nederlandsk er administrationssprog.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.36",
+      "difficulty": "expert",
+      "question": "Hvad kalder man også plattysk, som tales i Nordtyskland?",
+      "correct": "Nedertysk",
+      "wrong": ["Højtysk", "Frisisk", "Jiddisch"],
+      "explanation": "Nedertysk ligger tættere på hollandsk og engelsk end standardtysk gør.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.37",
+      "difficulty": "expert",
+      "question": "Hvilket sprog ligner hindi så meget i dagligtalen, at talerne kan forstå hinanden?",
+      "correct": "Urdu",
+      "wrong": ["Tamil", "Persisk", "Tibetansk"],
+      "explanation": "Hindi og urdu har næsten de samme hverdagsord. Urdu bruges især i Pakistan.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.38",
+      "difficulty": "expert",
+      "question": "I hvilket mellemamerikansk land opstod et nyt tegnsprog blandt døve børn i 1970’erne og 1980’erne?",
+      "correct": "Nicaragua",
+      "wrong": ["Honduras", "Costa Rica", "Guatemala"],
+      "explanation": "Børnene på en ny skole for døve skabte selv et fælles tegnsprog, som sprogforskerne har fulgt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.languages.expert.39",
+      "difficulty": "expert",
+      "question": "Hvilket sprog er nærmest beslægtet med irsk?",
+      "correct": "Skotsk gælisk",
+      "wrong": ["Walisisk", "Bretonsk", "Islandsk"],
+      "explanation": "Irsk, skotsk gælisk og manx udgør de goideliske sprog. Walisisk og bretonsk er en anden gren.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    }
+  ]
+}

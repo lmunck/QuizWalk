@@ -1,12 +1,14 @@
 /**
- * Prompts for writing and checking questions (spec §8 "Question bank"). English only, British
- * spelling; only facts that stay true; a failed check drops the question.
+ * Prompts for writing and checking questions (spec §8 "Question bank"). Trivia is English, with
+ * British spelling (the Danish bank is written by Claude and imported); place questions are in
+ * the walk's quiz language. Only facts that stay true; a failed check drops the question.
  */
 import {
   categoryById,
   subcategoriesFor,
   type Difficulty,
   type PoolRef,
+  type QuizLang,
   type WrittenQuestion,
 } from '@qualk/shared';
 
@@ -77,11 +79,24 @@ The players are ${AUDIENCE[pool.difficulty]}.${family}
 Spread the questions over different parts of the topic, people, places and periods.${avoid}`;
 }
 
-export function placePrompt(name: string, text: string, lang: string, count: number): string {
+/**
+ * Asks for questions about a place from its article (`lang` is the article's language) in the
+ * walk's quiz language. Danish overrides the system prompt's "English" rule.
+ */
+export function placePrompt(
+  name: string,
+  text: string,
+  lang: string,
+  count: number,
+  quizLang: QuizLang = 'en',
+): string {
+  const source = lang === quizLang ? '' : ` The article is in the language with code "${lang}".`;
   const language =
-    lang === 'en'
-      ? ''
-      : ` The article is in the language with code "${lang}"; write the questions in English.`;
+    quizLang === 'da'
+      ? `${source} Write the questions, answers and explanations in Danish: natural, modern Danish for players in Denmark, with Danish number formats ("1.200"). This replaces the rule about English and British spelling.`
+      : lang === 'en'
+        ? ''
+        : `${source} Write the questions in English.`;
   return `Write ${count} questions about the place "${name}", for players standing next to it.
 
 Use only facts stated in the Wikipedia article below. Don't add facts from elsewhere.${language}
@@ -141,8 +156,17 @@ Check each question and return one verdict per question, with its index.
 ${listForCheck(questions)}`;
 }
 
-export function placeCheckPrompt(name: string, text: string, questions: WrittenQuestion[]): string {
-  return `These questions are about the place "${name}" and must be supported by the Wikipedia article below. A question also fails if the article does not state its answer.
+export function placeCheckPrompt(
+  name: string,
+  text: string,
+  questions: WrittenQuestion[],
+  quizLang: QuizLang = 'en',
+): string {
+  const language =
+    quizLang === 'da'
+      ? ' The questions are in Danish: a question also fails if its Danish is wrong or unclear.'
+      : '';
+  return `These questions are about the place "${name}" and must be supported by the Wikipedia article below. A question also fails if the article does not state its answer.${language}
 
 Article:
 """

@@ -9,6 +9,9 @@ Science, and Nature (mammals only). 2,259 questions in all. Space, Sport, Music,
 Food & drink, Art & books, Words & language, and Nature's other five subcategories are not written
 yet. _Local_ has no seed questions: they are written per place on a walk's first visit.
 
+**Danish** questions, written fresh in Danish from 2026-11-30, are in [`da/`](da/README.md), with
+the same categories and format plus `"lang": "da"`.
+
 ## Files
 
 One file per subcategory, at `<category>/<subcategory>.json`:

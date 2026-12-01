@@ -1,0 +1,1187 @@
+{
+  "category": "geography",
+  "subcategory": "countries-capitals",
+  "lang": "da",
+  "questions": [
+    {
+      "id": "da.geography.countries-capitals.kids.01",
+      "difficulty": "kids",
+      "question": "Hvad hedder Norges hovedstad?",
+      "correct": "Oslo",
+      "wrong": ["Bergen", "Trondheim", "Stavanger"],
+      "explanation": "Oslo ligger inderst i Oslofjorden. Bergen på vestkysten er en stor by, men ikke hovedstad.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.02",
+      "difficulty": "kids",
+      "question": "Hvad hedder Sveriges hovedstad?",
+      "correct": "Stockholm",
+      "wrong": ["Göteborg", "Malmø", "Uppsala"],
+      "explanation": "Stockholm ligger på en række øer, hvor søen Mälaren møder Østersøen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.03",
+      "difficulty": "kids",
+      "question": "Hvad hedder Finlands hovedstad?",
+      "correct": "Helsinki",
+      "wrong": ["Tampere", "Turku", "Oulu"],
+      "explanation": "Helsinki ligger ved Den Finske Bugt, lige over for Estlands hovedstad.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.04",
+      "difficulty": "kids",
+      "question": "Hvad hedder Islands hovedstad?",
+      "correct": "Reykjavík",
+      "wrong": ["Akureyri", "Keflavík", "Selfoss"],
+      "explanation": "Reykjavík ligger ved en bugt på Islands sydvestkyst. Byens huse varmes op med varmt vand fra undergrunden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.05",
+      "difficulty": "kids",
+      "question": "Hvad hedder Grønlands hovedstad?",
+      "correct": "Nuuk",
+      "wrong": ["Ilulissat", "Sisimiut", "Qaqortoq"],
+      "explanation": "Nuuk ligger på Grønlands vestkyst, ved mundingen af en lang fjord.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.06",
+      "difficulty": "kids",
+      "question": "Hvad hedder Færøernes hovedstad?",
+      "correct": "Tórshavn",
+      "wrong": ["Klaksvík", "Vestmanna", "Runavík"],
+      "explanation": "Tórshavn ligger på øen Streymoy og er Færøernes politiske centrum.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.07",
+      "difficulty": "kids",
+      "question": "København er hovedstad i hvilket land?",
+      "correct": "Danmark",
+      "wrong": ["Sverige", "Norge", "Tyskland"],
+      "explanation": "København ligger på det østlige Sjælland og på Amager, helt ud til Øresund.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.08",
+      "difficulty": "kids",
+      "question": "Hvad hedder hovedstaden i det land, som Danmark grænser op til mod syd?",
+      "correct": "Berlin",
+      "wrong": ["Hamborg", "München", "Wien"],
+      "explanation": "Berlin ligger i det østlige Tyskland, ikke langt fra grænsen til Polen. Hamborg og München er store byer, men ikke hovedstad.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.09",
+      "difficulty": "kids",
+      "question": "Hvad hedder Frankrigs hovedstad?",
+      "correct": "Paris",
+      "wrong": ["Lyon", "Marseille", "Nice"],
+      "explanation": "Paris ligger ved floden Seinen og har Eiffeltårnet midt i byen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.10",
+      "difficulty": "kids",
+      "question": "Hvilket land er London hovedstad i?",
+      "correct": "Storbritannien",
+      "wrong": ["Irland", "Holland", "Frankrig"],
+      "explanation": "London ligger ved Themsen og er hovedstad både i England og i hele Storbritannien.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.11",
+      "difficulty": "kids",
+      "question": "Hvad hedder Italiens hovedstad?",
+      "correct": "Rom",
+      "wrong": ["Milano", "Napoli", "Venedig"],
+      "explanation": "Rom kaldes 'den evige stad'. Inde i byen ligger den lille stat Vatikanstaten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.12",
+      "difficulty": "kids",
+      "question": "Hvad hedder Spaniens hovedstad?",
+      "correct": "Madrid",
+      "wrong": ["Barcelona", "Sevilla", "Valencia"],
+      "explanation": "Madrid ligger midt i Spanien, langt fra havet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.13",
+      "difficulty": "kids",
+      "question": "Moskva er hovedstad i hvilket land?",
+      "correct": "Rusland",
+      "wrong": ["Ukraine", "Polen", "Finland"],
+      "explanation": "Byen har navn efter floden Moskva, som løber gennem den. Midt i byen ligger Kreml.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.14",
+      "difficulty": "kids",
+      "question": "Hvad hedder Grækenlands hovedstad?",
+      "correct": "Athen",
+      "wrong": ["Thessaloniki", "Patras", "Korinth"],
+      "explanation": "Athen er en af Europas ældste byer. Ifølge sagnet har den navn efter gudinden Athene.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.15",
+      "difficulty": "kids",
+      "question": "Hvad hedder Østrigs hovedstad?",
+      "correct": "Wien",
+      "wrong": ["Salzburg", "Graz", "Innsbruck"],
+      "explanation": "Wien ligger ved Donau. Salzburg er kendt som Mozarts fødeby, men er ikke hovedstad.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.16",
+      "difficulty": "kids",
+      "question": "Hvad hedder Portugals hovedstad?",
+      "correct": "Lissabon",
+      "wrong": ["Porto", "Faro", "Braga"],
+      "explanation": "Lissabon ligger ved floden Tejo, tæt på Atlanterhavet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.17",
+      "difficulty": "kids",
+      "question": "Hvad hedder Belgiens hovedstad?",
+      "correct": "Bruxelles",
+      "wrong": ["Antwerpen", "Gent", "Brugge"],
+      "explanation": "Mange af EU's vigtigste institutioner, blandt andet Europa-Kommissionen, ligger i Bruxelles.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.18",
+      "difficulty": "kids",
+      "question": "Hvad hedder hovedstaden i Holland?",
+      "correct": "Amsterdam",
+      "wrong": ["Rotterdam", "Utrecht", "Eindhoven"],
+      "explanation": "Regeringen og parlamentet sidder i Haag, men hovedstaden er Amsterdam, som er bygget omkring mange kanaler.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.19",
+      "difficulty": "kids",
+      "question": "Hvad hedder Polens hovedstad?",
+      "correct": "Warszawa",
+      "wrong": ["Krakow", "Gdansk", "Poznan"],
+      "explanation": "Warszawa blev næsten jævnet med jorden under Anden Verdenskrig og bygget op igen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.20",
+      "difficulty": "kids",
+      "question": "Hvad hedder Tjekkiets hovedstad?",
+      "correct": "Prag",
+      "wrong": ["Brno", "Ostrava", "Olomouc"],
+      "explanation": "Prag kaldes 'de hundrede tårnes by' og ligger ved floden Moldau.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.21",
+      "difficulty": "kids",
+      "question": "Hvad hedder Irlands hovedstad?",
+      "correct": "Dublin",
+      "wrong": ["Cork", "Galway", "Limerick"],
+      "explanation": "Dublin ligger på Irlands østkyst, ud til Det Irske Hav.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.22",
+      "difficulty": "kids",
+      "question": "Hvad hedder Ungarns hovedstad?",
+      "correct": "Budapest",
+      "wrong": ["Debrecen", "Szeged", "Pécs"],
+      "explanation": "Navnet kommer af byerne Buda og Pest, der ligger på hver sin side af Donau.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.23",
+      "difficulty": "kids",
+      "question": "Washington, D.C. er hovedstad i hvilket land?",
+      "correct": "USA",
+      "wrong": ["Canada", "Mexico", "Storbritannien"],
+      "explanation": "Washington, D.C. ligger ikke i nogen delstat, men i sit eget distrikt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.24",
+      "difficulty": "kids",
+      "question": "Hvad hedder Argentinas hovedstad?",
+      "correct": "Buenos Aires",
+      "wrong": ["Rosario", "Córdoba", "Mendoza"],
+      "explanation": "Navnet betyder 'gode vinde' eller 'god luft'. Byen ligger ved den brede flodmunding Río de la Plata.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.25",
+      "difficulty": "kids",
+      "question": "Hvad hedder Japans hovedstad?",
+      "correct": "Tokyo",
+      "wrong": ["Osaka", "Kyoto", "Nagoya"],
+      "explanation": "Tokyo hed tidligere Edo og fik navnet Tokyo i 1868.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.26",
+      "difficulty": "kids",
+      "question": "Hvad hedder Kinas hovedstad?",
+      "correct": "Beijing",
+      "wrong": ["Shanghai", "Hongkong", "Guangzhou"],
+      "explanation": "Beijing ligger i det nordlige Kina. Shanghai er en kæmpeby ved kysten, men ikke hovedstad.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.27",
+      "difficulty": "kids",
+      "question": "Hvad hedder Thailands hovedstad?",
+      "correct": "Bangkok",
+      "wrong": ["Phuket", "Chiang Mai", "Pattaya"],
+      "explanation": "Bangkok ligger ved floden Chao Phraya. Phuket og Pattaya er kendte feriesteder, men ikke hovedstad.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.28",
+      "difficulty": "kids",
+      "question": "Hvad hedder Indiens hovedstad?",
+      "correct": "New Delhi",
+      "wrong": ["Agra", "Kolkata", "Chennai"],
+      "explanation": "New Delhi ligger sammen med den gamle by Delhi i det nordlige Indien.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.29",
+      "difficulty": "kids",
+      "question": "I hvilket land ligger byen Sydney?",
+      "correct": "Australien",
+      "wrong": ["New Zealand", "Storbritannien", "Sydafrika"],
+      "explanation": "Sydney ligger på Australiens østkyst og er kendt for sit operahus.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.30",
+      "difficulty": "kids",
+      "question": "I hvilket land ligger byen New York?",
+      "correct": "USA",
+      "wrong": ["Canada", "Storbritannien", "Mexico"],
+      "explanation": "New York ligger ved USA's østkyst, men er ikke landets hovedstad.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.31",
+      "difficulty": "kids",
+      "question": "I hvilket land ligger byen Kairo?",
+      "correct": "Egypten",
+      "wrong": ["Libyen", "Tyrkiet", "Saudi-Arabien"],
+      "explanation": "Kairo ligger ved Nilen, tæt på de store pyramider ved Giza.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.32",
+      "difficulty": "kids",
+      "question": "I hvilket land ligger byen Rio de Janeiro?",
+      "correct": "Brasilien",
+      "wrong": ["Argentina", "Portugal", "Chile"],
+      "explanation": "Rio er kendt for karnevalet og for Copacabana-stranden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.33",
+      "difficulty": "kids",
+      "question": "I hvilket land ligger byen Mumbai?",
+      "correct": "Indien",
+      "wrong": ["Pakistan", "Bangladesh", "Thailand"],
+      "explanation": "Mumbai ligger ved Det Arabiske Hav på Indiens vestkyst.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.34",
+      "difficulty": "kids",
+      "question": "På hvilket kontinent ligger Brasilien?",
+      "correct": "Sydamerika",
+      "wrong": ["Nordamerika", "Afrika", "Asien"],
+      "explanation": "Brasilien fylder næsten halvdelen af Sydamerika.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.35",
+      "difficulty": "kids",
+      "question": "På hvilket kontinent ligger Kina?",
+      "correct": "Asien",
+      "wrong": ["Afrika", "Europa", "Oceanien"],
+      "explanation": "Kina ligger i det østlige Asien, ud til Stillehavet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.36",
+      "difficulty": "kids",
+      "question": "På hvilket kontinent ligger Marokko?",
+      "correct": "Afrika",
+      "wrong": ["Europa", "Asien", "Sydamerika"],
+      "explanation": "Marokko ligger i det nordvestlige Afrika, kun få kilometer fra Spanien.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.37",
+      "difficulty": "kids",
+      "question": "Hvilket land ligger lige nord for USA?",
+      "correct": "Canada",
+      "wrong": ["Mexico", "Cuba", "Brasilien"],
+      "explanation": "Grænsen mellem USA og Canada er over 8.000 km lang.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.38",
+      "difficulty": "kids",
+      "question": "Hvilket kontinent er størst af areal?",
+      "correct": "Asien",
+      "wrong": ["Afrika", "Nordamerika", "Europa"],
+      "explanation": "Asien fylder næsten en tredjedel af alt land på jorden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.39",
+      "difficulty": "kids",
+      "question": "Hvilket af disse lande er størst af areal?",
+      "correct": "Kina",
+      "wrong": ["Japan", "Indien", "Cuba"],
+      "explanation": "Kina er et af verdens største lande. Japan består af mange øer og er meget mindre.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.kids.40",
+      "difficulty": "kids",
+      "question": "Hvilket af disse lande ligger på den sydlige halvkugle?",
+      "correct": "Australien",
+      "wrong": ["Canada", "Japan", "Mexico"],
+      "explanation": "Australien ligger syd for ækvator, så det er sommer dér, når det er vinter i Danmark.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.01",
+      "difficulty": "mixed",
+      "question": "Hvilken af disse nordiske hovedstæder ligger længst mod nord?",
+      "correct": "Reykjavík",
+      "wrong": ["Oslo", "Stockholm", "Helsinki"],
+      "explanation": "Reykjavík ligger omkring 64° nord. Oslo, Stockholm og Helsinki ligger alle omkring 60° nord.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.02",
+      "difficulty": "mixed",
+      "question": "Hvilken af disse nordiske hovedstæder ligger længst mod øst?",
+      "correct": "Helsinki",
+      "wrong": ["København", "Oslo", "Stockholm"],
+      "explanation": "Helsinki ligger omkring 25° øst. Stockholm ligger omkring 18° øst, Oslo og København ligger omkring 11-13° øst.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.03",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Australiens hovedstad?",
+      "correct": "Canberra",
+      "wrong": ["Sydney", "Melbourne", "Perth"],
+      "explanation": "Canberra blev bygget som hovedstad, fordi Sydney og Melbourne ikke kunne blive enige om, hvem der skulle have æren.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.04",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Canadas hovedstad?",
+      "correct": "Ottawa",
+      "wrong": ["Toronto", "Montreal", "Calgary"],
+      "explanation": "Ottawa ligger i provinsen Ontario, tæt ved grænsen til Quebec.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.05",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Tyrkiets hovedstad?",
+      "correct": "Ankara",
+      "wrong": ["Istanbul", "Izmir", "Antalya"],
+      "explanation": "Istanbul er meget større og mere kendt, men hovedstaden er Ankara midt inde i landet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.06",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Brasiliens hovedstad?",
+      "correct": "Brasília",
+      "wrong": ["Rio de Janeiro", "São Paulo", "Salvador"],
+      "explanation": "Brasília blev bygget fra grunden midt i landet og indviet i 1960.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.07",
+      "difficulty": "mixed",
+      "question": "Hvad hedder New Zealands hovedstad?",
+      "correct": "Wellington",
+      "wrong": ["Auckland", "Christchurch", "Hamilton"],
+      "explanation": "Wellington ligger på den sydlige spids af Nordøen, ved strædet mod Sydøen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.08",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Schweiz' hovedstad?",
+      "correct": "Bern",
+      "wrong": ["Zürich", "Genève", "Basel"],
+      "explanation": "Schweiz' grundlov nævner ingen hovedstad, men Bern er 'forbundsstad', hvor regering og parlament sidder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.09",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Nigerias hovedstad, som afløste Lagos i 1991?",
+      "correct": "Abuja",
+      "wrong": ["Kano", "Ibadan", "Port Harcourt"],
+      "explanation": "Abuja blev planlagt og bygget fra grunden midt i landet, mens Lagos ligger ude ved kysten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.10",
+      "difficulty": "mixed",
+      "question": "Seoul er hovedstad i hvilket land?",
+      "correct": "Sydkorea",
+      "wrong": ["Nordkorea", "Japan", "Kina"],
+      "explanation": "Seoul ligger tæt på grænsen til Nordkorea.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.11",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Vietnams hovedstad?",
+      "correct": "Hanoi",
+      "wrong": ["Ho Chi Minh-byen", "Da Nang", "Hue"],
+      "explanation": "Hanoi ligger ved Den Røde Flod i det nordlige Vietnam. Ho Chi Minh-byen i syd hed tidligere Saigon.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.12",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Filippinernes hovedstad?",
+      "correct": "Manila",
+      "wrong": ["Cebu", "Davao", "Baguio"],
+      "explanation": "Manila ligger på øen Luzon, den største ø i landet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.13",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Pakistans hovedstad?",
+      "correct": "Islamabad",
+      "wrong": ["Karachi", "Lahore", "Peshawar"],
+      "explanation": "Islamabad blev bygget som ny hovedstad i 1960'erne ved foden af bjergene i nord.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.14",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Irans hovedstad?",
+      "correct": "Teheran",
+      "wrong": ["Isfahan", "Shiraz", "Tabriz"],
+      "explanation": "Teheran ligger syd for Elburzbjergene i det nordlige Iran.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.15",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Iraks hovedstad?",
+      "correct": "Bagdad",
+      "wrong": ["Basra", "Mosul", "Erbil"],
+      "explanation": "Bagdad ligger ved floden Tigris.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.16",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Saudi-Arabiens hovedstad?",
+      "correct": "Riyadh",
+      "wrong": ["Mekka", "Jeddah", "Medina"],
+      "explanation": "Riyadh ligger midt i landet, langt fra kysterne. Mekka og Medina er hellige byer, men ikke hovedstad.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.17",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Colombias hovedstad?",
+      "correct": "Bogotá",
+      "wrong": ["Medellín", "Cali", "Cartagena"],
+      "explanation": "Bogotá ligger højt oppe i Andesbjergene, over 2.500 meter over havet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.18",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Marokkos hovedstad?",
+      "correct": "Rabat",
+      "wrong": ["Casablanca", "Marrakech", "Fez"],
+      "explanation": "Mange tror, at Casablanca er hovedstad, men det er Rabat ved Atlanterhavskysten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.19",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Etiopiens hovedstad?",
+      "correct": "Addis Abeba",
+      "wrong": ["Dire Dawa", "Gondar", "Hawassa"],
+      "explanation": "Addis Abeba betyder 'ny blomst'. Byen ligger mere end 2.000 meter over havet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.20",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Senegals hovedstad?",
+      "correct": "Dakar",
+      "wrong": ["Saint-Louis", "Touba", "Thiès"],
+      "explanation": "Dakar ligger på Afrikas vestligste spids, ud til Atlanterhavet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.21",
+      "difficulty": "mixed",
+      "question": "I hvilket land er Bukarest hovedstad?",
+      "correct": "Rumænien",
+      "wrong": ["Bulgarien", "Ungarn", "Moldova"],
+      "explanation": "Bukarest ligger i det sydlige Rumænien, ikke langt fra grænsen til Bulgarien.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.22",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Kroatiens hovedstad?",
+      "correct": "Zagreb",
+      "wrong": ["Split", "Dubrovnik", "Rijeka"],
+      "explanation": "Zagreb ligger inde i landet. Split og Dubrovnik er kendte feriebyer ved Adriaterhavet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.23",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Estlands hovedstad?",
+      "correct": "Tallinn",
+      "wrong": ["Tartu", "Narva", "Pärnu"],
+      "explanation": "Tallinn ligger ved Den Finske Bugt, kun omkring 80 km fra Helsinki.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.24",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Nepals hovedstad?",
+      "correct": "Kathmandu",
+      "wrong": ["Pokhara", "Birgunj", "Biratnagar"],
+      "explanation": "Kathmandu ligger i en dal ved foden af Himalaya.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.25",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Cambodjas hovedstad?",
+      "correct": "Phnom Penh",
+      "wrong": ["Siem Reap", "Battambang", "Sihanoukville"],
+      "explanation": "Phnom Penh ligger, hvor floderne Mekong og Tonlé Sap mødes.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.26",
+      "difficulty": "mixed",
+      "question": "Hvad hedder hovedstaden i De Forenede Arabiske Emirater?",
+      "correct": "Abu Dhabi",
+      "wrong": ["Dubai", "Sharjah", "Ajman"],
+      "explanation": "Abu Dhabi er også navnet på det største af de syv emirater. Dubai er mere kendt, men er ikke hovedstad.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.27",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Ghanas hovedstad?",
+      "correct": "Accra",
+      "wrong": ["Kumasi", "Tamale", "Takoradi"],
+      "explanation": "Accra ligger ved Guineabugten, tæt på nulmeridianen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.28",
+      "difficulty": "mixed",
+      "question": "I hvilket land ligger byen Johannesburg?",
+      "correct": "Sydafrika",
+      "wrong": ["Zimbabwe", "Botswana", "Namibia"],
+      "explanation": "Johannesburg ligger på et højland inde i landet, ikke ved kysten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.29",
+      "difficulty": "mixed",
+      "question": "I hvilket land ligger byen Osaka?",
+      "correct": "Japan",
+      "wrong": ["Kina", "Sydkorea", "Thailand"],
+      "explanation": "Osaka ligger på øen Honshu, ikke langt fra Kyoto.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.30",
+      "difficulty": "mixed",
+      "question": "I hvilket land ligger byen Vancouver?",
+      "correct": "Canada",
+      "wrong": ["Storbritannien", "Australien", "Chile"],
+      "explanation": "Vancouver ligger ved Stillehavskysten, ikke langt fra grænsen til USA.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.31",
+      "difficulty": "mixed",
+      "question": "Hvilket af disse lande gennemskæres af ækvator?",
+      "correct": "Kenya",
+      "wrong": ["Nigeria", "Egypten", "Sydafrika"],
+      "explanation": "Ækvator går gennem Kenya, tæt på bjerget Mount Kenya.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.32",
+      "difficulty": "mixed",
+      "question": "Hvilket af disse lande ligger helt syd for ækvator?",
+      "correct": "Chile",
+      "wrong": ["Mexico", "Indien", "Egypten"],
+      "explanation": "Chile er en lang, smal stribe fra Atacamaørkenen i nord til Sydamerikas sydspids.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.33",
+      "difficulty": "mixed",
+      "question": "Hvilket af disse sydamerikanske lande har ingen kyst?",
+      "correct": "Bolivia",
+      "wrong": ["Peru", "Chile", "Colombia"],
+      "explanation": "Bolivia mistede sin kyst til Chile i en krig, der begyndte i 1879. Paraguay er det andet sydamerikanske land uden kyst.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.34",
+      "difficulty": "mixed",
+      "question": "Hvilket land ligger uden kyst mellem Rusland mod nord og Kina mod syd?",
+      "correct": "Mongoliet",
+      "wrong": ["Nordkorea", "Vietnam", "Afghanistan"],
+      "explanation": "Mongoliet er et af verdens tyndest befolkede lande, med store stepper og Gobiørkenen mod syd.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.35",
+      "difficulty": "mixed",
+      "question": "Hvilket af disse afrikanske lande har ingen kyst?",
+      "correct": "Etiopien",
+      "wrong": ["Kenya", "Somalia", "Mozambique"],
+      "explanation": "Etiopien mistede sin kyst, da Eritrea blev selvstændigt i 1993.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.36",
+      "difficulty": "mixed",
+      "question": "Hvilket land grænser op til Egypten mod vest?",
+      "correct": "Libyen",
+      "wrong": ["Algeriet", "Tunesien", "Tchad"],
+      "explanation": "Libyen ligger langs Middelhavet mellem Egypten og Tunesien.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.37",
+      "difficulty": "mixed",
+      "question": "Hvilket af disse lande har det største areal?",
+      "correct": "Brasilien",
+      "wrong": ["Argentina", "Indien", "Australien"],
+      "explanation": "Brasilien er omkring tre gange så stort som Argentina.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.38",
+      "difficulty": "mixed",
+      "question": "Hvilket land er verdens næststørste af areal?",
+      "correct": "Canada",
+      "wrong": ["Kina", "USA", "Brasilien"],
+      "explanation": "Kun Rusland er større end Canada.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.39",
+      "difficulty": "mixed",
+      "question": "Hvilket land hed tidligere Persien?",
+      "correct": "Iran",
+      "wrong": ["Irak", "Afghanistan", "Pakistan"],
+      "explanation": "I 1935 bad landet andre lande om at bruge navnet Iran i stedet for Persien.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.mixed.40",
+      "difficulty": "mixed",
+      "question": "Hvilket land hed tidligere Ceylon?",
+      "correct": "Sri Lanka",
+      "wrong": ["Maldiverne", "Bangladesh", "Madagaskar"],
+      "explanation": "Ceylon blev til Sri Lanka i 1972.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.01",
+      "difficulty": "expert",
+      "question": "Hvad hedder Ålands hovedstad?",
+      "correct": "Mariehamn",
+      "wrong": ["Turku", "Vaasa", "Hanko"],
+      "explanation": "Åland hører til Finland, men har selvstyre og taler svensk. Mariehamn ligger på hovedøen Fasta Åland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.02",
+      "difficulty": "expert",
+      "question": "Hvad hedder Finlands hovedstad Helsinki på svensk?",
+      "correct": "Helsingfors",
+      "wrong": ["Åbo", "Vasa", "Borgå"],
+      "explanation": "Svensk er det andet officielle sprog i Finland, og mange byer har både et finsk og et svensk navn.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.03",
+      "difficulty": "expert",
+      "question": "Hvad hedder Mongoliets hovedstad?",
+      "correct": "Ulan Bator",
+      "wrong": ["Darkhan", "Erdenet", "Choibalsan"],
+      "explanation": "Ulan Bator ligger højt oppe på en steppe og har meget kolde vintre.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.04",
+      "difficulty": "expert",
+      "question": "Hvad hedder Namibias hovedstad?",
+      "correct": "Windhoek",
+      "wrong": ["Swakopmund", "Walvis Bay", "Lüderitz"],
+      "explanation": "Windhoek ligger midt i landet på et højland, langt fra kysten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.05",
+      "difficulty": "expert",
+      "question": "Hvad hedder Surinams hovedstad?",
+      "correct": "Paramaribo",
+      "wrong": ["Cayenne", "Georgetown", "Nieuw Nickerie"],
+      "explanation": "Surinam var tidligere hollandsk koloni. Paramaribo ligger ved floden Suriname.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.06",
+      "difficulty": "expert",
+      "question": "Hvad hedder Bhutans hovedstad?",
+      "correct": "Thimphu",
+      "wrong": ["Paro", "Phuntsholing", "Trongsa"],
+      "explanation": "Thimphu ligger i en dal i Himalaya, mere end 2.000 meter over havet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.07",
+      "difficulty": "expert",
+      "question": "Hvad hedder Lesothos hovedstad?",
+      "correct": "Maseru",
+      "wrong": ["Mafeteng", "Leribe", "Mokhotlong"],
+      "explanation": "Maseru ligger ved floden Caledon, som danner grænsen til Sydafrika.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.08",
+      "difficulty": "expert",
+      "question": "Hvad hedder Elfenbenskystens officielle hovedstad?",
+      "correct": "Yamoussoukro",
+      "wrong": ["Bouaké", "San-Pédro", "Korhogo"],
+      "explanation": "Yamoussoukro blev hovedstad i 1983, men mange ministerier og ambassader ligger i havnebyen Abidjan.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.09",
+      "difficulty": "expert",
+      "question": "Hvad hedder Tanzanias officielle hovedstad?",
+      "correct": "Dodoma",
+      "wrong": ["Arusha", "Mwanza", "Mbeya"],
+      "explanation": "Dodoma ligger midt i landet og blev udpeget som hovedstad i 1970'erne. Før var det havnebyen Dar es Salaam.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.10",
+      "difficulty": "expert",
+      "question": "Hvad hedder Myanmars hovedstad, som blev bygget fra grunden i 2000'erne?",
+      "correct": "Naypyidaw",
+      "wrong": ["Yangon", "Mandalay", "Bago"],
+      "explanation": "Naypyidaw ligger midt i landet og blev hovedstad i 2006.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.11",
+      "difficulty": "expert",
+      "question": "Hvad hedder Malawis hovedstad?",
+      "correct": "Lilongwe",
+      "wrong": ["Blantyre", "Zomba", "Mzuzu"],
+      "explanation": "Lilongwe ligger i den centrale del af Malawi og afløste Zomba som hovedstad i 1975.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.12",
+      "difficulty": "expert",
+      "question": "Hvad hedder Malis hovedstad?",
+      "correct": "Bamako",
+      "wrong": ["Timbuktu", "Gao", "Mopti"],
+      "explanation": "Bamako ligger ved floden Niger. Timbuktu er berømt, men ligger langt mod nord.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.13",
+      "difficulty": "expert",
+      "question": "Hvad hedder Laos' hovedstad?",
+      "correct": "Vientiane",
+      "wrong": ["Luang Prabang", "Pakse", "Savannakhet"],
+      "explanation": "Vientiane ligger ved Mekong, der her danner grænsen til Thailand.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.14",
+      "difficulty": "expert",
+      "question": "Hvad hedder Papua Ny Guineas hovedstad?",
+      "correct": "Port Moresby",
+      "wrong": ["Lae", "Rabaul", "Madang"],
+      "explanation": "Port Moresby ligger på sydkysten af øen Ny Guinea.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.15",
+      "difficulty": "expert",
+      "question": "Hvad hedder Uruguays hovedstad?",
+      "correct": "Montevideo",
+      "wrong": ["Punta del Este", "Salto", "Colonia"],
+      "explanation": "Montevideo ligger ved Río de la Plata. Her bor en stor del af landets befolkning.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.16",
+      "difficulty": "expert",
+      "question": "Hvad hedder Paraguays hovedstad?",
+      "correct": "Asunción",
+      "wrong": ["Encarnación", "Ciudad del Este", "Concepción"],
+      "explanation": "Asunción ligger ved floden Paraguay og er en af Sydamerikas ældste byer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.17",
+      "difficulty": "expert",
+      "question": "Hvad hedder Venezuelas hovedstad?",
+      "correct": "Caracas",
+      "wrong": ["Maracaibo", "Valencia", "Barquisimeto"],
+      "explanation": "Caracas ligger i en dal, skilt fra Det Caribiske Hav af en bjergkæde.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.18",
+      "difficulty": "expert",
+      "question": "Hvad hedder Costa Ricas hovedstad?",
+      "correct": "San José",
+      "wrong": ["Limón", "Alajuela", "Puntarenas"],
+      "explanation": "San José ligger i en dal midt i landet, mellem to kyster.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.19",
+      "difficulty": "expert",
+      "question": "Hvad hedder Jamaicas hovedstad?",
+      "correct": "Kingston",
+      "wrong": ["Montego Bay", "Spanish Town", "Ocho Rios"],
+      "explanation": "Kingston ligger på sydkysten af øen Jamaica, ved en stor naturlig havn.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.20",
+      "difficulty": "expert",
+      "question": "Hvad hedder Maltas hovedstad?",
+      "correct": "Valletta",
+      "wrong": ["Mdina", "Sliema", "Birgu"],
+      "explanation": "Valletta er opkaldt efter ridderordenens stormester Jean de Valette og er en af Europas mindste hovedstæder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.21",
+      "difficulty": "expert",
+      "question": "Hvad hedder Albaniens hovedstad?",
+      "correct": "Tirana",
+      "wrong": ["Durrës", "Shkodër", "Vlorë"],
+      "explanation": "Tirana ligger inde i landet. Durrës ved Adriaterhavet er Albaniens vigtigste havneby.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.22",
+      "difficulty": "expert",
+      "question": "Hvad hedder Litauens hovedstad?",
+      "correct": "Vilnius",
+      "wrong": ["Kaunas", "Klaipėda", "Šiauliai"],
+      "explanation": "Vilnius ligger i den sydøstlige del af landet. Kaunas har også været hovedstad, men det var mellem krigene.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.23",
+      "difficulty": "expert",
+      "question": "Hvilke to hovedstæder ligger lige over for hinanden på hver sin side af Congofloden?",
+      "correct": "Kinshasa og Brazzaville",
+      "wrong": ["Luanda og Lusaka", "Bamako og Dakar", "Nairobi og Kampala"],
+      "explanation": "De to byer ligger ved Malebo Pool, hvor Congofloden bliver meget bred.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.24",
+      "difficulty": "expert",
+      "question": "Hvilket land er helt omsluttet af Sydafrika?",
+      "correct": "Lesotho",
+      "wrong": ["Eswatini", "Botswana", "Namibia"],
+      "explanation": "Lesotho ligger højt oppe i bjergene. Hele landet ligger mere end 1.000 meter over havet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.25",
+      "difficulty": "expert",
+      "question": "Hvilket lille afrikansk land ligger som en smal stribe, nærmest helt omgivet af Senegal?",
+      "correct": "Gambia",
+      "wrong": ["Guinea-Bissau", "Sierra Leone", "Togo"],
+      "explanation": "Gambia følger en flod ind i landet og har kun en kort kyst mod Atlanterhavet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.26",
+      "difficulty": "expert",
+      "question": "Hvilket land hed Zaire fra 1971 til 1997?",
+      "correct": "Den Demokratiske Republik Congo",
+      "wrong": ["Republikken Congo", "Den Centralafrikanske Republik", "Uganda"],
+      "explanation": "Landet blev kaldt Zaire under præsident Mobutu. Det skiftede tilbage i 1997.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.27",
+      "difficulty": "expert",
+      "question": "Hvilket land hed tidligere Dahomey?",
+      "correct": "Benin",
+      "wrong": ["Togo", "Nigeria", "Ghana"],
+      "explanation": "Dahomey skiftede navn til Benin i 1975.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.28",
+      "difficulty": "expert",
+      "question": "Hvilket land hed tidligere Øvre Volta?",
+      "correct": "Burkina Faso",
+      "wrong": ["Mali", "Niger", "Ghana"],
+      "explanation": "Landet blev omdøbt til Burkina Faso i 1984.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.29",
+      "difficulty": "expert",
+      "question": "Hvilket land hed tidligere Abessinien?",
+      "correct": "Etiopien",
+      "wrong": ["Djibouti", "Somalia", "Sudan"],
+      "explanation": "Abessinien var det gamle navn, som europæerne brugte om kejserriget Etiopien.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.30",
+      "difficulty": "expert",
+      "question": "Hvilket land er det eneste i Sydøstasien uden kyst?",
+      "correct": "Laos",
+      "wrong": ["Cambodja", "Thailand", "Vietnam"],
+      "explanation": "Laos grænser op til fem lande, men har ingen kyst.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.31",
+      "difficulty": "expert",
+      "question": "Hvilket af disse afrikanske lande har ingen adgang til havet?",
+      "correct": "Zambia",
+      "wrong": ["Mozambique", "Angola", "Tanzania"],
+      "explanation": "Zambia har grænse til otte lande, men ingen kyst.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.32",
+      "difficulty": "expert",
+      "question": "Hvilket land uden adgang til verdenshavene er størst af areal?",
+      "correct": "Kasakhstan",
+      "wrong": ["Mongoliet", "Tchad", "Niger"],
+      "explanation": "Kasakhstan grænser op til Det Kaspiske Hav, men det er en sø uden forbindelse til verdenshavene.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.33",
+      "difficulty": "expert",
+      "question": "Hvilket land i Afrika er størst af areal?",
+      "correct": "Algeriet",
+      "wrong": ["Sudan", "Libyen", "Tchad"],
+      "explanation": "Algeriet blev Afrikas største land i 2011, da Sydsudan blev selvstændigt og Sudan blev mindre. Det meste af Algeriet er Sahara.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.34",
+      "difficulty": "expert",
+      "question": "Hvilket af disse sydamerikanske lande gennemskæres af ækvator?",
+      "correct": "Colombia",
+      "wrong": ["Chile", "Bolivia", "Venezuela"],
+      "explanation": "Ækvator går gennem den sydlige del af Colombia.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.35",
+      "difficulty": "expert",
+      "question": "Hvilket af disse lande ligger på begge sider af ækvator?",
+      "correct": "Indonesien",
+      "wrong": ["Malaysia", "Thailand", "Filippinerne"],
+      "explanation": "Ækvator går blandt andet gennem Sumatra og Borneo.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.36",
+      "difficulty": "expert",
+      "question": "Hvilken by var Brasiliens hovedstad, lige før Brasília overtog i 1960?",
+      "correct": "Rio de Janeiro",
+      "wrong": ["São Paulo", "Salvador", "Recife"],
+      "explanation": "Rio var hovedstad i næsten 200 år, før regeringen flyttede ind i landet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.37",
+      "difficulty": "expert",
+      "question": "Hvilken by var Japans hovedstad, før Tokyo overtog i 1868?",
+      "correct": "Kyoto",
+      "wrong": ["Osaka", "Nagoya", "Kobe"],
+      "explanation": "Kyoto var kejserens by i over tusind år og har mange gamle templer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.countries-capitals.expert.38",
+      "difficulty": "expert",
+      "question": "I hvilket land ligger havnebyen Busan?",
+      "correct": "Sydkorea",
+      "wrong": ["Japan", "Nordkorea", "Kina"],
+      "explanation": "Busan ligger på Sydkoreas sydøstkyst, tæt på Japan.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    }
+  ]
+}

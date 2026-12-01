@@ -8,6 +8,7 @@ import {
   type Difficulty,
   type GenerationJobDoc,
   type LatLng,
+  type QuizLang,
   type WalkRoute,
 } from '@qualk/shared';
 import {
@@ -38,6 +39,8 @@ export interface GeneratedRoute {
   startLabel: string;
   categories: CategoryId[];
   difficulty: Difficulty;
+  /** The quiz language of the questions; the screens stay in English. */
+  lang: QuizLang;
 }
 
 function routeFields(r: GeneratedRoute) {
@@ -51,6 +54,7 @@ function routeFields(r: GeneratedRoute) {
     startLabel: r.startLabel.slice(0, 80),
     categories: r.categories,
     difficulty: r.difficulty,
+    lang: r.lang,
     shape: 'loop' as const,
     updatedAt: serverTimestamp(),
   };

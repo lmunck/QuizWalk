@@ -1,8 +1,9 @@
 #!/usr/bin/env node
 // Checks the seed question bank: schema, limits, counts and duplicates.
 //
-//   node content/question-bank/check.mjs              every file that exists
-//   node content/question-bank/check.mjs a.json b.json   only these files
+//   node content/question-bank/check.mjs              every English file that exists
+//   node content/question-bank/check.mjs --lang da    every Danish file, under da/ (da/README.md)
+//   node content/question-bank/check.mjs a.json b.json   only these files (the language from the path)
 //   --complete   all 66 files must exist (otherwise missing ones are only a warning)
 //   --draft      don't require checkedBy (for files that haven't been reviewed yet)
 //   --warnings   also print warnings (spelling, answer in question, uneven answers)
@@ -13,7 +14,10 @@ import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
 import { dirname, join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const ROOT = dirname(fileURLToPath(import.meta.url));
+const BANK = dirname(fileURLToPath(import.meta.url));
+/** Danish files live under da/, with the same categories and subcategories. */
+export const LANGS = ['en', 'da'];
+const rootFor = (lang) => (lang === 'en' ? BANK : join(BANK, lang));
 
 export const TAXONOMY = {
   history: [
@@ -83,16 +87,28 @@ const KEYS = [
 ];
 
 // The same list as writtenQuestionProblem in shared/src/bank.ts, plus a few more.
-const TIME_BOUND =
+const TIME_BOUND_EN =
   /\b(current(ly)?|nowadays|as of|this year|last year|latest|most recent|recently|today'?s?|reigning|incumbent|so far|to date|still holds?|at the moment|right now|record holder|holds the record)\b/i;
-const NOT_QUESTION = /\b(NOT|EXCEPT)\b|\bwhich (of these|one) (is|was|does|did|has|can) not\b/;
-const ABOVE = /\b(all|none|both) of (the )?(above|these|them)\b/i;
+// \b doesn't see æ, ø and å as letters, so Danish words are matched between non-letters.
+const TIME_BOUND_DA =
+  /(^|[^\p{L}])(nuværende|nutidens|for tiden|i øjeblikket|lige nu|i dag|dagens|i år|sidste år|seneste|senest|for nylig|indtil videre|til dato|stadig|regerende|siddende|rekordholder|har rekorden|holder rekorden)(?![\p{L}])/iu;
+const TIME_BOUND = { en: TIME_BOUND_EN, da: TIME_BOUND_DA };
+const NOT_QUESTION = {
+  en: /\b(NOT|EXCEPT)\b|\bwhich (of these|one) (is|was|does|did|has|can) not\b/,
+  da: /(^|[^\p{L}])(IKKE|UNDTAGEN)(?![\p{L}])|hvilke[nt]? af disse (er|var|har|kan) ikke/iu,
+};
+const ABOVE = {
+  en: /\b(all|none|both) of (the )?(above|these|them)\b/i,
+  da: /(alle|ingen|begge) (af )?(ovenstående|disse|dem)/i,
+};
 const US_SPELLING =
   /\b(color(s|ed|ful)?|center(s|d)?|(kilo|centi|milli)?meters?|liters?|favorite(s)?|gray|theater(s)?|defense|neighbor(s|ing)?|honor(s|ed)?|labor|harbor(s)?|humor|flavor(s)?|jewelry|aluminum|catalog|traveled|traveling|organiz\w*|recogniz\w*|realiz\w*|apologiz\w*|civiliz\w*|specializ\w*|behavior(s)?|armor|rumor|fiber|plow|cozy|soccer|candy|candies|mom)\b/i;
 
 export function normalise(s) {
   return String(s)
     .toLowerCase()
+    .replace(/æ/g, 'ae')
+    .replace(/ø/g, 'oe')
     .normalize('NFKD')
     .replace(/[̀-ͯ]/g, '')
     .replace(/[^a-z0-9]+/g, ' ')
@@ -100,10 +116,14 @@ export function normalise(s) {
 }
 
 // Question words that say nothing about the fact, left out when comparing different pools.
+// Danish words are listed as normalise leaves them (æ → ae, ø → oe, å → a).
 const STOP = new Set(
-  'which what who where when how many much does did was were are has have that this from with into for and the its their they called known name named'.split(
-    ' ',
-  ),
+  [
+    'which what who where when how many much does did was were are has have that this from with into for and the its their they called known name named',
+    'hvilken hvilket hvilke hvad hvem hvor hvornar hvordan hvorfor mange meget blev bliver var har havde det den der denne dette disse fra med ind til for paa som kaldes kaldet kendt navn hedder hed eller ogsaa',
+  ]
+    .join(' ')
+    .split(' '),
 );
 
 const words = (s, stop) =>
@@ -123,17 +143,29 @@ function similar(a, b, stop = false) {
   return union > 0 ? shared / union : 0;
 }
 
-function listFiles() {
+function listFiles(lang) {
+  const root = rootFor(lang);
   const files = [];
-  for (const cat of readdirSync(ROOT)) {
-    const dir = join(ROOT, cat);
-    if (!statSync(dir).isDirectory()) continue;
+  if (!existsSync(root)) return files;
+  for (const cat of readdirSync(root)) {
+    const dir = join(root, cat);
+    if (!statSync(dir).isDirectory() || LANGS.includes(cat)) continue;
     for (const f of readdirSync(dir)) if (f.endsWith('.json')) files.push(join(dir, f));
   }
   return files.sort();
 }
 
-export function check(paths, { draft = false, listMissing = false, complete = false } = {}) {
+/** The language a file is in, from where it lives. */
+export function langOf(path) {
+  const rel = relative(BANK, path).split(sep);
+  return LANGS.includes(rel[0]) && rel[0] !== 'en' ? rel[0] : 'en';
+}
+
+export function check(
+  paths,
+  { draft = false, listMissing = false, complete = false, lang = 'en' } = {},
+) {
+  const ROOT = rootFor(lang);
   const errors = [];
   const warnings = [];
   const counts = {};
@@ -151,6 +183,10 @@ export function check(paths, { draft = false, listMissing = false, complete = fa
   }
 
   for (const path of paths) {
+    if (langOf(path) !== lang) {
+      errors.push(`${relative(BANK, path)}: not a ${lang} file (check one language at a time)`);
+      continue;
+    }
     const rel = relative(ROOT, path).split(sep).join('/');
     const m = rel.match(/^([a-z-]+)\/([a-z-]+)\.json$/);
     if (!m) {
@@ -167,7 +203,10 @@ export function check(paths, { draft = false, listMissing = false, complete = fa
       continue;
     }
     const top = Object.keys(data).sort().join(',');
-    if (top !== 'category,questions,subcategory') err(rel, `top-level keys are ${top}`);
+    const keys =
+      lang === 'en' ? 'category,questions,subcategory' : 'category,lang,questions,subcategory';
+    if (top !== keys) err(rel, `top-level keys are ${top}`);
+    if (lang !== 'en' && data.lang !== lang) err(rel, `lang is ${data.lang}`);
     if (data.category !== cat) err(rel, `category is ${data.category}`);
     if (data.subcategory !== sub) err(rel, `subcategory is ${data.subcategory}`);
     if (!Array.isArray(data.questions)) {
@@ -188,7 +227,8 @@ export function check(paths, { draft = false, listMissing = false, complete = fa
       if (missing.length) err(where, `missing fields ${missing.join(', ')}`);
       if (!DIFFICULTIES.includes(q.difficulty)) err(where, `difficulty is ${q.difficulty}`);
       else perDifficulty[q.difficulty]++;
-      const idPattern = new RegExp(`^${cat}\\.${sub}\\.${q.difficulty}\\.\\d{2}$`);
+      const prefix = lang === 'en' ? '' : `${lang}\\.`;
+      const idPattern = new RegExp(`^${prefix}${cat}\\.${sub}\\.${q.difficulty}\\.\\d{2}$`);
       if (typeof q.id !== 'string' || !idPattern.test(q.id)) err(where, 'id does not match');
 
       const texts = { question: q.question, correct: q.correct, explanation: q.explanation };
@@ -219,16 +259,16 @@ export function check(paths, { draft = false, listMissing = false, complete = fa
       }
       if (!q.question.endsWith('?')) err(where, 'question does not end with "?"');
       if (new Set(answers.map(normalise)).size !== 4) err(where, 'answers are not all different');
-      if (TIME_BOUND.test(q.question) || TIME_BOUND.test(q.correct)) {
+      if (TIME_BOUND[lang].test(q.question) || TIME_BOUND[lang].test(q.correct)) {
         err(where, 'time-bound wording');
       }
-      if (NOT_QUESTION.test(q.question)) err(where, '"NOT" question');
-      if (ABOVE.test(answers.join(' | '))) err(where, '"all/none of the above" answer');
+      if (NOT_QUESTION[lang].test(q.question)) err(where, '"NOT" question');
+      if (ABOVE[lang].test(answers.join(' | '))) err(where, '"all/none of the above" answer');
       if (!WRITERS.includes(q.writtenBy)) err(where, `writtenBy is ${q.writtenBy}`);
       if (!draft && !CHECKERS.includes(q.checkedBy)) err(where, `checkedBy is ${q.checkedBy}`);
 
       const prose = [q.question, ...answers, q.explanation ?? ''].join(' ');
-      const us = prose.match(US_SPELLING);
+      const us = lang === 'en' ? prose.match(US_SPELLING) : null;
       if (us) warn(where, `US spelling? "${us[0]}"`);
       const c = normalise(q.correct);
       if (c.length >= 4 && ` ${normalise(q.question)} `.includes(` ${c} `)) {
@@ -281,13 +321,22 @@ export function check(paths, { draft = false, listMissing = false, complete = fa
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const args = process.argv.slice(2);
-  const flags = new Set(args.filter((a) => a.startsWith('--')));
-  const named = args.filter((a) => !a.startsWith('--')).map((a) => resolve(a));
-  const paths = named.length ? named : listFiles();
+  const langAt = args.indexOf('--lang');
+  const langArg = langAt >= 0 ? args[langAt + 1] : undefined;
+  if (langArg !== undefined && !LANGS.includes(langArg)) {
+    console.log(`error    --lang must be one of ${LANGS.join(', ')}`);
+    process.exit(1);
+  }
+  const rest = args.filter((_, i) => i !== langAt && i !== langAt + 1);
+  const flags = new Set(rest.filter((a) => a.startsWith('--')));
+  const named = rest.filter((a) => !a.startsWith('--')).map((a) => resolve(a));
+  const lang = langArg ?? (named.length ? langOf(named[0]) : 'en');
+  const paths = named.length ? named : listFiles(lang);
   const { errors, warnings, counts, total } = check(paths, {
     draft: flags.has('--draft'),
     listMissing: named.length === 0,
     complete: flags.has('--complete'),
+    lang,
   });
   if (flags.has('--warnings')) for (const w of warnings) console.log(`warning  ${w}`);
   for (const e of errors) console.log(`error    ${e}`);

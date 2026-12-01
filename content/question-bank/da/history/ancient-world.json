@@ -1,0 +1,1223 @@
+{
+  "category": "history",
+  "subcategory": "ancient-world",
+  "lang": "da",
+  "questions": [
+    {
+      "id": "da.history.ancient-world.kids.01",
+      "difficulty": "kids",
+      "question": "Hvilket folk byggede de store pyramider ved Giza?",
+      "correct": "Egypterne",
+      "wrong": ["Romerne", "Grækerne", "Perserne"],
+      "explanation": "Pyramiderne var gravmæler for faraoer. De blev bygget af enorme stenblokke for omkring 4.500 år siden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.02",
+      "difficulty": "kids",
+      "question": "Hvad kaldte man en konge i det gamle Egypten?",
+      "correct": "Farao",
+      "wrong": ["Kejser", "Sultan", "Tsar"],
+      "explanation": "Ordet farao betød oprindeligt 'det store hus', altså kongens palads. Senere blev det navnet på selve kongen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.03",
+      "difficulty": "kids",
+      "question": "Hvad hed stedet hvor de gamle grækere holdt deres store idrætslege hvert fjerde år?",
+      "correct": "Olympia",
+      "wrong": ["Troja", "Sparta", "Korinth"],
+      "explanation": "Kapløb, brydning og vognløb var blandt øvelserne. Legene blev holdt til ære for guden Zeus.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.04",
+      "difficulty": "kids",
+      "question": "Af hvilken plante lavede egypterne ark at skrive på?",
+      "correct": "Papyrus",
+      "wrong": ["Bambus", "Bomuld", "Tang"],
+      "explanation": "Papyrus voksede langs Nilen. Strimler af stænglen blev presset sammen og tørret. Ordet 'papir' kommer af papyrus.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.05",
+      "difficulty": "kids",
+      "question": "Hvilket oldtidsfolk byggede det store Colosseum?",
+      "correct": "Romerne",
+      "wrong": ["Grækerne", "Egypterne", "Perserne"],
+      "explanation": "Colosseum stod færdigt i år 80 e.Kr. Det var en kæmpe arena med plads til titusinder af tilskuere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.06",
+      "difficulty": "kids",
+      "question": "Hvorfor byggede kineserne Den Kinesiske Mur?",
+      "correct": "For at forsvare riget mod fjender",
+      "wrong": [
+        "For at holde vilde dyr ude",
+        "For at vise vej til havnene",
+        "For at samle vand til rismarkerne"
+      ],
+      "explanation": "Muren blev bygget i flere omgange over mange hundrede år. Den skulle især beskytte Kina mod angreb fra nord.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.07",
+      "difficulty": "kids",
+      "question": "Hvilket dyr trækker Solvognen, som blev fundet i en mose på Sjælland?",
+      "correct": "En hest",
+      "wrong": ["En okse", "En hjort", "En ulv"],
+      "explanation": "Solvognen er fra bronzealderen. Hesten trækker en stor, rund skive. Den menes at forestille solen på vej over himlen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.08",
+      "difficulty": "kids",
+      "question": "I hvilken tidsalder levede Egtvedpigen?",
+      "correct": "Bronzealderen",
+      "wrong": ["Stenalderen", "Jernalderen", "Vikingetiden"],
+      "explanation": "Hun blev begravet i en gravhøj for omkring 3.400 år siden. Hendes tøj af uld er usædvanligt godt bevaret.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.09",
+      "difficulty": "kids",
+      "question": "Hvor blev Tollundmanden fundet?",
+      "correct": "I en mose",
+      "wrong": ["I en hule", "I et skibsvrag", "På havets bund"],
+      "explanation": "Han blev fundet i 1950 ved Silkeborg. Han levede for omkring 2.400 år siden, og hans ansigt er så godt bevaret at man kan se skægstubbene.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.10",
+      "difficulty": "kids",
+      "question": "Hvad var dysserne i stenalderen?",
+      "correct": "Gravkamre til de døde",
+      "wrong": ["Boliger til høvdinge", "Forsvarsværker mod fjender", "Markeder for handel"],
+      "explanation": "En dysse er et gravkammer af store sten under en lav høj. Stenalderens bønder byggede dem for over 5.000 år siden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.11",
+      "difficulty": "kids",
+      "question": "Hvilken hård sten brugte stenalderfolk i Danmark mest til økser og knive?",
+      "correct": "Flint",
+      "wrong": ["Marmor", "Granit", "Kul"],
+      "explanation": "Flint kan slås i meget skarpe flager. I Danmark er der masser af flint i kridtet og i jorden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.12",
+      "difficulty": "kids",
+      "question": "Hvilken tidsalder kom efter stenalderen i Danmark?",
+      "correct": "Bronzealderen",
+      "wrong": ["Jernalderen", "Vikingetiden", "Middelalderen"],
+      "explanation": "Bronzealderen begyndte omkring 1700 f.Kr. Da lærte man at lave redskaber og smykker af bronze.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.13",
+      "difficulty": "kids",
+      "question": "Hvilken egyptisk dronning fik et nært forhold til Julius Cæsar?",
+      "correct": "Kleopatra",
+      "wrong": ["Nefertiti", "Hatshepsut", "Livia"],
+      "explanation": "Kleopatra var Egyptens sidste dronning før landet blev en del af Romerriget i år 30 f.Kr.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.14",
+      "difficulty": "kids",
+      "question": "Hvilken makedonsk konge erobrede et kæmpe rige fra Grækenland til Indien?",
+      "correct": "Alexander den Store",
+      "wrong": ["Leonidas", "Hannibal", "Kyros"],
+      "explanation": "Alexander blev konge som 20-årig og døde kun 32 år gammel i Babylon.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.15",
+      "difficulty": "kids",
+      "question": "Hvad kaldes egypternes gamle billedskrift?",
+      "correct": "Hieroglyffer",
+      "wrong": ["Runer", "Morsekode", "Blindskrift"],
+      "explanation": "Hieroglyffer er små billeder der står for ord eller lyde. Ordet kommer af græsk og betyder 'hellige indridsninger'.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.16",
+      "difficulty": "kids",
+      "question": "Hvorfor lavede egypterne mumier af de døde?",
+      "correct": "For at kroppen kunne bruges efter døden",
+      "wrong": [
+        "For at holde sygdom ude af byen",
+        "For at kunne sælge dem som kunst",
+        "For at skræmme gravrøvere væk"
+      ],
+      "explanation": "Egypterne troede på et liv efter døden. Derfor tørrede de kroppen og pakkede den ind i linned for at bevare den.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.17",
+      "difficulty": "kids",
+      "question": "Hvad fandt man tusindvis af ved Kinas første kejsers grav?",
+      "correct": "Lersoldater",
+      "wrong": ["Guldbarrer", "Sølvskibe", "Stenløver"],
+      "explanation": "Lersoldaterne blev begravet tæt ved kejserens gravhøj. Man mener at de skulle beskytte ham efter døden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.18",
+      "difficulty": "kids",
+      "question": "Hvad kaldte romerne de mænd der kæmpede mod hinanden i arenaen?",
+      "correct": "Gladiatorer",
+      "wrong": ["Legionærer", "Senatorer", "Centurioner"],
+      "explanation": "Gladiatorer var oftest slaver eller krigsfanger. Folk strømmede til arenaerne for at se deres kampe.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.19",
+      "difficulty": "kids",
+      "question": "Hvad var en legionær i Romerriget?",
+      "correct": "En soldat i den romerske hær",
+      "wrong": ["En slave i en rig mands hus", "En præst i et tempel", "En skatteopkræver i en by"],
+      "explanation": "En legion bestod af nogle tusinde fodsoldater. Når de ikke kæmpede, byggede de også veje og broer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.20",
+      "difficulty": "kids",
+      "question": "Hvad ødelagde byen Pompeji i 79 e.Kr.?",
+      "correct": "Et vulkanudbrud",
+      "wrong": ["En stor oversvømmelse", "En voldsom storm", "En fjendtlig hær"],
+      "explanation": "Vulkanen Vesuv fik udbrud og dækkede byen med aske. Derfor ligger husene og gaderne næsten som de var.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.21",
+      "difficulty": "kids",
+      "question": "Hvilken græsk bystat indførte de første former for demokrati?",
+      "correct": "Athen",
+      "wrong": ["Sparta", "Korinth", "Theben"],
+      "explanation": "I Athen kunne mandlige borgere stemme om byens love. Kvinder, slaver og fremmede måtte ikke stemme.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.22",
+      "difficulty": "kids",
+      "question": "Mellem hvilke to floder lå det gamle Mesopotamien?",
+      "correct": "Eufrat og Tigris",
+      "wrong": ["Nilen og Congo", "Donau og Rhinen", "Indus og Ganges"],
+      "explanation": "Mesopotamien betyder 'landet mellem floderne'. Frugtbar jord gjorde at nogle af verdens første byer opstod her.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.23",
+      "difficulty": "kids",
+      "question": "Hvilket folk i Mesopotamien skrev på lertavler med kileskrift?",
+      "correct": "Sumererne",
+      "wrong": ["Egypterne", "Grækerne", "Kineserne"],
+      "explanation": "Sumererne trykte tegnene ind i vådt ler med en pind af siv. Det er blandt de ældste skriftsystemer i verden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.24",
+      "difficulty": "kids",
+      "question": "Hvad hedder den over 5.000 år gamle mand der blev fundet frosset i Alperne?",
+      "correct": "Ötzi",
+      "wrong": ["Tollundmanden", "Grauballemanden", "Tutankhamon"],
+      "explanation": "Vandrere fandt Ötzi i 1991 i en gletsjer mellem Italien og Østrig. Han døde for omkring 5.300 år siden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.25",
+      "difficulty": "kids",
+      "question": "Hvilket folk opfandt papir?",
+      "correct": "Kineserne",
+      "wrong": ["Perserne", "Romerne", "Grækerne"],
+      "explanation": "Kineserne lavede papir af plantefibre for mere end 2.000 år siden. Opfindelsen nåede først Europa mange hundrede år senere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.26",
+      "difficulty": "kids",
+      "question": "Hvad er en lur fra bronzealderen?",
+      "correct": "Et blæseinstrument",
+      "wrong": ["Et sværd", "Et smykke", "En gryde"],
+      "explanation": "Luren er et langt, buet horn af bronze. Man har ofte fundet dem parvis i danske moser.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.27",
+      "difficulty": "kids",
+      "question": "Hvorfor holder ting sig så godt i en mose?",
+      "correct": "Mosen har næsten ingen ilt",
+      "wrong": [
+        "Mosen er varm og tør",
+        "Mosevandet er fuldt af salt",
+        "Mosen er frossen året rundt"
+      ],
+      "explanation": "Uden ilt og med meget syre kan bakterier ikke nedbryde træ, læder og hud. Derfor har moserne gemt skatte i tusindvis af år.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.28",
+      "difficulty": "kids",
+      "question": "Hvad levede folk i Danmark af i den ældste stenalder?",
+      "correct": "Jagt og fiskeri",
+      "wrong": ["Landbrug", "Handel med skibe", "Minedrift"],
+      "explanation": "Folk drog rundt efter vildt og fisk og samlede nødder og bær. De boede i lette telte og hytter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.29",
+      "difficulty": "kids",
+      "question": "Hvad begyndte stenalderfolk i Danmark at dyrke for omkring 6.000 år siden?",
+      "correct": "Korn",
+      "wrong": ["Kartofler", "Majs", "Tomater"],
+      "explanation": "Bønderne dyrkede byg og hvede og holdt køer, får og grise. Så kunne de blive boende på samme sted.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.30",
+      "difficulty": "kids",
+      "question": "Hvad kaldes de store bunker af skaller og rester fra stenalderens måltider?",
+      "correct": "Køkkenmøddinger",
+      "wrong": ["Gravhøje", "Jættestuer", "Offermoser"],
+      "explanation": "Folk ved kysten spiste mange østers og muslinger. Skallerne kastede de i bunker som arkæologer senere har gravet i.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.31",
+      "difficulty": "kids",
+      "question": "Hvilken ung farao er berømt fordi hans grav blev fundet næsten urørt i 1922?",
+      "correct": "Tutankhamon",
+      "wrong": ["Ramses 2.", "Keops", "Akhenaton"],
+      "explanation": "Den britiske arkæolog Howard Carter fandt graven. Den var fyldt med skatte, blandt andet en dødsmaske af guld.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.32",
+      "difficulty": "kids",
+      "question": "Hvilket sprog talte romerne?",
+      "correct": "Latin",
+      "wrong": ["Italiensk", "Fransk", "Arabisk"],
+      "explanation": "Italiensk, fransk og spansk har udviklet sig fra latin. Mange danske ord kommer også fra latin.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.33",
+      "difficulty": "kids",
+      "question": "Hvilke store dyr tog hærføreren Hannibal med over Alperne?",
+      "correct": "Elefanter",
+      "wrong": ["Kameler", "Næsehorn", "Flodheste"],
+      "explanation": "Hannibal fra Karthago ville angribe Rom fra nord. Mange elefanter overlevede ikke den hårde tur over bjergene.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.34",
+      "difficulty": "kids",
+      "question": "Hvilken græsk bystat opdrog sine drenge til at være hårde soldater?",
+      "correct": "Sparta",
+      "wrong": ["Athen", "Korinth", "Theben"],
+      "explanation": "Spartanske drenge begyndte soldaterlivet som 7-årige. Byen var kendt for sine disciplinerede krigere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.35",
+      "difficulty": "kids",
+      "question": "Hvilket metal blander man med kobber for at lave bronze?",
+      "correct": "Tin",
+      "wrong": ["Jern", "Sølv", "Guld"],
+      "explanation": "Bronze er hårdere end rent kobber. Tin skulle ofte hentes langvejs fra, og derfor voksede handlen i bronzealderen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.36",
+      "difficulty": "kids",
+      "question": "Hvor mange vidundere var der på oldtidens liste over verdens vidundere?",
+      "correct": "Syv",
+      "wrong": ["Fem", "Ti", "Tolv"],
+      "explanation": "Listen blev lavet af grækere og nævnte blandt andet pyramiden ved Giza og Kolossen på Rhodos. Pyramiden er den eneste der ikke blev ødelagt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.37",
+      "difficulty": "kids",
+      "question": "Hvorfor var floden Nilen så vigtig for egypterne?",
+      "correct": "Den gav vand og frugtbar jord",
+      "wrong": ["Den gav is om vinteren", "Den gav guld og sølv", "Den gav varme fra vulkaner"],
+      "explanation": "Hvert år oversvømmede Nilen markerne og efterlod frugtbart slam. Så kunne bønderne dyrke korn midt i ørkenen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.38",
+      "difficulty": "kids",
+      "question": "Hvilket tal er romertallet X?",
+      "correct": "10",
+      "wrong": ["5", "50", "100"],
+      "explanation": "Romerne skrev tal med bogstaver: I er 1, V er 5, X er 10, L er 50 og C er 100.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.39",
+      "difficulty": "kids",
+      "question": "Hvad var en romersk terme?",
+      "correct": "Et stort offentligt badehus",
+      "wrong": ["Et fængsel for slaver", "Et teater for skuespil", "Et marked for korn"],
+      "explanation": "I termerne badede romerne, snakkede og dyrkede motion. Nogle havde varme og kolde bade og store haver.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.kids.40",
+      "difficulty": "kids",
+      "question": "Hvilken romersk hærfører erobrede Gallien omkring 50 f.Kr.?",
+      "correct": "Julius Cæsar",
+      "wrong": ["Augustus", "Nero", "Konstantin"],
+      "explanation": "Julius Cæsar skrev selv en bog om krigen i Gallien. Sejrene gjorde ham så magtfuld at han til sidst blev Roms enehersker.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.01",
+      "difficulty": "mixed",
+      "question": "Hvilke metaller er Solvognen lavet af?",
+      "correct": "Bronze og guld",
+      "wrong": ["Jern og sølv", "Bly og zink", "Sølv og tin"],
+      "explanation": "Solvognen er fra omkring 1400 f.Kr. Den blev fundet i 1902 i Trundholm Mose, hvor den var lagt som offer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.02",
+      "difficulty": "mixed",
+      "question": "Hvad skete der med de to originale guldhorn fra Gallehus i 1802?",
+      "correct": "De blev stjålet og smeltet om",
+      "wrong": [
+        "De sank med et skib",
+        "De blev solgt til en engelsk samler",
+        "De blev gemt i en bank"
+      ],
+      "explanation": "En guldsmed stjal dem fra kongens samling og smeltede dem om. Efter gamle tegninger har man lavet kopier af hornene.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.03",
+      "difficulty": "mixed",
+      "question": "Hjortspringbåden fra Als blev ofret i en mose. Hvad blev ofret sammen med den?",
+      "correct": "Våben fra en besejret hær",
+      "wrong": ["Guldmønter fra Rom", "Landbrugsredskaber", "Kongens trone"],
+      "explanation": "Båden var en stor krigskano og blev ofret omkring 350 f.Kr. Fundet viser at der var krig i Danmark i jernalderen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.04",
+      "difficulty": "mixed",
+      "question": "Hvilken tidsalder begyndte i Danmark omkring 500 f.Kr.?",
+      "correct": "Jernalderen",
+      "wrong": ["Stenalderen", "Bronzealderen", "Vikingetiden"],
+      "explanation": "Jern kunne udvindes af myremalm fra danske moser. Bronze havde derimod skullet hentes langvejs fra.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.05",
+      "difficulty": "mixed",
+      "question": "Hvilket folk drog ifølge romerne fra Jylland mod syd og skræmte Rom omkring 113 f.Kr.?",
+      "correct": "Cimbrerne",
+      "wrong": ["Goterne", "Vandalerne", "Langobarderne"],
+      "explanation": "Cimbrerne og teutonerne besejrede flere romerske hære. Først omkring 101 f.Kr. blev de standset af romerne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.06",
+      "difficulty": "mixed",
+      "question": "Hvad boede jernalderens bønder i, ofte under samme tag som husdyrene?",
+      "correct": "Langhuse",
+      "wrong": ["Jordhuler", "Teltlejre", "Stenborge"],
+      "explanation": "Husene var bygget af træ og ler med stråtag. Ofte stod kreaturerne i den ene ende, og familien boede i den anden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.07",
+      "difficulty": "mixed",
+      "question": "Hvad bestod Tollundmandens sidste måltid af?",
+      "correct": "En grød af korn og frø",
+      "wrong": ["Stegt vildsvin", "Brød og ost", "Æbler og nødder"],
+      "explanation": "Forskere har undersøgt indholdet af hans mave. Grøden var lavet af byg, hør og frø fra vilde planter som pileurt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.08",
+      "difficulty": "mixed",
+      "question": "Hvilken af oldtidens tidsaldre varede længst i Danmark?",
+      "correct": "Stenalderen",
+      "wrong": ["Bronzealderen", "Jernalderen", "Vikingetiden"],
+      "explanation": "Stenalderen strakte sig over mere end 10.000 år. Bronzealderen varede kun omkring 1.200 år.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.09",
+      "difficulty": "mixed",
+      "question": "Hvad begyndte man at gøre med de døde i løbet af bronzealderen?",
+      "correct": "Brænde dem",
+      "wrong": ["Sænke dem i havet", "Lægge dem i huler", "Mumificere dem"],
+      "explanation": "De brændte knogler blev ofte lagt i en lerurne og gravet ned. Ligbrænding afløste efterhånden begravelse af ubrændte lig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.10",
+      "difficulty": "mixed",
+      "question": "Hvilken farao lod den største pyramide ved Giza bygge?",
+      "correct": "Keops",
+      "wrong": ["Ramses 2.", "Tutankhamon", "Akhenaton"],
+      "explanation": "Keops, også kaldet Khufu, regerede omkring 2550 f.Kr. Pyramiden var oprindeligt omkring 146 meter høj.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.11",
+      "difficulty": "mixed",
+      "question": "Hvad hedder stenen der gav nøglen til at tyde egyptiske hieroglyffer?",
+      "correct": "Rosettestenen",
+      "wrong": ["Hammurabistenen", "Behistunstenen", "Meshastenen"],
+      "explanation": "Stenen har samme tekst på tre skriftarter, blandt andet græsk. Det hjalp franskmanden Champollion med at tyde hieroglyfferne i 1822.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.12",
+      "difficulty": "mixed",
+      "question": "Hvilken babylonsk konge er kendt for en berømt samling af love?",
+      "correct": "Hammurabi",
+      "wrong": ["Nebukadnezar", "Sargon", "Dareios"],
+      "explanation": "Hammurabis love blev hugget ind i en sort stensøjle omkring 1750 f.Kr. De er blandt de ældste kendte lovsamlinger.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.13",
+      "difficulty": "mixed",
+      "question": "Hvilken græsk filosof underviste Alexander den Store som dreng?",
+      "correct": "Aristoteles",
+      "wrong": ["Platon", "Sokrates", "Diogenes"],
+      "explanation": "Aristoteles var selv elev af Platon. Han underviste den unge Alexander i omkring tre år før Alexander blev konge.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.14",
+      "difficulty": "mixed",
+      "question": "Hvilken spartansk konge faldt med sine mænd ved Thermopylæ i 480 f.Kr.?",
+      "correct": "Leonidas",
+      "wrong": ["Perikles", "Dareios", "Themistokles"],
+      "explanation": "Leonidas og nogle hundrede spartanere holdt en snæver bjergpassage mod den store persiske hær i flere dage.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.15",
+      "difficulty": "mixed",
+      "question": "Hvem blev Roms første kejser efter Julius Cæsars død?",
+      "correct": "Augustus",
+      "wrong": ["Nero", "Tiberius", "Konstantin"],
+      "explanation": "Augustus var Cæsars grandnevø og adoptivsøn. Han fik titlen Augustus af senatet i år 27 f.Kr.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.16",
+      "difficulty": "mixed",
+      "question": "I hvilket år regnes det vestromerske kejserdømme for at være faldet?",
+      "correct": "476",
+      "wrong": ["410", "330", "800"],
+      "explanation": "I 476 blev den sidste vestromerske kejser afsat af en germansk hærfører. Det østromerske rige med Konstantinopel levede videre.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.17",
+      "difficulty": "mixed",
+      "question": "Hvilken kejser grundlagde i 330 en ny hovedstad ved Bosporus?",
+      "correct": "Konstantin den Store",
+      "wrong": ["Diocletian", "Hadrian", "Nero"],
+      "explanation": "Den gamle by Byzans fik navnet Konstantinopel efter ham. Senere blev den hovedstad i det østromerske rige.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.18",
+      "difficulty": "mixed",
+      "question": "Hvilken by blev sammen med Pompeji begravet under Vesuvs udbrud i 79 e.Kr.?",
+      "correct": "Herculaneum",
+      "wrong": ["Ostia", "Ravenna", "Capua"],
+      "explanation": "Herculaneum blev begravet under et tykt lag varmt vulkansk materiale. Her er selv forkullet træ og mad bevaret.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.19",
+      "difficulty": "mixed",
+      "question": "Hvilken by i Nordafrika var Roms store rival i de puniske krige?",
+      "correct": "Karthago",
+      "wrong": ["Alexandria", "Athen", "Memphis"],
+      "explanation": "Rom og Karthago kæmpede tre krige om magten ved Middelhavet. I 146 f.Kr. blev Karthago ødelagt af romerne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.20",
+      "difficulty": "mixed",
+      "question": "Hvem ledte et stort slaveoprør mod Rom i 70'erne f.Kr.?",
+      "correct": "Spartacus",
+      "wrong": ["Brutus", "Hannibal", "Vercingetorix"],
+      "explanation": "Spartacus var gladiator. Hans hær af slaver og fattige voksede til titusinder og besejrede flere romerske hære.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.21",
+      "difficulty": "mixed",
+      "question": "Hvilket af oldtidens syv vidundere var et fyrtårn?",
+      "correct": "Faros ved Alexandria",
+      "wrong": ["Kolossen på Rhodos", "Zeusstatuen i Olympia", "Artemistemplet i Efesos"],
+      "explanation": "Fyrtårnet Faros blev bygget omkring 280 f.Kr. på en ø ud for havnen. Det var måske over 100 meter højt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.22",
+      "difficulty": "mixed",
+      "question": "Hvem blev Kinas første kejser da han samlede riget i 221 f.Kr.?",
+      "correct": "Qin Shi Huangdi",
+      "wrong": ["Konfucius", "Sun Tzu", "Kublai Khan"],
+      "explanation": "Han forenede de stridende stater og indførte ens mål, vægt, mønter og skrift i hele riget.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.23",
+      "difficulty": "mixed",
+      "question": "Hvad er en ziggurat?",
+      "correct": "Et tempeltårn",
+      "wrong": ["En gravhøj af jord", "Et kongeligt palads", "En befæstet havn"],
+      "explanation": "Zigguratter blev bygget i Mesopotamien af lersten i flere trin. Øverst lå et lille tempel.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.24",
+      "difficulty": "mixed",
+      "question": "Hvilken farao lod templerne ved Abu Simbel bygge?",
+      "correct": "Ramses 2.",
+      "wrong": ["Keops", "Tutankhamon", "Akhenaton"],
+      "explanation": "Ramses 2. regerede i omkring 66 år i 1200-tallet f.Kr. Foran det store tempel sidder fire kæmpestatuer af ham selv.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.25",
+      "difficulty": "mixed",
+      "question": "Hvad var Forum Romanum i oldtidens Rom?",
+      "correct": "Et torv for politik og handel",
+      "wrong": ["En stor sportsarena", "Et fængsel for slaver", "En gravplads for kejserne"],
+      "explanation": "Her lå templer, retsbygninger og senatets mødesal. Romerne kom her for at høre taler, føre retssager og handle.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.26",
+      "difficulty": "mixed",
+      "question": "Hvilken romersk kejser lod en mur bygge tværs over Nordengland?",
+      "correct": "Hadrian",
+      "wrong": ["Trajan", "Marcus Aurelius", "Nero"],
+      "explanation": "Muren blev påbegyndt omkring år 122 og var i flere hundrede år romernes grænse mod nord.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.27",
+      "difficulty": "mixed",
+      "question": "Hvilken græsk læge regnes for medicinens fader?",
+      "correct": "Hippokrates",
+      "wrong": ["Galen", "Aristoteles", "Archimedes"],
+      "explanation": "Hippokrates levede omkring 400 f.Kr. og mente at sygdomme har naturlige årsager. Den hippokratiske ed er opkaldt efter ham.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.28",
+      "difficulty": "mixed",
+      "question": "Hvem kaldes 'historiens fader' for sine bøger om perserkrigene?",
+      "correct": "Herodot",
+      "wrong": ["Homer", "Platon", "Sokrates"],
+      "explanation": "Herodot rejste rundt i Middelhavsområdet og samlede historier. Hans værk er en af de ældste store historiebøger.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.29",
+      "difficulty": "mixed",
+      "question": "Hvad kaldte kelterne deres præster og lærde?",
+      "correct": "Druider",
+      "wrong": ["Skjalde", "Augurer", "Præfekter"],
+      "explanation": "Druiderne var præster, dommere og lærere. Kelterne skrev næsten intet ned, så vi kender dem mest fra romerske forfattere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.30",
+      "difficulty": "mixed",
+      "question": "I hvilket slag i 9 e.Kr. mistede Rom tre legioner i Germanien?",
+      "correct": "Slaget i Teutoburgerskoven",
+      "wrong": ["Slaget ved Cannae", "Slaget ved Actium", "Slaget ved Zama"],
+      "explanation": "Den germanske høvding Arminius lokkede en romersk hær i baghold. Efter få år opgav Rom at erobre landet øst for Rhinen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.31",
+      "difficulty": "mixed",
+      "question": "Hvilken gotisk leder indtog Rom i 410?",
+      "correct": "Alarik",
+      "wrong": ["Attila", "Odoaker", "Theoderik"],
+      "explanation": "Det var første gang i næsten 800 år at en fjende erobrede Rom. Alarik og hans goter plyndrede byen i tre dage.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.32",
+      "difficulty": "mixed",
+      "question": "Hvem ledte hunnerne da de angreb Romerriget i 400-tallet?",
+      "correct": "Attila",
+      "wrong": ["Alarik", "Odoaker", "Genserik"],
+      "explanation": "Hunnerne var et rytterfolk fra stepperne. Attila krævede store summer i guld af Østrom og angreb både Gallien og Italien.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.33",
+      "difficulty": "mixed",
+      "question": "Hvad var Silkevejen?",
+      "correct": "Et net af handelsruter",
+      "wrong": ["En stor kinesisk kanal", "En romersk militærvej", "En flod i Indien"],
+      "explanation": "Kinesisk silke blev handlet mod vest, og guld, sølv og glas mod øst. Varerne skiftede hænder mange gange undervejs.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.34",
+      "difficulty": "mixed",
+      "question": "Hvad kaldte oldtidens grækere fremmede der talte et andet sprog?",
+      "correct": "Barbarer",
+      "wrong": ["Helotter", "Hoplitter", "Sofister"],
+      "explanation": "Fremmede sprog lød som 'bar-bar' i grækernes ører, og deraf kom ordet barbar.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.35",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes den romerske kampformation hvor soldaterne dækkede sig med skjolde over hovedet?",
+      "correct": "Skildpadden",
+      "wrong": ["Falanksen", "Karréen", "Hesteskoen"],
+      "explanation": "Soldaterne holdt skjoldene tæt sammen foran og over sig. Så kunne de gå frem under en byge af pile og sten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.36",
+      "difficulty": "mixed",
+      "question": "Hvilken by i Grækenland var kendt for oraklet som både konger og almindelige folk spurgte til råds?",
+      "correct": "Delfi",
+      "wrong": ["Athen", "Sparta", "Korinth"],
+      "explanation": "En præstinde gav svar på spørgsmål i Apollons tempel. Svarene var ofte svære at forstå.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.37",
+      "difficulty": "mixed",
+      "question": "Hvilket oldtidsfolk grundlagde byen Karthago?",
+      "correct": "Fønikerne",
+      "wrong": ["Grækerne", "Egypterne", "Etruskerne"],
+      "explanation": "Fønikerne var dygtige sømænd og købmænd fra kysten ved det østlige Middelhav. De grundlagde Karthago omkring 800 f.Kr.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.38",
+      "difficulty": "mixed",
+      "question": "Hvad stod bogstaverne SPQR for på romerske faner?",
+      "correct": "Senatet og Roms folk",
+      "wrong": ["Kejserens hær og flåde", "Roms kejser og provinser", "Legionerne og deres ledere"],
+      "explanation": "SPQR er latin for 'Senatus Populusque Romanus'. Det viste at staten tilhørte både senatet og borgerne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.39",
+      "difficulty": "mixed",
+      "question": "Hvad kaldte romerne Middelhavet?",
+      "correct": "Mare Nostrum",
+      "wrong": ["Mare Rubrum", "Mare Album", "Mare Clausum"],
+      "explanation": "Mare Nostrum betyder 'vores hav'. Romerne kontrollerede kysterne hele vejen rundt om havet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.mixed.40",
+      "difficulty": "mixed",
+      "question": "Hvilken by havde oldtidens mest berømte bibliotek?",
+      "correct": "Alexandria",
+      "wrong": ["Athen", "Rom", "Babylon"],
+      "explanation": "Biblioteket blev grundlagt omkring 300 f.Kr. Kongerne lod skriftruller samle og afskrive fra hele den kendte verden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.01",
+      "difficulty": "expert",
+      "question": "Hvilken kultur fra jægerstenalderen er opkaldt efter en landsby ved Limfjorden?",
+      "correct": "Ertebøllekulturen",
+      "wrong": ["Maglemosekulturen", "Kongemosekulturen", "Brommekulturen"],
+      "explanation": "Ertebøllefolket levede ved kysterne fra omkring 5400 til 3900 f.Kr. De efterlod store køkkenmøddinger og lavede de første lerkar i Danmark.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.02",
+      "difficulty": "expert",
+      "question": "Hvilken stenalderkultur byggede dysser og jættestuer i Danmark?",
+      "correct": "Tragtbægerkulturen",
+      "wrong": ["Ertebøllekulturen", "Enkeltgravskulturen", "Maglemosekulturen"],
+      "explanation": "Det var Danmarks første bønder. Kulturen er opkaldt efter lerbægre med tragtformet hals og varede fra omkring 3900 til 2800 f.Kr.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.03",
+      "difficulty": "expert",
+      "question": "Hvilken dansker delte i 1800-tallet oldtiden ind i sten-, bronze- og jernalder?",
+      "correct": "C.J. Thomsen",
+      "wrong": ["Ole Worm", "Sophus Müller", "P.V. Glob"],
+      "explanation": "Thomsen ordnede oldsagssamlingen i København efter om tingene var af sten, bronze eller jern. Inddelingen blev brugt over hele Europa.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.04",
+      "difficulty": "expert",
+      "question": "Hvilket metal er Gundestrupkarret hovedsageligt lavet af?",
+      "correct": "Sølv",
+      "wrong": ["Guld", "Bronze", "Kobber"],
+      "explanation": "Karret blev fundet i 1891 i en mose i Himmerland. Det er pyntet med figurer af guder og dyr og er fra jernalderen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.05",
+      "difficulty": "expert",
+      "question": "Hvordan blev Nydambåden fra omkring år 320 drevet frem?",
+      "correct": "Med årer",
+      "wrong": ["Med pagajer", "Med et stort råsejl", "Med trækheste langs land"],
+      "explanation": "Båden er af eg og havde plads til omkring 30 roere. Den blev ofret i en mose i Sønderjylland og fundet i 1863.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.06",
+      "difficulty": "expert",
+      "question": "Til hvilken del af jernalderen hører det store våbenoffer i Illerup Ådal?",
+      "correct": "Romersk jernalder",
+      "wrong": ["Førromersk jernalder", "Germansk jernalder", "Vikingetiden"],
+      "explanation": "Hovedparten af de tusindvis af våben blev ofret i en sø omkring år 200 e.Kr. Udstyret kom fra en besejret hær.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.07",
+      "difficulty": "expert",
+      "question": "Hvem fandt det første guldhorn ved Gallehus i 1639?",
+      "correct": "En ung bondepige",
+      "wrong": ["En sognepræst", "En soldat", "En fisker"],
+      "explanation": "Pigen hed Kirsten Svendsdatter. Det andet horn blev fundet i 1734 tæt på samme sted.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.08",
+      "difficulty": "expert",
+      "question": "Hvilken persisk konge grundlagde Perserriget omkring 550 f.Kr.?",
+      "correct": "Kyros den Store",
+      "wrong": ["Dareios 1.", "Xerxes 1.", "Kambyses"],
+      "explanation": "Kyros erobrede blandt andet Babylon og blev kendt for at behandle de besejrede folk mildt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.09",
+      "difficulty": "expert",
+      "question": "Hvilken persisk konge sendte den hær som blev slået ved Marathon i 490 f.Kr.?",
+      "correct": "Dareios 1.",
+      "wrong": ["Kyros den Store", "Xerxes 1.", "Kambyses"],
+      "explanation": "Dareios regerede et kæmpe rige fra Indien til Egypten. Ti år efter Marathon sendte hans søn Xerxes en endnu større hær.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.10",
+      "difficulty": "expert",
+      "question": "Ved hvilket søslag i 480 f.Kr. besejrede grækerne den persiske flåde?",
+      "correct": "Salamis",
+      "wrong": ["Mylae", "Aigospotamoi", "Lepanto"],
+      "explanation": "I det snævre sund kunne de mange persiske skibe ikke udnytte deres overtal. Sejren blev et vendepunkt i perserkrigene.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.11",
+      "difficulty": "expert",
+      "question": "Hvilken bystat vandt Peloponneskrigen, som sluttede i 404 f.Kr.?",
+      "correct": "Sparta",
+      "wrong": ["Athen", "Theben", "Korinth"],
+      "explanation": "Krigen havde stået på i omkring 27 år. Sparta vandt med persisk støtte og ødelagde til sidst Athens flåde.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.12",
+      "difficulty": "expert",
+      "question": "Hvilken by var hovedstad i Makedonien da Alexander den Store blev født?",
+      "correct": "Pella",
+      "wrong": ["Thessaloniki", "Amfipolis", "Theben"],
+      "explanation": "Alexanders far, Filip 2., gjorde Pella til et rigt kongeligt centrum. Her voksede Alexander op.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.13",
+      "difficulty": "expert",
+      "question": "Ved hvilket slag i 331 f.Kr. knuste Alexander Dareios 3.s hær?",
+      "correct": "Gaugamela",
+      "wrong": ["Issos", "Granikos", "Hydaspes"],
+      "explanation": "Alexander var i klart undertal, men vandt ved snilde og hurtige angreb. Bagefter stod vejen åben til Babylon og Persepolis.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.14",
+      "difficulty": "expert",
+      "question": "Hvad hed den græske kongeslægt som herskede i Egypten til Kleopatras død?",
+      "correct": "Ptolemæerne",
+      "wrong": ["Seleukiderne", "Antigoniderne", "Achæmeniderne"],
+      "explanation": "Slægten blev grundlagt af en af Alexanders generaler. Ptolemæerne gjorde Alexandria til hovedstad.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.15",
+      "difficulty": "expert",
+      "question": "Ved hvilket slag i 216 f.Kr. opnåede Hannibal sin største sejr over Rom?",
+      "correct": "Cannae",
+      "wrong": ["Zama", "Actium", "Philippi"],
+      "explanation": "Hannibal omringede en romersk hær der var langt større end hans egen. Titusinder af romerske soldater faldt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.16",
+      "difficulty": "expert",
+      "question": "Hvem besejrede Hannibal i slaget ved Zama i 202 f.Kr.?",
+      "correct": "Scipio Africanus",
+      "wrong": ["Fabius Maximus", "Pompejus", "Crassus"],
+      "explanation": "Scipio fik tilnavnet Africanus, 'afrikaneren', efter sejren. Den gjorde en ende på den anden puniske krig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.17",
+      "difficulty": "expert",
+      "question": "Hvem dannede sammen med Julius Cæsar og Crassus det første triumvirat?",
+      "correct": "Pompejus",
+      "wrong": ["Brutus", "Cicero", "Marcus Antonius"],
+      "explanation": "De tre mænd delte magten i Rom fra 60 f.Kr. Senere blev Pompejus og Cæsar fjender og kæmpede en borgerkrig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.18",
+      "difficulty": "expert",
+      "question": "Hvilket søslag i 31 f.Kr. gjorde Octavian til Roms enehersker?",
+      "correct": "Actium",
+      "wrong": ["Salamis", "Mylae", "Aigospotamoi"],
+      "explanation": "Octavian besejrede flåderne fra Marcus Antonius og Kleopatra. Året efter døde de begge, og Egypten blev en romersk provins.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.19",
+      "difficulty": "expert",
+      "question": "Hvilken romersk historiker skrev omkring år 98 bogen 'Germania' om germanernes liv?",
+      "correct": "Tacitus",
+      "wrong": ["Plinius", "Livius", "Sallust"],
+      "explanation": "Tacitus byggede på andres beretninger. Bogen beskriver germanernes skikke og stammer og er en vigtig kilde til Nordeuropas jernalder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.20",
+      "difficulty": "expert",
+      "question": "Hvilken romersk kejser skrev 'Selvbetragtninger', også kendt som 'Meditationer'?",
+      "correct": "Marcus Aurelius",
+      "wrong": ["Nero", "Trajan", "Commodus"],
+      "explanation": "Marcus Aurelius skrev optegnelserne til sig selv under krigstogter ved Donau i 170'erne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.21",
+      "difficulty": "expert",
+      "question": "Hvilken kejser delte omkring 285 magten i riget mellem flere medherskere?",
+      "correct": "Diocletian",
+      "wrong": ["Konstantin", "Hadrian", "Septimius Severus"],
+      "explanation": "Riget var blevet for stort til at én mand kunne styre det. Diocletian lod en medkejser styre i vest mens han selv styrede i øst.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.22",
+      "difficulty": "expert",
+      "question": "Under hvilken kejser nåede Romerriget sin største udstrækning omkring år 117?",
+      "correct": "Trajan",
+      "wrong": ["Augustus", "Hadrian", "Konstantin"],
+      "explanation": "Trajan erobrede blandt andet Dakien og store områder i Mellemøsten. Hans efterfølger Hadrian opgav nogle af dem igen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.23",
+      "difficulty": "expert",
+      "question": "Hvilket germansk folk plyndrede Rom i 455?",
+      "correct": "Vandalerne",
+      "wrong": ["Goterne", "Langobarderne", "Burgunderne"],
+      "explanation": "Vandalerne kom sejlende fra Nordafrika, hvor de havde grundlagt et rige. De plyndrede byen i to uger og førte store skatte med sig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.24",
+      "difficulty": "expert",
+      "question": "Hvem ledte de galliske stammer mod Cæsar og overgav sig efter belejringen af Alesia i 52 f.Kr.?",
+      "correct": "Vercingetorix",
+      "wrong": ["Boudica", "Arminius", "Brennus"],
+      "explanation": "Vercingetorix var høvding for arvernerne. Efter nederlaget blev han ført som fange til Rom.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.25",
+      "difficulty": "expert",
+      "question": "Hvilken keltisk dronning ledte et oprør mod romerne i Britannien omkring år 60?",
+      "correct": "Boudica",
+      "wrong": ["Zenobia", "Kleopatra", "Hatshepsut"],
+      "explanation": "Boudica var dronning af icenerne, som blev behandlet hårdt af romerne. Hendes hær brændte flere romerske byer af før den blev slået.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.26",
+      "difficulty": "expert",
+      "question": "Hvilket folk i Mellemitalien påvirkede de tidlige romere med skrift, kunst og religion?",
+      "correct": "Etruskerne",
+      "wrong": ["Samniterne", "Gallerne", "Illyrerne"],
+      "explanation": "Etruskerne boede nord for Rom. Romerne lånte blandt andet bygningsstil og dele af alfabetet fra dem.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.27",
+      "difficulty": "expert",
+      "question": "Hvilken farao lod Egyptens første trappepyramide bygge ved Sakkara?",
+      "correct": "Djoser",
+      "wrong": ["Keops", "Snefru", "Ramses 2."],
+      "explanation": "Arkitekten Imhotep tegnede pyramiden omkring 2650 f.Kr. Den er opbygget af seks store trin.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.28",
+      "difficulty": "expert",
+      "question": "Hvilken farao flyttede hovedstaden til Amarna og ændrede egyptisk kunst?",
+      "correct": "Akhenaton",
+      "wrong": ["Tutankhamon", "Ramses 2.", "Thutmose 3."],
+      "explanation": "Akhenaton regerede omkring 1350 f.Kr. Billederne fra hans tid viser mennesker mere naturtro end tidligere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.29",
+      "difficulty": "expert",
+      "question": "Hvilken kvinde regerede som farao i 1400-tallet f.Kr. og lod et stort ligtempel bygge ved Deir el-Bahari?",
+      "correct": "Hatshepsut",
+      "wrong": ["Nefertiti", "Kleopatra", "Tiy"],
+      "explanation": "Hatshepsut var først regent for sin stedsøn, men tog senere kongetitlen. Hun lod sig ofte afbilde med kunstigt skæg.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.30",
+      "difficulty": "expert",
+      "question": "Mod hvilket folk kæmpede Ramses 2. ved Kadesh omkring 1274 f.Kr.?",
+      "correct": "Hittitterne",
+      "wrong": ["Perserne", "Assyrerne", "Libyerne"],
+      "explanation": "Slaget endte uden klar vinder. Senere indgik Egypten og hittitterne en af de ældste kendte fredsaftaler.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.31",
+      "difficulty": "expert",
+      "question": "Hvem grundlagde omkring 2300 f.Kr. et af verdens første riger med hovedstad i Akkad?",
+      "correct": "Sargon",
+      "wrong": ["Hammurabi", "Nebukadnezar", "Assurbanipal"],
+      "explanation": "Sargon erobrede de sumeriske bystater og samlede Mesopotamien under sin magt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.32",
+      "difficulty": "expert",
+      "question": "Hvilken assyrisk konge samlede et stort bibliotek af lertavler i Nineve?",
+      "correct": "Assurbanipal",
+      "wrong": ["Sanherib", "Nebukadnezar", "Dareios"],
+      "explanation": "Biblioteket rummede titusinder af lertavler. Her lå blandt andet teksten om Gilgamesh, som er en af verdens ældste fortællinger.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.33",
+      "difficulty": "expert",
+      "question": "Hvilke to store byer hørte til den tidlige civilisation i Indusdalen?",
+      "correct": "Harappa og Mohenjo-daro",
+      "wrong": ["Ur og Uruk", "Memphis og Theben", "Babylon og Nineve"],
+      "explanation": "Byerne blev bygget omkring 2500 f.Kr. De havde lige gader, brønde og kloakker.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.34",
+      "difficulty": "expert",
+      "question": "Hvilken indisk kejser lod i 200-tallet f.Kr. mange stensøjler med bud og love rejse?",
+      "correct": "Ashoka",
+      "wrong": ["Chandragupta", "Akbar", "Kanishka"],
+      "explanation": "Ashoka herskede over det meste af Indien. Efter en blodig krig i Kalinga blev han buddhist og opgav erobringskrige.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.35",
+      "difficulty": "expert",
+      "question": "Hvilket kinesisk dynasti regerede fra 206 f.Kr. til år 220 og gav navn til Kinas største folkegruppe?",
+      "correct": "Han",
+      "wrong": ["Qin", "Tang", "Ming"],
+      "explanation": "I Han-tiden blomstrede handlen på Silkevejen. Konfucius' lære blev dengang statens officielle lære.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.36",
+      "difficulty": "expert",
+      "question": "Hvilket år regner man traditionelt som begyndelsen på oldtidens olympiske lege?",
+      "correct": "776 f.Kr.",
+      "wrong": ["1000 f.Kr.", "594 f.Kr.", "490 f.Kr."],
+      "explanation": "Ifølge grækerne blev de første lege holdt i 776 f.Kr. Siden talte man tiden i olympiader, perioder på fire år.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.37",
+      "difficulty": "expert",
+      "question": "Hvilken græsk opdagelsesrejsende sejlede omkring 325 f.Kr. mod nord og beskrev landet Thule?",
+      "correct": "Pytheas",
+      "wrong": ["Herodot", "Nearchos", "Hanno"],
+      "explanation": "Pytheas kom fra den græske by Massalia. Han skrev om midnatssol og om ravkysten i nord.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.38",
+      "difficulty": "expert",
+      "question": "Hvilket metal var Ötzis økseblad lavet af?",
+      "correct": "Kobber",
+      "wrong": ["Bronze", "Jern", "Sølv"],
+      "explanation": "Ötzi levede i kobberalderen før bronzen kom. Ud over øksen havde han en bue, pile og en flintdolk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.39",
+      "difficulty": "expert",
+      "question": "Fra hvilken del af Storbritannien blev Stonehenges mindre sten, de såkaldte blåsten, hentet?",
+      "correct": "Wales",
+      "wrong": ["Østengland", "Cornwall", "Nordengland"],
+      "explanation": "Stenene vejer op til flere tons og blev flyttet over 200 km for omkring 5.000 år siden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.ancient-world.expert.40",
+      "difficulty": "expert",
+      "question": "I hvilket år brændte store dele af Rom mens Nero var kejser?",
+      "correct": "År 64",
+      "wrong": ["År 14", "År 79", "År 117"],
+      "explanation": "Branden varede i flere dage. Bagefter lod Nero bygge nye gader og et stort palads i det ryddede område.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    }
+  ]
+}

@@ -149,7 +149,7 @@ describe('writing and checking', () => {
     const text = 'Nyhavn er en kanal i København, gravet af svenske krigsfanger fra 1671 til 1673.';
     const res = await writePlace(llm, models, { name: 'Nyhavn', text, lang: 'da' }, 5);
     expect(llm.calls[0]!.prompt).toContain('Use only facts stated in the Wikipedia article');
-    expect(llm.calls[0]!.prompt).toContain('write the questions in English');
+    expect(llm.calls[0]!.prompt).toContain('Write the questions in English');
     expect(llm.calls[1]!.prompt).toContain(text);
     expect(res.kept.length).toBe(4);
     expect(res.kept.every((q) => q.difficulty)).toBe(true);
@@ -162,6 +162,17 @@ describe('writing and checking', () => {
     expect(llm.calls.map((c) => c.model)).toEqual(['gemini-3.8-flash']);
     expect(res.kept).toHaveLength(0);
     expect(res.dropped.map((d) => d.reason)).toEqual(Array(5).fill('answer not in the article'));
+  });
+
+  it('writes a Danish walk’s place questions in Danish, from the Danish article', async () => {
+    const llm = fakeLlm();
+    const text = 'Nyhavn er en kanal i København, gravet af svenske krigsfanger fra 1671 til 1673.';
+    await writePlace(llm, models, { name: 'Nyhavn', text, lang: 'da' }, 5, [], 'da');
+    expect(llm.calls[0]!.prompt).toContain(
+      'Write the questions, answers and explanations in Danish',
+    );
+    expect(llm.calls[0]!.prompt).not.toContain('The article is in the language');
+    expect(llm.calls[1]!.prompt).toContain('The questions are in Danish');
   });
 
   it('leaves out of the writing a place’s questions so far', async () => {
@@ -191,5 +202,15 @@ describe('answerInArticle', () => {
   });
   it('doesn’t compare words in other languages, where the answer is a translation', () => {
     expect(answerInArticle('Frederik', text, 'da')).toBe(true);
+  });
+  it('compares words when the article and the questions are both Danish', () => {
+    const da = 'Rosenborg Slot blev opført af Christian 4. og er 1.200 meter fra havnen.';
+    expect(answerInArticle('Christian 4.', da, 'da', 'da')).toBe(true);
+    expect(answerInArticle('Havnen', da, 'da', 'da')).toBe(true);
+    expect(answerInArticle('Frederik 5.', da, 'da', 'da')).toBe(false);
+    expect(answerInArticle('Kongeskibet', da, 'da', 'da')).toBe(false);
+    // Danish and English thousands both read as 1200.
+    expect(answerInArticle('1200 m', da, 'da', 'da')).toBe(true);
+    expect(answerInArticle('1.200 m', 'It is 1,200 m away.', 'en', 'en')).toBe(true);
   });
 });

@@ -12,6 +12,7 @@
       "collectionGroup": "questionBank",
       "queryScope": "COLLECTION",
       "fields": [
+        { "fieldPath": "lang", "order": "ASCENDING" },
         { "fieldPath": "category", "order": "ASCENDING" },
         { "fieldPath": "subcategory", "order": "ASCENDING" },
         { "fieldPath": "difficulty", "order": "ASCENDING" },

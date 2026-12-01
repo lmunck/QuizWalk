@@ -1,0 +1,1125 @@
+{
+  "category": "words",
+  "subcategory": "place-names",
+  "lang": "da",
+  "questions": [
+    {
+      "id": "da.words.place-names.kids.01",
+      "difficulty": "kids",
+      "question": "Hvad betyder navnet København oprindeligt?",
+      "correct": "Købmændenes havn",
+      "wrong": ["Kongens borg", "Fiskernes ø", "Skibenes bugt"],
+      "explanation": "Navnet kommer af køb, altså handel, og havn. Det viser, at byen begyndte som et sted, hvor man handlede med varer fra skibene.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.kids.02",
+      "difficulty": "kids",
+      "question": "Odense betyder »Odins vi«. Hvad var et vi i vikingetiden?",
+      "correct": "Et helligt sted",
+      "wrong": ["En kongelig borg", "Et fiskerleje", "En vandmølle"],
+      "explanation": "Et vi var et sted, hvor man ofrede til guderne. Odense har altså navn efter Odin, de nordiske guders øverste gud, og et helligt sted, der var viet til ham.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.kids.03",
+      "difficulty": "kids",
+      "question": "Hvad betyder navnet Tórshavn, Færøernes hovedstad?",
+      "correct": "Thors havn",
+      "wrong": ["Torskens havn", "Troldenes havn", "Tårnets havn"],
+      "explanation": "Tórshavn har navn efter Thor, som var gud for torden og lyn. Byen ligger på øen Streymoy.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.kids.04",
+      "difficulty": "kids",
+      "question": "Hvilket dyr har Færøerne sit navn efter?",
+      "correct": "Får",
+      "wrong": ["Fugle", "Sæler", "Heste"],
+      "explanation": "Færøerne betyder fårenes øer. Fårene har levet på øerne siden vikingetiden og går frit rundt på de græsklædte bjergsider.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.kids.05",
+      "difficulty": "kids",
+      "question": "Hvad betyder navnet på Islands hovedstad, Reykjavík?",
+      "correct": "Røgbugten",
+      "wrong": ["Isbugten", "Vulkanbjerget", "Fiskebugten"],
+      "explanation": "Ifølge sagaerne så den første bosætter, Ingólfur Arnarson, damp stige op fra varme kilder og kaldte stedet Røgbugten. Reykur betyder røg, og vík betyder bugt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.kids.06",
+      "difficulty": "kids",
+      "question": "Hvad er en fjord, som i stednavnet Limfjorden?",
+      "correct": "En smal havarm, der går ind i landet",
+      "wrong": ["En lille sø midt i skoven", "En høj bakkeryg", "En tør hede"],
+      "explanation": "En fjord er en lang, smal havarm, der går ind i landet. Danmark har mange fjorde, fx Limfjorden og Roskilde Fjord.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.kids.07",
+      "difficulty": "kids",
+      "question": "Hvad kan man typisk finde i en by med -havn i navnet, fx Frederikshavn?",
+      "correct": "Et sted, hvor skibe lægger til",
+      "wrong": ["En høj klippe ved kysten", "En stor skov med dyr", "En gammel borg på en bakke"],
+      "explanation": "En havn er et sted, hvor skibe kan lægge til i læ for vind og bølger. Mange byer voksede op omkring en havn, og derfor ender deres navne på -havn.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.kids.08",
+      "difficulty": "kids",
+      "question": "Hvad betyder -holm i stednavne som Slotsholmen og Nyholm?",
+      "correct": "En lille ø",
+      "wrong": ["En lille bakke", "En lille skov", "En lille sø"],
+      "explanation": "Holm er et gammelt ord for en lille ø. Ordet findes i mange stednavne, fx Slotsholmen, hvor Christiansborg ligger.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.kids.09",
+      "difficulty": "kids",
+      "question": "Hvad er en høj, som i stednavne som Brønshøj og Tinghøj?",
+      "correct": "En bakke i landskabet",
+      "wrong": ["En lille sø", "En gammel vej", "Et stort hus"],
+      "explanation": "En høj er en bakke, ofte en gammel gravhøj fra oldtiden. Mange danske stednavne har -høj, fordi man kunne se højene på lang afstand.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.kids.10",
+      "difficulty": "kids",
+      "question": "Hvad betød -by oprindeligt i stednavne som Rødby og Tårnby?",
+      "correct": "Gård eller landsby",
+      "wrong": ["En mark med korn", "Et skib med sejl", "En høj bakke"],
+      "explanation": "I gamle dage betød by en gård eller en lille landsby. Der er mange danske stednavne på -by, og endelsen findes også i Norge, Sverige og England.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.kids.11",
+      "difficulty": "kids",
+      "question": "Hvad betyder »sønder« i stednavnet Sønderborg?",
+      "correct": "Syd",
+      "wrong": ["Øst", "Nord", "Vest"],
+      "explanation": "Sønder betyder syd, og nørre betyder nord. På øen Als ligger Sønderborg i syd, og Nordborg ligger i nord.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.kids.12",
+      "difficulty": "kids",
+      "question": "Hvad er et sund, som i stednavnet Frederikssund?",
+      "correct": "Et smalt stræde med vand",
+      "wrong": ["En lille bakke", "En gammel vej", "En lille skov"],
+      "explanation": "Et sund er et smalt stykke vand mellem to landområder. Øresund ligger mellem Sjælland og Sverige.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.kids.13",
+      "difficulty": "kids",
+      "question": "Hvad er en bæk, som i stednavnet Vedbæk?",
+      "correct": "Et lille vandløb",
+      "wrong": ["En lille sø", "En stor mose", "En smal vej"],
+      "explanation": "En bæk er et lille vandløb, mindre end en å. Mange stednavne på -bæk, fx Holbæk, viser, at byen ligger ved en bæk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.kids.14",
+      "difficulty": "kids",
+      "question": "Hvad betyder -lund i stednavne som Charlottenlund og Dronninglund?",
+      "correct": "En lille skov",
+      "wrong": ["En lille sø", "En lille mark", "En lille bakke"],
+      "explanation": "En lund er en lille skov eller et lille skovstykke. Mange stednavne på -lund fortæller, at der engang lå en lund på stedet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.kids.15",
+      "difficulty": "kids",
+      "question": "Hvad er en mose, som i stednavnene Store Vildmose og Lille Vildmose?",
+      "correct": "Et vådt, blødt landskab",
+      "wrong": ["En høj klippe", "En stor sandstrand", "En tør hede"],
+      "explanation": "En mose er et vådt område med blød bund, hvor der vokser mos og andre planter. Der er mange stednavne med -mose i Danmark.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.kids.16",
+      "difficulty": "kids",
+      "question": "Hvad er et torv, som i Kongens Nytorv og Gråbrødretorv?",
+      "correct": "En åben plads i en by",
+      "wrong": ["En lille skov", "Et højt tårn", "En gammel bro"],
+      "explanation": "Torv er et gammelt ord for en plads, hvor man handlede med varer. I København hedder flere af de store pladser noget med torv.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.kids.17",
+      "difficulty": "kids",
+      "question": "Hvad slags sted var en dyrehave, som Jægersborg Dyrehave nord for København, oprindeligt?",
+      "correct": "Et jagtområde for kongen",
+      "wrong": ["En dyrepark med løver", "Et sted for hestevæddeløb", "En bondegård med køer"],
+      "explanation": "En dyrehave var et indhegnet område, hvor kongen kunne jage hjorte og andet vildt. Jægersborg Dyrehave var kongens jagtskov, før alle fik lov at gå der.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.kids.18",
+      "difficulty": "kids",
+      "question": "Hvilken konge har byen Fredericia navn efter?",
+      "correct": "Frederik 3.",
+      "wrong": ["Frederik 5.", "Christian 4.", "Christian 9."],
+      "explanation": "Frederik 3. grundlagde byen som fæstning i 1650 og gav den sit navn. Fredericia ligger ved Lillebælt i Jylland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.kids.19",
+      "difficulty": "kids",
+      "question": "Hvorfor kaldes Vadehavet for Vadehavet?",
+      "correct": "Man kan gå ud i det ved lavvande",
+      "wrong": [
+        "Det er opkaldt efter en konge",
+        "Det er altid dækket af is",
+        "Der er mange vandfald"
+      ],
+      "explanation": "Vade betyder at gå gennem lavt vand. Ved ebbe trækker havet sig langt tilbage, og man kan gå ud over havbunden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.kids.20",
+      "difficulty": "kids",
+      "question": "Hvad har Louisiana Museum i Humlebæk fået sit navn efter?",
+      "correct": "Ejerens tre koner, som alle hed Louise",
+      "wrong": ["En amerikansk delstat", "En gammel fransk konge", "En skov, der hed Louis"],
+      "explanation": "Alexander Brun, som ejede stedet, havde været gift tre gange, og alle hans koner hed Louise. Navnet har derfor intet med USA at gøre.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.kids.21",
+      "difficulty": "kids",
+      "question": "Hvad kalder vi på dansk det land, som tyskerne selv kalder Deutschland?",
+      "correct": "Tyskland",
+      "wrong": ["Holland", "Østrig", "Polen"],
+      "explanation": "Mange lande har ét navn på dansk og et andet på deres eget sprog. Tyskland hedder Deutschland på tysk, og Østrig hedder Österreich.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.kids.22",
+      "difficulty": "kids",
+      "question": "Grækerne kalder deres land Hellas. Hvad kalder vi det på dansk?",
+      "correct": "Grækenland",
+      "wrong": ["Makedonien", "Cypern", "Albanien"],
+      "explanation": "Grækenland betyder grækernes land. Det gamle navn Hellas bruges også, når man taler om oldtidens græske kultur.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.kids.23",
+      "difficulty": "kids",
+      "question": "Hvad hedder den tyske havneby Hamburg på dansk?",
+      "correct": "Hamborg",
+      "wrong": ["Hamstad", "Hamhavn", "Hambjerg"],
+      "explanation": "På dansk skrives byen med -borg, ligesom i Silkeborg og Nyborg. Hamborg ligger ved floden Elben.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.kids.24",
+      "difficulty": "kids",
+      "question": "Hvem er kontinentet Amerika opkaldt efter?",
+      "correct": "Amerigo Vespucci",
+      "wrong": ["Christoffer Columbus", "Leif Eriksson", "Ferdinand Magellan"],
+      "explanation": "Den italienske opdagelsesrejsende Amerigo Vespucci forstod, at landene mod vest ikke var Asien. Kartografen Martin Waldseemüller satte navnet Amerika på sit verdenskort i 1507.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.kids.25",
+      "difficulty": "kids",
+      "question": "Hvilken by i USA har navn efter landets første præsident?",
+      "correct": "Washington, D.C.",
+      "wrong": ["Chicago", "Boston", "Philadelphia"],
+      "explanation": "Washington, D.C. har navn efter George Washington. Byen blev grundlagt i 1790'erne som landets hovedstad.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.kids.26",
+      "difficulty": "kids",
+      "question": "Hvem har landet Colombia sit navn efter?",
+      "correct": "Christoffer Columbus",
+      "wrong": ["Amerigo Vespucci", "Simón Bolívar", "Ferdinand Magellan"],
+      "explanation": "Colombia har navn efter Christoffer Columbus, som sejlede over Atlanten i 1492. Navnet blev valgt, da landet i 1800-tallet blev selvstændigt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.kids.27",
+      "difficulty": "kids",
+      "question": "Hvilket sydamerikansk land har navn efter en tænkt linje rundt om Jorden?",
+      "correct": "Ecuador",
+      "wrong": ["Peru", "Chile", "Bolivia"],
+      "explanation": "Ecuador er det spanske ord for ækvator, som løber gennem landet. Ækvator er den linje, der deler Jorden i en nordlig og en sydlig halvkugle.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.kids.28",
+      "difficulty": "kids",
+      "question": "Arktis har navn efter et stjernebillede i nord. Hvilket dyr forestiller det?",
+      "correct": "En bjørn",
+      "wrong": ["En ulv", "En ræv", "En hval"],
+      "explanation": "Arktis kommer af det græske ord arktos, som betyder bjørn. Navnet henviser til stjernebilledet Store Bjørn, som står højt på himlen i nord.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.kids.29",
+      "difficulty": "kids",
+      "question": "Hvem har byen Alexandria i Egypten sit navn efter?",
+      "correct": "Alexander den Store",
+      "wrong": ["Julius Cæsar", "Kleopatra", "Farao Ramses"],
+      "explanation": "Alexander den Store grundlagde byen i 331 f.Kr. Flere andre byer, han grundlagde, fik også navnet Alexandria.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.kids.30",
+      "difficulty": "kids",
+      "question": "Byen New York hed noget andet, mens hollænderne boede der i 1600-tallet. Hvad?",
+      "correct": "Nieuw Amsterdam",
+      "wrong": ["Nieuw Rotterdam", "Nieuw Brussel", "Nieuw Antwerpen"],
+      "explanation": "Hollænderne kaldte byen Nieuw Amsterdam. I 1664 overtog englænderne den og omdøbte den efter hertugen af York.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.kids.31",
+      "difficulty": "kids",
+      "question": "Hvad betyder navnet på bjerget Mont Blanc i Alperne?",
+      "correct": "Det hvide bjerg",
+      "wrong": ["Det høje bjerg", "Det stille bjerg", "Det gamle bjerg"],
+      "explanation": "Mont betyder bjerg, og blanc betyder hvid. Toppen er dækket af sne og is, så bjerget kan ses langt væk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.kids.32",
+      "difficulty": "kids",
+      "question": "Hvad betyder ordet sahara på arabisk?",
+      "correct": "Ørken",
+      "wrong": ["Sand", "Sol", "Tørst"],
+      "explanation": "Sahara betyder bare ørken, så Sahara-ørkenen betyder egentlig ørken-ørkenen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.kids.33",
+      "difficulty": "kids",
+      "question": "Hvad betyder navnet Australien oprindeligt på latin?",
+      "correct": "Det sydlige land",
+      "wrong": ["Det varme land", "Det tørre land", "Det store land"],
+      "explanation": "Australis er latin for sydlig. Længe før nogen havde set Australien, tegnede europæiske kortmagere et stort sydland, Terra Australis, på deres kort.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.kids.34",
+      "difficulty": "kids",
+      "question": "Hvad betyder ordet sankt foran et navn, fx i Sankt Hans Torv?",
+      "correct": "Hellig",
+      "wrong": ["Kongelig", "Gammel", "Berømt"],
+      "explanation": "Sankt kommer af latin sanctus, som betyder hellig. Sankt Hans er altså den hellige Johannes, og mange kirker og steder har navn efter helgener.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.kids.35",
+      "difficulty": "kids",
+      "question": "Elfenbenskysten i Vestafrika har navn efter en vare, europæerne købte der. Hvilken?",
+      "correct": "Elefanttænder",
+      "wrong": ["Guld", "Krydderier", "Kaffe"],
+      "explanation": "Elfenben er tænder fra elefanter. Landet hedder Côte d'Ivoire på fransk, og navnet betyder det samme som på dansk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.kids.36",
+      "difficulty": "kids",
+      "question": "Hvad kalder danskerne den by, som englænderne kalder Moscow?",
+      "correct": "Moskva",
+      "wrong": ["Moskau", "Moskow", "Moskvik"],
+      "explanation": "Danskerne bruger det russiske navn Moskva, mens englænderne skriver Moscow og tyskerne Moskau. Mange store byer har forskellige navne på forskellige sprog.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.kids.37",
+      "difficulty": "kids",
+      "question": "Øen Madeira har navn efter noget, den var dækket af, da portugiserne kom. Hvad?",
+      "correct": "Tæt skov",
+      "wrong": ["Sne", "Ørken", "Sand"],
+      "explanation": "Madeira er portugisisk for træ. Portugiserne kom til øen i 1400-tallet og fandt den dækket af tæt skov.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.mixed.01",
+      "difficulty": "mixed",
+      "question": "Aarhus hed i vikingetiden Aros. Hvad betyder det?",
+      "correct": "Ved åens munding",
+      "wrong": ["Ved bjergets fod", "Ved skovens kant", "Ved søens bred"],
+      "explanation": "Aros betyder udmundingen af en å. Byen ligger, hvor Aarhus Å løber ud i Kattegat. Senere blev -os til -hus, og så blev navnet til Aarhus.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.mixed.02",
+      "difficulty": "mixed",
+      "question": "Hvad betyder endelserne -rup og -torp i stednavne som Ballerup?",
+      "correct": "En lille landsby",
+      "wrong": ["En høj bakke", "En fæstning", "Et vadested"],
+      "explanation": "Torp betød en udflyttet gård eller en lille landsby. Endelsen -rup er en kortere form af -torp, og begge er meget almindelige i Danmark.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.mixed.03",
+      "difficulty": "mixed",
+      "question": "Hvad betyder endelsen -lev i stednavne som Haderslev og Fjerritslev?",
+      "correct": "Arv",
+      "wrong": ["Bro", "Havn", "Skov"],
+      "explanation": "Lev betyder arv, noget man efterlader. Navnene er ofte dannet med en persons navn, så Haderslev betyder noget i retning af Haders arv.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.mixed.04",
+      "difficulty": "mixed",
+      "question": "Hvad betyder -købing i stednavne som Nykøbing og Ringkøbing?",
+      "correct": "Handelsplads",
+      "wrong": ["Fæstning", "Kirke", "Fiskerleje"],
+      "explanation": "Købing kommer af køb, altså handel, og viser, at stedet var en handelsplads. Der er tre danske byer, der hedder Nykøbing: på Falster, Sjælland og Mors.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.mixed.05",
+      "difficulty": "mixed",
+      "question": "Hvad betyder -sted i stednavne som Ringsted og Holsted?",
+      "correct": "Bosted",
+      "wrong": ["Bro", "Mark", "Havn"],
+      "explanation": "Sted betyder et sted, hvor man bor eller har sin gård. Endelsen er meget gammel og findes i mange danske byer, fx Ringsted på Sjælland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.mixed.06",
+      "difficulty": "mixed",
+      "question": "Hvad var en toft i gamle stednavne som Ebeltoft?",
+      "correct": "Et indhegnet stykke jord ved en gård",
+      "wrong": [
+        "En lille havn ved kysten",
+        "En høj bakke med udsigt",
+        "Et sted, hvor man kan vade"
+      ],
+      "explanation": "En toft var en bygningsgrund eller en lille indhegnet jordlod ved en gård. Ordet findes i mange danske stednavne på -toft.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.mixed.07",
+      "difficulty": "mixed",
+      "question": "Hvilken konge har Frederiksberg i København navn efter?",
+      "correct": "Frederik 4.",
+      "wrong": ["Frederik 3.", "Frederik 6.", "Christian 5."],
+      "explanation": "Frederiksberg Slot blev bygget af Frederik 4. og gav navn til stedet. Frederiksberg er en selvstændig kommune midt i København.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.mixed.08",
+      "difficulty": "mixed",
+      "question": "Fredensborg Slot er opkaldt efter freden i 1720 mellem Danmark og Sverige. Hvilken krig sluttede den?",
+      "correct": "Den Store Nordiske Krig",
+      "wrong": ["Trediveårskrigen", "Syvårskrigen", "Englandskrigene"],
+      "explanation": "Frederik 4. byggede slottet og kaldte det Fredensborg til minde om freden med Sverige, som sluttede Den Store Nordiske Krig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.mixed.09",
+      "difficulty": "mixed",
+      "question": "Hvilken konge byggede det første Christiansborg Slot og gav det sit navn?",
+      "correct": "Christian 6.",
+      "wrong": ["Christian 4.", "Christian 9.", "Frederik 5."],
+      "explanation": "Christian 6. lod det første Christiansborg bygge i 1700-tallet. Slottet brændte i 1794, og navnet blev brugt igen til de senere slotte på stedet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.mixed.10",
+      "difficulty": "mixed",
+      "question": "Hvem har hovedstaden Charlotte Amalie på St. Thomas sit navn efter?",
+      "correct": "En dansk dronning",
+      "wrong": ["En engelsk pirat", "En fransk nonne", "En svensk prinsesse"],
+      "explanation": "Charlotte Amalie har navn efter dronning Charlotte Amalie, som var gift med Christian 5. Byen hørte under Danmark, da øen var dansk koloni.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.mixed.11",
+      "difficulty": "mixed",
+      "question": "Hvad hedder den tyske by Lübeck på dansk?",
+      "correct": "Lybæk",
+      "wrong": ["Lubek", "Lybjerg", "Lyborg"],
+      "explanation": "Lybæk er det gamle danske navn for byen. I middelalderen var Lybæk den ledende by i Hansaen og en mægtig nabo til Danmark.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.mixed.12",
+      "difficulty": "mixed",
+      "question": "Hvad har ifølge sagaerne givet Island dets navn?",
+      "correct": "Is i en fjord",
+      "wrong": ["Varme kilder", "Mange vulkaner", "En hvid bjørn"],
+      "explanation": "Vikingen Flóki Vilgerðarson overvintrede ifølge sagaerne på øen og så en fjord fuld af drivis. Derfor kaldte han landet Island.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.mixed.13",
+      "difficulty": "mixed",
+      "question": "Hvad betyder navnet Norge oprindeligt?",
+      "correct": "Vejen mod nord",
+      "wrong": ["Landet i nord", "Havet i nord", "Bjerget i nord"],
+      "explanation": "Det gamle navn Norðvegr betyder vejen mod nord. Det var den sejlrute, man fulgte langs kysten, og senere blev det navnet på landet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.mixed.14",
+      "difficulty": "mixed",
+      "question": "Hvilket folk har Sverige sit navn efter?",
+      "correct": "Svearne",
+      "wrong": ["Gøterne", "Danerne", "Finnerne"],
+      "explanation": "Sverige betyder svearnes rige. Svearne var et folk omkring Mälaren, som over tid kom til at herske over store dele af landet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.mixed.15",
+      "difficulty": "mixed",
+      "question": "Grønlands hovedstad Nuuk har et grønlandsk navn, der betyder noget om landskabet. Hvad?",
+      "correct": "Næs",
+      "wrong": ["Fjord", "Isbjerg", "Slette"],
+      "explanation": "Nuuk betyder næs, altså en landtunge, der stikker ud i vandet. Byen ligger yderst på et næs ved udmundingen af en lang fjord.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.mixed.16",
+      "difficulty": "mixed",
+      "question": "Hvad betyder navnet Ilulissat i Grønland?",
+      "correct": "Isbjerge",
+      "wrong": ["Fjorde", "Hvaler", "Sæler"],
+      "explanation": "Ilulissat betyder isbjerge på grønlandsk. Byen ligger ved en isfjord, hvor store isbjerge driver ud i havet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.mixed.17",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Grønland på grønlandsk?",
+      "correct": "Kalaallit Nunaat",
+      "wrong": ["Nunavut", "Sermersooq", "Avannaa"],
+      "explanation": "Kalaallit Nunaat betyder grønlændernes land. Kalaallit er grønlændernes eget ord for sig selv.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.mixed.18",
+      "difficulty": "mixed",
+      "question": "Øen Surtsey ved Island opstod ved et vulkanudbrud i 1963. Hvem har den navn efter?",
+      "correct": "En ildjætte i norrøn myte",
+      "wrong": ["En islandsk konge", "En fransk søfarer", "En norsk biskop"],
+      "explanation": "Surtsey betyder Surts ø. Surt er en ildjætte i nordisk mytologi, som ved Ragnarok sætter verden i brand.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.mixed.19",
+      "difficulty": "mixed",
+      "question": "Hvilket folk gav engelske byer som Whitby og Derby deres endelse -by?",
+      "correct": "Vikingerne",
+      "wrong": ["Romerne", "Kelterne", "Frankerne"],
+      "explanation": "Danske og norske vikinger bosatte sig i Østengland og kaldte steder for -by, ligesom i Danmark. Endelsen findes i hundredvis af engelske stednavne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.mixed.20",
+      "difficulty": "mixed",
+      "question": "Hvad hedder den finske by Turku på svensk?",
+      "correct": "Åbo",
+      "wrong": ["Åstad", "Åhavn", "Åberg"],
+      "explanation": "Svensk er et af Finlands to officielle sprog, og mange finske byer har et svensk navn. Åbo betyder bosted ved åen, og byen ligger ved åen Aura.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.mixed.21",
+      "difficulty": "mixed",
+      "question": "Hvad hedder København på svensk?",
+      "correct": "Köpenhamn",
+      "wrong": ["Kjöpenborg", "Köpingby", "Kopparhavn"],
+      "explanation": "Köpenhamn er det svenske navn. Det ligner det danske, fordi svensk også har ordene köpa, altså købe, og hamn, altså havn.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.mixed.22",
+      "difficulty": "mixed",
+      "question": "Hvad betyder landenavnet Costa Rica på spansk?",
+      "correct": "Rig kyst",
+      "wrong": ["Varm bugt", "Grøn skov", "Sort sand"],
+      "explanation": "Costa betyder kyst, og rica betyder rig. Spanske søfarere gav navnet, fordi de håbede at finde guld og andre rigdomme der.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.mixed.23",
+      "difficulty": "mixed",
+      "question": "Argentina har navn efter det latinske ord for et metal. Hvilket?",
+      "correct": "Sølv",
+      "wrong": ["Guld", "Kobber", "Jern"],
+      "explanation": "Argentum er latin for sølv. Spanske søfarere hørte om sølv inde i landet og kaldte floden Río de la Plata, sølvfloden. Senere blev landet kaldt Argentina.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.mixed.24",
+      "difficulty": "mixed",
+      "question": "Hvad betyder landenavnet Montenegro?",
+      "correct": "Det sorte bjerg",
+      "wrong": ["Det hvide bjerg", "Det høje bjerg", "Det grønne bjerg"],
+      "explanation": "Navnet er venetiansk: monte betyder bjerg, og negro betyder sort. Det sigter til de mørke, skovklædte bjerge ved kysten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.mixed.25",
+      "difficulty": "mixed",
+      "question": "Hvem har landet Bolivia sit navn efter?",
+      "correct": "Simón Bolívar",
+      "wrong": ["Christoffer Columbus", "Amerigo Vespucci", "Francisco Pizarro"],
+      "explanation": "Bolivia har navn efter Simón Bolívar, som ledede kampen for at gøre flere sydamerikanske lande uafhængige af Spanien.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.mixed.26",
+      "difficulty": "mixed",
+      "question": "Hvad betyder bjergkæden Himalayas navn på sanskrit?",
+      "correct": "Sneens hjem",
+      "wrong": ["Verdens tag", "Gudernes trone", "Isens bjerg"],
+      "explanation": "Hima betyder sne, og alaya betyder bolig. Himalaya betyder derfor sneens hjem.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.mixed.27",
+      "difficulty": "mixed",
+      "question": "Hvad betyder navnet Tokyo på japansk?",
+      "correct": "Østlige hovedstad",
+      "wrong": ["Store havn", "Røde bro", "Hellige bjerg"],
+      "explanation": "To betyder øst, og kyo betyder hovedstad. Byen hed tidligere Edo og blev hovedstad i 1868.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.mixed.28",
+      "difficulty": "mixed",
+      "question": "Hvem har Mount Everest sit navn efter?",
+      "correct": "En britisk landmåler",
+      "wrong": ["En nepalesisk konge", "En tibetansk munk", "En norsk polarforsker"],
+      "explanation": "Bjerget fik navn efter George Everest, der var leder af den britiske landmåling i Indien. Det tibetanske navn er Chomolungma.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.mixed.29",
+      "difficulty": "mixed",
+      "question": "Hvilken britisk opdagelsesrejsende gav i 1858 Victoriasøen navn efter dronningen?",
+      "correct": "John Hanning Speke",
+      "wrong": ["David Livingstone", "Henry Morton Stanley", "Richard Burton"],
+      "explanation": "Speke nåede søen i 1858 og opkaldte den efter dronning Victoria. Han mente, at han havde fundet Nilens kilde.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.mixed.30",
+      "difficulty": "mixed",
+      "question": "Hvad hed Tasmanien, før øen fik navn efter Abel Tasman?",
+      "correct": "Van Diemens Land",
+      "wrong": ["Nyt Holland", "Ny Sydwales", "Ny Kaledonien"],
+      "explanation": "Abel Tasman så øen i 1642 og opkaldte den efter Anthony van Diemen, guvernøren i Hollandsk Ostindien. Senere fik øen Tasmans eget navn.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.mixed.31",
+      "difficulty": "mixed",
+      "question": "Hvilken hollandsk provins har New Zealand sit navn efter?",
+      "correct": "Zeeland",
+      "wrong": ["Friesland", "Holland", "Gelderland"],
+      "explanation": "Hollandske kortmagere kaldte landet Nova Zeelandia efter provinsen Zeeland i Nederlandene. Abel Tasman var den første europæer, der så landet, i 1642.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.mixed.32",
+      "difficulty": "mixed",
+      "question": "Hvilket germansk folk har England sit navn efter?",
+      "correct": "Anglerne",
+      "wrong": ["Sakserne", "Jyderne", "Frankerne"],
+      "explanation": "England betyder anglernes land. Angler, sakser og jyder drog fra Nordtyskland og Danmark til Britannien, efter at romerne var rejst.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.mixed.33",
+      "difficulty": "mixed",
+      "question": "Hvad står dam for i bynavne som Amsterdam og Rotterdam?",
+      "correct": "En dæmning",
+      "wrong": ["En havn", "En mølle", "En bro"],
+      "explanation": "Amsterdam er en dæmning i floden Amstel, og Rotterdam er en dæmning i floden Rotte. Byerne begyndte som små bosættelser ved sådanne dæmninger.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.mixed.34",
+      "difficulty": "mixed",
+      "question": "Hvem bor ifølge navnet i det norske bjergområde Jotunheimen?",
+      "correct": "Jætter",
+      "wrong": ["Dværge", "Trolde", "Guder"],
+      "explanation": "Jotunheimen betyder jætternes hjem. I nordisk mytologi boede jætterne i de vilde egne mod nord og øst.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.mixed.35",
+      "difficulty": "mixed",
+      "question": "Hvilket dyr har landet Kamerun sit navn efter?",
+      "correct": "Rejer",
+      "wrong": ["Krokodiller", "Aber", "Elefanter"],
+      "explanation": "Portugisiske søfarere kaldte en flod i Kamerun for Rejernes flod, fordi der var så mange rejer. Navnet blev senere til Kamerun.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.mixed.36",
+      "difficulty": "mixed",
+      "question": "Hvad betyder anti- i navnet Antarktis?",
+      "correct": "Modsat",
+      "wrong": ["Under", "Syd for", "Uden"],
+      "explanation": "Antarktis betyder modsat Arktis. Arktis har navn efter bjørnen, og Antarktis ligger på modsat side af Jorden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.mixed.37",
+      "difficulty": "mixed",
+      "question": "Hvad betyder navnet Luxembourg oprindeligt?",
+      "correct": "Lille borg",
+      "wrong": ["Stor bro", "Hvidt slot", "Lyst bjerg"],
+      "explanation": "Navnet kommer af det gamle Lucilinburhuc, som betyder lille borg. Borgen på en klippe ved floden Alzette blev kernen i byen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.expert.01",
+      "difficulty": "expert",
+      "question": "Hvad betød endelsen -inge i gamle stednavne som Helsinge?",
+      "correct": "Folkene, der boede på stedet",
+      "wrong": ["En lille ø i havet", "En sandbanke ved kysten", "En skovrydning i skoven"],
+      "explanation": "Endelsen -inge betød folkene, der boede ved et sted eller hos en person. Navne på -inge hører til de ældste danske stednavne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.expert.02",
+      "difficulty": "expert",
+      "question": "Hvad betyder -rød i stednavne som Hillerød og Birkerød?",
+      "correct": "Et ryddet stykke skov",
+      "wrong": ["En lille dæmning", "En brolagt vej", "En kilde"],
+      "explanation": "Rød kommer af at rydde, altså fælde træer for at få plads til marker og huse. Stednavne på -rød ligger derfor ofte i gamle skovområder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.expert.03",
+      "difficulty": "expert",
+      "question": "Hvad betyder navnet på Færøernes ø Streymoy, hvor Tórshavn ligger?",
+      "correct": "Strømøen",
+      "wrong": ["Sælernes ø", "Fårenes ø", "Fuglenes ø"],
+      "explanation": "Streymur betyder strøm, og oy er færøsk for ø. Navnet henviser til de stærke strømme i sundene omkring øen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.expert.04",
+      "difficulty": "expert",
+      "question": "Hvad er et kær i stednavne som Hjortekær?",
+      "correct": "En våd eng eller sump",
+      "wrong": ["En lille skov", "En høj bakke", "Et vadested"],
+      "explanation": "Et kær er et vådt område med lavtvoksende planter, ofte ved en sø eller å. Der er mange danske stednavne på -kær.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.expert.05",
+      "difficulty": "expert",
+      "question": "Hvad betyder -ør i bynavne som Helsingør og Korsør?",
+      "correct": "Sand- eller grusbanke ved kysten",
+      "wrong": ["Lille ø ude i havet", "Høj klint ved stranden", "Dyb bugt ind i landet"],
+      "explanation": "Ør, på ældre dansk øre, er en lav banke af sand eller grus ved kysten. Både Helsingør og Korsør ligger ved sådan en øre.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.expert.06",
+      "difficulty": "expert",
+      "question": "Byen Vejle har navn efter et sted, hvor man kunne krydse åen. Hvad kaldes sådan et sted?",
+      "correct": "Et vadested",
+      "wrong": ["En vandmølle", "En færgehavn", "En dæmning"],
+      "explanation": "Vejle kommer af et ældre ord for vadested, et sted hvor man kunne gå eller ride gennem vandet. Vejle ligger ved Vejle Å, der løber ud i fjorden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.expert.07",
+      "difficulty": "expert",
+      "question": "Hvad betyder -gat i navnet Kattegat?",
+      "correct": "Smalt stræde eller åbning",
+      "wrong": ["Dyb bugt", "Lav sandbanke", "Høj klippe"],
+      "explanation": "Gat betyder hul eller snæver åbning og bruges om farvande, man skal sejle igennem. Ordet findes også i andre sprog omkring Nordsøen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.expert.08",
+      "difficulty": "expert",
+      "question": "Frederikshavn hed engang noget andet, før den fik kongens navn i 1818. Hvad?",
+      "correct": "Fladstrand",
+      "wrong": ["Fladsby", "Stenstrand", "Sandhavn"],
+      "explanation": "Byen blev omdøbt til Frederikshavn efter kong Frederik 6. Det gamle navn Fladstrand betyder den flade strand.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.expert.09",
+      "difficulty": "expert",
+      "question": "Christiansfeld i Sønderjylland blev grundlagt i 1773 og fik navn efter kongen. Hvilken?",
+      "correct": "Christian 7.",
+      "wrong": ["Christian 5.", "Christian 8.", "Frederik 6."],
+      "explanation": "Brødremenigheden grundlagde byen på kongens jord og opkaldte den efter Christian 7. Byen er kendt for sin regelmæssige byplan med gule murstenshuse.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.expert.10",
+      "difficulty": "expert",
+      "question": "Hvilken konge har Christiansø ved Bornholm sit navn efter?",
+      "correct": "Christian 5.",
+      "wrong": ["Christian 6.", "Frederik 3.", "Christian 7."],
+      "explanation": "Fæstningen på øerne blev bygget i 1680'erne under Christian 5. og opkaldt efter ham. Den skulle beskytte Bornholm og sejladsen i Østersøen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.expert.11",
+      "difficulty": "expert",
+      "question": "Hvad betyder -vágur i færøske stednavne som Sandavágur?",
+      "correct": "Bugt",
+      "wrong": ["Sund", "Bakke", "Strand"],
+      "explanation": "Vágur er færøsk for bugt og er i familie med dansk vig. Navne på -vágur ligger derfor ved en bugt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.expert.12",
+      "difficulty": "expert",
+      "question": "Hvad betyder Þingvellir, hvor Altinget blev holdt på Island?",
+      "correct": "Tingets sletter",
+      "wrong": ["Gudernes dal", "Høvdingenes bjerg", "Sagaernes mark"],
+      "explanation": "Þing betyder ting, altså forsamling, og vellir betyder sletter. Navnet viser, at den store forsamling blev holdt på en åben mark.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.expert.13",
+      "difficulty": "expert",
+      "question": "Hvilket navn gav vikingerne byen York i England?",
+      "correct": "Jórvík",
+      "wrong": ["Jorsalir", "Jelling", "Jomsborg"],
+      "explanation": "Jórvík var en vigtig vikingeby i det område i England, som vikingerne styrede. Navnet blev på engelsk til York.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.expert.14",
+      "difficulty": "expert",
+      "question": "Hvilken dansk endelse svarer til -thorpe i engelske byer som Scunthorpe?",
+      "correct": "-torp",
+      "wrong": ["-borg", "-lund", "-sted"],
+      "explanation": "Thorpe er den engelske form af nordisk torp, en lille landsby. Endelsen kom til England med vikinger.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.expert.15",
+      "difficulty": "expert",
+      "question": "Hvad betyder -jökull i islandske navne som Vatnajökull?",
+      "correct": "Gletsjer",
+      "wrong": ["Vulkan", "Fjord", "Vandfald"],
+      "explanation": "Jökull er islandsk for gletsjer og er i familie med dansk jøkel. Vatnajökull betyder vandenes gletsjer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.expert.16",
+      "difficulty": "expert",
+      "question": "Hvad betyder navnet på øen Suðuroy på Færøerne?",
+      "correct": "Sydøen",
+      "wrong": ["Sælernes ø", "Nordøen", "Hvalernes ø"],
+      "explanation": "Suðuroy betyder sydøen og ligger sydligst på Færøerne. Endelsen -oy er færøsk for ø.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.expert.17",
+      "difficulty": "expert",
+      "question": "Hvad betyder navnet Qaqortoq i Sydgrønland?",
+      "correct": "Den hvide",
+      "wrong": ["Den store", "Den varme", "Den grønne"],
+      "explanation": "Qaqortoq er grønlandsk og betyder den hvide. Byen ligger ved en fjord i Sydgrønland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.expert.18",
+      "difficulty": "expert",
+      "question": "Byen Uummannaq i Nordgrønland har navn efter et bjerg. Hvordan er det formet?",
+      "correct": "Som et hjerte",
+      "wrong": ["Som en pyramide", "Som en tand", "Som en hat"],
+      "explanation": "Uummannaq betyder hjerteformet, og bjerget på øen ligner et hjerte. Flere steder i Grønland hedder Uummannaq.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.expert.19",
+      "difficulty": "expert",
+      "question": "Hvad betyder det grønlandske navn Qeqertarsuaq, som er navnet på øen Disko?",
+      "correct": "Den store ø",
+      "wrong": ["Den varme ø", "Fuglenes ø", "Den høje ø"],
+      "explanation": "Qeqertaq betyder ø, og suaq betyder stor. Byen på øen hed tidligere Godhavn.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.expert.20",
+      "difficulty": "expert",
+      "question": "Hvad betyder Narsarsuaq i Sydgrønland?",
+      "correct": "Den store slette",
+      "wrong": ["Den store fjord", "Den lange kyst", "Den varme dal"],
+      "explanation": "Narsaq betyder slette, og -suaq betyder stor. Navnet passer til det flade område i Sydgrønland, hvor lufthavnen ligger.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.expert.21",
+      "difficulty": "expert",
+      "question": "Hvad betyder navnet Svalbard på gammelt nordisk?",
+      "correct": "Kolde kyster",
+      "wrong": ["Hvide øer", "Nordens ende", "Sælernes land"],
+      "explanation": "Svalbard er navnet på øgruppen i Ishavet nord for Norge. Det gamle navn Svalbarð betyder kolde kyster.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.expert.22",
+      "difficulty": "expert",
+      "question": "Mariehamn på Åland har navn efter en russisk zarina. Hvem var hun?",
+      "correct": "Zar Alexander 2.s hustru",
+      "wrong": ["Peter den Stores datter", "Katharina den Stores søster", "En svensk prinsesse"],
+      "explanation": "Byen blev grundlagt i 1861 og opkaldt efter Maria Alexandrovna, som var gift med zar Alexander 2. Hamn er svensk for havn.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.expert.23",
+      "difficulty": "expert",
+      "question": "Longyearbyen på Svalbard har navn efter en mand. Hvad var hans erhverv?",
+      "correct": "Amerikansk forretningsmand",
+      "wrong": ["Norsk polarforsker", "Dansk søkaptajn", "Svensk bjergbestiger"],
+      "explanation": "John Munro Longyear fra USA oprettede i 1906 et kulselskab på Svalbard, og byen blev opkaldt efter ham. -byen betyder bare byen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.expert.24",
+      "difficulty": "expert",
+      "question": "Finnmark i Nordnorge har navn efter »finner«. Hvilket folk kaldte nordboerne sådan?",
+      "correct": "Samerne",
+      "wrong": ["Finnerne i Finland", "Kvænerne", "Nenetserne"],
+      "explanation": "På oldnordisk kaldte man samerne for finner, og mark betyder grænseland eller skov. Finnmark er altså samernes grænseland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.expert.25",
+      "difficulty": "expert",
+      "question": "Vestmannaeyjar ved Island betyder vestmændenes øer. Hvem var vestmændene ifølge sagaerne?",
+      "correct": "Irske trælle",
+      "wrong": ["Norske høvdinge", "Danske købmænd", "Svenske bønder"],
+      "explanation": "Vikingerne kaldte irerne for vestmænd, fordi de boede mod vest. Ifølge sagaerne flygtede irske trælle ud til øerne, og derfra kommer navnet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.expert.26",
+      "difficulty": "expert",
+      "question": "Den gamle danske koloni Trankebar har et tamilsk navn. Hvad betyder det omtrent?",
+      "correct": "Stedet med de syngende bølger",
+      "wrong": ["Fiskernes lille havn", "Kongens nye by", "Palmernes tætte skov"],
+      "explanation": "Trankebar er den danske form af det tamilske Tharangambadi, som betyder stedet med de syngende bølger. Byen ligger ud til havet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.expert.27",
+      "difficulty": "expert",
+      "question": "Qaqortoq i Sydgrønland hed engang Julianehåb. Hvem var navnet en hyldest til?",
+      "correct": "Dronning Juliane Marie",
+      "wrong": ["Dronning Dagmar", "Dronning Margrete 1.", "Dronning Caroline Amalie"],
+      "explanation": "Handelsstedet blev grundlagt i 1775 og opkaldt efter Juliane Marie, som var enkedronning efter Frederik 5.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.expert.28",
+      "difficulty": "expert",
+      "question": "Hvad betyder navnet Rio de Janeiro på portugisisk?",
+      "correct": "Januarfloden",
+      "wrong": ["Junifloden", "Guldfloden", "Havnens flod"],
+      "explanation": "Portugiserne kom til bugten i januar 1502 og troede, at den var en flodmunding. Derfor fik stedet navnet Januarfloden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.expert.29",
+      "difficulty": "expert",
+      "question": "Navnet Canada kommer af et irokesisk ord. Hvad betyder det?",
+      "correct": "Landsby",
+      "wrong": ["Skov", "Flod", "Nord"],
+      "explanation": "Jacques Cartier hørte ordet kanata i 1535 og troede, at det var navnet på hele området. Det betød egentlig landsby.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.expert.30",
+      "difficulty": "expert",
+      "question": "Hvilken konge har Filippinerne navn efter?",
+      "correct": "Filip 2. af Spanien",
+      "wrong": ["Filip 3. af Spanien", "Filip 5. af Spanien", "Filip 4. af Frankrig"],
+      "explanation": "Spanierne gav i 1543 øerne navn efter kronprins Filip, som i 1556 blev konge som Filip 2. Navnet betyder Filips øer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.expert.31",
+      "difficulty": "expert",
+      "question": "Hvad betyder Indonesien oprindeligt på græsk?",
+      "correct": "De indiske øer",
+      "wrong": ["De hollandske øer", "Østens øer", "De varme øer"],
+      "explanation": "Indos betyder Indien, og nesos betyder ø. Navnet blev brugt af forskere i 1800-tallet og senere af landets frihedsbevægelse.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.expert.32",
+      "difficulty": "expert",
+      "question": "Hvad betyder landenavnet Sierra Leone?",
+      "correct": "Løvebjergene",
+      "wrong": ["Det grønne bjerg", "Guldbjergene", "Elefantbjergene"],
+      "explanation": "Portugisiske søfarere kaldte i 1400-tallet bjergene ved kysten Serra Leoa, løvebjergene. Navnet fik senere formen Sierra Leone.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.expert.33",
+      "difficulty": "expert",
+      "question": "Hvad betyder navnet Mississippi på ojibwe?",
+      "correct": "Den store flod",
+      "wrong": ["Den røde flod", "Fiskenes flod", "Den lange vej"],
+      "explanation": "Misi betyder stor, og ziibi betyder flod. Franske opdagelsesrejsende lånte navnet, og senere blev det navnet på en delstat.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.expert.34",
+      "difficulty": "expert",
+      "question": "Venezuela fik navn, da søfarere i 1499 så huse bygget på pæle i vandet. Hvilken by mindede det dem om?",
+      "correct": "Byen Venedig",
+      "wrong": ["Byen Amsterdam", "Byen Stockholm", "Byen Brügge"],
+      "explanation": "Venezuela betyder lille Venedig. Husene på pæle i vandet fik de spanske søfarere til at tænke på Venedig, der også er bygget på pæle.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.expert.35",
+      "difficulty": "expert",
+      "question": "Ilulissat hed engang Jakobshavn. Hvem er navnet en hyldest til?",
+      "correct": "Handelsmanden Jakob Severin",
+      "wrong": ["Kong Jakob den Første", "Præsten Hans Egede", "Apostlen Jakob fra Bibelen"],
+      "explanation": "Jakob Severin var en dansk købmand, der havde eneret på handelen med Grønland. Handelsstedet ved isfjorden fik hans navn.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.expert.36",
+      "difficulty": "expert",
+      "question": "Ifølge overleveringen kom anglerne fra en egn i Sydslesvig. Hvad hedder den?",
+      "correct": "Angel",
+      "wrong": ["Thy", "Mols", "Als"],
+      "explanation": "Angel er et bakket område mellem Flensborg Fjord og Slien. Herfra drog anglerne ifølge overleveringen til Britannien.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.place-names.expert.37",
+      "difficulty": "expert",
+      "question": "Trondheim hed i middelalderen Nidaros. Hvad betyder det?",
+      "correct": "Mundingen af elven Nid",
+      "wrong": ["Kongens by", "Fjordens hjem", "Guds stad"],
+      "explanation": "Nidaros kommer af elven Nid og os, der betyder flodmunding. Byen lå, hvor Nidelven løber ud i fjorden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    }
+  ]
+}

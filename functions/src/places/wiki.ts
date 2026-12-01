@@ -51,8 +51,11 @@ export interface Wiki {
   extract(lang: string, title: string): Promise<string | undefined>;
   /** Wikidata statements for items, only the properties asked for. */
   claims(ids: string[], props: readonly string[]): Promise<Record<string, WikidataClaims>>;
-  /** Items' English labels, or their language-neutral ones. Items with neither are left out. */
-  labels(ids: string[]): Promise<Record<string, string>>;
+  /**
+   * Items' labels in `lang` (default English), else their language-neutral ones, else (for
+   * another language) their English ones. Items with none are left out.
+   */
+  labels(ids: string[], lang?: string): Promise<Record<string, string>>;
 }
 
 const headers = { 'User-Agent': USER_AGENT, Accept: 'application/json' };
@@ -163,11 +166,13 @@ export function wikiClient(fetchImpl?: Fetch): Wiki {
       return out;
     },
 
-    async labels(ids) {
+    async labels(ids, lang = 'en') {
       const out: Record<string, string> = {};
+      const order = [...new Set([lang, 'mul', 'en'])];
       for (const batch of chunks(ids)) {
         const url =
-          'https://www.wikidata.org/w/api.php?action=wbgetentities&props=labels&languages=en%7Cmul' +
+          'https://www.wikidata.org/w/api.php?action=wbgetentities&props=labels' +
+          `&languages=${order.join('%7C')}` +
           `&format=json&formatversion=2&ids=${batch.join('|')}`;
         const res = await requestJson<{
           entities?: Record<string, { labels?: Record<string, { value: string }> }>;
@@ -177,7 +182,7 @@ export function wikiClient(fetchImpl?: Fetch): Wiki {
           { service: 'wikidata', timeoutMs: 10_000, retries: 1, fetch: fetchImpl },
         );
         for (const [id, entity] of Object.entries(res.entities ?? {})) {
-          const label = entity.labels?.en?.value ?? entity.labels?.mul?.value;
+          const label = order.map((l) => entity.labels?.[l]?.value).find(Boolean);
           if (label) out[id] = label;
         }
       }
@@ -190,11 +195,16 @@ export function wikipediaUrl(lang: string, title: string): string {
   return `https://${lang}.wikipedia.org/wiki/${encodeURIComponent(title.replace(/ /g, '_'))}`;
 }
 
-/** Which article to use: English, then the OSM tag's language, then a nearby language. */
+/**
+ * Which article to use: the quiz language's (English by default), then English, then the OSM
+ * tag's language, then a nearby language.
+ */
 export function chooseArticle(
   links: Record<string, string>,
   osmWikipedia?: string,
+  prefer = 'en',
 ): { lang: string; title: string } | undefined {
+  if (links[prefer]) return { lang: prefer, title: links[prefer] };
   if (links.en) return { lang: 'en', title: links.en };
   const tag = /^([a-z-]+):(.+)$/.exec(osmWikipedia ?? '');
   if (tag) return { lang: tag[1] as string, title: links[tag[1] as string] ?? (tag[2] as string) };
@@ -214,17 +224,21 @@ export function trimArticle(text: string): string {
   return body.length <= MAX_PLACE_TEXT ? body : body.slice(0, MAX_PLACE_TEXT);
 }
 
-/** The Wikipedia text for each Wikidata item that has one. Failures leave an item out. */
+/**
+ * The Wikipedia text for each Wikidata item that has one, from the article in `prefer` where
+ * there is one. Failures leave an item out.
+ */
 export async function placeTexts(
   wiki: Wiki,
   items: { wikidata: string; wikipedia?: string }[],
+  prefer = 'en',
 ): Promise<Map<string, PlaceText>> {
   const out = new Map<string, PlaceText>();
   if (items.length === 0) return out;
   const links = await wiki.sitelinks(items.map((i) => i.wikidata));
   await Promise.all(
     items.map(async (item) => {
-      const article = chooseArticle(links[item.wikidata] ?? {}, item.wikipedia);
+      const article = chooseArticle(links[item.wikidata] ?? {}, item.wikipedia, prefer);
       if (!article) return;
       try {
         const text = await wiki.extract(article.lang, article.title);

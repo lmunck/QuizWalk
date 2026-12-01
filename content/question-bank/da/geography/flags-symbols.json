@@ -1,0 +1,1195 @@
+{
+  "category": "geography",
+  "subcategory": "flags-symbols",
+  "lang": "da",
+  "questions": [
+    {
+      "id": "da.geography.flags-symbols.kids.01",
+      "difficulty": "kids",
+      "question": "Hvilke farver har Dannebrog?",
+      "correct": "Rød og hvid",
+      "wrong": ["Blå og gul", "Rød og blå", "Grøn og hvid"],
+      "explanation": "Dannebrog er rødt med et hvidt kors, der går helt ud til flagets kant.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.02",
+      "difficulty": "kids",
+      "question": "Hvilket land har et hvidt flag med kun én stor rød cirkel i midten?",
+      "correct": "Japan",
+      "wrong": ["Kina", "Sydkorea", "Thailand"],
+      "explanation": "Cirklen forestiller solen. Japan kaldes ofte Solopgangens land.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.03",
+      "difficulty": "kids",
+      "question": "Hvilket træs blad sidder midt på Canadas flag?",
+      "correct": "Ahorn",
+      "wrong": ["Eg", "Bøg", "Birk"],
+      "explanation": "Canadas flag har røde bånd i siderne og et hvidt felt med et rødt ahornblad.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.04",
+      "difficulty": "kids",
+      "question": "Hvilke farver har Sveriges flag?",
+      "correct": "Blå og gul",
+      "wrong": ["Rød og hvid", "Blå og hvid", "Grøn og gul"],
+      "explanation": "Sveriges flag er blåt med et gult nordisk kors.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.05",
+      "difficulty": "kids",
+      "question": "Hvilket land har et rødt flag med et blåt kors kantet med hvidt?",
+      "correct": "Norge",
+      "wrong": ["Island", "Finland", "Sverige"],
+      "explanation": "Norges flag er rødt med et blåt kors, der er kantet med hvidt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.06",
+      "difficulty": "kids",
+      "question": "Hvilket land har et hvidt flag med et blåt kors?",
+      "correct": "Finland",
+      "wrong": ["Sverige", "Norge", "Island"],
+      "explanation": "Finlands flag er hvidt med et blåt kors.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.07",
+      "difficulty": "kids",
+      "question": "Hvad kaldes et Dannebrog, der ender i to spidser?",
+      "correct": "Splitflag",
+      "wrong": ["Vimpel", "Fane", "Banner"],
+      "explanation": "Splitflaget har en kile skåret ud i enden. Det bruges bl.a. af Forsvarets skibe og på statens bygninger.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.08",
+      "difficulty": "kids",
+      "question": "Hvad vil det sige, når et flag hejses på halv stang?",
+      "correct": "Man sørger",
+      "wrong": ["Man fejrer noget", "Man advarer mod storm", "Man byder gæster velkommen"],
+      "explanation": "Et flag på halv stang er et tegn på sorg, for eksempel når en kendt person er død.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.09",
+      "difficulty": "kids",
+      "question": "Hvad pynter mange danskere med små flag til jul?",
+      "correct": "Juletræet",
+      "wrong": ["Adventskransen", "Julekrybben", "Julekalenderen"],
+      "explanation": "Små flag og flagguirlander på juletræet er en gammel dansk skik.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.10",
+      "difficulty": "kids",
+      "question": "Hvilket land har et flag med røde og hvide striber og et blåt felt med mange hvide stjerner?",
+      "correct": "USA",
+      "wrong": ["Storbritannien", "Australien", "Canada"],
+      "explanation": "USA's flag kaldes Stars and Stripes. De 13 striber står for de 13 første stater.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.11",
+      "difficulty": "kids",
+      "question": "Hvilket land har et flag med tre lodrette striber i blå, hvid og rød?",
+      "correct": "Frankrig",
+      "wrong": ["Holland", "Rusland", "Tyskland"],
+      "explanation": "Frankrigs flag, trikoloren, har blåt nærmest stangen, så hvidt og rødt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.12",
+      "difficulty": "kids",
+      "question": "Hvilket fabeldyr er på Wales' flag?",
+      "correct": "Drage",
+      "wrong": ["Enhjørning", "Grif", "Fønix"],
+      "explanation": "Wales' flag viser en rød drage på en baggrund af hvidt og grønt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.13",
+      "difficulty": "kids",
+      "question": "Hvilken farve er øverst på Tysklands flag?",
+      "correct": "Sort",
+      "wrong": ["Rød", "Gul", "Blå"],
+      "explanation": "Tysklands flag har tre vandrette striber: sort, rød og guld, set oppefra.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.14",
+      "difficulty": "kids",
+      "question": "Hvad kaldes Storbritanniens flag?",
+      "correct": "Union Jack",
+      "wrong": ["Dannebrog", "Stars and Stripes", "Trikoloren"],
+      "explanation": "Union Jack samler flere kors i ét flag: England, Skotland og Irland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.15",
+      "difficulty": "kids",
+      "question": "Hvilken organisation har et blåt flag med en cirkel af gule stjerner?",
+      "correct": "EU",
+      "wrong": ["FN", "NATO", "WHO"],
+      "explanation": "Stjernerne i en cirkel er et tegn på, at landene hører sammen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.16",
+      "difficulty": "kids",
+      "question": "Hvilken organisation har et lyseblåt flag med et hvidt verdenskort omgivet af grene?",
+      "correct": "FN",
+      "wrong": ["EU", "NATO", "Røde Kors"],
+      "explanation": "FN står for Forenede Nationer. Kortet på flaget viser kloden set lige ned over Nordpolen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.17",
+      "difficulty": "kids",
+      "question": "Hvilket land har et grønt flag med en gul rombe og en blå cirkel med hvide stjerner?",
+      "correct": "Brasilien",
+      "wrong": ["Portugal", "Argentina", "Colombia"],
+      "explanation": "Brasiliens flag er grønt og gult. Stjernerne i den blå cirkel viser stjernehimlen over Rio de Janeiro.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.18",
+      "difficulty": "kids",
+      "question": "Hvilket land har et rødt flag med én stor og fire små gule stjerner?",
+      "correct": "Kina",
+      "wrong": ["Vietnam", "Japan", "Indien"],
+      "explanation": "Kinas flag er rødt med fem gule stjerner. Den store står nærmest stangen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.19",
+      "difficulty": "kids",
+      "question": "Hvilket flag hejser mange danskere, når nogen har fødselsdag?",
+      "correct": "Dannebrog",
+      "wrong": ["EU-flaget", "FN-flaget", "Sveriges flag"],
+      "explanation": "Danskerne flager gerne ved fødselsdage, også med små flag på bordet og kagen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.20",
+      "difficulty": "kids",
+      "question": "Hvilke dyr er der tre af i Danmarks rigsvåben?",
+      "correct": "Løver",
+      "wrong": ["Bjørne", "Ørne", "Hjorte"],
+      "explanation": "Rigsvåbenet har tre blå, kronede løver og ni røde hjerter på guld.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.21",
+      "difficulty": "kids",
+      "question": "Hvilken fugl blev valgt som Danmarks nationalfugl ved en afstemning i 1984?",
+      "correct": "Knopsvane",
+      "wrong": ["Stork", "Gråspurv", "Havørn"],
+      "explanation": "Knopsvanen er en stor, hvid svane med orange næb og en sort knop ved næbbet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.22",
+      "difficulty": "kids",
+      "question": "Hvilket dyr er på Grønlands våbenskjold?",
+      "correct": "Isbjørn",
+      "wrong": ["Sæl", "Hvalros", "Moskusokse"],
+      "explanation": "Grønlands våben viser en hvid isbjørn på blå bund.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.23",
+      "difficulty": "kids",
+      "question": "Hvilket land fejrer 17. maj som sin nationaldag?",
+      "correct": "Norge",
+      "wrong": ["Sverige", "Finland", "Island"],
+      "explanation": "17. maj er Norges grundlovsdag, fejret med børnetog og flag overalt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.24",
+      "difficulty": "kids",
+      "question": "Hvilket dyr er Indiens nationaldyr?",
+      "correct": "Tiger",
+      "wrong": ["Løve", "Næsehorn", "Bjørn"],
+      "explanation": "Den bengalske tiger er Indiens nationaldyr.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.25",
+      "difficulty": "kids",
+      "question": "Hvilket fabeldyr er Skotlands nationaldyr?",
+      "correct": "Enhjørning",
+      "wrong": ["Drage", "Grif", "Fønix"],
+      "explanation": "Enhjørningen er Skotlands officielle nationaldyr og holder skjoldet på det skotske kongevåben.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.26",
+      "difficulty": "kids",
+      "question": "Hvilken valuta har tegnet €?",
+      "correct": "Euro",
+      "wrong": ["Dollar", "Pund", "Yen"],
+      "explanation": "€ minder om et E med to streger.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.27",
+      "difficulty": "kids",
+      "question": "Hvad hedder en hundrededel af en dansk krone?",
+      "correct": "Øre",
+      "wrong": ["Cent", "Penny", "Pfennig"],
+      "explanation": "En krone er 100 øre.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.28",
+      "difficulty": "kids",
+      "question": "Hvad hedder pengene i USA?",
+      "correct": "Dollar",
+      "wrong": ["Euro", "Pund", "Yen"],
+      "explanation": "Dollartegnet er $.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.29",
+      "difficulty": "kids",
+      "question": "Hvad hedder pengene i Storbritannien?",
+      "correct": "Pund",
+      "wrong": ["Dollar", "Euro", "Yen"],
+      "explanation": "Pund sterling er Storbritanniens valuta, og tegnet er £.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.30",
+      "difficulty": "kids",
+      "question": "Hvad hedder pengene i Japan?",
+      "correct": "Yen",
+      "wrong": ["Dollar", "Euro", "Pund"],
+      "explanation": "Yen er Japans valuta.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.31",
+      "difficulty": "kids",
+      "question": "Hvad hedder pengene i Norge?",
+      "correct": "Norske kroner",
+      "wrong": ["Euro", "Pund", "Dollar"],
+      "explanation": "Norge har sin egen krone, som ikke har samme værdi som den danske.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.32",
+      "difficulty": "kids",
+      "question": "Hvilken farve har baggrunden bag det røde kors i Røde Kors' mærke?",
+      "correct": "Hvid",
+      "wrong": ["Gul", "Blå", "Grøn"],
+      "explanation": "Røde Kors' mærke er et rødt kors på hvid bund.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.33",
+      "difficulty": "kids",
+      "question": "Hvilket land i Storbritannien har et blåt flag med et hvidt kors på skrå?",
+      "correct": "Skotland",
+      "wrong": ["England", "Wales", "Nordirland"],
+      "explanation": "Skotlands flag er blåt med et hvidt skråkors, Sankt Andreas' kors.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.34",
+      "difficulty": "kids",
+      "question": "Hvilket land har et hvidt flag med et rødt kors, der går helt ud til kanten?",
+      "correct": "England",
+      "wrong": ["Skotland", "Wales", "Schweiz"],
+      "explanation": "Englands flag er Sankt Georgs kors: rødt kors på hvid bund.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.35",
+      "difficulty": "kids",
+      "question": "Hvilken blomst er symbol for England?",
+      "correct": "Rose",
+      "wrong": ["Tulipan", "Solsikke", "Margerit"],
+      "explanation": "Den røde rose har i århundreder været Englands blomst.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.36",
+      "difficulty": "kids",
+      "question": "Hvilket land fejrer 4. juli som sin nationaldag?",
+      "correct": "USA",
+      "wrong": ["Canada", "Frankrig", "Storbritannien"],
+      "explanation": "4. juli markerer USA's uafhængighed i 1776.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.37",
+      "difficulty": "kids",
+      "question": "Hvilket land har et blåt flag med et rødt kors kantet med hvidt?",
+      "correct": "Island",
+      "wrong": ["Norge", "Sverige", "Finland"],
+      "explanation": "Islands flag er blåt med et rødt kors kantet med hvidt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.38",
+      "difficulty": "kids",
+      "question": "Hvilket dyr på Norges våbenskjold holder en økse?",
+      "correct": "Løve",
+      "wrong": ["Bjørn", "Ulv", "Elg"],
+      "explanation": "Norges våben er en gylden løve med en økse på rød bund.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.kids.39",
+      "difficulty": "kids",
+      "question": "Hvad hedder pengene i Sverige?",
+      "correct": "Svenske kroner",
+      "wrong": ["Euro", "Pund", "Dollar"],
+      "explanation": "Sverige har sin egen krone, som ikke har samme værdi som den danske.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.01",
+      "difficulty": "mixed",
+      "question": "Hvilket land eller område har et hvidt flag med et rødt kors kantet med blåt?",
+      "correct": "Færøerne",
+      "wrong": ["Island", "Grønland", "Åland"],
+      "explanation": "Færøernes flag hedder Merkið. Farverne minder om både det norske og det islandske flag.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.02",
+      "difficulty": "mixed",
+      "question": "Hvilket område har et flag med to vandrette striber, hvid over rød, og en cirkel delt i rødt og hvidt?",
+      "correct": "Grønland",
+      "wrong": ["Færøerne", "Island", "Åland"],
+      "explanation": "Grønlands flag hedder Erfalasorput. Cirklen ligger lidt mod stangen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.03",
+      "difficulty": "mixed",
+      "question": "Hvor ligger den lodrette del af korset på Dannebrog?",
+      "correct": "Forskudt mod stangen",
+      "wrong": ["I flagets midte", "Forskudt mod enden", "Skråt over flaget"],
+      "explanation": "Korset er forskudt, så den lodrette arm ligger tættere på stangen end på flagets midte. Det gælder også de andre nordiske flag.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.04",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes et langt, smalt flag, der hejses øverst på en flagstang?",
+      "correct": "Vimpel",
+      "wrong": ["Splitflag", "Fane", "Banner"],
+      "explanation": "En vimpel er lang og spids. Den må gerne sidde på stangen døgnet rundt, når flaget ikke er hejst.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.05",
+      "difficulty": "mixed",
+      "question": "Hvornår skal Dannebrog efter dansk skik tages ned?",
+      "correct": "Ved solnedgang",
+      "wrong": ["Ved midnat", "Kl. 18", "Når det regner"],
+      "explanation": "Flaget hejses om morgenen og tages ned, senest når solen går ned.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.06",
+      "difficulty": "mixed",
+      "question": "Hvilken af disse sange er Danmarks nationalsang?",
+      "correct": "Der er et yndigt land",
+      "wrong": ["I Danmark er jeg født", "Dejlig er jorden", "Danmark, dejligst vang og vænge"],
+      "explanation": "Danmark har to nationalsange. Den anden er kongesangen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.07",
+      "difficulty": "mixed",
+      "question": "Hvilket symbol er der tre af i Sveriges lille rigsvåben?",
+      "correct": "Kroner",
+      "wrong": ["Løver", "Stjerner", "Hjerter"],
+      "explanation": "Tre kroner på blå bund har i mange år været Sveriges kendetegn.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.08",
+      "difficulty": "mixed",
+      "question": "Hvilket dyr er på Færøernes våbenskjold?",
+      "correct": "Vædder",
+      "wrong": ["Hest", "Hval", "Sæl"],
+      "explanation": "Færøernes våben viser en hvid vædder på blå bund.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.09",
+      "difficulty": "mixed",
+      "question": "Hvilken dato er Sveriges nationaldag?",
+      "correct": "6. juni",
+      "wrong": ["17. maj", "21. juni", "1. august"],
+      "explanation": "6. juni er Sveriges nationaldag og en fridag.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.10",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Færøernes nationaldag?",
+      "correct": "Ólavsøka",
+      "wrong": ["Sankt Hans", "Valdemarsdag", "Grundlovsdag"],
+      "explanation": "Ólavsøka fejres omkring 29. juli med roning, dans og folkemøde i Tórshavn.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.11",
+      "difficulty": "mixed",
+      "question": "Hvilke penge bruger man i Grønland?",
+      "correct": "Danske kroner",
+      "wrong": ["Euro", "Canadiske dollar", "Islandske kroner"],
+      "explanation": "Grønland har ikke sin egen valuta, men bruger danske kroner.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.12",
+      "difficulty": "mixed",
+      "question": "Hvilket område har internetendelsen .fo?",
+      "correct": "Færøerne",
+      "wrong": ["Finland", "Frankrig", "Fiji"],
+      "explanation": ".fo kommer af Faroe Islands, øernes engelske navn.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.13",
+      "difficulty": "mixed",
+      "question": "Hvilket lands nationalsang hedder »Ja, vi elsker dette landet«?",
+      "correct": "Norge",
+      "wrong": ["Sverige", "Island", "Finland"],
+      "explanation": "Bjørnstjerne Bjørnson skrev teksten i 1859, og sangen synges især på nationaldagen 17. maj.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.14",
+      "difficulty": "mixed",
+      "question": "Hvilket europæisk land har et kvadratisk rødt flag med et hvidt kors?",
+      "correct": "Schweiz",
+      "wrong": ["Danmark", "Østrig", "Malta"],
+      "explanation": "Schweiz' flag er kvadratisk. Danmarks flag er rektangulært.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.15",
+      "difficulty": "mixed",
+      "question": "Hvilket land har et flag med vandrette striber i safranorange, hvid og grøn og et blåt hjul?",
+      "correct": "Indien",
+      "wrong": ["Irland", "Niger", "Pakistan"],
+      "explanation": "Hjulet i midten er Ashoka-hjulet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.16",
+      "difficulty": "mixed",
+      "question": "Hvilken fugl sidder på en kaktus midt på Mexicos flag?",
+      "correct": "Ørn",
+      "wrong": ["Papegøje", "Kondor", "Falk"],
+      "explanation": "Ørnen på kaktussen holder en slange i næbbet og er også i Mexicos våben.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.17",
+      "difficulty": "mixed",
+      "question": "Hvilket land har et hvidt og rødt flag med en blå trekant ved stangen?",
+      "correct": "Tjekkiet",
+      "wrong": ["Polen", "Slovakiet", "Filippinerne"],
+      "explanation": "Tjekkiets flag er hvidt over rødt med en blå trekant.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.18",
+      "difficulty": "mixed",
+      "question": "Hvilket land har et flag med tre vandrette striber i blå, sort og hvid?",
+      "correct": "Estland",
+      "wrong": ["Letland", "Litauen", "Finland"],
+      "explanation": "Estlands flag har blåt øverst, derefter sort og hvidt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.19",
+      "difficulty": "mixed",
+      "question": "Hvilket land har et flag med tre lodrette striber i sort, gul og rød?",
+      "correct": "Belgien",
+      "wrong": ["Tyskland", "Holland", "Luxembourg"],
+      "explanation": "Belgiens flag har sort nærmest stangen. Tysklands striber er vandrette.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.20",
+      "difficulty": "mixed",
+      "question": "Hvilket land har et blåt flag med Union Jack i hjørnet og fire røde stjerner?",
+      "correct": "New Zealand",
+      "wrong": ["Australien", "Fiji", "Tuvalu"],
+      "explanation": "Australiens flag ligner, men dets stjerner er hvide, og der er en stor stjerne under Union Jack.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.21",
+      "difficulty": "mixed",
+      "question": "Hvilket land har et rødt flag med en hvid halvmåne og en hvid femtakket stjerne?",
+      "correct": "Tyrkiet",
+      "wrong": ["Tunesien", "Pakistan", "Algeriet"],
+      "explanation": "Halvmånen og stjernen er på rød bund.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.22",
+      "difficulty": "mixed",
+      "question": "Hvilket lands flag har et bredt Y-formet bånd?",
+      "correct": "Sydafrika",
+      "wrong": ["Kenya", "Zimbabwe", "Namibia"],
+      "explanation": "Y-et samler seks farver i Sydafrikas flag.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.23",
+      "difficulty": "mixed",
+      "question": "Hvilket stjernebillede er på både Australiens og New Zealands flag?",
+      "correct": "Sydkorset",
+      "wrong": ["Orion", "Karlsvognen", "Cassiopeia"],
+      "explanation": "Sydkorset kan kun ses på den sydlige halvkugle.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.24",
+      "difficulty": "mixed",
+      "question": "Hvor mange stjerner har EU's flag?",
+      "correct": "12",
+      "wrong": ["15", "27", "28"],
+      "explanation": "Tallet 12 står for fuldkommenhed og har intet med medlemslandene at gøre.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.25",
+      "difficulty": "mixed",
+      "question": "Hvilke grene omkranser verdenskortet på FN's mærke?",
+      "correct": "Olivengrene",
+      "wrong": ["Egegrene", "Palmegrene", "Birkegrene"],
+      "explanation": "Olivengrene er et gammelt tegn på fred.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.26",
+      "difficulty": "mixed",
+      "question": "Hvilket mærke bruger Røde Kors-bevægelsen i mange muslimske lande?",
+      "correct": "Rød halvmåne",
+      "wrong": ["Rød stjerne", "Rød cirkel", "Rød trekant"],
+      "explanation": "Den Røde Halvmåne hjælper på samme måde som Røde Kors.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.27",
+      "difficulty": "mixed",
+      "question": "Hvilket symbol er i midten af NATO's emblem?",
+      "correct": "Kompasrose",
+      "wrong": ["Ørn", "Anker", "Sværd"],
+      "explanation": "NATO's emblem er en kompasrose i en cirkel på mørkeblå bund.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.28",
+      "difficulty": "mixed",
+      "question": "Hvad hedder pengene i Schweiz?",
+      "correct": "Franc",
+      "wrong": ["Euro", "Mark", "Schilling"],
+      "explanation": "Schweizerfranc har forkortelsen CHF.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.29",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Indiens valuta?",
+      "correct": "Rupi",
+      "wrong": ["Rupiah", "Baht", "Yuan"],
+      "explanation": "Nabolande som Pakistan og Nepal har også valutaer, der hedder rupi.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.30",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Ruslands valuta?",
+      "correct": "Rubel",
+      "wrong": ["Zloty", "Lira", "Dinar"],
+      "explanation": "Navnet kommer af et russisk ord for at hugge, fordi en rubel oprindelig var et afhugget stykke sølv.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.31",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Mexicos valuta?",
+      "correct": "Peso",
+      "wrong": ["Real", "Rupi", "Rand"],
+      "explanation": "Peso betyder vægt på spansk. Flere andre latinamerikanske lande, fx Chile og Argentina, har også peso.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.32",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Brasiliens valuta?",
+      "correct": "Real",
+      "wrong": ["Peso", "Rupi", "Rand"],
+      "explanation": "Brasiliens real blev indført i 1994.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.33",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes en hundrededel af en euro?",
+      "correct": "Cent",
+      "wrong": ["Øre", "Penny", "Pfennig"],
+      "explanation": "En euro består af 100 cent.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.34",
+      "difficulty": "mixed",
+      "question": "Hvilket lands nationalsang hedder »La Marseillaise«?",
+      "correct": "Frankrig",
+      "wrong": ["Belgien", "Schweiz", "Italien"],
+      "explanation": "Sangen fik navn efter frivillige soldater fra Marseille, som sang den, da de marcherede ind i Paris i 1792.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.35",
+      "difficulty": "mixed",
+      "question": "Hvilket lands nationalsang hedder »The Star-Spangled Banner«?",
+      "correct": "USA",
+      "wrong": ["Canada", "Australien", "Storbritannien"],
+      "explanation": "Titlen betyder »Det stjernebesatte banner«.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.36",
+      "difficulty": "mixed",
+      "question": "Hvilken dato er Frankrigs nationaldag?",
+      "correct": "14. juli",
+      "wrong": ["4. juli", "1. juli", "15. august"],
+      "explanation": "Dagen mindes stormen på Bastillen i Paris 14. juli 1789.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.37",
+      "difficulty": "mixed",
+      "question": "Hvilken fugl er USA's nationalfugl?",
+      "correct": "Hvidhovedet havørn",
+      "wrong": ["Vild kalkun", "Stor hornugle", "Brun pelikan"],
+      "explanation": "Den hvidhovedede havørn er med i USA's rigsvåben.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.38",
+      "difficulty": "mixed",
+      "question": "Hvilken gnaver er Canadas nationaldyr?",
+      "correct": "Bæver",
+      "wrong": ["Bisamrotte", "Murmeldyr", "Egern"],
+      "explanation": "Bæveren er Canadas nationaldyr.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.mixed.39",
+      "difficulty": "mixed",
+      "question": "Hvilken plante er Skotlands nationalsymbol?",
+      "correct": "Tidsel",
+      "wrong": ["Trekløver", "Rose", "Porre"],
+      "explanation": "Tidslen har symboliseret Skotland i århundreder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.01",
+      "difficulty": "expert",
+      "question": "Hvilket nordisk område har et blåt flag med et gult kors, som har et rødt kors indeni?",
+      "correct": "Åland",
+      "wrong": ["Færøerne", "Grønland", "Svalbard"],
+      "explanation": "Ålands flag har Sveriges farver, blå og gul, med et rødt kors indeni.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.02",
+      "difficulty": "expert",
+      "question": "Hvad betyder »Erfalasorput«, navnet på Grønlands flag?",
+      "correct": "Vores flag",
+      "wrong": ["Vores land", "Vores sol", "Vores folk"],
+      "explanation": "Erfalasorput er grønlandsk for vores flag.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.03",
+      "difficulty": "expert",
+      "question": "Hvad kalder man den 15. juni, hvor man især fejrer Dannebrog?",
+      "correct": "Valdemarsdag",
+      "wrong": ["Grundlovsdag", "Sankt Hans", "Store bededag"],
+      "explanation": "Valdemarsdag er også kendt som Dannebrogsdag.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.04",
+      "difficulty": "expert",
+      "question": "Hvad hedder Danmarks kongesang?",
+      "correct": "Kong Christian stod ved højen mast",
+      "wrong": [
+        "I Danmark er jeg født",
+        "Danmark, dejligst vang og vænge",
+        "Der er et yndigt land"
+      ],
+      "explanation": "Kongesangen spilles ved kongelige og militære lejligheder. Den anden nationalsang er »Der er et yndigt land«.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.05",
+      "difficulty": "expert",
+      "question": "Hvilken fugl er Finlands nationalfugl?",
+      "correct": "Sangsvane",
+      "wrong": ["Knopsvane", "Havørn", "Trane"],
+      "explanation": "Sangsvanen er Finlands nationalfugl. Den har et gult og sort næb.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.06",
+      "difficulty": "expert",
+      "question": "Hvilken fugl er Færøernes nationalfugl?",
+      "correct": "Strandskade",
+      "wrong": ["Lunde", "Havhest", "Sule"],
+      "explanation": "På færøsk hedder strandskaden tjaldur.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.07",
+      "difficulty": "expert",
+      "question": "Hvilken fugl er Norges nationalfugl?",
+      "correct": "Vandstær",
+      "wrong": ["Isfugl", "Rødhals", "Spætmejse"],
+      "explanation": "Vandstæren kan gå på bunden af rivende bække.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.08",
+      "difficulty": "expert",
+      "question": "Hvilke fire væsener støtter Islands våbenskjold?",
+      "correct": "Drage, ørn, tyr og kæmpe",
+      "wrong": [
+        "Løve, ørn, ulv og bjørn",
+        "Drage, hest, ulv og kæmpe",
+        "Havørn, bjørn, hval og tyr"
+      ],
+      "explanation": "De fire væsener er Islands landvætter, som beskytter landet mod de fire verdenshjørner.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.09",
+      "difficulty": "expert",
+      "question": "Hvilken dato er Grønlands nationaldag?",
+      "correct": "21. juni",
+      "wrong": ["6. juni", "17. juni", "29. juli"],
+      "explanation": "21. juni er sommersolhverv, Grønlands nationaldag siden 1983.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.10",
+      "difficulty": "expert",
+      "question": "Hvilket land hører internetendelsen .gl til?",
+      "correct": "Grønland",
+      "wrong": ["Gibraltar", "Grækenland", "Guatemala"],
+      "explanation": "Gibraltar har .gi, Grækenland .gr og Guatemala .gt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.11",
+      "difficulty": "expert",
+      "question": "Hvilket land har nationalitetsmærket H på biler?",
+      "correct": "Ungarn",
+      "wrong": ["Holland", "Grækenland", "Schweiz"],
+      "explanation": "H står for Hungaria, det latinske navn.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.12",
+      "difficulty": "expert",
+      "question": "Hvilket europæisk land har et rød-hvidt skakbrætmønster i sit våben?",
+      "correct": "Kroatien",
+      "wrong": ["Slovenien", "Polen", "Østrig"],
+      "explanation": "Kroatiens våben har 25 røde og hvide felter i et skakbræt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.13",
+      "difficulty": "expert",
+      "question": "Hvilket lands nationalflag består af to trekantede vimpler oven på hinanden?",
+      "correct": "Nepal",
+      "wrong": ["Bhutan", "Sri Lanka", "Mongoliet"],
+      "explanation": "Nepals flag er det eneste nationalflag, der ikke er firkantet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.14",
+      "difficulty": "expert",
+      "question": "Hvilket land har et hvidt flag med et kobberfarvet kort over øen og to olivengrene?",
+      "correct": "Cypern",
+      "wrong": ["Malta", "Sri Lanka", "Cuba"],
+      "explanation": "Cyperns flag viser øens form og olivengrene som fredstegn.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.15",
+      "difficulty": "expert",
+      "question": "Hvilket træ er på Libanons flag?",
+      "correct": "Ceder",
+      "wrong": ["Palme", "Oliventræ", "Cypres"],
+      "explanation": "Cederen er Libanons nationale symbol og står mellem to røde striber.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.16",
+      "difficulty": "expert",
+      "question": "Hvilket afrikansk land har en kalashnikov på sit flag?",
+      "correct": "Mozambique",
+      "wrong": ["Angola", "Tanzania", "Zimbabwe"],
+      "explanation": "Mozambiques flag har en AK-47, en bog og en hakke.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.17",
+      "difficulty": "expert",
+      "question": "Hvilket væsen er på Bhutans flag?",
+      "correct": "Drage",
+      "wrong": ["Tiger", "Elefant", "Yak"],
+      "explanation": "Bhutans flag har en hvid drage på gul og orange bund.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.18",
+      "difficulty": "expert",
+      "question": "Hvilket land har et flag med et gult skråkors, der deler det i grønne og sorte trekanter?",
+      "correct": "Jamaica",
+      "wrong": ["Trinidad og Tobago", "Barbados", "Cuba"],
+      "explanation": "Jamaicas flag har et gult skråkors med grønne og sorte trekanter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.19",
+      "difficulty": "expert",
+      "question": "Hvilket land har et rødt flag med en sort dobbelthovedet ørn?",
+      "correct": "Albanien",
+      "wrong": ["Serbien", "Montenegro", "Rusland"],
+      "explanation": "Albaniens flag viser en sort ørn med to hoveder på rød bund.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.20",
+      "difficulty": "expert",
+      "question": "Hvilket land har et hvidt og rødt flag med et lille hædersmærke i hjørnet ved stangen?",
+      "correct": "Malta",
+      "wrong": ["Cypern", "Grækenland", "Letland"],
+      "explanation": "Maltas flag har Georgskorset, som landet fik for tapperhed i anden verdenskrig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.21",
+      "difficulty": "expert",
+      "question": "Hvad betyder ordene på det hvide bånd på Brasiliens flag?",
+      "correct": "Orden og fremskridt",
+      "wrong": ["Frihed og fred", "Enhed og styrke", "Gud og fædreland"],
+      "explanation": "På båndet står på portugisisk »Ordem e Progresso«.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.22",
+      "difficulty": "expert",
+      "question": "Hvor mange eger har hjulet på Indiens flag?",
+      "correct": "24",
+      "wrong": ["12", "16", "32"],
+      "explanation": "Hjulet er Ashoka-hjulet med 24 eger.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.23",
+      "difficulty": "expert",
+      "question": "Hvilket land har et grønt flag med en rød cirkel, der ligger lidt mod stangen?",
+      "correct": "Bangladesh",
+      "wrong": ["Pakistan", "Nigeria", "Libyen"],
+      "explanation": "Den røde skive er forskudt mod stangen, så den ser midtstillet ud, når flaget vajer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.24",
+      "difficulty": "expert",
+      "question": "Hvilket land har et rødt flag med én stor gul femtakket stjerne i midten?",
+      "correct": "Vietnam",
+      "wrong": ["Kina", "Marokko", "Nordkorea"],
+      "explanation": "Vietnams flag er rødt med en gul stjerne. Kinas har fem stjerner.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.25",
+      "difficulty": "expert",
+      "question": "Hvor mange takker har den store stjerne under Union Jack på Australiens flag?",
+      "correct": "7",
+      "wrong": ["5", "6", "8"],
+      "explanation": "Forbundsstjernen har syv takker, én for hver stat og én for territorierne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.26",
+      "difficulty": "expert",
+      "question": "Hvilken stat har et kvadratisk gul-hvidt flag med to nøgler og en tiara?",
+      "correct": "Vatikanstaten",
+      "wrong": ["San Marino", "Monaco", "Andorra"],
+      "explanation": "Nøglerne er Sankt Peters nøgler til Himmeriget, og tiaraen er pavens krone.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.27",
+      "difficulty": "expert",
+      "question": "Hvilke tre helgener har deres kors i Union Jack?",
+      "correct": "Georg, Andreas og Patrick",
+      "wrong": ["Georg, David og Patrick", "Georg, Andreas og David", "Andreas, Patrick og David"],
+      "explanation": "Georg er Englands, Andreas Skotlands og Patrick Irlands skytshelgen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.28",
+      "difficulty": "expert",
+      "question": "Hvilket lands flag er Røde Kors' mærke lavet ud fra ved at bytte farverne?",
+      "correct": "Schweiz",
+      "wrong": ["Danmark", "Østrig", "Malta"],
+      "explanation": "Røde Kors blev grundlagt i Genève i 1863, og mærket hylder Schweiz.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.29",
+      "difficulty": "expert",
+      "question": "Hvilken af Beethovens melodier er EU's hymne?",
+      "correct": "Ode til glæden",
+      "wrong": ["Månelyssonaten", "Für Elise", "Skæbnesymfonien"],
+      "explanation": "EU's hymne er kun melodien.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.30",
+      "difficulty": "expert",
+      "question": "Hvilket latinsk ord stammer tegnet £ fra?",
+      "correct": "Libra",
+      "wrong": ["Solidus", "Moneta", "Denarius"],
+      "explanation": "Libra betød pund i vægt. £ er et L med en streg.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.31",
+      "difficulty": "expert",
+      "question": "Hvilket ord ligger bag valutanavnet dollar?",
+      "correct": "Thaler",
+      "wrong": ["Gulden", "Mark", "Pfennig"],
+      "explanation": "Thaler var en sølvmønt fra byen Joachimsthal.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.32",
+      "difficulty": "expert",
+      "question": "Hvad er Sydafrikas valuta rand opkaldt efter?",
+      "correct": "Guldområdet Witwatersrand",
+      "wrong": ["Kap det Gode Håb", "Drakensbjergene", "Oranjefloden"],
+      "explanation": "Guldfund ved Witwatersrand gjorde Johannesburg stor.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.33",
+      "difficulty": "expert",
+      "question": "Hvilket græsk bogstav har inspireret tegnet for euro?",
+      "correct": "Epsilon",
+      "wrong": ["Alfa", "Omega", "Sigma"],
+      "explanation": "€ minder om epsilon. De to streger står for stabilitet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.34",
+      "difficulty": "expert",
+      "question": "Hvilken dato er Tysklands nationaldag?",
+      "correct": "3. oktober",
+      "wrong": ["14. juli", "1. august", "4. juli"],
+      "explanation": "Dagen hedder Tysklands enhedsdag.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.35",
+      "difficulty": "expert",
+      "question": "Hvilket lille ø-land har internetendelsen .tv?",
+      "correct": "Tuvalu",
+      "wrong": ["Tonga", "Trinidad og Tobago", "Tyrkiet"],
+      "explanation": "Tuvalu tjener penge på at leje endelsen ud til tv-selskaber.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.36",
+      "difficulty": "expert",
+      "question": "Hvad står »CH« for i Schweiz' landekode?",
+      "correct": "Confoederatio Helvetica",
+      "wrong": ["Civitas Helvetica", "Cantonia Helvetica", "Corpus Helveticum"],
+      "explanation": "Latin bruges, så ingen af landets sprog foretrækkes.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.37",
+      "difficulty": "expert",
+      "question": "Hvilket lands nationalsang hedder »Du gamla, du fria«?",
+      "correct": "Sverige",
+      "wrong": ["Norge", "Finland", "Island"],
+      "explanation": "Titlen betyder »Du gamle, du frie«.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.38",
+      "difficulty": "expert",
+      "question": "Hvor mange vandrette striber har Grækenlands flag?",
+      "correct": "9",
+      "wrong": ["7", "11", "13"],
+      "explanation": "Striberne er blå og hvide, og i hjørnet sidder et hvidt kors på blå bund.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.39",
+      "difficulty": "expert",
+      "question": "Hvilket land har et rødt flag med en grøn femtakket stjerne?",
+      "correct": "Marokko",
+      "wrong": ["Vietnam", "Tyrkiet", "Algeriet"],
+      "explanation": "Stjernen på Marokkos flag er tegnet som et grønt pentagram.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.flags-symbols.expert.40",
+      "difficulty": "expert",
+      "question": "Hvilket land har et grønt flag med en hvid lodret stribe ved stangen og en hvid halvmåne med stjerne?",
+      "correct": "Pakistan",
+      "wrong": ["Tyrkiet", "Algeriet", "Mauretanien"],
+      "explanation": "Halvmåne og stjerne står på det grønne felt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    }
+  ]
+}

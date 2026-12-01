@@ -1,0 +1,1215 @@
+{
+  "category": "words",
+  "subcategory": "synonyms",
+  "lang": "da",
+  "questions": [
+    {
+      "id": "da.words.synonyms.kids.01",
+      "difficulty": "kids",
+      "question": "Hvad er det modsatte af ”stor”?",
+      "correct": "Lille",
+      "wrong": ["Kort", "Tynd", "Svag"],
+      "explanation": "Stor og lille er modsætninger, ligesom mange andre par af tillægsord, der beskriver størrelse.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.02",
+      "difficulty": "kids",
+      "question": "Hvad er det modsatte af at være ”glad”?",
+      "correct": "Trist",
+      "wrong": ["Rask", "Sulten", "Træt"],
+      "explanation": "Trist betyder det modsatte af glad. Man kan også sige ked af det eller bedrøvet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.03",
+      "difficulty": "kids",
+      "question": "Hvad er det modsatte af ”varm”?",
+      "correct": "Kold",
+      "wrong": ["Våd", "Tør", "Blød"],
+      "explanation": "Varm og kold er modsætninger. Mellem dem ligger ord som lunken og kølig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.04",
+      "difficulty": "kids",
+      "question": "Hvad er det modsatte af ”dag”?",
+      "correct": "Nat",
+      "wrong": ["Morgen", "Middag", "Sol"],
+      "explanation": "Dag og nat er et klassisk par af modsætninger: lys og mørke på et døgn.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.05",
+      "difficulty": "kids",
+      "question": "Hvad er det modsatte af ”op”?",
+      "correct": "Ned",
+      "wrong": ["Ud", "Frem", "Over"],
+      "explanation": "Op og ned er modsætninger, ligesom ind og ud.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.06",
+      "difficulty": "kids",
+      "question": "Hvad er det modsatte af ”hurtig”?",
+      "correct": "Langsom",
+      "wrong": ["Kort", "Stille", "Svag"],
+      "explanation": "En snegl er langsom, en gepard er hurtig. De to ord er modsætninger.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.07",
+      "difficulty": "kids",
+      "question": "Hvilket ord betyder det samme som ”smuk”?",
+      "correct": "Pæn",
+      "wrong": ["Stor", "Gammel", "Hurtig"],
+      "explanation": "Smuk og pæn er synonymer, altså to ord med næsten samme betydning.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.08",
+      "difficulty": "kids",
+      "question": "Hvilket ord betyder det samme som ”at begynde”?",
+      "correct": "Starte",
+      "wrong": ["Stoppe", "Vente", "Løbe"],
+      "explanation": "Man kan både begynde og starte en film, en leg eller en bil.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.09",
+      "difficulty": "kids",
+      "question": "Hvilket ord betyder det samme som ”tit”?",
+      "correct": "Ofte",
+      "wrong": ["Sjældent", "Aldrig", "Engang"],
+      "explanation": "Tit og ofte betyder, at noget sker mange gange. Det modsatte er sjældent.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.10",
+      "difficulty": "kids",
+      "question": "Hvad er det modsatte af ”dreng”?",
+      "correct": "Pige",
+      "wrong": ["Barn", "Baby", "Lærer"],
+      "explanation": "Dreng og pige er modsætninger i køn. Barn er et fællesord for dem begge.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.11",
+      "difficulty": "kids",
+      "question": "Hvad er det modsatte af ”tidlig”?",
+      "correct": "Sen",
+      "wrong": ["Rask", "Ny", "Lille"],
+      "explanation": "Er man tidligt ude, kommer man før tid. Er man sent ude, kommer man bagefter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.12",
+      "difficulty": "kids",
+      "question": "Hvad er det modsatte af ”mange”?",
+      "correct": "Få",
+      "wrong": ["Mere", "Store", "Tit"],
+      "explanation": "Mange og få handler om antal. En skov har mange træer, men en lille have har få.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.13",
+      "difficulty": "kids",
+      "question": "Hvilket ord betyder det samme som ”sjov”?",
+      "correct": "Morsom",
+      "wrong": ["Farlig", "Træt", "Alvorlig"],
+      "explanation": "En sjov vittighed er også en morsom vittighed. Ordene er synonymer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.14",
+      "difficulty": "kids",
+      "question": "Hvad er det modsatte af en ”tom” kasse?",
+      "correct": "Fuld",
+      "wrong": ["Åben", "Ny", "Tung"],
+      "explanation": "Er en kasse tom, er der intet i den. Er den fuld, kan der ikke være mere i.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.15",
+      "difficulty": "kids",
+      "question": "Hvilket ord betyder det samme som ”at le”?",
+      "correct": "Grine",
+      "wrong": ["Græde", "Hviske", "Råbe"],
+      "explanation": "Man kan både le og grine, når noget er sjovt. At græde er noget helt andet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.16",
+      "difficulty": "kids",
+      "question": "Hvilket ord betyder det samme som ”at råbe”?",
+      "correct": "Skrige",
+      "wrong": ["Hviske", "Synge", "Tie"],
+      "explanation": "Råbe og skrige betyder begge, at man siger noget med meget høj stemme.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.17",
+      "difficulty": "kids",
+      "question": "Hvilket ord betyder det samme som ”forkert”?",
+      "correct": "Galt",
+      "wrong": ["Rigtigt", "Pænt", "Sikkert"],
+      "explanation": "Er et svar forkert, er det også galt. Det modsatte er rigtigt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.18",
+      "difficulty": "kids",
+      "question": "Hvilket ord betyder det samme som ”bange”?",
+      "correct": "Ræd",
+      "wrong": ["Vred", "Sulten", "Stolt"],
+      "explanation": "Bange og ræd er synonymer. Man kan også sige angst eller skrækslagen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.19",
+      "difficulty": "kids",
+      "question": "Hvilket ord kan man bruge i stedet for ”vred”?",
+      "correct": "Sur",
+      "wrong": ["Rolig", "Træt", "Glad"],
+      "explanation": "Vred og sur er næsten det samme: man er utilfreds og gider ikke smile.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.20",
+      "difficulty": "kids",
+      "question": "Hvad er det modsatte af ”gammel”, når man taler om et menneske?",
+      "correct": "Ung",
+      "wrong": ["Svag", "Tyk", "Lille"],
+      "explanation": "Gammel og ung er modsætninger, når vi taler om menneskers alder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.21",
+      "difficulty": "kids",
+      "question": "Hvad er det modsatte af ”mørk”?",
+      "correct": "Lys",
+      "wrong": ["Kold", "Stille", "Tom"],
+      "explanation": "Er der mørkt, kan man ikke se meget. Tænder man lyset, bliver der lyst.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.22",
+      "difficulty": "kids",
+      "question": "Hvad er det modsatte af ”tung”?",
+      "correct": "Let",
+      "wrong": ["Stor", "Lang", "Tyk"],
+      "explanation": "En fjer er let, og en sten er tung. Ordene er modsætninger.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.23",
+      "difficulty": "kids",
+      "question": "Hvad er det modsatte af ”ven”?",
+      "correct": "Fjende",
+      "wrong": ["Nabo", "Klassekammerat", "Lærer"],
+      "explanation": "En ven er én, man kan lide, og en fjende er én, man er uvenner med.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.24",
+      "difficulty": "kids",
+      "question": "Hvad er det modsatte af at ”købe” noget?",
+      "correct": "Sælge",
+      "wrong": ["Pakke", "Tælle", "Finde"],
+      "explanation": "Når nogen køber, er der en anden, der sælger. Købe og sælge er modsætninger.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.25",
+      "difficulty": "kids",
+      "question": "Hvad er det modsatte af at ”åbne” en dør?",
+      "correct": "Lukke",
+      "wrong": ["Tømme", "Male", "Banke"],
+      "explanation": "Åbne og lukke er modsætninger. Man kan også sige at lukke op og lukke i.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.26",
+      "difficulty": "kids",
+      "question": "Hvad er det modsatte af at ”komme”?",
+      "correct": "Gå",
+      "wrong": ["Ligge", "Falde", "Vente"],
+      "explanation": "Når nogen kommer, er de på vej hen til os. Når de går, forlader de os.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.27",
+      "difficulty": "kids",
+      "question": "Hvad er det modsatte af at ”finde” sin nøgle?",
+      "correct": "Miste",
+      "wrong": ["Dreje", "Hænge", "Åbne"],
+      "explanation": "Har man fundet noget, har man det. Har man mistet det, har man det ikke længere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.28",
+      "difficulty": "kids",
+      "question": "Hvad er det modsatte af ”nær”?",
+      "correct": "Fjern",
+      "wrong": ["Dyb", "Smal", "Mørk"],
+      "explanation": "Nær betyder tæt på, og fjern betyder langt væk. Ordene er modsætninger.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.29",
+      "difficulty": "kids",
+      "question": "Hvad er det modsatte af ”stærk”?",
+      "correct": "Svag",
+      "wrong": ["Lille", "Sulten", "Hård"],
+      "explanation": "Stærk og svag er modsætninger. En stærk mand kan løfte meget, en svag kan løfte lidt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.30",
+      "difficulty": "kids",
+      "question": "Hvad er det modsatte af ”hård”, når man taler om en pude?",
+      "correct": "Blød",
+      "wrong": ["Tung", "Våd", "Kold"],
+      "explanation": "Hård og blød er modsætninger, som man kan mærke med hænderne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.31",
+      "difficulty": "kids",
+      "question": "Hvad er det modsatte af ”våd”?",
+      "correct": "Tør",
+      "wrong": ["Kold", "Mørk", "Ren"],
+      "explanation": "Efter regnen er tøjet vådt. Når det har hængt længe, er det tørt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.32",
+      "difficulty": "kids",
+      "question": "Hvad er det modsatte af ”ren”?",
+      "correct": "Beskidt",
+      "wrong": ["Våd", "Gammel", "Lys"],
+      "explanation": "Er tøjet ikke rent, er det beskidt. Man kan også sige snavset.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.33",
+      "difficulty": "kids",
+      "question": "Hvad er det modsatte af ”nord”?",
+      "correct": "Syd",
+      "wrong": ["Øst", "Vest", "Op"],
+      "explanation": "Nord og syd er modsatte verdenshjørner. Øst og vest er også et par.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.34",
+      "difficulty": "kids",
+      "question": "Hvad er det modsatte af ”tyk”?",
+      "correct": "Tynd",
+      "wrong": ["Lav", "Kort", "Hård"],
+      "explanation": "En tyk bog har mange sider, og en tynd bog har få. Tyk og tynd er modsætninger.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.35",
+      "difficulty": "kids",
+      "question": "Hvad er det modsatte af ”rig”?",
+      "correct": "Fattig",
+      "wrong": ["Sulten", "Syg", "Stor"],
+      "explanation": "Rig og fattig handler om, hvor mange penge man har.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.36",
+      "difficulty": "kids",
+      "question": "Hvad er det modsatte af ”larm”?",
+      "correct": "Ro",
+      "wrong": ["Fart", "Frost", "Vægt"],
+      "explanation": "Er der larm, er der højt og forstyrrende. Er der ro, er der stille og fredeligt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.37",
+      "difficulty": "kids",
+      "question": "Hvad er det modsatte af at være ”sulten”?",
+      "correct": "Mæt",
+      "wrong": ["Tørstig", "Træt", "Sur"],
+      "explanation": "Efter et godt måltid mad er man mæt og har ikke mere brug for at spise.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.38",
+      "difficulty": "kids",
+      "question": "Hvilket ord betyder det samme som ”nem”?",
+      "correct": "Let",
+      "wrong": ["Tung", "Dyr", "Farlig"],
+      "explanation": "En nem opgave er også en let opgave. Det modsatte er svær.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.39",
+      "difficulty": "kids",
+      "question": "Hvad er det modsatte af ”billig”?",
+      "correct": "Dyr",
+      "wrong": ["Stor", "Ny", "Tung"],
+      "explanation": "Billig og dyr handler om prisen. Noget billigt koster få penge, noget dyrt mange.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.kids.40",
+      "difficulty": "kids",
+      "question": "Hvad er det modsatte af at være ”syg”?",
+      "correct": "Rask",
+      "wrong": ["Tør", "Sulten", "Lys"],
+      "explanation": "Er man syg, har man det dårligt. Er man rask, har man det godt og er ikke syg.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.01",
+      "difficulty": "mixed",
+      "question": "Hvilket ord betyder det samme som ”ihærdig”?",
+      "correct": "Vedholdende",
+      "wrong": ["Tøvende", "Sløset", "Forsigtig"],
+      "explanation": "Den ihærdige giver ikke op, men bliver ved. Ordet minder om flittig og udholdende.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.02",
+      "difficulty": "mixed",
+      "question": "Hvad er det modsatte af ”gavmild”?",
+      "correct": "Nærig",
+      "wrong": ["Ydmyg", "Høflig", "Forsigtig"],
+      "explanation": "Den gavmilde deler gerne ud, den nærige holder fast i sine penge. Synonymer til nærig er gerrig og smålig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.03",
+      "difficulty": "mixed",
+      "question": "Hvilket ord betyder det samme som ”dristig”?",
+      "correct": "Modig",
+      "wrong": ["Forsigtig", "Dygtig", "Doven"],
+      "explanation": "Dristig betyder, at man tør noget, der er lidt farligt eller kan gå galt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.04",
+      "difficulty": "mixed",
+      "question": "Hvilket ord betyder det samme som ”fåmælt”?",
+      "correct": "Tavs",
+      "wrong": ["Sprudlende", "Snakkesalig", "Højrøstet"],
+      "explanation": "En fåmælt person siger ikke meget. Det modsatte er snakkesalig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.05",
+      "difficulty": "mixed",
+      "question": "Hvad er det modsatte af ”sparsommelig”?",
+      "correct": "Ødsel",
+      "wrong": ["Flittig", "Beskeden", "Ærlig"],
+      "explanation": "Den sparsommelige passer på pengene, den ødsle bruger dem uden at tænke sig om.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.06",
+      "difficulty": "mixed",
+      "question": "Hvad er det modsatte af ”tilladt”?",
+      "correct": "Forbudt",
+      "wrong": ["Udsat", "Ulykkelig", "Bekræftet"],
+      "explanation": "Noget er enten tilladt eller forbudt, fx at parkere et bestemt sted.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.07",
+      "difficulty": "mixed",
+      "question": "Hvilket ord betyder det samme som ”at forlange”?",
+      "correct": "Kræve",
+      "wrong": ["Tilbyde", "Overveje", "Håbe"],
+      "explanation": "Når man forlanger noget, kræver man det og venter, at det sker.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.08",
+      "difficulty": "mixed",
+      "question": "Hvilket ord betyder det samme som ”mærkelig”?",
+      "correct": "Underlig",
+      "wrong": ["Almindelig", "Hyggelig", "Træt"],
+      "explanation": "Mærkelig og underlig bruges om noget, der falder uden for det sædvanlige.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.09",
+      "difficulty": "mixed",
+      "question": "Hvilket ord betyder det samme som ”pludselig”?",
+      "correct": "Brat",
+      "wrong": ["Gradvis", "Kold", "Smal"],
+      "explanation": "En brat afslutning kommer uden varsel. Det modsatte er en gradvis udvikling.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.10",
+      "difficulty": "mixed",
+      "question": "Hvad er det modsatte af ”frivillig”?",
+      "correct": "Tvungen",
+      "wrong": ["Tidlig", "Ærlig", "Trofast"],
+      "explanation": "Noget frivilligt gør man af egen vilje. Noget tvungent skal man, selv om man ikke vil.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.11",
+      "difficulty": "mixed",
+      "question": "Hvilket ord betyder det samme som ”straks”?",
+      "correct": "Omgående",
+      "wrong": ["Aldrig", "Sjældent", "Måske"],
+      "explanation": "Straks og omgående betyder uden ventetid.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.12",
+      "difficulty": "mixed",
+      "question": "Hvilket ord betyder det samme som ”at nævne”?",
+      "correct": "Omtale",
+      "wrong": ["Glemme", "Skjule", "Spørge"],
+      "explanation": "At nævne noget er at sige eller skrive om det, ofte kort. Man kan også sige at omtale det.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.13",
+      "difficulty": "mixed",
+      "question": "Hvilket ord betyder det samme som ”kvik”?",
+      "correct": "Opvakt",
+      "wrong": ["Træg", "Gammel", "Høj"],
+      "explanation": "En kvik elev forstår hurtigt, hvad der bliver sagt. Det kan man også kalde opvakt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.14",
+      "difficulty": "mixed",
+      "question": "Hvad er det modsatte af ”træg”?",
+      "correct": "Livlig",
+      "wrong": ["Tavs", "Lille", "Våd"],
+      "explanation": "Træg betyder langsom og uden energi. Livlig betyder fuld af liv og bevægelse.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.15",
+      "difficulty": "mixed",
+      "question": "Hvilket ord bruges om at gå langsomt og tungt, ofte efter en lang dag?",
+      "correct": "Traske",
+      "wrong": ["Spadsere", "Marchere", "Trippe"],
+      "explanation": "Traske er at gå med trætte, tunge skridt. Et barn kan traske hjem fra skole.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.16",
+      "difficulty": "mixed",
+      "question": "Hvilket ord bruges om at gå med små, hurtige skridt?",
+      "correct": "Trippe",
+      "wrong": ["Slentre", "Marchere", "Traske"],
+      "explanation": "Trippe er at bevæge sig med korte skridt. Man ser det fx hos en lille hund.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.17",
+      "difficulty": "mixed",
+      "question": "Hvilket ord bruges om at gå roligt og uden mål?",
+      "correct": "Slentre",
+      "wrong": ["Marchere", "Trippe", "Spurte"],
+      "explanation": "At slentre er at gå uden hast og uden at have noget bestemt sted at være.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.18",
+      "difficulty": "mixed",
+      "question": "Hvad gør man, når man ”stirrer” på noget?",
+      "correct": "Ser længe og fast på det",
+      "wrong": ["Kaster et hurtigt blik", "Lukker øjnene", "Kigger i et spejl"],
+      "explanation": "At stirre er at se længe uden at flytte blikket. Det kan virke uhøfligt over for andre mennesker.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.19",
+      "difficulty": "mixed",
+      "question": "Hvad gør man, når man ”mumler”?",
+      "correct": "Taler utydeligt og lavt",
+      "wrong": ["Råber højt", "Synger falsk", "Taler hurtigt og klart"],
+      "explanation": "At mumle er at tale så lavt og utydeligt, at andre har svært ved at høre, hvad man siger.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.20",
+      "difficulty": "mixed",
+      "question": "Hvad gør man, når man ”fniser”?",
+      "correct": "Ler dæmpet og fjollet",
+      "wrong": ["Smiler uden lyd", "Hvisker en hemmelighed", "Råber af grin"],
+      "explanation": "At fnise er at le let og sagte, ofte fordi noget er pinligt eller man ikke må grine.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.21",
+      "difficulty": "mixed",
+      "question": "Hvad gør man, når man ”sprinter”?",
+      "correct": "Løber i fuld fart",
+      "wrong": ["Går en lang tur", "Løber langsomt i lang tid", "Hopper på stedet"],
+      "explanation": "At sprinte er at løbe i fuld fart over en kort afstand, fx de sidste meter i et løb.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.22",
+      "difficulty": "mixed",
+      "question": "Hvilket ord er en mere formel måde at sige ”hjælp” på?",
+      "correct": "Bistand",
+      "wrong": ["Lån", "Gave", "Råd"],
+      "explanation": "Bistand bruges i officielt sprog, fx i breve fra kommunen. I hverdagen siger man hjælp.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.23",
+      "difficulty": "mixed",
+      "question": "Hvilket ord er mere formelt end ”at skaffe”?",
+      "correct": "Anskaffe",
+      "wrong": ["Tabe", "Sælge", "Låne"],
+      "explanation": "Anskaffe bruges mest i formelt sprog, fx når en kommune anskaffer nye busser. I hverdagen skaffer man sig noget.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.24",
+      "difficulty": "mixed",
+      "question": "Hvad betyder ”gemytlig”?",
+      "correct": "Hyggelig og rar",
+      "wrong": ["Gammeldags", "Højtidelig", "Travl"],
+      "explanation": "Gemytlig bruges om rare, joviale mennesker og om en hyggelig stemning. Ordet er lånt fra tysk gemütlich.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.25",
+      "difficulty": "mixed",
+      "question": "Ordet ”bar” kan være et sted med drikkevarer. Hvad kan det ellers betyde?",
+      "correct": "Nøgen",
+      "wrong": ["Tung", "Kold", "Våd"],
+      "explanation": "Bar er et ord med flere betydninger. Man kan gå med bare fødder, og man kan købe noget at drikke i en bar.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.26",
+      "difficulty": "mixed",
+      "question": "Ordet ”pil” kan være noget, man skyder med en bue. Hvad kan det ellers være?",
+      "correct": "Et træ",
+      "wrong": ["En fisk", "En fugl", "En sten"],
+      "explanation": "Pil er også et træ, der gerne vokser ved vand. Dets smidige grene bruges til fletværk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.27",
+      "difficulty": "mixed",
+      "question": "Ordet ”ret” kan både være noget, man spiser, og hvad andet?",
+      "correct": "En domstol",
+      "wrong": ["En hat", "En sø", "En vogn"],
+      "explanation": "Ret er et ord med flere betydninger: en ret mad, en ret som i retssag, og retning, som i ”ret frem”.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.28",
+      "difficulty": "mixed",
+      "question": "Ordet ”mine” kan både være et ejeord og hvad andet?",
+      "correct": "Et sted, hvor man graver malm",
+      "wrong": ["En slags vild blomst", "Et gammeldags lommeur", "Et langt og tykt reb"],
+      "explanation": "Mine som ejeord kender alle, men en mine kan også være et hul i jorden, hvor man henter kul eller malm.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.29",
+      "difficulty": "mixed",
+      "question": "Ordet ”lys” kan både betyde ”uden mørke” og hvad andet?",
+      "correct": "Noget, man tænder",
+      "wrong": ["En slags ost", "En lille fugl", "En del af kroppen"],
+      "explanation": "Lys er enten det, der gør det lyst, eller en genstand som et stearinlys.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.30",
+      "difficulty": "mixed",
+      "question": "Ordet ”tør” kan både betyde ”uden væde” og hvad andet?",
+      "correct": "Har mod til",
+      "wrong": ["Er sulten på", "Er træt af", "Har ret til"],
+      "explanation": "”Han tør godt” betyder, at han har mod til det. Samme ord, helt anden betydning end tør som i ”tørt tøj”.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.31",
+      "difficulty": "mixed",
+      "question": "Ordet ”bakke” kan både være en lille høj og hvad andet?",
+      "correct": "Noget, man bærer mad på",
+      "wrong": ["Et sted, man sover", "En slags fladfisk", "Et gammelt ur"],
+      "explanation": "En bakke kan være en lille høj, men også en flad genstand med kant, hvor man kan bære kopper og tallerkener.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.32",
+      "difficulty": "mixed",
+      "question": "Ordet ”lever” kan både være et organ og hvad andet?",
+      "correct": "En form af ”at leve”",
+      "wrong": ["En slags frugt", "En lille hytte", "En stor bil"],
+      "explanation": "Lever er et organ i kroppen, men er også en bøjning af at leve, fx ”Han lever i Aarhus”.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.33",
+      "difficulty": "mixed",
+      "question": "Hvilket ord betyder ”noget, der supplerer eller fuldender”?",
+      "correct": "Komplement",
+      "wrong": ["Kompliment", "Kompromis", "Kompetence"],
+      "explanation": "Komplement og kompliment er to ord, der ofte forveksles. Et kompliment er en rosende bemærkning, komplementet fuldender noget.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.34",
+      "difficulty": "mixed",
+      "question": "Hvad betyder det at ”adaptere” noget?",
+      "correct": "At tilpasse det til nye forhold",
+      "wrong": ["At tage et barn til sig", "At prøve det af", "At sælge det videre"],
+      "explanation": "Adaptere (tilpasse) forveksles ofte med adoptere (tage til sig som sit eget barn). En roman kan fx adapteres til film.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.35",
+      "difficulty": "mixed",
+      "question": "Hvad betyder det at ”emigrere”?",
+      "correct": "At flytte ud af sit land",
+      "wrong": ["At flytte ind i et land", "At vende hjem", "At rejse på ferie"],
+      "explanation": "Emigrere er at forlade sit hjemland for at bo andetsteds. Immigrere er at flytte ind i et nyt land.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.36",
+      "difficulty": "mixed",
+      "question": "Hvad er det modsatte af ”flertal”?",
+      "correct": "Mindretal",
+      "wrong": ["Fællesskab", "Størrelse", "Valg"],
+      "explanation": "Ved en afstemning har flertallet flest stemmer, mens mindretallet har færre.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.37",
+      "difficulty": "mixed",
+      "question": "Hvad er det modsatte af ”sjælden”?",
+      "correct": "Hyppig",
+      "wrong": ["Dyr", "Lille", "Ny"],
+      "explanation": "Noget sjældent sker kun få gange. Noget hyppigt sker ofte.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.38",
+      "difficulty": "mixed",
+      "question": "Hvad er det modsatte af en ”optimist”?",
+      "correct": "En pessimist",
+      "wrong": ["En egoist", "En turist", "En humorist"],
+      "explanation": "Optimisten tror på, at det går godt, pessimisten forventer, at det går skidt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.39",
+      "difficulty": "mixed",
+      "question": "Hvad er det modsatte af ”abstrakt”?",
+      "correct": "Konkret",
+      "wrong": ["Kompleks", "Moderne", "Smuk"],
+      "explanation": "Noget abstrakt kan man ikke tage på, fx retfærdighed. Noget konkret kan man se eller røre ved.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.mixed.40",
+      "difficulty": "mixed",
+      "question": "Hvad er det modsatte af ”offentlig”?",
+      "correct": "Privat",
+      "wrong": ["Almen", "Fælles", "Åben"],
+      "explanation": "Offentlig hører til samfundet, fx en offentlig skole. Privat hører til en enkelt person eller virksomhed.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.01",
+      "difficulty": "expert",
+      "question": "Hvad betyder ”afsides”, fx om en gård?",
+      "correct": "Langt fra alfarvej",
+      "wrong": ["Lige ved siden af", "På tværs af marken", "Meget gammel"],
+      "explanation": "Afsides ligger noget, der er langt væk fra alt andet. Ordet er sat sammen af af og side.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.02",
+      "difficulty": "expert",
+      "question": "Hvad vil det sige, at en sygdom ”hjemsøger” et land?",
+      "correct": "At den rammer det hårdt",
+      "wrong": [
+        "At den forsvinder af sig selv",
+        "At den kun rammer ældre",
+        "At den bliver opdaget"
+      ],
+      "explanation": "Hjemsøge bruges om ulykker og sygdomme, der rammer stedet hårdt. Det bruges også om spøgelser, der går igen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.03",
+      "difficulty": "expert",
+      "question": "Hvad er det modsatte af ”forgængelig”?",
+      "correct": "Varig",
+      "wrong": ["Gammel", "Tilfældig", "Hurtig"],
+      "explanation": "Forgængeligt er det, der går til grunde. Varigt er det, der holder længe.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.04",
+      "difficulty": "expert",
+      "question": "Hvad betyder ordet ”indolent”?",
+      "correct": "Sløv og ligeglad",
+      "wrong": ["Hidsig", "Ihærdig", "Nøjeregnende"],
+      "explanation": "En indolent person er sløv og uinteresseret og lader tingene gå sin gang. Ordet kommer fra latin.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.05",
+      "difficulty": "expert",
+      "question": "Hvad vil det sige at handle ”i affekt”?",
+      "correct": "I heftig sindsbevægelse",
+      "wrong": ["Med stor virkning", "Efter planlagt overvejelse", "Ifølge loven"],
+      "explanation": "Affekt er en stærk følelse. Det forveksles ofte med effekt, som betyder virkning.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.06",
+      "difficulty": "expert",
+      "question": "Hvad kaldes det tørre, omstændelige sprog, man kender fra gamle embedsbreve?",
+      "correct": "Kancellisprog",
+      "wrong": ["Ungdomssprog", "Børnesprog", "Dialekt"],
+      "explanation": "Navnet kommer af Danske Kancelli, kongens gamle centraladministration. Det bruges nedsættende om stift og indviklet embedssprog.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.07",
+      "difficulty": "expert",
+      "question": "Hvad er man, hvis man er ”bjergtaget”?",
+      "correct": "Dybt fortryllet",
+      "wrong": ["Faret vild i bjergene", "Slidt op", "Meget vred"],
+      "explanation": "Bjergtaget kommer fra gamle sagn, hvor mennesker blev lokket ind i bjergene af trolde. I overført betydning er man dybt betaget.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.08",
+      "difficulty": "expert",
+      "question": "Hvad er en ”veltalende” person?",
+      "correct": "En, der taler godt",
+      "wrong": ["En, der taler hele tiden", "En, der taler meget lavt", "En, der aldrig svarer"],
+      "explanation": "Veltalende handler om evnen til at sige tingene godt, ikke om hvor meget man taler.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.09",
+      "difficulty": "expert",
+      "question": "Hvad betyder ”lakonisk”?",
+      "correct": "Kort og tør i udtrykket",
+      "wrong": ["Langsom og omstændelig", "Højtidelig og pyntet", "Munter og spøgefuld"],
+      "explanation": "Lakonisk kommer af Lakonien, hvor spartanerne var kendt for få ord.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.10",
+      "difficulty": "expert",
+      "question": "Hvad betyder ”pernitten”?",
+      "correct": "Smålig og nøjeregnende",
+      "wrong": ["Sløset og rodet", "Gavmild og large", "Glad og tilfreds"],
+      "explanation": "Pernitten bruges om en, der går for meget op i små detaljer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.11",
+      "difficulty": "expert",
+      "question": "Hvad betyder ”ubønhørlig”?",
+      "correct": "Som ikke lader sig formilde",
+      "wrong": ["Som ikke kan høres", "Som ikke kan betales", "Som aldrig begynder"],
+      "explanation": "Ubønhørlig er fx tiden: man kan bede og trygle, men den går alligevel.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.12",
+      "difficulty": "expert",
+      "question": "Hvad er man, når man er ”fortumlet”?",
+      "correct": "Forvirret og rundtosset",
+      "wrong": ["Rask og vågen", "Fuld af energi", "Meget vred"],
+      "explanation": "Man kan blive fortumlet efter et slag eller en lang rejse, så man ikke helt ved, hvor man er.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.13",
+      "difficulty": "expert",
+      "question": "Hvad betyder ”gængs”?",
+      "correct": "Almindeligt og udbredt",
+      "wrong": ["Gammeldags og forladt", "Sjælden og dyrebar", "Lovlig og tilladt"],
+      "explanation": "Gængs bruges om noget, der er i almindelig brug, fx en gængs fremgangsmåde.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.14",
+      "difficulty": "expert",
+      "question": "Hvad vil det sige, at en konflikt ”ulmer”?",
+      "correct": "Den lurer under overfladen",
+      "wrong": ["Den er helt afsluttet", "Den bryder voldsomt ud", "Den er synlig for alle"],
+      "explanation": "Ulme bruges oprindeligt om ild uden flammer. Konflikten kan blusse op igen, når den får luft.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.15",
+      "difficulty": "expert",
+      "question": "Hvad er det modsatte af ”frodig” om plantevækst?",
+      "correct": "Karrig",
+      "wrong": ["Våd", "Vild", "Høj"],
+      "explanation": "Frodig er yppig og grøn. Karrig vækst er sparsom og tynd, som på mager jord.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.16",
+      "difficulty": "expert",
+      "question": "Hvad vil det sige at ”dvæle” et sted?",
+      "correct": "At opholde sig der længe",
+      "wrong": ["At skynde sig forbi", "At gemme sig", "At svinde ind"],
+      "explanation": "Dvæle bruges ofte i højtideligt sprog, fx ”dvæle ved et minde”.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.17",
+      "difficulty": "expert",
+      "question": "Hvad vil det sige at ”forsmå” noget?",
+      "correct": "At afvise det med foragt",
+      "wrong": ["At beundre det", "At sætte pris på det", "At forkæle det"],
+      "explanation": "Den, der forsmår et tilbud, siger nej tak på en måde, så tilbyderen føler sig afvist.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.18",
+      "difficulty": "expert",
+      "question": "Hvad betyder ”fornem”, fx om en gæst?",
+      "correct": "Højtstående og anset",
+      "wrong": ["Sløj og svag", "Fattig og ydmyg", "Højlydt og hæs"],
+      "explanation": "En fornem gæst er en gæst af høj rang. Ordet bruges også om noget fint og flot, fx en fornem udsigt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.19",
+      "difficulty": "expert",
+      "question": "Hvad betyder ”ubesindig”?",
+      "correct": "Uoverlagt og forhastet",
+      "wrong": ["Uden søvn", "Tankefuld", "Meget klog"],
+      "explanation": "Den ubesindige handler uden at tænke sig om først.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.20",
+      "difficulty": "expert",
+      "question": "Hvad er en ”lunefuld” person?",
+      "correct": "En, hvis humør skifter ofte",
+      "wrong": ["En, der altid er glad", "En, der aldrig taler", "En, der elsker mad"],
+      "explanation": "Lune betyder humør. Er man lunefuld, kan humøret skifte fra time til time.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.21",
+      "difficulty": "expert",
+      "question": "Hvad betyder ”banal”?",
+      "correct": "Almindelig og uoriginal",
+      "wrong": ["Dyb og tankevækkende", "Farlig", "Smuk og sjælden"],
+      "explanation": "Banale bemærkninger er så ordinære, at de ikke giver noget nyt at tænke over.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.22",
+      "difficulty": "expert",
+      "question": "Ordet ”vinde” kan også betyde noget helt andet end at sejre. Hvad?",
+      "correct": "At sno garn på en nøgle",
+      "wrong": ["At tabe noget", "At bære noget", "At lukke en dør"],
+      "explanation": "At vinde garn er at sno det rundt, så det bliver til en nøgle. Samme ord, to betydninger.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.23",
+      "difficulty": "expert",
+      "question": "Ordet ”mål” kan både være noget, man sigter efter, og hvad andet?",
+      "correct": "En størrelse, fx 3 meter",
+      "wrong": ["En slags fisk", "En gammel mønt", "En lille by"],
+      "explanation": "Mål kan også være udmåling, fx når skrædderen tager mål.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.24",
+      "difficulty": "expert",
+      "question": "Ordet ”led” kan både være, hvor knogler mødes, og hvad andet?",
+      "correct": "Ækel eller modbydelig",
+      "wrong": ["Meget glad", "En slags hat", "En slags fisk"],
+      "explanation": "Led som tillægsord betyder ubehagelig, fx ”en led lugt”. Led som navneord er fx knæleddet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.25",
+      "difficulty": "expert",
+      "question": "Hvad er det modsatte af ”imødekommende”?",
+      "correct": "Afvisende",
+      "wrong": ["Høflig", "Rolig", "Nysgerrig"],
+      "explanation": "Den imødekommende tager godt imod andre, den afvisende gør det ikke.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.26",
+      "difficulty": "expert",
+      "question": "Hvad er det modsatte af en ”forgænger”?",
+      "correct": "En efterfølger",
+      "wrong": ["En nabo", "En gæst", "En kollega"],
+      "explanation": "Forgængeren har haft et job eller en post før, efterfølgeren kommer efter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.27",
+      "difficulty": "expert",
+      "question": "Hvad er det modsatte af at ”vedtage” en lov?",
+      "correct": "At forkaste den",
+      "wrong": ["At offentliggøre den", "At gentage den", "At oversætte den"],
+      "explanation": "Når et flertal vedtager en lov, bliver den gældende. Bliver den forkastet, kommer den ikke videre.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.28",
+      "difficulty": "expert",
+      "question": "Hvad er det modsatte af ”overfladisk”?",
+      "correct": "Dybtgående",
+      "wrong": ["Hurtig", "Dyr", "Velkendt"],
+      "explanation": "En overfladisk undersøgelse ser kun på det mest synlige. En dybtgående går ned i detaljerne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.29",
+      "difficulty": "expert",
+      "question": "Hvad er det modsatte af ”samvittighedsfuld”?",
+      "correct": "Skødesløs",
+      "wrong": ["Retfærdig", "Kærlig", "Tavs"],
+      "explanation": "Den samvittighedsfulde passer sit arbejde med omhu. Den skødesløse gør det ikke.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.30",
+      "difficulty": "expert",
+      "question": "Hvilket ord betyder det samme som ”tilforladelig”?",
+      "correct": "Pålidelig",
+      "wrong": ["Mistænkelig", "Flygtig", "Overfladisk"],
+      "explanation": "Er man tilforladelig, kan man stole på, hvad man siger og gør.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.31",
+      "difficulty": "expert",
+      "question": "Hvad kalder man en person, der er modig uden at tænke sig om?",
+      "correct": "Dumdristig",
+      "wrong": ["Tapper", "Beslutsom", "Ihærdig"],
+      "explanation": "Dumdristig sætter dum og dristig sammen: modig på en måde, der er farlig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.32",
+      "difficulty": "expert",
+      "question": "Hvad gør man, når man ”vader” over en å?",
+      "correct": "Går igennem vandet",
+      "wrong": ["Svømmer på tværs", "Springer hen over", "Sejler i en båd"],
+      "explanation": "At vade er at gå i vand eller dyb sne, så benene synker ned i.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.33",
+      "difficulty": "expert",
+      "question": "Hvad vil det sige at ”liste” ind i et rum?",
+      "correct": "At snige sig lydløst ind",
+      "wrong": ["At komme brasende ind", "At råbe godmorgen", "At pynte rummet"],
+      "explanation": "At liste er at gå meget forsigtigt og næsten lydløst.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.34",
+      "difficulty": "expert",
+      "question": "Hvilket ord bruges om at gå vaklende og vuggende som en and?",
+      "correct": "Vralte",
+      "wrong": ["Marchere", "Spadsere", "Hinke"],
+      "explanation": "Den, der vralter, går med bredt benspor og rokker fra side til side.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.35",
+      "difficulty": "expert",
+      "question": "Hvad betyder det gammeldags ”såre” i ”det var såre godt”?",
+      "correct": "Meget",
+      "wrong": ["Næppe", "Sjældent", "Aldrig"],
+      "explanation": "Såre betyder meget og kendes fra gammelt, højtideligt sprog.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.36",
+      "difficulty": "expert",
+      "question": "Hvilket ord betyder det samme som ”vemodig”?",
+      "correct": "Melankolsk",
+      "wrong": ["Livsglad", "Rasende", "Uforsonlig"],
+      "explanation": "Vemod er en blanding af tristhed og længsel. Digtere har skrevet meget om det.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.37",
+      "difficulty": "expert",
+      "question": "Hvad er en ”tautologi”?",
+      "correct": "En gentagelse med andre ord",
+      "wrong": [
+        "Et ord, der staves ens baglæns",
+        "Et ord uden vokaler",
+        "Et ord med to betydninger"
+      ],
+      "explanation": "En tautologi siger det samme to gange med forskellige ord. Er det et overflødigt tillægsord, som i ”hvid sne”, kaldes det en pleonasme.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.38",
+      "difficulty": "expert",
+      "question": "Hvad kaldes et pænere ord for noget ubehageligt, fx ”sove ind” for ”dø”?",
+      "correct": "Eufemisme",
+      "wrong": ["Fremmedord", "Skældsord", "Forkortelse"],
+      "explanation": "Eufemismer skal gøre svære emner lettere at tale om.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.39",
+      "difficulty": "expert",
+      "question": "Hvad kaldes ord, der lyder ens, men staves og betyder forskelligt?",
+      "correct": "Homofoner",
+      "wrong": ["Synonymer", "Antonymer", "Akronymer"],
+      "explanation": "Homo betyder samme, og fon betyder lyd. Homofoner er ord med ens udtale.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.synonyms.expert.40",
+      "difficulty": "expert",
+      "question": "Hvad kaldes et ord som ”frugt” i forhold til ordet ”æble”?",
+      "correct": "Et overbegreb",
+      "wrong": ["Et antonym", "Et fremmedord", "Et homonym"],
+      "explanation": "Frugt er et overbegreb for æble, pære og banan. De tre er underbegreber.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    }
+  ]
+}
