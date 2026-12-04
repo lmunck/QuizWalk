@@ -1,0 +1,1223 @@
+{
+  "category": "nature",
+  "subcategory": "dinosaurs",
+  "lang": "da",
+  "questions": [
+    {
+      "id": "da.nature.dinosaurs.kids.01",
+      "difficulty": "kids",
+      "question": "Hvilken kødædende dinosaur havde et kæmpestort hoved, kraftige kæber og meget små arme?",
+      "correct": "Tyrannosaurus rex",
+      "wrong": ["Triceratops", "Stegosaurus", "Diplodocus"],
+      "explanation": "Tyrannosaurus rex var en af de største kødædere på land. Dens arme var korte, men stærke, og den gik på de kraftige bagben.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.02",
+      "difficulty": "kids",
+      "question": "Hvilken planteædende dinosaur havde tre horn og en stor krave af knogle om nakken?",
+      "correct": "Triceratops",
+      "wrong": ["Velociraptor", "Brachiosaurus", "Spinosaurus"],
+      "explanation": "Navnet Triceratops betyder \"trehornet ansigt\". Den levede til allersidst i dinosaurernes tid og blev op mod ni meter lang.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.03",
+      "difficulty": "kids",
+      "question": "Hvilken dinosaur havde store knogleplader på ryggen og pigge på halen?",
+      "correct": "Stegosaurus",
+      "wrong": ["Triceratops", "Tyrannosaurus rex", "Diplodocus"],
+      "explanation": "Stegosaurus var en planteæder. Halepiggene kunne bruges til at forsvare sig mod rovdyr.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.04",
+      "difficulty": "kids",
+      "question": "Hvad kaldes rester af dyr og planter fra fortiden, der er blevet til sten?",
+      "correct": "Fossiler",
+      "wrong": ["Meteoritter", "Krystaller", "Mineraler"],
+      "explanation": "Et fossil er for eksempel en forstenet knogle, en tand, en skal eller et fodspor. De fortæller os, hvordan dyr og planter så ud for længe siden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.05",
+      "difficulty": "kids",
+      "question": "Hvad kaldes en forsker, der graver fossiler op og studerer fortidens dyr og planter?",
+      "correct": "En palæontolog",
+      "wrong": ["En arkæolog", "En astronom", "En meteorolog"],
+      "explanation": "Palæontologer finder dinosaurknogler, forstenede muslinger og meget andet. Arkæologer studerer derimod ting efterladt af mennesker.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.06",
+      "difficulty": "kids",
+      "question": "Cirka hvornår døde de store dinosaurer ud?",
+      "correct": "For 66 millioner år siden",
+      "wrong": ["For 6.600 år siden", "For 660.000 år siden", "For 6,6 milliarder år siden"],
+      "explanation": "Dinosaurerne levede længe, men efter en katastrofe for 66 millioner år siden var alle de store arter væk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.07",
+      "difficulty": "kids",
+      "question": "Hvad tror forskerne ramte Jorden for 66 millioner år siden og var med til at udrydde dinosaurerne?",
+      "correct": "En kæmpe asteroide",
+      "wrong": ["En ny måne", "En solstorm", "En fremmed planet"],
+      "explanation": "Asteroiden var måske ti kilometer bred. Den slog et stort krater i Mexico og sendte støv og aske højt op i luften.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.08",
+      "difficulty": "kids",
+      "question": "Hvad siger man om en dyreart, når det sidste dyr af arten er død?",
+      "correct": "Arten er uddød",
+      "wrong": ["Arten er fredet", "Arten er tæmmet", "Arten er sjælden"],
+      "explanation": "Dinosaurerne er uddøde, og det samme gælder mammutterne. Når en art er uddød, kommer den aldrig tilbage.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.09",
+      "difficulty": "kids",
+      "question": "Hvilket nulevende dyr var mammutten tættest i familie med?",
+      "correct": "Elefanten",
+      "wrong": ["Næsehornet", "Flodhesten", "Isbjørnen"],
+      "explanation": "Mammutten var en slags behåret elefant med lange, krumme stødtænder. Den levede i kolde egne under istiden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.10",
+      "difficulty": "kids",
+      "question": "Hvad havde mammutten på kroppen, så den kunne holde varmen i istidens kulde?",
+      "correct": "Lang, tyk pels",
+      "wrong": ["Fjer", "Hårde skæl", "En tyk skal"],
+      "explanation": "Mammutten havde både lang pels og et tykt lag fedt. Pelsen var brunlig, og de længste hår kunne blive næsten en meter lange.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.11",
+      "difficulty": "kids",
+      "question": "Hvad kaldes tiden, hvor store dele af Danmark var dækket af tykke lag is?",
+      "correct": "Istiden",
+      "wrong": ["Vikingetiden", "Middelalderen", "Bronzealderen"],
+      "explanation": "Isen kom flere gange og smeltede igen. Den formede det danske landskab med bakker, dale og store sten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.12",
+      "difficulty": "kids",
+      "question": "Hvilket gult smykkemateriale er størknet træsaft, der ofte skylles op på danske strande?",
+      "correct": "Rav",
+      "wrong": ["Glas", "Voks", "Kvarts"],
+      "explanation": "Rav er harpiks fra gamle træer, der er blevet hårdt som sten. Det er så let, at bølgerne nemt kan skylle det op på stranden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.13",
+      "difficulty": "kids",
+      "question": "Hvilken klint på Sjælland er på UNESCOs verdensarvsliste, fordi den viser dinosaurernes undergang?",
+      "correct": "Stevns Klint",
+      "wrong": ["Møns Klint", "Rubjerg Knude", "Bulbjerg"],
+      "explanation": "I klinten ligger et tyndt, mørkt lag fra dengang, dinosaurerne døde ud. Under det er kridtet fra Kridttiden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.14",
+      "difficulty": "kids",
+      "question": "Hvilke nulevende dyr nedstammer fra dinosaurerne?",
+      "correct": "Fuglene",
+      "wrong": ["Flagermusene", "Slangerne", "Frøerne"],
+      "explanation": "Nogle små, fjerklædte dinosaurer udviklede sig til fugle. Så en spurv i haven er faktisk en slags dinosaur.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.15",
+      "difficulty": "kids",
+      "question": "Hvilken dinosaur havde en meget lang hals og kunne nå de højeste trætoppe?",
+      "correct": "Brachiosaurus",
+      "wrong": ["Velociraptor", "Tyrannosaurus rex", "Triceratops"],
+      "explanation": "Brachiosaurus var kæmpestor og gik på fire ben. Den spiste blade og grene højt oppe i træerne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.16",
+      "difficulty": "kids",
+      "question": "Hvad kaldes de flyvende krybdyr, der levede samtidig med dinosaurerne?",
+      "correct": "Flyveøgler",
+      "wrong": ["Flagermus", "Flyvefisk", "Flyveegern"],
+      "explanation": "Flyveøglerne havde en hudflap mellem armen og kroppen. De var ikke selv dinosaurer, men var i familie med dem.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.17",
+      "difficulty": "kids",
+      "question": "Hvad spiste mammutterne?",
+      "correct": "Græs og urter",
+      "wrong": ["Fisk fra havet", "Insekter", "Kød fra heste"],
+      "explanation": "Mammutterne var planteædere, ligesom nutidens elefanter. De fandt føde på de kolde, åbne sletter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.18",
+      "difficulty": "kids",
+      "question": "Hvilken lille, hurtig kødæder på størrelse med en stor kalkun havde en krumklo på hver fod?",
+      "correct": "Velociraptor",
+      "wrong": ["Brachiosaurus", "Triceratops", "Ankylosaurus"],
+      "explanation": "Velociraptor levede i Mongoliet og var meget mindre end i filmene. Den jagede små dyr og gik på to ben.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.19",
+      "difficulty": "kids",
+      "question": "Hvilket uddødt, vildt kvæg var stamfader til vores tamme køer?",
+      "correct": "Uroksen",
+      "wrong": ["Bisonen", "Moskusoksen", "Jakoksen"],
+      "explanation": "Uroksen var stor og kraftig med lange horn. Den blev jaget af mennesker og døde ud for flere hundrede år siden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.20",
+      "difficulty": "kids",
+      "question": "Hvilken hård, gråsort sten, som blev brugt til økser og pilespidser, findes i kridt?",
+      "correct": "Flint",
+      "wrong": ["Granit", "Marmor", "Skifer"],
+      "explanation": "Flint kan slås i skarpe stykker. I Danmark ligger flinten i knolde og bånd i kridtet, for eksempel på Stevns og Møn.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.21",
+      "difficulty": "kids",
+      "question": "Hvilke runde, forstenede havdyr med fem striber finder man ofte i dansk flint og kridt?",
+      "correct": "Søpindsvin",
+      "wrong": ["Muslinger", "Krabber", "Vandmænd"],
+      "explanation": "Søpindsvin er pighuder, der lever på havbunden. Når de dør, kan skallen blive fyldt ud med flint, så der dannes en forstening.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.22",
+      "difficulty": "kids",
+      "question": "Hvor levede trilobitterne for mere end 250 millioner år siden?",
+      "correct": "I havet",
+      "wrong": ["I ørkenen", "I luften", "I træernes kroner"],
+      "explanation": "Trilobitterne kravlede rundt på havbunden og lignede en slags bænkebidere. De døde ud længe før dinosaurernes tid.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.23",
+      "difficulty": "kids",
+      "question": "Hvad hed de havdyr, hvis spiralformede skaller ligner et vædderhorn?",
+      "correct": "Ammonitter",
+      "wrong": ["Trilobitter", "Belemnitter", "Søstjerner"],
+      "explanation": "Ammonitterne var i familie med blæksprutterne. Skallerne findes som fossiler over hele verden og kan være alt fra få centimeter til over en meter brede.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.24",
+      "difficulty": "kids",
+      "question": "Hvilken pansret dinosaur havde en hale med en stor knoglekølle i enden?",
+      "correct": "Ankylosaurus",
+      "wrong": ["Diplodocus", "Spinosaurus", "Velociraptor"],
+      "explanation": "Ankylosaurus var dækket af knogleplader og kunne svinge halen som en hammer mod angribere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.25",
+      "difficulty": "kids",
+      "question": "Hvilket uddødt hjortedyr levede i istiden og havde et gevir på over tre meter?",
+      "correct": "Kæmpehjorten",
+      "wrong": ["Dådyret", "Rådyret", "Krondyret"],
+      "explanation": "Kæmpehjortens gevir var skovlformet og kunne veje omkring 40 kilo. Dens knogler er fundet i danske moser.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.26",
+      "difficulty": "kids",
+      "question": "I hvilke dyr sad de spidse, sorte tænder, som børn nogle gange finder på danske strande?",
+      "correct": "Hajer",
+      "wrong": ["Krokodiller", "Hvaler", "Dinosaurer"],
+      "explanation": "En haj mister tænder hele livet, så der er mange fossile hajtænder. I Danmark finder man dem fx i kalk og ler fra tiden efter dinosaurerne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.27",
+      "difficulty": "kids",
+      "question": "Hvordan kom dinosaurunger til verden?",
+      "correct": "De klækkede af æg",
+      "wrong": [
+        "De blev født som kattekillinger",
+        "De voksede i en pose som kænguruer",
+        "De voksede frem af frø"
+      ],
+      "explanation": "Dinosaurerne lagde æg i reder. Man har fundet både forstenede æg og hele reder med ungerne indeni.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.28",
+      "difficulty": "kids",
+      "question": "Hvilken dinosaur med et stort sejl på ryggen spiste fisk?",
+      "correct": "Spinosaurus",
+      "wrong": ["Triceratops", "Stegosaurus", "Brachiosaurus"],
+      "explanation": "Spinosaurus havde en lang snude som en krokodille og tilbragte meget tid i og ved vand.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.29",
+      "difficulty": "kids",
+      "question": "Hvad skal der ske med et dødt dyr, for at det kan blive til et fossil?",
+      "correct": "Det skal hurtigt dækkes af mudder",
+      "wrong": ["Det skal ligge i solen", "Det skal fryses ned", "Det skal spises af rovdyr"],
+      "explanation": "Så rådner det ikke helt. Når lagene bliver tykke og tunge, presses de langsomt til sten, og dyrets knogler kan forstene.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.30",
+      "difficulty": "kids",
+      "question": "Hvilket uddødt næsehorn med tæt pels levede i istidens Europa?",
+      "correct": "Det uldhårede næsehorn",
+      "wrong": ["Det sorte næsehorn", "Det hvide næsehorn", "Det indiske næsehorn"],
+      "explanation": "Det uldhårede næsehorn havde to horn, tyk pels og kunne klare vinterkulden. Det døde ud for ca. 14.000 år siden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.31",
+      "difficulty": "kids",
+      "question": "Hvilket uddødt kattedyr havde to meget lange hjørnetænder, der stak ned fra overkæben?",
+      "correct": "Sabeltandet kat",
+      "wrong": ["Gepard", "Løve", "Puma"],
+      "explanation": "De lange tænder var op mod 20 centimeter. Kattene brugte dem til at bide i store byttedyr.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.32",
+      "difficulty": "kids",
+      "question": "Hvad slæbte store sten fra Norge og Sverige til Danmark under istiden?",
+      "correct": "Gletsjerne",
+      "wrong": ["Vulkanerne", "Vinden", "Havstrømmene"],
+      "explanation": "Isen skubbede sten og jord foran sig og tabte dem, da den smeltede. Derfor ligger der store sten på danske marker.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.33",
+      "difficulty": "kids",
+      "question": "Hvilken uddød kæmpehaj havde tænder på størrelse med en hånd?",
+      "correct": "Megalodon",
+      "wrong": ["Hammerhajen", "Hvalhajen", "Tigerhajen"],
+      "explanation": "Megalodon blev langt større end nutidens hvidhaj. Man kender den kun fra fossiler, især fra de store tænder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.34",
+      "difficulty": "kids",
+      "question": "Hvad finder palæontologer oftest af dyr, der levede for mange millioner år siden?",
+      "correct": "Tænder og knogler",
+      "wrong": ["Hud og pels", "Øjne og tunge", "Muskler og hjerne"],
+      "explanation": "Hårde dele kan forstene, mens bløde dele rådner væk. Derfor ved vi mere om skeletter end om dyrenes hud.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.35",
+      "difficulty": "kids",
+      "question": "Hvad kan man nogle gange se fanget inde i et stykke rav?",
+      "correct": "Et insekt",
+      "wrong": ["En fisk", "En tand", "En flintesten"],
+      "explanation": "Insektet blev klistret fast i træets saft, og saften størknede omkring det. Så er det bevaret i millioner af år.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.36",
+      "difficulty": "kids",
+      "question": "Hvad betyder ordet dinosaur?",
+      "correct": "Frygtelig øgle",
+      "wrong": ["Stor fugl", "Gammel sten", "Flyvende drage"],
+      "explanation": "Ordet kommer fra græsk. Dinosaurerne er dog ikke øgler, men en gruppe for sig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.37",
+      "difficulty": "kids",
+      "question": "Hvilket havdyr fra dinosaurernes tid havde en lang hals og fire luffer?",
+      "correct": "Plesiosaurus",
+      "wrong": ["Ichthyosaurus", "Mosasaurus", "Megalodon"],
+      "explanation": "Plesiosaurerne svømmede i havet og jagede fisk. De var ikke dinosaurer, men krybdyr, der levede i havet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.38",
+      "difficulty": "kids",
+      "question": "Hvilke revbyggende dyr har efterladt fossiler i Faxe Kalkbrud?",
+      "correct": "Koraller",
+      "wrong": ["Hvaler", "Pingviner", "Hummere"],
+      "explanation": "Faxe Kalkbrud var engang en koralbanke på havbunden for ca. 63 millioner år siden. Kalkstenen er fuld af forstenede koraller.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.39",
+      "difficulty": "kids",
+      "question": "Hvad betyder \"rex\" i navnet Tyrannosaurus rex?",
+      "correct": "Konge",
+      "wrong": ["Stor", "Hurtig", "Tand"],
+      "explanation": "Rex er latin for konge. Hele navnet betyder omtrent \"tyranøglernes konge\".",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.kids.40",
+      "difficulty": "kids",
+      "question": "I hvilket koldt område har man fundet frosne mammutter med hud og pels?",
+      "correct": "Sibirien",
+      "wrong": ["Sahara", "Amazonas", "Australien"],
+      "explanation": "Den evige frost har bevaret nogle mammutter næsten helt. Så kan forskerne også se, hvad de havde spist.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.01",
+      "difficulty": "mixed",
+      "question": "Hvad hedder det tynde, sorte lag i Stevns Klint, som markerer dinosaurernes undergang?",
+      "correct": "Fiskeler",
+      "wrong": ["Moler", "Skrivekridt", "Kulbånd"],
+      "explanation": "Fiskeleret ligger mellem kridtet og den yngre kalk. Det blev aflejret lige efter nedslaget og har navn efter de mange fiskerester i det.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.02",
+      "difficulty": "mixed",
+      "question": "Hvilket grundstof er der usædvanligt meget af i fiskeleret, så det pegede på et asteroidenedslag?",
+      "correct": "Iridium",
+      "wrong": ["Guld", "Bly", "Zink"],
+      "explanation": "Iridium er sjældent i jordskorpen, men findes i langt større mængder i asteroider. Det samme lag med iridium er fundet over hele Jorden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.03",
+      "difficulty": "mixed",
+      "question": "Ved hvilken mexicansk halvø ligger krateret efter nedslaget for 66 millioner år siden?",
+      "correct": "Yucatán",
+      "wrong": ["Baja California", "Florida", "Labrador"],
+      "explanation": "Krateret hedder Chicxulub, og det ligger delvis under havet. Nedslaget forårsagede enorme flodbølger og brande.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.04",
+      "difficulty": "mixed",
+      "question": "Hvad hed det store landområde, hvor næsten alle kontinenter var samlet, da dinosaurerne opstod?",
+      "correct": "Pangæa",
+      "wrong": ["Lemuria", "Eurasien", "Laurentia"],
+      "explanation": "Pangæa begyndte at brydes op i løbet af dinosaurernes tid. Kontinenterne drev siden fra hinanden og flytter sig langsomt endnu.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.05",
+      "difficulty": "mixed",
+      "question": "Cirka hvor lang var den langhalsede dinosaur Diplodocus?",
+      "correct": "Omkring 25 meter",
+      "wrong": ["Omkring 8 meter", "Omkring 12 meter", "Omkring 50 meter"],
+      "explanation": "Diplodocus var meget lang, men let i forhold til sin længde. Meget af længden var hals og hale.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.06",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes den lette, lysegrå jordart fra Fur og Mors, hvor der er fundet fossile insekter og fugle?",
+      "correct": "Moler",
+      "wrong": ["Skifer", "Kridt", "Mergel"],
+      "explanation": "Moler består af ler og kiselalger og er ca. 55 millioner år gammelt. Det bruges bl.a. til isolering.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.07",
+      "difficulty": "mixed",
+      "question": "Hvad stammer de mange sorte bånd i molerklinterne på Fur fra?",
+      "correct": "Vulkansk aske",
+      "wrong": ["Sod fra skovbrande", "Sand fra floder", "Kul fra moser"],
+      "explanation": "Der er mere end 170 askelag. De blev dannet af vulkanudbrud i den tid, hvor Nordatlanten var ved at åbne sig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.08",
+      "difficulty": "mixed",
+      "question": "Fra hvilken slags træer stammer harpiksen i det baltiske rav?",
+      "correct": "Nåletræer",
+      "wrong": ["Egetræer", "Palmer", "Bøgetræer"],
+      "explanation": "Harpiksen flød fra træerne i store skove, dengang klimaet i Nordeuropa var varmere. Siden er den blevet hård som sten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.09",
+      "difficulty": "mixed",
+      "question": "Cirka hvor gammelt er det rav, man finder ved Østersøen og Nordsøen?",
+      "correct": "Cirka 40 millioner år",
+      "wrong": ["Cirka 4.000 år", "Cirka 400 millioner år", "Cirka 4 milliarder år"],
+      "explanation": "Det er langt ældre end istiden. Isen og havet har senere flyttet ravstykkerne rundt, så de ligger i sand og grus.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.10",
+      "difficulty": "mixed",
+      "question": "Hvor i Danmark kan man have størst chance for at finde rav efter en storm?",
+      "correct": "På Jyllands vestkyst",
+      "wrong": ["På Bornholms klipper", "Ved Øresund", "På Møns Klint"],
+      "explanation": "Stormene skyller rav op fra havbunden. Det er let, så det ender i tangranden på stranden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.11",
+      "difficulty": "mixed",
+      "question": "Hvad får fiskere fra tid til anden op fra bunden af Nordsøen, som stammer fra istidens mammutter?",
+      "correct": "Tænder og stødtænder",
+      "wrong": ["Pelsstykker", "Hele skeletter", "Hove"],
+      "explanation": "Dengang var Nordsøen tørt land. Mammutterne gik rundt på sletten, og deres tænder er siden havnet på havbunden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.12",
+      "difficulty": "mixed",
+      "question": "Hvilken engelsk fossilsamler fra Lyme Regis fandt i 1800-tallet både fiskeøgler og svaneøgler?",
+      "correct": "Mary Anning",
+      "wrong": ["Marie Curie", "Jane Goodall", "Rosalind Franklin"],
+      "explanation": "Mary Anning begyndte som barn at samle fossiler på de engelske klipper. Hun regnes for en af de vigtigste fossiljægere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.13",
+      "difficulty": "mixed",
+      "question": "Hvilket fund fra Tyskland, med fjer og tænder, regnes for en tidlig overgangsform mellem dinosaurer og fugle?",
+      "correct": "Archaeopteryx",
+      "wrong": ["Pteranodon", "Iguanodon", "Brachiosaurus"],
+      "explanation": "Den første Archaeopteryx blev fundet i 1861. Den var omtrent så stor som en skade og havde både fjer, tænder og en lang knoglehale.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.14",
+      "difficulty": "mixed",
+      "question": "Hvad hedder de bittesmå kalkplader fra havalger, som kridtet hovedsageligt er bygget op af?",
+      "correct": "Kokkolitter",
+      "wrong": ["Radiolarier", "Koralpolypper", "Kiselnåle"],
+      "explanation": "Pladerne sank til havbunden i milliardvis. Det tog millioner af år at opbygge de tykke kridtlag.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.15",
+      "difficulty": "mixed",
+      "question": "Hvilken gigantisk havøgle fra Kridttiden er opkaldt efter floden Maas?",
+      "correct": "Mosasaurus",
+      "wrong": ["Plesiosaurus", "Ichthyosaurus", "Pliosaurus"],
+      "explanation": "Det første fossil blev fundet i en kalkgrube ved Maastricht i 1700-tallet. Mosasaurus kunne blive over ti meter lang.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.16",
+      "difficulty": "mixed",
+      "question": "Hvilken tidsalder ligger mellem Trias og Kridt i dinosaurernes tid?",
+      "correct": "Jura",
+      "wrong": ["Perm", "Karbon", "Kvartær"],
+      "explanation": "Jura er kendt for mange store dinosaurer som Brachiosaurus og Stegosaurus. Tidsalderen begyndte for ca. 200 millioner år siden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.17",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes tiden for ca. 540 millioner år siden, hvor mange nye dyregrupper pludselig dukkede op?",
+      "correct": "Kambrium",
+      "wrong": ["Karbon", "Jura", "Trias"],
+      "explanation": "Man taler om den kambriske eksplosion, hvor skaller, øjne og skeletter opstod. Trilobitterne hører til blandt de kendteste dyr herfra.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.18",
+      "difficulty": "mixed",
+      "question": "Hvilken periode kaldes \"fiskenes tidsalder\", fordi mange nye fiskearter opstod dengang?",
+      "correct": "Devon",
+      "wrong": ["Kridt", "Jura", "Perm"],
+      "explanation": "I Devon blev havene fyldt med fisk, bl.a. store pansrede rovfisk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.19",
+      "difficulty": "mixed",
+      "question": "Hvad havde den lille dinosaur Velociraptor ifølge fossilfund på sine arme?",
+      "correct": "Fjer",
+      "wrong": ["Pels", "Pigge", "Svømmehud"],
+      "explanation": "Små knopper på knoglerne viser, hvor fjerene sad. Mange rovdinosaurer havde fjer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.20",
+      "difficulty": "mixed",
+      "question": "Hvilken tidsalder har navn efter Danmark og dækker de første millioner år efter dinosaurernes undergang?",
+      "correct": "Danien",
+      "wrong": ["Eocæn", "Jura", "Kridt"],
+      "explanation": "Navnet Danien kommer fra den kalksten, man finder på Stevns og i Faxe. Alderen begynder for 66 millioner år siden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.21",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes de aflange, spidse forsteninger, som folk før i tiden kaldte vættelys?",
+      "correct": "Belemnitter",
+      "wrong": ["Ammonitter", "Trilobitter", "Søpindsvin"],
+      "explanation": "En belemnit er den hårde bagende af et blæksprutteagtigt havdyr. De er almindelige i det danske kridt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.22",
+      "difficulty": "mixed",
+      "question": "Hvilken flyveøgle, opkaldt efter en aztekisk gud, havde et vingefang på omkring ti meter?",
+      "correct": "Quetzalcoatlus",
+      "wrong": ["Pteranodon", "Pterodactylus", "Archaeopteryx"],
+      "explanation": "Quetzalcoatlus var blandt de største flyvende dyr nogensinde. Den kunne sandsynligvis også gå på alle fire på jorden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.23",
+      "difficulty": "mixed",
+      "question": "Hvilken stor fisk blev i 1938 fundet levende ud for Sydafrika, selvom man troede, den var uddød siden dinosaurernes tid?",
+      "correct": "Celakanten",
+      "wrong": ["Hammerhajen", "Tunen", "Sværdfisken"],
+      "explanation": "Celakanten har kødfulde finner, der minder om fortidens fisk. Den er et af de såkaldte levende fossiler.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.24",
+      "difficulty": "mixed",
+      "question": "Hvilken dansk ø har klipper med fossiler af trilobitter fra Kambrium?",
+      "correct": "Bornholm",
+      "wrong": ["Fyn", "Læsø", "Samsø"],
+      "explanation": "På Bornholm ligger de ældste klipper i Danmark synlige. Her kan man finde fossiler fra tiden for 500 millioner år siden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.25",
+      "difficulty": "mixed",
+      "question": "Hvilket af disse dyr levede først?",
+      "correct": "Trilobitten",
+      "wrong": ["Tyrannosaurus rex", "Mammutten", "Sabeltandkatten"],
+      "explanation": "Trilobitterne opstod i Kambrium for over 500 millioner år siden. Dinosaurerne kom først omkring 290 millioner år senere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.26",
+      "difficulty": "mixed",
+      "question": "Hvilken britisk anatom opfandt i 1842 ordet dinosaur?",
+      "correct": "Richard Owen",
+      "wrong": ["Charles Darwin", "Georges Cuvier", "Mary Anning"],
+      "explanation": "Owen indså, at de store knogler fra Iguanodon og Megalosaurus tilhørte en helt ny gruppe dyr. Ordet kommer fra græsk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.27",
+      "difficulty": "mixed",
+      "question": "Hvilke havdyr uddøde sammen med dinosaurerne for 66 millioner år siden?",
+      "correct": "Ammonitterne",
+      "wrong": ["Hajerne", "Havskildpadderne", "Krokodillerne"],
+      "explanation": "Ammonitterne havde levet i havene i hundreder af millioner år. Hajer, skildpadder og krokodiller overlevede katastrofen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.28",
+      "difficulty": "mixed",
+      "question": "Cirka hvornår sluttede den sidste istid i Nordeuropa?",
+      "correct": "For omkring 12.000 år siden",
+      "wrong": [
+        "For omkring 1.200 år siden",
+        "For omkring 120.000 år siden",
+        "For omkring 1,2 millioner år siden"
+      ],
+      "explanation": "Da isen smeltede, kom der gradvis skov og dyr til Danmark. De store istidsdyr forsvandt eller flyttede nordpå.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.29",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes det, når mineraler langsomt erstatter et dødt dyrs knogler, så de bliver til sten?",
+      "correct": "Forstening",
+      "wrong": ["Forvitring", "Erosion", "Fordampning"],
+      "explanation": "Vand med opløste mineraler siver ind i knoglerne og lader krystaller tilbage. Formen bevares, men knoglen er blevet til sten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.30",
+      "difficulty": "mixed",
+      "question": "Hvilken dansk læge og naturforsker påviste i 1669, at de yngste lag ligger øverst?",
+      "correct": "Niels Steensen",
+      "wrong": ["Tycho Brahe", "Ole Rømer", "H.C. Ørsted"],
+      "explanation": "Steensen, kendt som Steno, regnes for geologiens grundlægger. Hans lagfølgeprincip bruges af geologer og palæontologer til at afgøre, hvilke lag og fossiler der er ældst.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.31",
+      "difficulty": "mixed",
+      "question": "Hvilken af disse dinosaurer levede tættest på dinosaurernes undergang?",
+      "correct": "Tyrannosaurus rex",
+      "wrong": ["Stegosaurus", "Brachiosaurus", "Diplodocus"],
+      "explanation": "T. rex levede for ca. 68–66 millioner år siden. De tre andre levede i Juratiden, over 80 millioner år før.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.32",
+      "difficulty": "mixed",
+      "question": "Hvor længe levede dinosaurerne som gruppe på Jorden?",
+      "correct": "Over 150 millioner år",
+      "wrong": ["Omkring 15 millioner år", "Omkring 1,5 millioner år", "Omkring 1,5 milliarder år"],
+      "explanation": "Den første dinosaur opstod i Triastiden, og de store arter døde ud i slutningen af Kridttiden. Til sammenligning har mennesket kun levet i få hundrede tusinde år.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.33",
+      "difficulty": "mixed",
+      "question": "Hvad skubbede kridtlagene sammen i de skrå bånd, man ser i Møns Klint?",
+      "correct": "Isen",
+      "wrong": ["Vulkaner", "Jordskælv", "Bølgerne"],
+      "explanation": "Under istiden blev kridtlagene skubbet og foldet af tunge gletsjere. Derfor står lagene på skrå i klinten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.34",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes det land i Nordsøen, hvor man engang kunne gå fra Danmark til England?",
+      "correct": "Doggerland",
+      "wrong": ["Atlantis", "Hyperborea", "Skagerrak"],
+      "explanation": "Efter istiden steg havet, og Doggerland forsvandt under vandet for omkring 8.000 år siden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.35",
+      "difficulty": "mixed",
+      "question": "Hvilket brændsel stammer især fra de store skove i Karbon?",
+      "correct": "Stenkul",
+      "wrong": ["Olie", "Naturgas", "Tørv"],
+      "explanation": "Planterne sank i sumpene og blev presset sammen over millioner af år. Kullene blev brugt til at drive dampmaskiner og elværker.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.36",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes forstenet afføring fra fortidens dyr?",
+      "correct": "Koprolitter",
+      "wrong": ["Gastrolitter", "Oolitter", "Stalaktitter"],
+      "explanation": "Koprolitterne kan fortælle, hvad dyrene spiste. Man finder dem både fra dinosaurer og fra fisk og rovdyr.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.37",
+      "difficulty": "mixed",
+      "question": "På hvilket kontinent levede Tyrannosaurus rex?",
+      "correct": "Nordamerika",
+      "wrong": ["Afrika", "Europa", "Sydamerika"],
+      "explanation": "Skeletterne er fundet i det vestlige USA og Canada. Her ligger lag fra slutningen af Kridttiden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.38",
+      "difficulty": "mixed",
+      "question": "Hvordan var de fleste pattedyr, der levede samtidig med dinosaurerne?",
+      "correct": "Små dyr på størrelse med mus",
+      "wrong": ["Store som elefanter", "Store som heste", "Store som løver"],
+      "explanation": "De holdt sig oftest skjult og kom ud om natten. Efter dinosaurernes undergang blev pattedyrene store og talrige.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.39",
+      "difficulty": "mixed",
+      "question": "Hvor mange fingre havde Tyrannosaurus rex på hver hånd?",
+      "correct": "To",
+      "wrong": ["Tre", "Fire", "Fem"],
+      "explanation": "Armene var korte, men muskuløse og havde to klør hver. Man ved ikke helt, hvad dinosauren brugte dem til.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.mixed.40",
+      "difficulty": "mixed",
+      "question": "Hvad bestod livet på Jorden af i de første milliarder år?",
+      "correct": "Encellede organismer",
+      "wrong": ["Små fisk", "Orme", "Svampe"],
+      "explanation": "Bakterier og lignende organismer var alene i milliarder af år. Først langt senere opstod dyr, der består af mange celler.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.01",
+      "difficulty": "expert",
+      "question": "Hvilke to videnskabsmænd, far og søn, fremsatte i 1980 teorien om, at en asteroide udryddede dinosaurerne?",
+      "correct": "Luis og Walter Alvarez",
+      "wrong": ["Louis og Richard Leakey", "Niels og Aage Bohr", "Charles og Francis Darwin"],
+      "explanation": "De fandt et lag med meget iridium og mente, at det stammede fra en asteroide. Krateret blev først fundet ca. ti år senere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.02",
+      "difficulty": "expert",
+      "question": "Hvad opdagede Niels Steensen i 1667 om de såkaldte tungesten?",
+      "correct": "At de er forstenede hajtænder",
+      "wrong": ["At de er forstenede fuglenæb", "At de er meteoritter", "At de er mammuttænder"],
+      "explanation": "Steensen undersøgte hovedet af en haj og så, at tænderne lignede tungestenene. Han konkluderede, at stenene måtte være tænder, der var blevet til sten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.03",
+      "difficulty": "expert",
+      "question": "Hvad hedder den uldhårede mammut på latin?",
+      "correct": "Mammuthus primigenius",
+      "wrong": ["Loxodonta africana", "Elephas maximus", "Mammut americanum"],
+      "explanation": "Primigenius betyder \"den førstefødte\". Mammutten var tilpasset kulden med pels, små ører og en kort hale.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.04",
+      "difficulty": "expert",
+      "question": "For cirka hvor mange år siden døde de sidste mammutter på Wrangeløen i Ishavet?",
+      "correct": "For omkring 4.000 år siden",
+      "wrong": [
+        "For omkring 40.000 år siden",
+        "For omkring 400 år siden",
+        "For omkring 400.000 år siden"
+      ],
+      "explanation": "På den isolerede ø overlevede en lille bestand af mammutter til længe efter, at de var døde ud andre steder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.05",
+      "difficulty": "expert",
+      "question": "I hvilket land døde ifølge overleveringen den sidste urokse?",
+      "correct": "Polen",
+      "wrong": ["Rusland", "Tyskland", "Ungarn"],
+      "explanation": "Den sidste ko døde i Jaktorów-skoven i 1627. Uroksen var tidligere udbredt fra Europa til Asien og Nordafrika.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.06",
+      "difficulty": "expert",
+      "question": "Hvilket land er kilden til det omkring 99 millioner år gamle rav, hvor man har fundet dinosaurhaler med fjer?",
+      "correct": "Myanmar",
+      "wrong": ["Mexico", "Rusland", "Den Dominikanske Republik"],
+      "explanation": "Det burmesiske rav indeholder både insekter og små hvirveldyr. Det giver forskerne et sjældent indblik i dinosaurernes fjer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.07",
+      "difficulty": "expert",
+      "question": "Hvilke mikroskopiske alger udgør en stor del af moleret på Fur og Mors?",
+      "correct": "Kiselalger",
+      "wrong": ["Rødalger", "Grønalger", "Brunalger"],
+      "explanation": "Algerne har skaller af kisel. De sank til bunds i et hav for ca. 55 millioner år siden og blandede sig med lerlag og aske.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.08",
+      "difficulty": "expert",
+      "question": "Hvilken epoke blev moleret på Fur og Mors dannet i?",
+      "correct": "Eocæn",
+      "wrong": ["Miocæn", "Oligocæn", "Pleistocæn"],
+      "explanation": "Eocæn begyndte for ca. 56 millioner år siden, og moleret hører til den allertidligste del. Dengang var klimaet varmt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.09",
+      "difficulty": "expert",
+      "question": "Hvilke mikroorganismer har bygget de lagdelte stromatolitter, der er blandt de ældste kendte fossiler?",
+      "correct": "Cyanobakterier",
+      "wrong": ["Svampe", "Orme", "Koraller"],
+      "explanation": "Cyanobakterierne lever af sollys, ligesom planter, og lagde tynde lag af kalk. Nogle stromatolitter er over tre milliarder år gamle.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.10",
+      "difficulty": "expert",
+      "question": "Hvad kaldes de bløde, bladlignende dyr, der levede lige før Kambrium?",
+      "correct": "Ediacarafaunaen",
+      "wrong": ["Trilobitterne", "Ammonitterne", "Graptolitterne"],
+      "explanation": "Dyrene havde ingen skaller eller knogler. Deres aftryk i sandsten er bevaret fra tiden for ca. 570 millioner år siden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.11",
+      "difficulty": "expert",
+      "question": "Hvilket sted i Canada er berømt for lerskifer med bløde dyr fra Kambrium?",
+      "correct": "Burgess-skiferen",
+      "wrong": ["Grand Canyon", "Yellowstone", "Niagara"],
+      "explanation": "I skiferen er selv bløde kropsdele som muskler og tarme bevaret. Fundene viser, hvor mange særprægede dyr der fandtes for 500 millioner år siden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.12",
+      "difficulty": "expert",
+      "question": "Hvilket 375 millioner år gammelt fossil er et mellemled mellem fisk og firbenede dyr?",
+      "correct": "Tiktaalik",
+      "wrong": ["Archaeopteryx", "Ambulocetus", "Dunkleosteus"],
+      "explanation": "Tiktaalik havde finner med knogler som en arm og kunne løfte hovedet over vandet. Den blev fundet i det arktiske Canada.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.13",
+      "difficulty": "expert",
+      "question": "Hvilken periode sluttede for omkring 252 millioner år siden med den største masseuddøen, der tog de sidste trilobitter?",
+      "correct": "Perm",
+      "wrong": ["Kridt", "Jura", "Silur"],
+      "explanation": "Omkring 90 procent af havets arter forsvandt. Livet tog mange millioner år om at komme sig, og først derefter opstod dinosaurerne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.14",
+      "difficulty": "expert",
+      "question": "Hvilken forkortelse bruger geologer om grænsen mellem Kridt og Palæogen, som ses i Stevns Klint?",
+      "correct": "K-Pg",
+      "wrong": ["P-T", "J-K", "T-J"],
+      "explanation": "Tidligere hed den K-T-grænsen. Det er laget, der markerer skellet mellem dinosaurernes tid og pattedyrenes.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.15",
+      "difficulty": "expert",
+      "question": "Hvad adskiller de to store dinosaurgrupper, øglehofter og fuglehofter?",
+      "correct": "Hoftebenenes opbygning",
+      "wrong": ["Antallet af tæer", "Tændernes farve", "Halens længde"],
+      "explanation": "Forskellen ligger i, hvordan bækkenet var bygget. Overraskende nok udviklede fuglene sig fra øglehofterne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.16",
+      "difficulty": "expert",
+      "question": "Hvilken gruppe var Dimetrodon med sit store rygsejl nærmest i familie med?",
+      "correct": "Pattedyrene",
+      "wrong": ["Dinosaurerne", "Krokodillerne", "Fuglene"],
+      "explanation": "Dimetrodon levede før dinosaurerne og var ikke en dinosaur. Den tilhørte den gren, som senere førte til pattedyrene.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.17",
+      "difficulty": "expert",
+      "question": "Hvad hedder den geologiske æra, der begyndte for 66 millioner år siden, efter dinosaurernes undergang?",
+      "correct": "Kænozoikum",
+      "wrong": ["Mesozoikum", "Palæozoikum", "Prækambrium"],
+      "explanation": "Æraen omfatter bl.a. de store istider og tiden, hvor mennesket opstod.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.18",
+      "difficulty": "expert",
+      "question": "Hvad hedder den sidste istid i Nordeuropa, opkaldt efter en flod?",
+      "correct": "Weichsel-istiden",
+      "wrong": ["Elster-istiden", "Saale-istiden", "Eem-perioden"],
+      "explanation": "Weichsel er det tyske navn for Wisła, der løber gennem Polen. Under Weichsel-istiden var det meste af Danmark isdækket, men ikke Vest- og Sydvestjylland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.19",
+      "difficulty": "expert",
+      "question": "Hvilket nulevende dyr med en ydre skal ligner ammonitterne mest?",
+      "correct": "Nautilus",
+      "wrong": ["Almindelig blæksprutte", "Hesteskokrabbe", "Søpindsvin"],
+      "explanation": "Nautilus er også en blæksprutte, men har bevaret den spiralformede skal. Den er et såkaldt levende fossil.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.20",
+      "difficulty": "expert",
+      "question": "Hvem gav i 1905 Tyrannosaurus rex dens navn?",
+      "correct": "Henry Fairfield Osborn",
+      "wrong": ["Richard Owen", "Roy Chapman Andrews", "Georges Cuvier"],
+      "explanation": "Osborn arbejdede på det naturhistoriske museum i New York. Skelettet var fundet af Barnum Brown i Montana.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.21",
+      "difficulty": "expert",
+      "question": "Hvad kaldes de slugte sten, man har fundet i maveregionen hos nogle dinosaurskeletter?",
+      "correct": "Gastrolitter",
+      "wrong": ["Koprolitter", "Oolitter", "Belemnitter"],
+      "explanation": "Mange fugle, fx høns, har småsten i kråsen, som hjælper med at male føden. Om dinosaurerne brugte stenene på samme måde, er forskerne uenige om.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.22",
+      "difficulty": "expert",
+      "question": "Hvad kaldes fossile fodspor og andre aftryk efter dyrs aktivitet?",
+      "correct": "Sporfossiler",
+      "wrong": ["Indeslutninger", "Mikrofossiler", "Stenkerner"],
+      "explanation": "Sporfossiler viser, hvordan dyrene bevægede sig. Fodspor kan fortælle om hastighed, størrelse og om dyrene gik i flok.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.23",
+      "difficulty": "expert",
+      "question": "Ved hvilken by i Italien fandt geologen Walter Alvarez et iridiumrigt lag i 1970'erne?",
+      "correct": "Gubbio",
+      "wrong": ["Pompeji", "Siena", "Verona"],
+      "explanation": "Laget lå mellem kalksten fra Kridt og fra den følgende tid. Senere fandt man det samme lag over hele Jorden, bl.a. på Stevns.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.24",
+      "difficulty": "expert",
+      "question": "Cirka hvor bredt er Chicxulub-krateret?",
+      "correct": "Cirka 180 kilometer",
+      "wrong": ["Cirka 18 kilometer", "Cirka 1.800 kilometer", "Cirka 4 kilometer"],
+      "explanation": "Det er et af de største kendte nedslagskratere på Jorden. Det blev først opdaget, da man søgte efter olie.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.25",
+      "difficulty": "expert",
+      "question": "Hvilken lille dinosaur fra Kina havde fire vinger med fjer?",
+      "correct": "Microraptor",
+      "wrong": ["Archaeopteryx", "Velociraptor", "Oviraptor"],
+      "explanation": "Microraptor levede for ca. 120 millioner år siden og var knap en meter lang. Fjerene sad på både arme og ben.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.26",
+      "difficulty": "expert",
+      "question": "Hvilken dinosaur blev i 1824 den første, der fik et videnskabeligt navn?",
+      "correct": "Megalosaurus",
+      "wrong": ["Iguanodon", "Tyrannosaurus", "Plateosaurus"],
+      "explanation": "Det var englænderen William Buckland, der beskrev den. Iguanodon blev navngivet året efter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.27",
+      "difficulty": "expert",
+      "question": "På hvilken nordisk øgruppe er der fundet fodspor efter Iguanodon-lignende dinosaurer?",
+      "correct": "Svalbard",
+      "wrong": ["Færøerne", "Lofoten", "Ålandsøerne"],
+      "explanation": "Sporene sidder i lag fra Kridttiden. Dengang var klimaet langt varmere, og øerne lå længere mod syd.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.28",
+      "difficulty": "expert",
+      "question": "Hvilken dinosaur er fundet i klipper fra Trias i Østgrønland?",
+      "correct": "Plateosaurus",
+      "wrong": ["Triceratops", "Stegosaurus", "Tyrannosaurus"],
+      "explanation": "Fundene fra Jameson Land viser, at Grønland engang lå ved varmere breddegrader. Plateosaurus var en langhalset planteæder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.29",
+      "difficulty": "expert",
+      "question": "Hvad hedder den sidste del af Kridttiden, opkaldt efter en by i Holland?",
+      "correct": "Maastrichtien",
+      "wrong": ["Danien", "Campanien", "Cenomanien"],
+      "explanation": "Maastrichtien varede til dinosaurernes undergang. Kridtet i Stevns Klint hører til netop denne del.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.30",
+      "difficulty": "expert",
+      "question": "Hvad bar flyvehuden hos flyveøglerne?",
+      "correct": "En kraftigt forlænget fjerde finger",
+      "wrong": ["Fjer langs armen", "Lange ribben", "Hudflapper mellem tæerne"],
+      "explanation": "Fingeren var meget lang hos de største arter. Hudflappen mellem fingeren og kroppen dannede vingen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.31",
+      "difficulty": "expert",
+      "question": "Hvordan fødte fiskeøglerne deres unger?",
+      "correct": "De fødte levende unger i vandet",
+      "wrong": ["De lagde æg på strande", "De lagde æg i sandbunden", "De klækkede æg i munden"],
+      "explanation": "Man har fundet fiskeøgler med unger inde i kroppen. Dyrene var for tilpassede til livet i havet til at krybe på land.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.32",
+      "difficulty": "expert",
+      "question": "Hvilken fransk forsker fastslog i 1796, at fossile elefanter som mammutten var uddøde arter?",
+      "correct": "Georges Cuvier",
+      "wrong": ["Jean-Baptiste Lamarck", "Buffon", "Carl von Linné"],
+      "explanation": "Cuvier sammenlignede knoglerne med nulevende elefanter og viste, at de var forskellige. Det var et af de første beviser på, at arter kan uddø.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.33",
+      "difficulty": "expert",
+      "question": "Hvilke havdyrs kiselnåle leverede hovedsageligt den kiselsyre, som flintknoldene i kridtet er dannet af?",
+      "correct": "Svampe",
+      "wrong": ["Koraller", "Søpindsvin", "Muslinger"],
+      "explanation": "Svampenes nåle blev opløst i havbunden, og kislen samlede sig siden i knolde og lag af flint.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.34",
+      "difficulty": "expert",
+      "question": "I hvilken epoke ligger Danien, den første tid efter dinosaurernes undergang?",
+      "correct": "Palæocæn",
+      "wrong": ["Eocæn", "Oligocæn", "Miocæn"],
+      "explanation": "Palæocæn varede fra 66 til 56 millioner år siden. I den tid udviklede pattedyrene sig til mange nye arter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.35",
+      "difficulty": "expert",
+      "question": "Hvilket gigantisk, guldsmedelignende insekt fra Karbon havde et vingefang på omkring 70 centimeter?",
+      "correct": "Meganeura",
+      "wrong": ["Arthropleura", "Eurypterus", "Dunkleosteus"],
+      "explanation": "Dengang var der meget ilt i luften, og insekterne kunne blive langt større end nutidens. Meganeura var et rovdyr, der fangede andre insekter i luften.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.36",
+      "difficulty": "expert",
+      "question": "Hvorfor er kulstof-14-metoden uegnet til at datere dinosaurfossiler?",
+      "correct": "Isotopen henfalder for hurtigt",
+      "wrong": [
+        "Fossiler mangler kulstof",
+        "Den virker kun på planter",
+        "Den virker kun på danske fund"
+      ],
+      "explanation": "Mængden af kulstof-14 halveres på 5.730 år, så der er næsten intet tilbage efter få titusinder af år. Til meget gamle bjergarter bruger man bl.a. uran.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.37",
+      "difficulty": "expert",
+      "question": "Hvilket rovdyr i Kambriums have havde to store, leddelte fangarme foran munden?",
+      "correct": "Anomalocaris",
+      "wrong": ["Hallucigenia", "Opabinia", "Trilobitten"],
+      "explanation": "Anomalocaris var et af sin tids største rovdyr. Navnet betyder \"afvigende reje\".",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.38",
+      "difficulty": "expert",
+      "question": "Hvilket hornløst, uddødt næsehorn var blandt de største landpattedyr nogensinde?",
+      "correct": "Paraceratherium",
+      "wrong": ["Elasmotherium", "Deinotherium", "Mammuthus"],
+      "explanation": "Paraceratherium levede i Asien for omkring 30 millioner år siden. Det vejede langt mere end en elefant og spiste blade fra høje træer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.39",
+      "difficulty": "expert",
+      "question": "I hvilken by står de første dinosaurmodeller i naturlig størrelse, lavet i 1850'erne?",
+      "correct": "London",
+      "wrong": ["Paris", "Berlin", "New York"],
+      "explanation": "Modellerne står i Crystal Palace Park. De er lavet efter datidens viden, så de ser anderledes ud end nutidens rekonstruktioner.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.dinosaurs.expert.40",
+      "difficulty": "expert",
+      "question": "Hvad kaldes den geologiske periode, der begyndte for ca. 2,6 millioner år siden og rummer istiderne?",
+      "correct": "Kvartær",
+      "wrong": ["Tertiær", "Kridt", "Jura"],
+      "explanation": "Kvartærtiden er tiden med de gentagne istider. Mammutterne, uldhårede næsehorn og de første mennesker hører til denne tid.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    }
+  ]
+}

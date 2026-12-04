@@ -1,0 +1,1239 @@
+{
+  "category": "words",
+  "subcategory": "writing-systems",
+  "lang": "da",
+  "questions": [
+    {
+      "id": "da.words.writing-systems.kids.01",
+      "difficulty": "kids",
+      "question": "Hvor mange bogstaver er der i det danske alfabet?",
+      "correct": "29",
+      "wrong": ["26", "28", "32"],
+      "explanation": "Det danske alfabet har 29 bogstaver. De tre sidste er æ, ø og å.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.02",
+      "difficulty": "kids",
+      "question": "Hvilket bogstav står sidst i det danske alfabet?",
+      "correct": "Å",
+      "wrong": ["Z", "Æ", "Ø"],
+      "explanation": "Rækkefølgen til sidst er æ, ø og å. Å er altså det allersidste bogstav.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.03",
+      "difficulty": "kids",
+      "question": "Hvad kaldes de tegn, som vikingerne skrev med?",
+      "correct": "Runer",
+      "wrong": ["Hieroglyffer", "Kileskrift", "Morsetegn"],
+      "explanation": "Runer var vikingernes skrift. De fleste runeindskrifter er korte, fx et navn eller en mindetekst.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.04",
+      "difficulty": "kids",
+      "question": "Hvorfor består runerne mest af lige streger?",
+      "correct": "Lige streger var lette at riste i træ",
+      "wrong": [
+        "De skulle ligne vikingeskibe",
+        "De skulle kunne læses i mørke",
+        "Vikingerne kendte ikke kurver"
+      ],
+      "explanation": "Runerne blev ristet i træ, sten og knogle. Lige streger er langt nemmere at skære end buede linjer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.05",
+      "difficulty": "kids",
+      "question": "Hvad læser blinde med fingrene?",
+      "correct": "Punktskrift",
+      "wrong": ["Kileskrift", "Runer", "Fraktur"],
+      "explanation": "I punktskrift er hvert tegn en lille gruppe af hævede prikker, som man mærker med fingerspidserne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.06",
+      "difficulty": "kids",
+      "question": "Hvilken franskmand opfandt den punktskrift for blinde, som også bærer hans navn?",
+      "correct": "Louis Braille",
+      "wrong": ["Louis Pasteur", "Louis Lumière", "Louis Armstrong"],
+      "explanation": "Louis Braille blev blind som lille og opfandt sin prikskrift som teenager.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.07",
+      "difficulty": "kids",
+      "question": "Hvad kalder danskerne tegnet @ i en e-mailadresse?",
+      "correct": "Snabel-a",
+      "wrong": ["Gåseøje", "Et-tegn", "Paragraftegn"],
+      "explanation": "Tegnet ligner et a med en krølle, og derfor hedder det snabel-a.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.08",
+      "difficulty": "kids",
+      "question": "Hvad kalder man i daglig tale anførselstegnene omkring en sætning, nogen siger?",
+      "correct": "Gåseøjne",
+      "wrong": ["Musehaler", "Kattepoter", "Ræveører"],
+      "explanation": "Anførselstegn kaldes også gåseøjne. De viser, at ordene er en andens.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.09",
+      "difficulty": "kids",
+      "question": "Hvad hedder tegnet &, som erstatter ordet ”og”?",
+      "correct": "Et-tegn",
+      "wrong": ["Snabel-a", "Kommategn", "Skråstreg"],
+      "explanation": "Et-tegnet ser man ofte i firmanavne, fx ”Bang & Olufsen”.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.10",
+      "difficulty": "kids",
+      "question": "Hvad hedder tegnet §, som man ofte ser i love og regler?",
+      "correct": "Paragraftegn",
+      "wrong": ["Snabel-a", "Udråbstegn", "Et-tegn"],
+      "explanation": "Paragraftegnet står foran nummeret på en paragraf, fx § 3.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.11",
+      "difficulty": "kids",
+      "question": "Hvad hedder tegnet ! på dansk?",
+      "correct": "Udråbstegn",
+      "wrong": ["Spørgsmålstegn", "Tankestreg", "Kolon"],
+      "explanation": "Udråbstegnet sættes efter et udråb eller en opfordring, fx ”Pas på!”.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.12",
+      "difficulty": "kids",
+      "question": "Hvad hedder tegnet , som man blandt andet bruger mellem ordene i en opremsning?",
+      "correct": "Komma",
+      "wrong": ["Punktum", "Kolon", "Bindestreg"],
+      "explanation": "Et komma er en lille pause i en sætning, fx ”æbler, pærer og bananer”.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.13",
+      "difficulty": "kids",
+      "question": "Hvilket tegn står sidst i en sætning som ”Hvor bor du”?",
+      "correct": "Spørgsmålstegn",
+      "wrong": ["Udråbstegn", "Punktum", "Komma"],
+      "explanation": "Et spørgsmål slutter med spørgsmålstegn.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.14",
+      "difficulty": "kids",
+      "question": "Hvad hedder det korte tegn mellem ordene i ”sort-hvid”?",
+      "correct": "Bindestreg",
+      "wrong": ["Tankestreg", "Skråstreg", "Kolon"],
+      "explanation": "Bindestregen binder to ord eller ordled sammen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.15",
+      "difficulty": "kids",
+      "question": "Hvad hedder de to prikker over hinanden, som man sætter før en opremsning?",
+      "correct": "Kolon",
+      "wrong": ["Semikolon", "Komma", "Punktum"],
+      "explanation": "Kolon bruges bl.a. før en opremsning eller før en forklaring.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.16",
+      "difficulty": "kids",
+      "question": "Hvad blev en gammeldags skrivepen, som man dyppede i blæk, lavet af?",
+      "correct": "En fugls fjer",
+      "wrong": ["Et fiskeben", "Et stykke tang", "En muslingeskal"],
+      "explanation": "Fjerpennen var almindelig i hundredvis af år. Man skar spidsen til og dyppede den i blæk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.17",
+      "difficulty": "kids",
+      "question": "Hvad skrev børn med på en skifertavle i gamle dage?",
+      "correct": "Griffel",
+      "wrong": ["Kuglepen", "Fyldepen", "Tusch"],
+      "explanation": "En griffel er en tynd pind af skifer eller lignende, som ridser bogstaver i tavlen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.18",
+      "difficulty": "kids",
+      "question": "Hvad kaldes et ord som ”Anna” eller ”radar”, der staves ens forfra og bagfra?",
+      "correct": "Palindrom",
+      "wrong": ["Anagram", "Akrostikon", "Akronym"],
+      "explanation": "Et palindrom læses ens begge veje. Der findes også hele sætninger, der er palindromer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.19",
+      "difficulty": "kids",
+      "question": "Hvad kaldes det, når man bytter om på bogstaverne i et ord og får et nyt ord?",
+      "correct": "Anagram",
+      "wrong": ["Palindrom", "Forkortelse", "Rim"],
+      "explanation": "”Sted” og ”dets” er et eksempel på et anagram, for de har de samme bogstaver.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.20",
+      "difficulty": "kids",
+      "question": "Hvilket alfabet bruger vi, når vi skriver dansk?",
+      "correct": "Det latinske",
+      "wrong": ["Det græske", "Det kyrilliske", "Det arabiske"],
+      "explanation": "Det latinske alfabet bruges også til engelsk, tysk og mange andre sprog.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.21",
+      "difficulty": "kids",
+      "question": "Hvad hedder det sidste bogstav i det græske alfabet?",
+      "correct": "Omega",
+      "wrong": ["Alfa", "Delta", "Sigma"],
+      "explanation": "Det første græske bogstav hedder alfa, og det sidste hedder omega.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.22",
+      "difficulty": "kids",
+      "question": "Hvilket græsk bogstav bruger man som navn for tallet 3,14 i matematik?",
+      "correct": "Pi",
+      "wrong": ["Omega", "Delta", "Alfa"],
+      "explanation": "Pi er forholdet mellem en cirkels omkreds og dens diameter, cirka 3,14.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.23",
+      "difficulty": "kids",
+      "question": "Hvilket navn har det almindelige tastatur fået efter de første bogstaver i øverste række?",
+      "correct": "Qwerty",
+      "wrong": ["Abcdef", "Asdfgh", "Æøåqwe"],
+      "explanation": "Bogstaverne q, w, e, r, t og y står først i øverste række og har givet tastaturet navn.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.24",
+      "difficulty": "kids",
+      "question": "Hvad kaldes den kode af korte og lange signaler, man tidligere sendte med telegraf?",
+      "correct": "Morsekode",
+      "wrong": ["Punktskrift", "Stenografi", "Futhark"],
+      "explanation": "I morsekode står hvert bogstav for en bestemt række af korte og lange signaler.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.25",
+      "difficulty": "kids",
+      "question": "Hvad kaldes kunsten at skrive bogstaver smukt og pyntet i hånden?",
+      "correct": "Kalligrafi",
+      "wrong": ["Stenografi", "Punktskrift", "Tegnsprog"],
+      "explanation": "Kalligrafi bruger man bl.a. til diplomer og invitationer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.26",
+      "difficulty": "kids",
+      "question": "Hvad kaldes bogstaverne a, e, i, o, u, y, æ, ø og å tilsammen?",
+      "correct": "Vokaler",
+      "wrong": ["Konsonanter", "Versaler", "Cifre"],
+      "explanation": "De andre bogstaver i alfabetet kaldes konsonanter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.27",
+      "difficulty": "kids",
+      "question": "Hvor mange bogstaver har det engelske alfabet?",
+      "correct": "26",
+      "wrong": ["24", "28", "29"],
+      "explanation": "Det engelske alfabet har 26 bogstaver, altså tre færre end det danske.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.28",
+      "difficulty": "kids",
+      "question": "Hvad kaldes det at skrive på tastatur uden at kigge på tasterne?",
+      "correct": "Blindskrivning",
+      "wrong": ["Spejlskrift", "Kodeskrift", "Skråskrift"],
+      "explanation": "Når man kan blindskrive, ved fingrene, hvor hver tast sidder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.29",
+      "difficulty": "kids",
+      "question": "Hvilket land er kendt for en skrift med tusindvis af tegn i stedet for et alfabet?",
+      "correct": "Kina",
+      "wrong": ["Island", "Grækenland", "Brasilien"],
+      "explanation": "Kinesisk skrift har tusindvis af tegn, og børn i Kina lærer nye tegn gennem hele skoletiden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.30",
+      "difficulty": "kids",
+      "question": "Hvad kaldes den tomme plads mellem to ord i en tekst?",
+      "correct": "Mellemrum",
+      "wrong": ["Margen", "Linjeskift", "Spalte"],
+      "explanation": "Mellemrum gør det let at se, hvor et ord slutter, og det næste begynder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.31",
+      "difficulty": "kids",
+      "question": "Hvad kaldes det, når døve viser bogstaver med fingrene?",
+      "correct": "Fingeralfabet",
+      "wrong": ["Punktskrift", "Morsekode", "Stenografi"],
+      "explanation": "Med fingeralfabetet kan man stave navne og andre ord, som der ikke er tegn for.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.32",
+      "difficulty": "kids",
+      "question": "Hvad kaldes de første bogstaver i et navn, fx ”LM” for ”Lars Madsen”?",
+      "correct": "Initialer",
+      "wrong": ["Anagram", "Palindrom", "Versaler"],
+      "explanation": "Initialer bruges ofte i stedet for hele navnet, fx på tasker eller smykker.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.33",
+      "difficulty": "kids",
+      "question": "I hvilken retning læser man en dansk tekst linje for linje?",
+      "correct": "Fra venstre mod højre",
+      "wrong": ["Fra højre mod venstre", "Nedefra og op", "I en spiral"],
+      "explanation": "Man begynder øverst på siden og læser hver linje fra venstre mod højre.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.34",
+      "difficulty": "kids",
+      "question": "Hvem skrev bøger af i hånden i klostrene i middelalderen?",
+      "correct": "Munke",
+      "wrong": ["Riddere", "Bønder", "Skippere"],
+      "explanation": "I klostrenes skriverstuer kopierede munkene bøger med fjerpen på pergament.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.35",
+      "difficulty": "kids",
+      "question": "Hvad kaldes det, når man skriver ”bl.a.” i stedet for ”blandt andet”?",
+      "correct": "En forkortelse",
+      "wrong": ["Et anagram", "Et palindrom", "Et rim"],
+      "explanation": "Forkortelser sparer plads, og mange bruges meget.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.36",
+      "difficulty": "kids",
+      "question": "Hvad kalder man udseendet af bogstaverne i en tekst på computeren, fx Arial og Times?",
+      "correct": "En skrifttype",
+      "wrong": ["Et tastatur", "En mappe", "En skærm"],
+      "explanation": "En skrifttype kaldes også en font.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.37",
+      "difficulty": "kids",
+      "question": "Hvilken tast holder man nede på tastaturet for at få et stort bogstav?",
+      "correct": "Shift",
+      "wrong": ["Enter", "Tab", "Escape"],
+      "explanation": "Shift-tasten kaldes også skift-tasten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.38",
+      "difficulty": "kids",
+      "question": "Hvad kaldes det, når man skriver store, adskilte bogstaver uden at binde dem sammen?",
+      "correct": "Blokbogstaver",
+      "wrong": ["Kalligrafi", "Morsekode", "Punktskrift"],
+      "explanation": "Blokbogstaver er enkle at læse og bruges bl.a. i formularer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.39",
+      "difficulty": "kids",
+      "question": "Hvad kalder man punktum, komma og de andre tegn, der hjælper med at læse en tekst?",
+      "correct": "Tegnsætning",
+      "wrong": ["Alfabet", "Stavning", "Skrifttype"],
+      "explanation": "Tegnsætning kaldes også interpunktion.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.kids.40",
+      "difficulty": "kids",
+      "question": "Hvad hed maskinen, man trykkede på taster på for at få tekst på papir, før computeren kom?",
+      "correct": "Skrivemaskine",
+      "wrong": ["Regnemaskine", "Symaskine", "Kopimaskine"],
+      "explanation": "Skrivemaskinen slog bogstaver med et farvebånd ned på papiret.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.01",
+      "difficulty": "mixed",
+      "question": "Hvorfor kalder man runerækken for futhark?",
+      "correct": "Det er dannet af de første seks runer",
+      "wrong": [
+        "Det er et gammelt ord for sten",
+        "Det er opkaldt efter en konge, Futhark",
+        "Det betyder ”de seksten” på oldnordisk"
+      ],
+      "explanation": "De seks første runer står for lydene f, u, þ, a, r og k. Sætter man dem sammen, bliver det til futhark.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.02",
+      "difficulty": "mixed",
+      "question": "I hvilken retning skriver man arabisk?",
+      "correct": "Fra højre mod venstre",
+      "wrong": ["Fra venstre mod højre", "Oppefra og ned", "Skiftevis begge veje"],
+      "explanation": "Hebraisk skrives også fra højre mod venstre.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.03",
+      "difficulty": "mixed",
+      "question": "Hvad hedder det alfabet, der blandt andet bruges i Rusland?",
+      "correct": "Det kyrilliske",
+      "wrong": ["Det græske", "Det hebraiske", "Det armenske"],
+      "explanation": "Det kyrilliske alfabet bruges også i bl.a. Ukraine og Serbien.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.04",
+      "difficulty": "mixed",
+      "question": "Hvilke to græske bogstaver har givet ordet ”alfabet” sit navn?",
+      "correct": "Alfa og beta",
+      "wrong": ["Alfa og omega", "Beta og gamma", "Gamma og delta"],
+      "explanation": "Alfa og beta er de to første bogstaver i det græske alfabet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.05",
+      "difficulty": "mixed",
+      "question": "Hvordan lyder nødsignalet SOS i morsekode?",
+      "correct": "Tre korte, tre lange, tre korte",
+      "wrong": [
+        "Fem lange signaler i træk",
+        "To korte og to lange signaler",
+        "Ét langt signal efter tre korte"
+      ],
+      "explanation": "SOS er ikke en forkortelse, men en række signaler, som er nem at kende og huske.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.06",
+      "difficulty": "mixed",
+      "question": "Hvilket bogstav afløste aa ved retskrivningsreformen i 1948?",
+      "correct": "Å",
+      "wrong": ["Ø", "Æ", "U"],
+      "explanation": "Før 1948 skrev man fx ”paa” og ”Aar”. Med reformen fik dansk bogstavet å, som man kendte fra svensk og norsk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.07",
+      "difficulty": "mixed",
+      "question": "Hvor mange punkter kan der højst være i ét tegn i den klassiske punktskrift?",
+      "correct": "Seks",
+      "wrong": ["Fire", "Otte", "Ti"],
+      "explanation": "Punktskriftens tegn er bygget over seks pladser i to rækker. Ud fra dem laves bogstaver og tal.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.08",
+      "difficulty": "mixed",
+      "question": "Hvad hedder det koreanske alfabet?",
+      "correct": "Hangul",
+      "wrong": ["Kanji", "Hiragana", "Devanagari"],
+      "explanation": "Hangul har 24 grundbogstaver: 14 konsonanter og 10 vokaler.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.09",
+      "difficulty": "mixed",
+      "question": "Hvad ændrede man i 1948 ved skrivningen af danske navneord som ”hund”?",
+      "correct": "De fik lille begyndelsesbogstav",
+      "wrong": [
+        "De fik stort begyndelsesbogstav",
+        "De blev skrevet sammen med verbet",
+        "De fik endelsen -en"
+      ],
+      "explanation": "Før 1948 skrev man navneord med stort, som man gør på tysk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.10",
+      "difficulty": "mixed",
+      "question": "I hvilken slags ord finder man især q, w, x og z på dansk?",
+      "correct": "Ord lånt fra andre sprog",
+      "wrong": ["Gamle nordiske ord", "Navne på dyr", "Udsagnsord"],
+      "explanation": "Bogstaverne bruges mest i lånord som ”quiz”, ”whisky”, ”taxa” og ”zebra”.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.11",
+      "difficulty": "mixed",
+      "question": "Hvor mange af det danske alfabets bogstaver er vokaler?",
+      "correct": "Ni",
+      "wrong": ["Fem", "Syv", "Elleve"],
+      "explanation": "De ni vokaler er a, e, i, o, u, y, æ, ø og å. De øvrige 20 er konsonanter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.12",
+      "difficulty": "mixed",
+      "question": "Hvilke to bogstaver svarer i svensk til dansks æ og ø?",
+      "correct": "Ä og ö",
+      "wrong": ["E og o", "Ae og oe", "Å og ü"],
+      "explanation": "Svensk bruger ä og ö, hvor dansk og norsk bruger æ og ø.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.13",
+      "difficulty": "mixed",
+      "question": "Hvad hedder den lange streg i en sætning som ”Jeg troede – nej, jeg vidste”?",
+      "correct": "Tankestreg",
+      "wrong": ["Bindestreg", "Skråstreg", "Understregning"],
+      "explanation": "Tankestregen er længere end bindestregen og markerer fx en pause i tanken.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.14",
+      "difficulty": "mixed",
+      "question": "Hvad hedder tegnet, der står efter s'et i ”Hans’ cykel”?",
+      "correct": "Apostrof",
+      "wrong": ["Anførselstegn", "Akut accent", "Tankestreg"],
+      "explanation": "Apostroffen bruges bl.a. i ejefald efter navne, der ender på s.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.15",
+      "difficulty": "mixed",
+      "question": "Hvilke to tegn er sat sammen i et semikolon?",
+      "correct": "Et punktum over et komma",
+      "wrong": ["To kommaer over hinanden", "Et kolon og en streg", "Et komma over et punktum"],
+      "explanation": "Semikolon betyder ”halvt kolon” og bruges til en pause, der er større end et komma.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.16",
+      "difficulty": "mixed",
+      "question": "Hvad hedder tegnet over e'et i ordene ”idé” og ”café”?",
+      "correct": "Akut accent",
+      "wrong": ["Grav accent", "Omlyd", "Cedille"],
+      "explanation": "Akut accent kaldes på fransk accent aigu.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.17",
+      "difficulty": "mixed",
+      "question": "Hvad kalder man bogstavet w på dansk?",
+      "correct": "Dobbelt-v",
+      "wrong": ["Dobbelt-u", "Dobbelt-f", "Dobbelt-y"],
+      "explanation": "Navnet viser, at w oprindelig blev skrevet som to v'er ved siden af hinanden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.18",
+      "difficulty": "mixed",
+      "question": "Hvorfor bruger man et stavealfabet med ord som Alfa, Bravo og Charlie?",
+      "correct": "For at undgå forvekslinger over radio",
+      "wrong": [
+        "Så man kan skrive hurtigere i hånden",
+        "Fordi bogstaverne ellers er for små",
+        "Så beskeder kan holdes hemmelige"
+      ],
+      "explanation": "Ordene lyder forskellige, også i dårlig forbindelse, så fx b og d ikke forveksles.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.19",
+      "difficulty": "mixed",
+      "question": "Hvad består ”blyet” i en almindelig blyant af?",
+      "correct": "Grafit",
+      "wrong": ["Bly", "Kridt", "Tin"],
+      "explanation": "Grafit blev tidligere forvekslet med bly, og navnet blev hængende.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.20",
+      "difficulty": "mixed",
+      "question": "Hvad er pergament lavet af?",
+      "correct": "Renset og tørret dyrehud",
+      "wrong": [
+        "Pressede stængler fra papyrusplanten",
+        "Kogte og pressede træfibre",
+        "Tyndt vævet hør"
+      ],
+      "explanation": "Pergament blev i middelalderen brugt til bøger. Man brugte især skind fra kalve, får og geder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.21",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes hurtigskrift med faste tegn, så man kan skrive lige så hurtigt, som nogen taler?",
+      "correct": "Stenografi",
+      "wrong": ["Kalligrafi", "Punktskrift", "Morsekode"],
+      "explanation": "Stenografi blev brugt til at skrive referater.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.22",
+      "difficulty": "mixed",
+      "question": "Hvad kalder man de store bogstaver, fx A, B og C, med et fagord?",
+      "correct": "Versaler",
+      "wrong": ["Ligaturer", "Kursiver", "Initialer"],
+      "explanation": "De små bogstaver kalder man gemene.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.23",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes et ord, der er dannet af forbogstaverne i flere ord, fx NATO?",
+      "correct": "Akronym",
+      "wrong": ["Anagram", "Palindrom", "Synonym"],
+      "explanation": "NATO kommer af ”North Atlantic Treaty Organization”. Andre kendte akronymer er UNESCO og UNICEF.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.24",
+      "difficulty": "mixed",
+      "question": "Hvad hedder de kinesiske tegn, som japanerne også skriver med?",
+      "correct": "Kanji",
+      "wrong": ["Hangul", "Hiragana", "Pinyin"],
+      "explanation": "Kanji kommer af kinesiske tegn og står for ord eller ordled.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.25",
+      "difficulty": "mixed",
+      "question": "Hvad står et kinesisk skrifttegn typisk for?",
+      "correct": "Et ord eller en del af et ord",
+      "wrong": ["Ét enkelt bogstav", "En lyd uden betydning", "En hel sætning"],
+      "explanation": "Derfor skal man kende tusindvis af tegn for at læse en avis på kinesisk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.26",
+      "difficulty": "mixed",
+      "question": "Hvilken skrift afløste runerne i Danmark i middelalderen?",
+      "correct": "Det latinske alfabet",
+      "wrong": ["Det græske alfabet", "Kileskrift", "Det kyrilliske alfabet"],
+      "explanation": "Med kristendommen og kirkens bøger kom det latinske alfabet til Danmark.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.27",
+      "difficulty": "mixed",
+      "question": "Hvilket af disse lande skriver sit sprog med det kyrilliske alfabet?",
+      "correct": "Bulgarien",
+      "wrong": ["Polen", "Tjekkiet", "Kroatien"],
+      "explanation": "Polsk, tjekkisk og kroatisk skrives med latinske bogstaver.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.28",
+      "difficulty": "mixed",
+      "question": "Hvilken institution fastlægger reglerne for dansk retskrivning?",
+      "correct": "Dansk Sprognævn",
+      "wrong": ["Kulturministeriet", "Folketinget", "Danmarks Radio"],
+      "explanation": "Dansk Sprognævn udgiver Retskrivningsordbogen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.29",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes det system, som sprogforskere bruger til at skrive udtale ned med faste tegn?",
+      "correct": "Fonetisk skrift",
+      "wrong": ["Stenografi", "Morsekode", "Punktskrift"],
+      "explanation": "Her står ét tegn for netop én lyd, uanset hvordan ordet staves.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.30",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes en bog, der er skrevet i hånden, før man begyndte at trykke bøger?",
+      "correct": "Et manuskript",
+      "wrong": ["Et leksikon", "En pamflet", "En almanak"],
+      "explanation": "Ordet manuskript kommer af latin og betyder ”skrevet med hånden”.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.31",
+      "difficulty": "mixed",
+      "question": "Hvad er bogstavet æ oprindeligt sammensat af?",
+      "correct": "A og e",
+      "wrong": ["O og e", "A og o", "E og u"],
+      "explanation": "Æ opstod, da man skrev a og e sammen til ét tegn.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.32",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes en skrift, hvor hvert tegn står for en hel stavelse?",
+      "correct": "Stavelsesskrift",
+      "wrong": ["Billedskrift", "Punktskrift", "Kodeskrift"],
+      "explanation": "Den japanske skrift kana er et eksempel.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.33",
+      "difficulty": "mixed",
+      "question": "Hvad står forkortelsen PS for under et brev?",
+      "correct": "Post scriptum",
+      "wrong": ["Pr. salg", "Pænt svar", "Personlig stempling"],
+      "explanation": "Post scriptum er latin og betyder ”efter det skrevne”. Man bruger PS til noget, man kom i tanke om bagefter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.34",
+      "difficulty": "mixed",
+      "question": "Hvem har givet morsekoden sit navn?",
+      "correct": "Samuel Morse",
+      "wrong": ["Thomas Edison", "Guglielmo Marconi", "Benjamin Franklin"],
+      "explanation": "Samuel Morse udviklede koden til telegrafen i 1830'erne og 1840'erne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.35",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes skrift, der hælder mod højre i stedet for at stå lige?",
+      "correct": "Kursiv",
+      "wrong": ["Fed", "Versal", "Understreget"],
+      "explanation": "Kursiv bruges ofte til at fremhæve ord eller til titler.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.36",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes et mærke af flettede initialer, fx på servietter og lommetørklæder?",
+      "correct": "Monogram",
+      "wrong": ["Akronym", "Anagram", "Palindrom"],
+      "explanation": "Et monogram er ofte en pyntet sammenskrivning af de første bogstaver i et navn.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.37",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes tegnet under c'et i det franske ord ”garçon”?",
+      "correct": "Cedille",
+      "wrong": ["Akut", "Tilde", "Omlyd"],
+      "explanation": "Cedillen får c til at lyde som s, også foran a, o og u.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.38",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes tegnet *, der fx henviser videre til en fodnote?",
+      "correct": "Asterisk",
+      "wrong": ["Obelisk", "Apostrof", "Paragraftegn"],
+      "explanation": "Asterisk betyder ”lille stjerne”.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.39",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes en gåde, hvor billeder og bogstaver tilsammen danner et ord eller en sætning?",
+      "correct": "En rebus",
+      "wrong": ["Et anagram", "Et palindrom", "Et akrostikon"],
+      "explanation": "I en rebus skal man gætte, hvad billederne og bogstaverne lyder som sammen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.mixed.40",
+      "difficulty": "mixed",
+      "question": "Hvad blev papir i Europa i lang tid lavet af, før man begyndte at bruge træ?",
+      "correct": "Gamle klude",
+      "wrong": ["Sivstængler", "Dyrehud", "Tang"],
+      "explanation": "Linned- og bomuldsklude blev kogt og knust til papirmasse.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.01",
+      "difficulty": "expert",
+      "question": "Hvor mange runer havde det ældre futhark?",
+      "correct": "24",
+      "wrong": ["16", "18", "28"],
+      "explanation": "Det ældre futhark havde 24 runer og blev brugt før vikingetiden. Siden blev rækken skåret ned.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.02",
+      "difficulty": "expert",
+      "question": "Hvad betød ordet rune oprindelig, før det kom til at stå for et skrifttegn?",
+      "correct": "Hemmelighed",
+      "wrong": ["Sten", "Streg", "Kniv"],
+      "explanation": "Det gamle nordiske ord rún betød ”hemmelighed”. Skrivekunst var ikke noget, alle kunne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.03",
+      "difficulty": "expert",
+      "question": "Hvad hedder den første rune i futhark?",
+      "correct": "Fe",
+      "wrong": ["Ur", "Tyr", "Is"],
+      "explanation": "Runen fe står for lyden f og betyder oprindelig ”kvæg” eller ”rigdom”.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.04",
+      "difficulty": "expert",
+      "question": "Efter hvilken byzantinsk missionær er det kyrilliske alfabet opkaldt?",
+      "correct": "Kyrillos",
+      "wrong": ["Methodios", "Basileios", "Photios"],
+      "explanation": "Kyrillos og hans bror Methodios missionerede blandt slaverne. Alfabetet blev senere udformet af deres elever.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.05",
+      "difficulty": "expert",
+      "question": "Hvilket oldtidsfolk skabte den skrift, som det græske alfabet bygger på?",
+      "correct": "Fønikerne",
+      "wrong": ["Egypterne", "Perserne", "Hettitterne"],
+      "explanation": "Fønikerne skrev kun konsonanter. Grækerne overtog skriften og tilpassede den.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.06",
+      "difficulty": "expert",
+      "question": "Hvad kaldes en skrift, hvor man mest skriver konsonanterne, som arabisk og hebraisk?",
+      "correct": "Abjad",
+      "wrong": ["Abugida", "Syllabar", "Logogram"],
+      "explanation": "Navnet abjad er dannet af de første bogstaver i det arabiske alfabets gamle rækkefølge.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.07",
+      "difficulty": "expert",
+      "question": "Hvilken af de japanske skrifter bruger man især til at skrive lånord fra andre sprog?",
+      "correct": "Katakana",
+      "wrong": ["Hiragana", "Kanji", "Hangul"],
+      "explanation": "Katakana bruges også til fremmede navne og til at fremhæve ord.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.08",
+      "difficulty": "expert",
+      "question": "Hvilken type gotisk skrift var danske bøger ofte sat med i 1700- og 1800-tallet?",
+      "correct": "Fraktur",
+      "wrong": ["Kursiv", "Blokskrift", "Skråskrift"],
+      "explanation": "Fraktur var almindelig i Danmark og Tyskland. Siden afløste den almindelige latinske skrift.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.09",
+      "difficulty": "expert",
+      "question": "Hvilket bogstav brugte romerne både som u og som v?",
+      "correct": "V",
+      "wrong": ["W", "Y", "J"],
+      "explanation": "Latin havde ikke u og v som to forskellige bogstaver. Det kom først langt senere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.10",
+      "difficulty": "expert",
+      "question": "Hvilken konge står bag skabelsen af hangul i 1400-tallet?",
+      "correct": "Sejong",
+      "wrong": ["Taejo", "Gojong", "Sunjong"],
+      "explanation": "Kong Sejong lod et hold lærde udarbejde skriften, så almindelige mennesker kunne lære at læse.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.11",
+      "difficulty": "expert",
+      "question": "Hvordan skriver man bogstaverne i hangul?",
+      "correct": "De samles i blokke, én pr. stavelse",
+      "wrong": [
+        "Hvert tegn står for et helt ord",
+        "Vokalerne udelades altid",
+        "De bindes sammen som i arabisk"
+      ],
+      "explanation": "Hangul har bogstaver for både vokaler og konsonanter, men de skrives samlet stavelse for stavelse.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.12",
+      "difficulty": "expert",
+      "question": "Hvilket skriftsystem bruges blandt andet til at skrive hindi og sanskrit?",
+      "correct": "Devanagari",
+      "wrong": ["Hangul", "Kyrillisk", "Hebraisk"],
+      "explanation": "Devanagari bruges i Indien og Nepal. Mange af tegnene hænger i en vandret streg.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.13",
+      "difficulty": "expert",
+      "question": "Hvordan var mayaernes skrift opbygget?",
+      "correct": "Tegn for både hele ord og stavelser",
+      "wrong": ["Ét tegn for hver enkelt lyd", "Kun tegn for tal og prikker", "Knuder på snore"],
+      "explanation": "Mayaernes glyffer blev ristet i sten og malet på papir lavet af bark.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.14",
+      "difficulty": "expert",
+      "question": "Hvad kaldes systemet, der gengiver kinesisk udtale med latinske bogstaver?",
+      "correct": "Pinyin",
+      "wrong": ["Kanji", "Hangul", "Hiragana"],
+      "explanation": "Pinyin bruges bl.a. i skolen i Kina og til at skrive kinesiske navne på dansk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.15",
+      "difficulty": "expert",
+      "question": "Hvilken fransk officer skabte en skrift af punkter til brug om natten, som Louis Braille byggede videre på?",
+      "correct": "Charles Barbier",
+      "wrong": ["Louis Daguerre", "Charles de Gaulle", "Claude Chappe"],
+      "explanation": "Soldater kunne læse Barbiers natskrift med fingrene uden lys. Braille gjorde den enklere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.16",
+      "difficulty": "expert",
+      "question": "Hvilket bogstav er i morsekode kun ét kort signal?",
+      "correct": "E",
+      "wrong": ["A", "T", "I"],
+      "explanation": "Morse gav de hyppigste bogstaver de korteste tegn. E er meget almindeligt på engelsk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.17",
+      "difficulty": "expert",
+      "question": "Hvilket nordisk sprog har bogstaverne ð og þ i sit alfabet?",
+      "correct": "Islandsk",
+      "wrong": ["Færøsk", "Norsk", "Finsk"],
+      "explanation": "Islandsk har bevaret de to gamle bogstaver ð og þ.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.18",
+      "difficulty": "expert",
+      "question": "Hvilket dyr betyder det semitiske bogstavnavn aleph, som vores A stammer fra?",
+      "correct": "Okse",
+      "wrong": ["Hest", "Fisk", "Slange"],
+      "explanation": "Aleph betyder ”okse”. Tegnet var oprindelig en lille tegning af et oksehoved.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.19",
+      "difficulty": "expert",
+      "question": "Hvilken skrift fra Karl den Stores tid ligger bag vores små bogstaver?",
+      "correct": "Karolingisk minuskel",
+      "wrong": ["Gotisk fraktur", "Romersk kapitæl", "Runeskrift"],
+      "explanation": "Skriften blev udviklet i klostrene i Karl den Stores rige for at gøre tekster lettere at læse.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.20",
+      "difficulty": "expert",
+      "question": "Hvad kaldes et pergament, hvor den gamle tekst er skrabet af, så man kunne skrive en ny?",
+      "correct": "Palimpsest",
+      "wrong": ["Kodeks", "Manuskript", "Rulle"],
+      "explanation": "Pergament var dyrt, så man genbrugte det. Den gamle tekst kan ofte genfindes med særlige metoder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.21",
+      "difficulty": "expert",
+      "question": "Hvad skrev romerne på, når noget skulle kunne glattes ud igen?",
+      "correct": "Vokstavler",
+      "wrong": ["Lertavler", "Pergament", "Birkebark"],
+      "explanation": "Man ridsede teksten i voks med en spids griffel og glattede den ud med den flade ende.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.22",
+      "difficulty": "expert",
+      "question": "Hvilken tyrkisk leder indførte det latinske alfabet i stedet for det arabiske?",
+      "correct": "Atatürk",
+      "wrong": ["Süleyman den Store", "Mehmed 2.", "Abdülhamid 2."],
+      "explanation": "Atatürk gennemførte reformen i slutningen af 1920'erne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.23",
+      "difficulty": "expert",
+      "question": "Hvilket latinsk ord er tegnet & oprindelig en sammenskrivning af?",
+      "correct": "Et",
+      "wrong": ["Ad", "Est", "Ex"],
+      "explanation": "Et betyder ”og” på latin. Tegnet er opstået ved at skrive e og t sammen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.24",
+      "difficulty": "expert",
+      "question": "Hvad kaldes et digt, hvor første bogstav i hver linje tilsammen danner et ord?",
+      "correct": "Akrostikon",
+      "wrong": ["Palindrom", "Anagram", "Akronym"],
+      "explanation": "Ordet kan fx være et navn, der læses ned ad den lodrette række af forbogstaver.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.25",
+      "difficulty": "expert",
+      "question": "Hvad kaldes de små tværstreger i enden af bogstaverne i en skrifttype som Times?",
+      "correct": "Seriffer",
+      "wrong": ["Ligaturer", "Kerning", "Versaler"],
+      "explanation": "Skrifttyper uden de små tværstreger kaldes sans-serif.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.26",
+      "difficulty": "expert",
+      "question": "Hvor mange bogstaver har det russiske alfabet?",
+      "correct": "33",
+      "wrong": ["26", "29", "40"],
+      "explanation": "Russisk har 33 bogstaver i det kyrilliske alfabet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.27",
+      "difficulty": "expert",
+      "question": "Hvem opfandt omkring 1820 en skrift til cherokesernes sprog?",
+      "correct": "Sequoyah",
+      "wrong": ["Sitting Bull", "Geronimo", "Pocahontas"],
+      "explanation": "Sequoyah skabte en skrift, hvor hvert tegn står for en stavelse. Den blev hurtigt udbredt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.28",
+      "difficulty": "expert",
+      "question": "Hvilken gammel skrift, kendt fra Irland, består af streger langs en stens kant?",
+      "correct": "Ogham",
+      "wrong": ["Futhark", "Kileskrift", "Linear B"],
+      "explanation": "Ogham blev ristet langs kanten af stenen. Hver gruppe af streger står for et bogstav.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.29",
+      "difficulty": "expert",
+      "question": "Hvilken kinesisk embedsmand får traditionelt æren for at have forbedret papirfremstillingen?",
+      "correct": "Cai Lun",
+      "wrong": ["Konfucius", "Sun Tzu", "Kublai Khan"],
+      "explanation": "Cai Lun levede omkring år 100 e.Kr. Papir var kendt før hans tid, men han forbedrede metoden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.30",
+      "difficulty": "expert",
+      "question": "Hvad føjede grækerne til det semitiske alfabet, de overtog?",
+      "correct": "Bogstaver for vokaler",
+      "wrong": ["Store bogstaver", "Tegnsætning", "Tal"],
+      "explanation": "Grækerne brugte nogle bogstaver, de ikke havde brug for, til vokallyde. Dermed blev det et ægte alfabet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.31",
+      "difficulty": "expert",
+      "question": "Hvor mange ætter, altså rækker, blev det ældre futhark delt op i?",
+      "correct": "Tre",
+      "wrong": ["To", "Fire", "Seks"],
+      "explanation": "Det ældre futhark blev delt i tre ætter med otte runer i hver.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.32",
+      "difficulty": "expert",
+      "question": "Hvor mange bogstaver har det hebraiske alfabet?",
+      "correct": "22",
+      "wrong": ["24", "26", "29"],
+      "explanation": "Hebraisk har 22 bogstaver, alle konsonanter, og skrives fra højre mod venstre.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.33",
+      "difficulty": "expert",
+      "question": "Hvad kaldes oldgræsk skrift, hvor linjerne løber skiftevis til den ene og den anden side, som en pløjende okse?",
+      "correct": "Boustrofedon",
+      "wrong": ["Palimpsest", "Akrostikon", "Kursiv"],
+      "explanation": "Ordet er græsk og betyder ”som oksen vender”, ligesom når en okse pløjer en mark frem og tilbage.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.34",
+      "difficulty": "expert",
+      "question": "Hvad kaldes de dele, kinesiske tegn er sat sammen af, og som man slår tegn op efter?",
+      "correct": "Radikaler",
+      "wrong": ["Stavelser", "Toner", "Konsonanter"],
+      "explanation": "Radikalen angiver ofte tegnets betydningsområde.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.35",
+      "difficulty": "expert",
+      "question": "Hvad kendetegnede mange oldtidige tekster på græsk og latin, som gjorde dem svære at læse?",
+      "correct": "Ordene stod uden mellemrum",
+      "wrong": [
+        "Man skrev kun med vokaler",
+        "Teksten gik oppefra og ned",
+        "Hver linje var kun ét ord"
+      ],
+      "explanation": "Mellemrum mellem ordene blev først almindelige i middelalderen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.36",
+      "difficulty": "expert",
+      "question": "Hvad kaldes tegn som akut, cedille og omlyd, der sættes på bogstaver?",
+      "correct": "Diakritiske tegn",
+      "wrong": ["Ligaturer", "Interpunktion", "Seriffer"],
+      "explanation": "De ændrer et bogstavs udtale eller betydning.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.37",
+      "difficulty": "expert",
+      "question": "Hvad hedder det bølgede tegn ~, som også står over n'et i det spanske ord ”España”?",
+      "correct": "Tilde",
+      "wrong": ["Cedille", "Akut", "Apostrof"],
+      "explanation": "Tilde bruges også i matematik og programmering.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.38",
+      "difficulty": "expert",
+      "question": "Hvad kaldes det, når to runer er skrevet sammen i ét tegn?",
+      "correct": "En bindrune",
+      "wrong": ["En ætt", "En rebus", "En spejlrune"],
+      "explanation": "Bindruner sparede plads, og de kan også gøre navne sværere at læse.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.39",
+      "difficulty": "expert",
+      "question": "Hvad kaldes det, når man gengiver et ord fra ét skriftsystem med bogstaverne i et andet?",
+      "correct": "Translitteration",
+      "wrong": ["Oversættelse", "Stavning", "Afskrift"],
+      "explanation": "Fx kan man skrive et russisk navn med latinske bogstaver.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.writing-systems.expert.40",
+      "difficulty": "expert",
+      "question": "Hvilken gotisk håndskrift blev brugt i Danmark til ind i 1800-tallet?",
+      "correct": "Kurrentskrift",
+      "wrong": ["Fraktur", "Antikva", "Kalligrafi"],
+      "explanation": "Kurrent er en sammenhængende gotisk håndskrift. Den kan være svær at læse for dem, der ikke har lært den.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    }
+  ]
+}

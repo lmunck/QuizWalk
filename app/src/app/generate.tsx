@@ -12,6 +12,10 @@ import {
   CATEGORIES,
   DIFFICULTIES,
   DIFFICULTY_LABELS,
+  langHasCategory,
+  QUIZ_LANG_LABELS,
+  QUIZ_LANGS,
+  quizLangOf,
   QUESTION_COUNT_MAX,
   QUESTION_COUNT_MIN,
   decodePolyline,
@@ -27,6 +31,7 @@ import {
   type CategoryId,
   type Difficulty,
   type LatLng,
+  type QuizLang,
   type RefreshCheck,
   type RouteForViewResponse,
   type ScreenPoint,
@@ -56,6 +61,7 @@ import { errorDetails, routeForView, warmUp } from '@/data/callables';
 import { errorMessage } from '@/data/errors';
 import { createGeneratedDraft, setNewRoute } from '@/data/generation';
 import { useStops, useWalk, type Walk } from '@/data/walks';
+import { phoneQuizLang } from '@/lib/quizLang';
 import { prefetchNearby } from '@/location/nearby';
 import { currentPlace, FALLBACK_LOCATION, labelFor } from '@/location/places';
 import { colors, fonts, radius, spacing } from '@/theme/tokens';
@@ -111,6 +117,8 @@ function MapScreen({ walk, stopCount }: { walk?: Walk; stopCount: number }) {
     normaliseCategories(walk?.categories),
   );
   const [difficulty, setDifficulty] = useState<Difficulty>(walk?.difficulty ?? 'mixed');
+  // The questions' language; the screens stay in English. A new walk follows the phone.
+  const [lang, setLang] = useState<QuizLang>(() => (walk ? quizLangOf(walk) : phoneQuizLang()));
   // New route keeps the walk's number of stops; a new walk follows the view until changed.
   const [count, setCount] = useState(walk && stopCount > 0 ? stopCount : 8);
   const [countTouched, setCountTouched] = useState(!!walk && stopCount > 0);
@@ -260,6 +268,7 @@ function MapScreen({ walk, stopCount }: { walk?: Walk; stopCount: number }) {
         startLabel,
         categories,
         difficulty,
+        lang,
       };
       let id: string;
       if (walk) {
@@ -302,6 +311,11 @@ function MapScreen({ walk, stopCount }: { walk?: Walk; stopCount: number }) {
     setCategories((c) =>
       normaliseCategories(c.includes(id) ? c.filter((x) => x !== id) : [...c, id]),
     );
+  // Categories with no questions in the new language drop out of the choice.
+  const chooseLang = (l: QuizLang) => {
+    setLang(l);
+    setCategories((c) => c.filter((id) => langHasCategory(l, id)));
+  };
 
   const line = serverMessage
     ? { text: serverMessage, error: true }
@@ -443,6 +457,13 @@ function MapScreen({ walk, stopCount }: { walk?: Walk; stopCount: number }) {
           contentContainerStyle={styles.sheetBody}
           bounces={false}
         >
+          <Txt variant="calloutStrong">Questions in</Txt>
+          <Segmented
+            label="Questions in"
+            value={lang}
+            onChange={chooseLang}
+            options={QUIZ_LANGS.map((l) => ({ value: l, label: QUIZ_LANG_LABELS[l] }))}
+          />
           <Txt variant="calloutStrong">Questions about</Txt>
           <ScrollView
             horizontal
@@ -454,7 +475,7 @@ function MapScreen({ walk, stopCount }: { walk?: Walk; stopCount: number }) {
               selected={categories.length === 0}
               onPress={() => setCategories([])}
             />
-            {CATEGORIES.map((c) => (
+            {CATEGORIES.filter((c) => langHasCategory(lang, c.id)).map((c) => (
               <Chip
                 key={c.id}
                 label={c.label}

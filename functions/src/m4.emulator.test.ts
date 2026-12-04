@@ -26,6 +26,7 @@ import { generateWalk } from './generate';
 import { fakeLlm } from './llm/fake';
 import { FACTS_ENOUGH } from './places/facts';
 import { PLACE_WRITES_PER_DAY, requestPlaceWrite, runPlaceWrite } from './places/local';
+import { placeNameFromTitle } from './places/wiki';
 import { checkRateLimit } from './rateLimit';
 import { applyReport, countAnswer, countStopChange } from './reports';
 import { reroute } from './routing/reroute';
@@ -294,6 +295,58 @@ describe('generateWalk', () => {
     for (const p of places.docs) {
       if ((p.get('facts') ?? 0) >= FACTS_ENOUGH) expect(queued.has(p.id)).toBe(false);
     }
+  });
+
+  it('makes a Danish walk from Danish questions, with Danish place names and fact questions', async () => {
+    const daHistory = allPools('da').filter(
+      (p) => p.category === 'history' && p.difficulty === 'mixed',
+    );
+    await seedBank([...pools('history'), ...daHistory], 3);
+    const svc = services();
+    const walk = await makeWalk({ categories: ['history', 'local'], lang: 'da' });
+    await generateWalk(svc, OWNER, { walkId: walk.id, questionCount: 8 });
+
+    const stops = await stopsOf(walk.id);
+    expect(stops.every((s) => s.bankQuestionId)).toBe(true);
+    for (const s of stops) expect((await bankDoc(s.bankQuestionId)).lang).toBe('da');
+
+    const local = stops.filter((s) => s.warnings.includes('unverified'));
+    expect(local.length).toBeGreaterThan(0);
+    const links = recordedWiki();
+    for (const s of local) {
+      const q = await bankDoc(s.bankQuestionId);
+      expect(q.placeKey).toMatch(/^wikidata:Q\d+:da$/);
+      expect(q.question).toMatch(/^(Hvilket|Hvem|Hvilken|Hvor) /);
+      // Named as on Danish Wikipedia where it has the place.
+      const qid = q.placeKey!.split(':')[1]!;
+      const da = (await links.sitelinks([qid]))[qid]?.da;
+      if (da) expect(s.placeName).toBe(placeNameFromTitle(da));
+    }
+
+    // The places are written in Danish in the background, under their Danish keys.
+    const queued = await db.collection('placeWrites').get();
+    expect(queued.size).toBeGreaterThan(0);
+    expect(queued.docs.every((d) => d.id.endsWith(':da') && d.get('lang') === 'da')).toBe(true);
+    expect((await db.collection('bankTopUps').get()).size).toBe(0);
+  });
+
+  it('on New route in another language drops the bank questions, and Swap stays in it', async () => {
+    const daHistory = allPools('da').filter(
+      (p) => p.category === 'history' && p.difficulty === 'mixed',
+    );
+    await seedBank([...pools('history'), ...daHistory], 4);
+    const walk = await makeWalk({ categories: ['history'] });
+    await generateWalk(services(), OWNER, { walkId: walk.id, questionCount: 4 });
+    for (const s of await stopsOf(walk.id)) {
+      expect((await bankDoc(s.bankQuestionId)).lang).toBe('en');
+    }
+    await walk.update({ lang: 'da' });
+    await generateWalk(services(), OWNER, { walkId: walk.id, questionCount: 4 });
+    const after = await stopsOf(walk.id);
+    for (const s of after) expect((await bankDoc(s.bankQuestionId)).lang).toBe('da');
+
+    const res = await swapQuestion(services(), OWNER, { walkId: walk.id, stopId: after[0]!.id });
+    expect((await bankDoc(res.proposal!.bankQuestionId!)).lang).toBe('da');
   });
 
   it('under Auto uses Local at up to half the stops, and trivia everywhere else', async () => {

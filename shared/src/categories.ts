@@ -4,6 +4,7 @@
  * walk's questions, so History doesn't give eight questions about Vikings, and they split the
  * bank into pools of one subcategory and one difficulty.
  */
+import { DEFAULT_QUIZ_LANG, isQuizLang, type QuizLang } from './langs';
 import type { Difficulty } from './types';
 
 export const DIFFICULTIES: readonly Difficulty[] = ['kids', 'mixed', 'expert'];
@@ -223,22 +224,46 @@ export function categoryLabel(id: CategoryId): string {
   return categoryById(id).label;
 }
 
-/** One pool in the bank: a subcategory at one difficulty. */
+/** One pool in the bank: a subcategory at one difficulty, in one quiz language. */
 export interface PoolRef {
   category: TriviaCategoryId;
   subcategory: string;
   difficulty: Difficulty;
+  /** Missing means English, as for every pool before languages. */
+  lang?: QuizLang;
 }
 
-/** "history.medieval.kids": the pool's id in logs, top-up locks and the fill script. */
+export const poolLang = (p: PoolRef): QuizLang => p.lang ?? DEFAULT_QUIZ_LANG;
+
+/**
+ * "history.medieval.kids", or "da.history.medieval.kids" in another language: the pool's id in
+ * logs, top-up locks and the fill script.
+ */
 export function poolKey(p: PoolRef): string {
-  return `${p.category}.${p.subcategory}.${p.difficulty}`;
+  const lang = poolLang(p);
+  return `${lang === DEFAULT_QUIZ_LANG ? '' : `${lang}.`}${p.category}.${p.subcategory}.${p.difficulty}`;
 }
 
 export function parsePoolKey(key: string): PoolRef | undefined {
-  const [category, subcategory, difficulty] = key.split('.');
-  const pool = { category, subcategory, difficulty } as PoolRef;
-  return allPools().some((p) => poolKey(p) === poolKey(pool)) ? pool : undefined;
+  const parts = key.split('.');
+  const lang = parts.length === 4 && isQuizLang(parts[0]) ? parts.shift() : DEFAULT_QUIZ_LANG;
+  if (parts.length !== 3 || !isQuizLang(lang)) return undefined;
+  return allPools(lang).find((p) => poolKey(p) === key);
+}
+
+/**
+ * The trivia categories each quiz language has questions in. English has them all; Danish
+ * grows as its bank is written (content/question-bank/da/README.md).
+ */
+export const LANG_CATEGORIES: Record<QuizLang, readonly TriviaCategoryId[] | 'all'> = {
+  en: 'all',
+  da: ['history', 'geography', 'nature', 'words'],
+};
+
+/** Whether a quiz language has questions in a category. Local is in every language. */
+export function langHasCategory(lang: QuizLang, id: CategoryId): boolean {
+  const cats = LANG_CATEGORIES[lang];
+  return id === 'local' || cats === 'all' || (cats as readonly string[]).includes(id);
 }
 
 /** Subcategories with a pool at this difficulty. */
@@ -246,25 +271,33 @@ export function subcategoriesFor(id: CategoryId, difficulty: Difficulty): Subcat
   return categoryById(id).subcategories.filter((s) => !s.notFor?.includes(difficulty));
 }
 
-/** Every pool in the bank, in category order. */
-export function allPools(): PoolRef[] {
+/** Every pool in the bank in a quiz language, in category order. */
+export function allPools(lang: QuizLang = DEFAULT_QUIZ_LANG): PoolRef[] {
   const pools: PoolRef[] = [];
   for (const c of CATEGORIES) {
-    if (c.id === 'local') continue;
+    if (c.id === 'local' || !langHasCategory(lang, c.id)) continue;
     for (const difficulty of DIFFICULTIES) {
       for (const s of subcategoriesFor(c.id, difficulty)) {
-        pools.push({ category: c.id, subcategory: s.id, difficulty });
+        pools.push({
+          category: c.id,
+          subcategory: s.id,
+          difficulty,
+          ...(lang === DEFAULT_QUIZ_LANG ? {} : { lang }),
+        });
       }
     }
   }
   return pools;
 }
 
-/** The trivia categories Auto mixes at a difficulty. */
-export function autoCategories(difficulty: Difficulty): TriviaCategoryId[] {
-  return CATEGORIES.filter((c) => c.id !== 'local' && c.auto.includes(difficulty)).map(
-    (c) => c.id as TriviaCategoryId,
-  );
+/** The trivia categories Auto mixes at a difficulty, among those the language has. */
+export function autoCategories(
+  difficulty: Difficulty,
+  lang: QuizLang = DEFAULT_QUIZ_LANG,
+): TriviaCategoryId[] {
+  return CATEGORIES.filter(
+    (c) => c.id !== 'local' && c.auto.includes(difficulty) && langHasCategory(lang, c.id),
+  ).map((c) => c.id as TriviaCategoryId);
 }
 
 /**

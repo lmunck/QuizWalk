@@ -1,0 +1,1191 @@
+{
+  "category": "geography",
+  "subcategory": "oceans-islands",
+  "lang": "da",
+  "questions": [
+    {
+      "id": "da.geography.oceans-islands.kids.01",
+      "difficulty": "kids",
+      "question": "Hvad kaldes et stykke land, der på alle sider er omgivet af vand?",
+      "correct": "En ø",
+      "wrong": ["En halvø", "En bugt", "Et sund"],
+      "explanation": "Ordet ø findes i mange danske stednavne, som Samsø, Læsø og Fanø. En meget lille ø kaldes ofte en holm.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.02",
+      "difficulty": "kids",
+      "question": "Hvad kaldes et stykke land, der er omgivet af vand på tre sider?",
+      "correct": "En halvø",
+      "wrong": ["En ø", "En sø", "En fjord"],
+      "explanation": "En halvø hænger fast i fastlandet på den fjerde side. Italien ligger på en lang halvø, der ligner en støvle.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.03",
+      "difficulty": "kids",
+      "question": "Hvad kaldes et smalt stykke hav mellem to landområder?",
+      "correct": "Et sund",
+      "wrong": ["En halvø", "En klit", "En sø"],
+      "explanation": "Der er mange sunde i Danmark. Alssund ved Sønderborg skiller øen Als fra Jylland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.04",
+      "difficulty": "kids",
+      "question": "Hvad er verdens største ø?",
+      "correct": "Grønland",
+      "wrong": ["Madagaskar", "Island", "Borneo"],
+      "explanation": "Grønland er over 2 millioner km² og omkring 50 gange så stort som Danmark.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.05",
+      "difficulty": "kids",
+      "question": "Hvilket hav ligger ud for Danmarks vestkyst?",
+      "correct": "Nordsøen",
+      "wrong": ["Østersøen", "Middelhavet", "Det Indiske Ocean"],
+      "explanation": "Nordsøen kaldes også Vesterhavet. Hvide Sande og Hanstholm ligger ud til den.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.06",
+      "difficulty": "kids",
+      "question": "Hvilken dansk ø ligger langt ude i Østersøen, tæt på Sverige?",
+      "correct": "Bornholm",
+      "wrong": ["Fanø", "Læsø", "Rømø"],
+      "explanation": "Bornholm ligger meget tættere på Sverige end på Sjælland. Øens største by er Rønne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.07",
+      "difficulty": "kids",
+      "question": "Hvad hedder verdens største ocean?",
+      "correct": "Stillehavet",
+      "wrong": ["Atlanterhavet", "Det Indiske Ocean", "Det Arktiske Ocean"],
+      "explanation": "Stillehavet dækker omkring en tredjedel af Jordens overflade og er større end alt land tilsammen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.08",
+      "difficulty": "kids",
+      "question": "Hvilken ø ligger mellem Sjælland og Jylland og har Odense som største by?",
+      "correct": "Fyn",
+      "wrong": ["Lolland", "Falster", "Møn"],
+      "explanation": "Fyn kaldes også 'Danmarks have'. I Odense blev H.C. Andersen født.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.09",
+      "difficulty": "kids",
+      "question": "På hvilken ø ligger byerne Roskilde og Helsingør?",
+      "correct": "Sjælland",
+      "wrong": ["Fyn", "Lolland", "Møn"],
+      "explanation": "Sjælland er den største af de danske øer, og her ligger også København. Øen er omkring 7.000 km² stor.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.10",
+      "difficulty": "kids",
+      "question": "Hvilket hav ligger mellem Europa og Amerika?",
+      "correct": "Atlanterhavet",
+      "wrong": ["Stillehavet", "Det Indiske Ocean", "Nordsøen"],
+      "explanation": "Atlanterhavet er verdens næststørste ocean. Det skiller Europa og Afrika fra Nord- og Sydamerika.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.11",
+      "difficulty": "kids",
+      "question": "Hvad hedder kanalen i Egypten, der forbinder Middelhavet med Det Røde Hav?",
+      "correct": "Suezkanalen",
+      "wrong": ["Panamakanalen", "Kielerkanalen", "Eriekanalen"],
+      "explanation": "Suezkanalen blev åbnet i 1869. Den har ingen sluser, fordi havet står i næsten samme højde i begge ender.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.12",
+      "difficulty": "kids",
+      "question": "Hvilken af disse øgrupper hører til Kongeriget Danmark?",
+      "correct": "Færøerne",
+      "wrong": ["Shetlandsøerne", "Orkneyøerne", "Hebriderne"],
+      "explanation": "Færøerne ligger i Nordatlanten mellem Skotland, Island og Norge. De har eget flag og eget parlament.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.13",
+      "difficulty": "kids",
+      "question": "Ved hvilket lands kyst ligger Great Barrier Reef?",
+      "correct": "Australien",
+      "wrong": ["Brasilien", "Indonesien", "Mexico"],
+      "explanation": "Great Barrier Reef er verdens største koralrev og ligger ud for Australiens nordøstkyst. Det kan ses fra rummet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.14",
+      "difficulty": "kids",
+      "question": "Hvilket hav ligger mellem Europa og Afrika?",
+      "correct": "Middelhavet",
+      "wrong": ["Østersøen", "Nordsøen", "Sortehavet"],
+      "explanation": "Middelhavet er næsten helt omgivet af land. Spanien, Italien og Grækenland ligger ud til det.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.15",
+      "difficulty": "kids",
+      "question": "Hvad hedder Jyllands yderste spids ved Skagen, hvor to have mødes?",
+      "correct": "Grenen",
+      "wrong": ["Gedser Odde", "Fornæs", "Hanstholm"],
+      "explanation": "Ved Grenen mødes Skagerrak og Kattegat, og man kan stå med en fod i hvert hav.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.16",
+      "difficulty": "kids",
+      "question": "Hvad kalder man en lang, smal bugt, hvor havet går langt ind i landet?",
+      "correct": "En fjord",
+      "wrong": ["En sø", "En å", "En halvø"],
+      "explanation": "Norges fjorde er lange og dybe og blev gravet ud af gletsjere i istiden. I Danmark har vi for eksempel Roskilde Fjord.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.17",
+      "difficulty": "kids",
+      "question": "Hvad hedder den lange fjord, der løber på tværs af Nordjylland?",
+      "correct": "Limfjorden",
+      "wrong": ["Roskilde Fjord", "Isefjord", "Horsens Fjord"],
+      "explanation": "Limfjorden går hele vejen fra Vesterhavet til Kattegat. Derfor er Vendsyssel-Thy faktisk en ø.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.18",
+      "difficulty": "kids",
+      "question": "Hvad hedder havet rundt om Nordpolen?",
+      "correct": "Det Arktiske Ocean",
+      "wrong": ["Det Indiske Ocean", "Stillehavet", "Sargassohavet"],
+      "explanation": "Det Arktiske Ocean er det mindste af verdenshavene. Meget af det er dækket af havis hele året.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.19",
+      "difficulty": "kids",
+      "question": "Hvilken stor ø ligger i Det Indiske Ocean ud for Afrikas sydøstkyst?",
+      "correct": "Madagaskar",
+      "wrong": ["Island", "Sicilien", "Cuba"],
+      "explanation": "Madagaskar er verdens fjerdestørste ø. Mange dyr, som lemurer, findes kun her.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.20",
+      "difficulty": "kids",
+      "question": "Hvilken øgruppe i Stillehavet, med øerne Maui og Oahu, hører til USA?",
+      "correct": "Hawaii",
+      "wrong": ["Galapagos", "Fiji", "Maldiverne"],
+      "explanation": "Hawaii-øerne er dannet af vulkaner midt i Stillehavet, langt fra alle kontinenter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.21",
+      "difficulty": "kids",
+      "question": "Hvilken øgruppe ud for Ecuador er kendt for kæmpeskildpadder og Charles Darwin?",
+      "correct": "Galapagosøerne",
+      "wrong": ["Kanarieøerne", "Azorerne", "Maldiverne"],
+      "explanation": "Darwin besøgte øerne i 1835. Dyrene dér gav ham idéer til hans teori om arternes udvikling.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.22",
+      "difficulty": "kids",
+      "question": "Hvilken stor ø i Nordatlanten ligger mellem Grønland og Norge?",
+      "correct": "Island",
+      "wrong": ["Irland", "Newfoundland", "Sicilien"],
+      "explanation": "Island ligger, hvor to af jordskorpens plader glider fra hinanden. Derfor er der mange vulkaner på øen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.23",
+      "difficulty": "kids",
+      "question": "Hvilket farvand ligger mellem Sjælland og Fyn?",
+      "correct": "Storebælt",
+      "wrong": ["Lillebælt", "Øresund", "Kattegat"],
+      "explanation": "Før Storebæltsbroen blev bygget, kom biler og tog over bæltet med færge.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.24",
+      "difficulty": "kids",
+      "question": "Hvilket sund ligger mellem Sjælland og Sverige?",
+      "correct": "Øresund",
+      "wrong": ["Storebælt", "Lillebælt", "Skagerrak"],
+      "explanation": "Øresund er kun få kilometer bredt ved Helsingør og Helsingborg. Øresundsbroen forbinder København og Malmø.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.25",
+      "difficulty": "kids",
+      "question": "Hvilket farvand ligger mellem Fyn og Jylland?",
+      "correct": "Lillebælt",
+      "wrong": ["Storebælt", "Øresund", "Kattegat"],
+      "explanation": "Lillebælt er smallere end Storebælt. Der går to broer over det ved Middelfart.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.26",
+      "difficulty": "kids",
+      "question": "Hvilket hav ligger øst for Jylland og nord for Sjælland?",
+      "correct": "Kattegat",
+      "wrong": ["Skagerrak", "Nordsøen", "Vadehavet"],
+      "explanation": "Kattegat ligger mellem Danmark og Sverige. Øerne Læsø, Anholt og Samsø ligger i Kattegat.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.27",
+      "difficulty": "kids",
+      "question": "Hvilken dansk ø er kendt for sine høje, hvide klinter mod Østersøen?",
+      "correct": "Møn",
+      "wrong": ["Fanø", "Læsø", "Anholt"],
+      "explanation": "Møns Klint er over 100 m høj og består af kridt. Den er et af Danmarks mest kendte naturområder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.28",
+      "difficulty": "kids",
+      "question": "Hvilken ø kan man sejle til fra Esbjerg?",
+      "correct": "Fanø",
+      "wrong": ["Samsø", "Læsø", "Ærø"],
+      "explanation": "Færgeturen fra Esbjerg til Nordby på Fanø tager kun omkring et kvarter. Fanø har en bred sandstrand mod Nordsøen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.29",
+      "difficulty": "kids",
+      "question": "Hvor mange øer består Færøerne af?",
+      "correct": "18",
+      "wrong": ["8", "28", "50"],
+      "explanation": "Alle øerne på nær én er beboede. Mange af dem er forbundet med broer og tunneler under havet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.30",
+      "difficulty": "kids",
+      "question": "På hvilken ø ligger England, Skotland og Wales?",
+      "correct": "Storbritannien",
+      "wrong": ["Irland", "Island", "Newfoundland"],
+      "explanation": "Storbritannien er Europas største ø. Den er adskilt fra fastlandet af Den Engelske Kanal og Nordsøen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.31",
+      "difficulty": "kids",
+      "question": "Hvilket stort hav ligger mellem Afrika, Indien og Australien?",
+      "correct": "Det Indiske Ocean",
+      "wrong": ["Stillehavet", "Atlanterhavet", "Det Arktiske Ocean"],
+      "explanation": "Det Indiske Ocean er opkaldt efter Indien. Øerne Madagaskar, Sri Lanka og Maldiverne ligger i det.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.32",
+      "difficulty": "kids",
+      "question": "Hvilket hav ligger mellem Danmark og Norge?",
+      "correct": "Skagerrak",
+      "wrong": ["Østersøen", "Middelhavet", "Det Røde Hav"],
+      "explanation": "Skagerrak løber mellem Jyllands nordspids og Norges sydkyst. Det går over i Kattegat ved Skagen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.33",
+      "difficulty": "kids",
+      "question": "Hvilken af disse øer ligger syd for Sjælland?",
+      "correct": "Lolland",
+      "wrong": ["Fanø", "Læsø", "Anholt"],
+      "explanation": "Lolland er en stor og meget flad ø, hvor der dyrkes mange sukkerroer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.34",
+      "difficulty": "kids",
+      "question": "Hvad kaldes en smal spids af land, der stikker ud i havet?",
+      "correct": "En odde",
+      "wrong": ["En fjord", "En bugt", "En lagune"],
+      "explanation": "Ordet bruges i mange stednavne, for eksempel Sjællands Odde, der stikker langt ud i Kattegat.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.35",
+      "difficulty": "kids",
+      "question": "Hvilken af disse ferieøer i Middelhavet hører til Spanien?",
+      "correct": "Mallorca",
+      "wrong": ["Rhodos", "Cypern", "Malta"],
+      "explanation": "Mallorca er den største af Balearerne. Ibiza og Menorca hører også til øgruppen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.36",
+      "difficulty": "kids",
+      "question": "Hvilken del af Danmark er en halvø?",
+      "correct": "Jylland",
+      "wrong": ["Sjælland", "Fyn", "Lolland"],
+      "explanation": "Jylland hænger sammen med Tyskland mod syd og har Nordsøen mod vest og Kattegat mod øst.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.37",
+      "difficulty": "kids",
+      "question": "Hvilket hav ligger nord for Tyrkiet?",
+      "correct": "Sortehavet",
+      "wrong": ["Det Røde Hav", "Det Gule Hav", "Det Hvide Hav"],
+      "explanation": "Rumænien, Bulgarien og Georgien ligger også ud til Sortehavet. Det har kun en smal forbindelse til Middelhavet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.38",
+      "difficulty": "kids",
+      "question": "Hvilken af disse øer hører til Grækenland?",
+      "correct": "Kreta",
+      "wrong": ["Sicilien", "Mallorca", "Malta"],
+      "explanation": "Kreta er Grækenlands største ø og ligger i det østlige Middelhav.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.39",
+      "difficulty": "kids",
+      "question": "Hvilket hav ligger mellem Afrika og Arabien?",
+      "correct": "Det Røde Hav",
+      "wrong": ["Sortehavet", "Det Gule Hav", "Det Hvide Hav"],
+      "explanation": "Det Røde Hav er langt og smalt og ligger syd for Suezkanalen. Det har varmt vand og mange koralrev.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.kids.40",
+      "difficulty": "kids",
+      "question": "I hvilket land ligger øerne Bali og Java?",
+      "correct": "Indonesien",
+      "wrong": ["Filippinerne", "Thailand", "Malaysia"],
+      "explanation": "Indonesien består af tusindvis af øer. På Java er der mange vulkaner, og Bali er et kendt rejsemål.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.01",
+      "difficulty": "mixed",
+      "question": "Hvilke to have forbinder Panamakanalen?",
+      "correct": "Atlanterhavet og Stillehavet",
+      "wrong": [
+        "Middelhavet og Det Røde Hav",
+        "Nordsøen og Østersøen",
+        "Det Indiske Ocean og Stillehavet"
+      ],
+      "explanation": "Panamakanalen blev åbnet i 1914. Skibene slipper for den lange og farlige sejlads rundt om Sydamerikas sydspids.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.02",
+      "difficulty": "mixed",
+      "question": "Hvilket stræde adskiller Spanien fra Marokko og forbinder Atlanterhavet med Middelhavet?",
+      "correct": "Gibraltarstrædet",
+      "wrong": ["Bosporus", "Hormuzstrædet", "Beringstrædet"],
+      "explanation": "Gibraltarstrædet er kun omkring 14 km bredt på det smalleste sted, så man kan se Afrika fra Spanien i klart vejr.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.03",
+      "difficulty": "mixed",
+      "question": "Hvilket stræde løber gennem Istanbul og skiller Europa fra Asien?",
+      "correct": "Bosporus",
+      "wrong": ["Gibraltarstrædet", "Malakkastrædet", "Messinastrædet"],
+      "explanation": "Bosporus forbinder Sortehavet med Marmarahavet. Istanbul ligger på begge sider af strædet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.04",
+      "difficulty": "mixed",
+      "question": "Hvilken stor ø ligger lige ud for Italiens 'støvletå'?",
+      "correct": "Sicilien",
+      "wrong": ["Kreta", "Cypern", "Malta"],
+      "explanation": "Sicilien er Middelhavets største ø. Den største by på øen er Palermo.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.05",
+      "difficulty": "mixed",
+      "question": "Hvad hedder den varme havstrøm, der giver Danmark og Norge mildere vintre?",
+      "correct": "Golfstrømmen",
+      "wrong": ["Labradorstrømmen", "Humboldtstrømmen", "Agulhasstrømmen"],
+      "explanation": "Golfstrømmen fører varmt vand fra troperne op gennem Atlanterhavet. Derfor er havet langs Norges kyst isfrit om vinteren, selv langt mod nord.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.06",
+      "difficulty": "mixed",
+      "question": "Hvad hedder dybhavsgraven i det vestlige Stillehav, hvor havet er dybest?",
+      "correct": "Marianergraven",
+      "wrong": ["Tongagraven", "Japangraven", "Perugraven"],
+      "explanation": "Marianergraven er næsten 11 km dyb. Mount Everest kunne ligge på bunden uden at nå op til havoverfladen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.07",
+      "difficulty": "mixed",
+      "question": "Hvilket sted er det sydligste i Danmark?",
+      "correct": "Gedser Odde",
+      "wrong": ["Dueodde", "Rødbyhavn", "Blåvand"],
+      "explanation": "Gedser Odde ligger på Falster. Danmarks vestligste punkt er Blåvandshuk ved Blåvand.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.08",
+      "difficulty": "mixed",
+      "question": "Hvilken ø i Kattegat har en stor, sandet hede, som kaldes Ørkenen?",
+      "correct": "Anholt",
+      "wrong": ["Læsø", "Samsø", "Endelave"],
+      "explanation": "Anholt ligger midt i Kattegat. Ørkenen er et stort, åbent område med sand, lyng og laver på øens østlige del.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.09",
+      "difficulty": "mixed",
+      "question": "Hvilken ø i Kattegat er kendt for sine gamle tangtage?",
+      "correct": "Læsø",
+      "wrong": ["Anholt", "Samsø", "Endelave"],
+      "explanation": "De gamle tage er lagt af ålegræs, som skyllede op på strandene. Øen er også kendt for sit saltsyderi.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.10",
+      "difficulty": "mixed",
+      "question": "Hvilken klint på Sjælland, syd for København, viser lag fra tiden, hvor dinosaurerne uddøde?",
+      "correct": "Stevns Klint",
+      "wrong": ["Møns Klint", "Bulbjerg", "Fur Klint"],
+      "explanation": "Stevns Klint står på UNESCO's verdensarvsliste. Et tyndt, mørkt lerlag i klinten blev aflejret, da dinosaurerne uddøde for 66 millioner år siden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.11",
+      "difficulty": "mixed",
+      "question": "Hvor mange gange i døgnet er der normalt højvande i Vadehavet?",
+      "correct": "To gange",
+      "wrong": ["En gang", "Tre gange", "Fire gange"],
+      "explanation": "Havet stiger og falder cirka hver sjette time. Derfor er der højvande to gange i døgnet, lidt senere hver dag.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.12",
+      "difficulty": "mixed",
+      "question": "Hvilken af disse Vadehavsøer er den største?",
+      "correct": "Rømø",
+      "wrong": ["Fanø", "Mandø", "Langli"],
+      "explanation": "Rømø er forbundet med fastlandet af en lang dæmning, og øen har en meget bred sandstrand mod vest.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.13",
+      "difficulty": "mixed",
+      "question": "Hvilken lille ø i Vadehavet kan man kun køre til ved lavvande, over havbunden?",
+      "correct": "Mandø",
+      "wrong": ["Fanø", "Rømø", "Sylt"],
+      "explanation": "Mandø ligger ud for Ribe. Vejen til øen, Låningsvejen, er oversvømmet ved højvande.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.14",
+      "difficulty": "mixed",
+      "question": "Hvilken ø syd for Fyn har byen Marstal?",
+      "correct": "Ærø",
+      "wrong": ["Samsø", "Langeland", "Tåsinge"],
+      "explanation": "Marstal var engang en af Danmarks største søfartsbyer. Øen har også den gamle købstad Ærøskøbing.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.15",
+      "difficulty": "mixed",
+      "question": "Hvilken øgruppe nord for polarcirklen er kendt for tørfisk og stejle fjelde?",
+      "correct": "Lofoten",
+      "wrong": ["Færøerne", "Åland", "Shetlandsøerne"],
+      "explanation": "Lofoten ligger i Nordnorge. Øerne rejser sig stejlt op af havet, og om vinteren kan man se nordlys.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.16",
+      "difficulty": "mixed",
+      "question": "Hvilket land hører øgruppen Svalbard til?",
+      "correct": "Norge",
+      "wrong": ["Danmark", "Rusland", "Island"],
+      "explanation": "Svalbard ligger omtrent midt mellem Nordnorge og Nordpolen. Her lever både isbjørne og rensdyr.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.17",
+      "difficulty": "mixed",
+      "question": "Hvilket land hører Åland til, selv om de fleste på øerne taler svensk?",
+      "correct": "Finland",
+      "wrong": ["Sverige", "Danmark", "Estland"],
+      "explanation": "Åland ligger i Østersøen mellem Sverige og Finland. Øgruppen har selvstyre og eget flag.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.18",
+      "difficulty": "mixed",
+      "question": "Hvilken stor svensk ø i Østersøen har byen Visby?",
+      "correct": "Gotland",
+      "wrong": ["Öland", "Bornholm", "Åland"],
+      "explanation": "Gotland er Sveriges største ø. Visby er kendt for sin middelalderlige ringmur.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.19",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Norges længste fjord?",
+      "correct": "Sognefjorden",
+      "wrong": ["Hardangerfjorden", "Geirangerfjorden", "Trondheimsfjorden"],
+      "explanation": "Sognefjorden er over 200 km lang og op til 1.300 m dyb. Den strækker sig langt ind i Vestnorge.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.20",
+      "difficulty": "mixed",
+      "question": "Hvilken smal norsk fjord er kendt for vandfaldet De Syv Søstre?",
+      "correct": "Geirangerfjorden",
+      "wrong": ["Sognefjorden", "Hardangerfjorden", "Lysefjorden"],
+      "explanation": "Geirangerfjorden er smal og omgivet af stejle bjergsider. Den står på UNESCO's verdensarvsliste.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.21",
+      "difficulty": "mixed",
+      "question": "Hvilket farvand skiller Lolland fra Nordtyskland?",
+      "correct": "Femern Bælt",
+      "wrong": ["Storebælt", "Lillebælt", "Langelandsbælt"],
+      "explanation": "Femern Bælt er omkring 18 km bredt og skiller Lolland fra den tyske ø Femern.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.22",
+      "difficulty": "mixed",
+      "question": "Hvilken ø er den største i Caribien?",
+      "correct": "Cuba",
+      "wrong": ["Jamaica", "Puerto Rico", "Barbados"],
+      "explanation": "Cuba ligger kun omkring 150 km syd for Florida. Øen er omkring fem gange så stor som Jamaica og Puerto Rico tilsammen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.23",
+      "difficulty": "mixed",
+      "question": "Hvilket kap ved Sydamerikas sydspids var frygtet af søfolk i sejlskibenes tid?",
+      "correct": "Kap Horn",
+      "wrong": ["Kap Det Gode Håb", "Kap Verde", "Nordkap"],
+      "explanation": "Kap Horn ligger på en lille ø i Chile. Her mødes Atlanterhavet og Stillehavet, og storme og høje bølger er almindelige.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.24",
+      "difficulty": "mixed",
+      "question": "Hvilken af Japans fire største øer har Tokyo?",
+      "correct": "Honshu",
+      "wrong": ["Hokkaido", "Kyushu", "Shikoku"],
+      "explanation": "Honshu er Japans største ø og rummer det meste af landets befolkning. Øen har også bjerget Fuji.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.25",
+      "difficulty": "mixed",
+      "question": "Hvilket smalt stræde ligger mellem Iran og Oman?",
+      "correct": "Hormuzstrædet",
+      "wrong": ["Bab-el-Mandeb", "Bosporus", "Malakkastrædet"],
+      "explanation": "Hormuzstrædet er en vigtig sejlrute, hvor mange olietankere passerer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.26",
+      "difficulty": "mixed",
+      "question": "Hvilket land hører øen Korsika til?",
+      "correct": "Frankrig",
+      "wrong": ["Italien", "Spanien", "Grækenland"],
+      "explanation": "Korsika ligger tættere på Italien end på det franske fastland. Napoleon blev født på øen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.27",
+      "difficulty": "mixed",
+      "question": "Hvilket land hører Shetlandsøerne til?",
+      "correct": "Storbritannien",
+      "wrong": ["Norge", "Irland", "Island"],
+      "explanation": "Shetlandsøerne ligger nordøst for Skotland. De hørte til Norge, indtil de blev pantsat til Skotland i 1469.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.28",
+      "difficulty": "mixed",
+      "question": "Hvilket land hører Kanarieøerne til, selv om de ligger tæt på Afrika?",
+      "correct": "Spanien",
+      "wrong": ["Marokko", "Portugal", "Frankrig"],
+      "explanation": "Kanarieøerne ligger i Atlanterhavet ud for Afrikas nordvestkyst. Den største af øerne er Tenerife.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.29",
+      "difficulty": "mixed",
+      "question": "Hvilket hav ligger mellem Grækenland og Tyrkiet?",
+      "correct": "Det Ægæiske Hav",
+      "wrong": ["Adriaterhavet", "Sortehavet", "Det Tyrrhenske Hav"],
+      "explanation": "I Det Ægæiske Hav ligger mange græske øer, blandt andet Santorini og Mykonos.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.30",
+      "difficulty": "mixed",
+      "question": "Hvilket aflangt hav ligger mellem Italien og Kroatien?",
+      "correct": "Adriaterhavet",
+      "wrong": ["Det Ægæiske Hav", "Det Tyrrhenske Hav", "Sortehavet"],
+      "explanation": "Adriaterhavet er en arm af Middelhavet. Venedig ligger ved dets nordlige ende.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.31",
+      "difficulty": "mixed",
+      "question": "Hvilken stor bugt ligger mellem Indien og Myanmar?",
+      "correct": "Den Bengalske Bugt",
+      "wrong": ["Biscayabugten", "Hudsonbugten", "Den Botniske Bugt"],
+      "explanation": "Den Bengalske Bugt er en del af Det Indiske Ocean. Bangladesh og Sri Lanka ligger også ud til den.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.32",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Bornholms sydligste punkt, kendt for sit fine, hvide sand?",
+      "correct": "Dueodde",
+      "wrong": ["Hammeren", "Helligdomsklipperne", "Jons Kapel"],
+      "explanation": "Dueodde har en bred strand og høje klitter. Bornholms nordspids hedder Hammeren.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.33",
+      "difficulty": "mixed",
+      "question": "Hvilken ø ligger mellem Lolland og Møn?",
+      "correct": "Falster",
+      "wrong": ["Langeland", "Ærø", "Samsø"],
+      "explanation": "Falster er forbundet med både Lolland og Sjælland med broer. Ved Marielyst på østkysten ligger lange sandstrande.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.34",
+      "difficulty": "mixed",
+      "question": "Hvilken ø ligger i Middelhavet lige syd for Sicilien?",
+      "correct": "Malta",
+      "wrong": ["Cypern", "Kreta", "Sardinien"],
+      "explanation": "Landet Malta består af flere øer, og de største er Malta og Gozo.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.35",
+      "difficulty": "mixed",
+      "question": "Hvilken ø langt ude i Stillehavet hører til Chile?",
+      "correct": "Påskeøen",
+      "wrong": ["Tahiti", "Bora Bora", "Guam"],
+      "explanation": "Påskeøen ligger omkring 3.500 km fra Chiles kyst. Øen er kendt for de store stenstatuer, moai.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.36",
+      "difficulty": "mixed",
+      "question": "Hvad hedder den lille øgruppe med Christiansø, som ligger nordøst for Bornholm?",
+      "correct": "Ertholmene",
+      "wrong": ["Hirsholmene", "Halligerne", "Orkneyøerne"],
+      "explanation": "Ertholmene er Danmarks østligste punkt. Fæstningen på Christiansø blev bygget i 1600-tallet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.37",
+      "difficulty": "mixed",
+      "question": "Hvilket hav ligger vest for Indien og øst for Afrikas Horn?",
+      "correct": "Det Arabiske Hav",
+      "wrong": ["Det Røde Hav", "Det Sydkinesiske Hav", "Det Gule Hav"],
+      "explanation": "Det Arabiske Hav er den nordvestlige del af Det Indiske Ocean. Herfra bringer sommermonsunen regn ind over Indien.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.38",
+      "difficulty": "mixed",
+      "question": "Hvilken bugt i Østersøen ligger mellem Sverige og Finland?",
+      "correct": "Den Botniske Bugt",
+      "wrong": ["Den Finske Bugt", "Rigabugten", "Biscayabugten"],
+      "explanation": "Den Botniske Bugt er Østersøens nordligste del. I de fleste vintre fryser den nordlige del til.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.mixed.39",
+      "difficulty": "mixed",
+      "question": "Hvilket hav ligger nord for Norges og Ruslands kyster, mellem Svalbard og Kolahalvøen?",
+      "correct": "Barentshavet",
+      "wrong": ["Norskehavet", "Nordsøen", "Østersøen"],
+      "explanation": "Barentshavet er opkaldt efter den hollandske søfarer Willem Barents. Det er forholdsvis lavvandet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.01",
+      "difficulty": "expert",
+      "question": "Hvilket stræde løber mellem Sydamerikas fastland og Ildlandet?",
+      "correct": "Magellanstrædet",
+      "wrong": ["Beringstrædet", "Drakestrædet", "Davisstrædet"],
+      "explanation": "Strædet er opkaldt efter Ferdinand Magellan, der sejlede igennem det i 1520. Før Panamakanalen var det en vigtig rute mellem Atlanterhavet og Stillehavet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.02",
+      "difficulty": "expert",
+      "question": "Hvilken fjern øgruppe i det sydlige Indiske Ocean hører til Frankrig?",
+      "correct": "Kerguelen",
+      "wrong": ["Tristan da Cunha", "Azorerne", "Seychellerne"],
+      "explanation": "Kerguelen ligger tusinder af kilometer fra nærmeste fastland. Øerne har ingen fastboende, kun personale på en forskningsstation.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.03",
+      "difficulty": "expert",
+      "question": "Hvad hedder det kystløse hav i Atlanterhavet, som afgrænses af havstrømme?",
+      "correct": "Sargassohavet",
+      "wrong": ["Det Caribiske Hav", "Labradorhavet", "Norskehavet"],
+      "explanation": "Havet er opkaldt efter den flydende sargassotang, og Bermuda ligger i dets vestlige del.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.04",
+      "difficulty": "expert",
+      "question": "Hvilken kanal forbinder Nordsøen med Østersøen gennem Slesvig-Holsten?",
+      "correct": "Kielerkanalen",
+      "wrong": ["Göta Kanal", "Mittellandkanalen", "Dortmund-Ems-kanalen"],
+      "explanation": "Kielerkanalen er knap 100 km lang og sparer skibene den lange sejlads rundt om Jylland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.05",
+      "difficulty": "expert",
+      "question": "Hvilket farvand skiller Madagaskar fra Afrikas fastland?",
+      "correct": "Mozambiquekanalen",
+      "wrong": ["Bab-el-Mandeb", "Hormuzstrædet", "Malakkastrædet"],
+      "explanation": "Selv på det smalleste sted er Mozambiquekanalen over 400 km bred.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.06",
+      "difficulty": "expert",
+      "question": "Hvilken ø er verdens næststørste efter Grønland?",
+      "correct": "Ny Guinea",
+      "wrong": ["Borneo", "Madagaskar", "Baffinøen"],
+      "explanation": "Ny Guinea er delt mellem Indonesien og landet Papua Ny Guinea. Øen ligger lige nord for Australien.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.07",
+      "difficulty": "expert",
+      "question": "Hvad hedder den største af Færøernes øer?",
+      "correct": "Streymoy",
+      "wrong": ["Eysturoy", "Vágar", "Suðuroy"],
+      "explanation": "Streymoy ligger midt i øgruppen, og her ligger hovedstaden Tórshavn.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.08",
+      "difficulty": "expert",
+      "question": "På hvilken ø ligger Færøernes lufthavn?",
+      "correct": "Vágar",
+      "wrong": ["Streymoy", "Suðuroy", "Eysturoy"],
+      "explanation": "Briterne anlagde lufthavnen under Anden Verdenskrig. Vágar er forbundet med Streymoy af en tunnel under havet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.09",
+      "difficulty": "expert",
+      "question": "Hvilket stræde ligger mellem Den Malajiske Halvø og Sumatra?",
+      "correct": "Malakkastrædet",
+      "wrong": ["Sundastrædet", "Hormuzstrædet", "Beringstrædet"],
+      "explanation": "Malakkastrædet er en vigtig skibsrute mellem Det Indiske Ocean og Stillehavet. Singapore ligger ved den sydlige ende.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.10",
+      "difficulty": "expert",
+      "question": "Hvilket stræde forbinder Marmarahavet med Det Ægæiske Hav?",
+      "correct": "Dardanellerne",
+      "wrong": ["Bosporus", "Messinastrædet", "Otrantostrædet"],
+      "explanation": "Dardanellerne ligger i Tyrkiet. Sammen med Bosporus udgør de forbindelsen mellem Middelhavet og Sortehavet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.11",
+      "difficulty": "expert",
+      "question": "Hvilket stræde adskiller Sicilien fra Italiens fastland?",
+      "correct": "Messinastrædet",
+      "wrong": ["Bonifaciostrædet", "Otrantostrædet", "Gibraltarstrædet"],
+      "explanation": "Messinastrædet er kun få kilometer bredt det smalleste sted. Strædet var i oldtiden berygtet for sine stærke strømme.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.12",
+      "difficulty": "expert",
+      "question": "Hvilket stræde ligger mellem Sydamerikas sydspids og Antarktis?",
+      "correct": "Drakestrædet",
+      "wrong": ["Magellanstrædet", "Beaglekanalen", "Beringstrædet"],
+      "explanation": "Drakestrædet er kendt for voldsomme bølger og storme. Det forbinder Atlanterhavet og Stillehavet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.13",
+      "difficulty": "expert",
+      "question": "Hvilken varm havstrøm løber langs Japans østkyst i Stillehavet?",
+      "correct": "Kuroshiostrømmen",
+      "wrong": ["Humboldtstrømmen", "Benguelastrømmen", "Californiastrømmen"],
+      "explanation": "Kuroshio svarer til Golfstrømmen i Atlanterhavet. Navnet betyder 'den sorte strøm' på japansk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.14",
+      "difficulty": "expert",
+      "question": "Hvilken kold havstrøm løber langs Sydamerikas vestkyst og giver rige fiskegrunde?",
+      "correct": "Humboldtstrømmen",
+      "wrong": ["Golfstrømmen", "Kuroshiostrømmen", "Brasilstrømmen"],
+      "explanation": "Strømmen er opkaldt efter Alexander von Humboldt. Koldt, næringsrigt vand fra dybet giver store fiskerier ud for Peru og Chile.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.15",
+      "difficulty": "expert",
+      "question": "Hvilken kold havstrøm fra Arktis løber sydpå forbi Newfoundland og møder Golfstrømmen?",
+      "correct": "Labradorstrømmen",
+      "wrong": ["Californiastrømmen", "Benguelastrømmen", "Agulhasstrømmen"],
+      "explanation": "Hvor den kolde og den varme strøm mødes, opstår der ofte tåge. Det er en farlig strækning for skibe.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.16",
+      "difficulty": "expert",
+      "question": "Hvilken ø ud for Canadas østkyst har byen St. John's?",
+      "correct": "Newfoundland",
+      "wrong": ["Baffinøen", "Prince Edward Island", "Vancouver Island"],
+      "explanation": "Newfoundland ligger ved indgangen til St. Lawrence-bugten. Ud for øen ligger de store fiskebanker Grand Banks.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.17",
+      "difficulty": "expert",
+      "question": "Hvilken ø deles af Haiti og Den Dominikanske Republik?",
+      "correct": "Hispaniola",
+      "wrong": ["Cuba", "Jamaica", "Puerto Rico"],
+      "explanation": "Hispaniola er Caribiens næststørste ø. Columbus ankom hertil i 1492 og kaldte øen La Española.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.18",
+      "difficulty": "expert",
+      "question": "Hvilken ø deles mellem Indonesien, Malaysia og Brunei?",
+      "correct": "Borneo",
+      "wrong": ["Ny Guinea", "Sumatra", "Timor"],
+      "explanation": "Store dele af Borneo er dækket af regnskov, hvor der lever orangutanger.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.19",
+      "difficulty": "expert",
+      "question": "Hvad hedder Svalbards største ø?",
+      "correct": "Spitsbergen",
+      "wrong": ["Nordaustlandet", "Bjørnøya", "Edgeøya"],
+      "explanation": "Spitsbergen rummer byen Longyearbyen. Øgruppen blev tidligere også kaldt Spitsbergen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.20",
+      "difficulty": "expert",
+      "question": "Hvilken vulkanø i Nordatlanten mellem Island og Svalbard hører til Norge?",
+      "correct": "Jan Mayen",
+      "wrong": ["Bjørnøya", "Surtsey", "Edgeøya"],
+      "explanation": "Jan Mayen har vulkanen Beerenberg. Øen har ingen fastboende, kun personale på en vejrstation.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.21",
+      "difficulty": "expert",
+      "question": "Hvilken lille ø midt i Storebælt lander Vestbroen på?",
+      "correct": "Sprogø",
+      "wrong": ["Romsø", "Æbelø", "Endelave"],
+      "explanation": "Fra Sprogø kører bilerne videre over Østbroen, mens togene kører i en tunnel under bæltet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.22",
+      "difficulty": "expert",
+      "question": "Hvilken af disse øer i Øresund hører til Sverige?",
+      "correct": "Hven",
+      "wrong": ["Saltholm", "Amager", "Middelgrundsfort"],
+      "explanation": "Hven ligger i Øresund nord for Øresundsbroen. Her byggede Tycho Brahe sit observatorium Uraniborg.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.23",
+      "difficulty": "expert",
+      "question": "Hvilken kunstig ø blev skabt til Øresundsforbindelsen?",
+      "correct": "Peberholm",
+      "wrong": ["Saltholm", "Hven", "Middelgrundsfort"],
+      "explanation": "Peberholm ligger, hvor forbindelsen går fra tunnel til bro, og hører til Sverige. Navnet er et ordspil på naboøen Saltholm.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.24",
+      "difficulty": "expert",
+      "question": "Hvilken ø er den største i Limfjorden?",
+      "correct": "Mors",
+      "wrong": ["Fur", "Venø", "Livø"],
+      "explanation": "Den største by på Mors er Nykøbing Mors. Øen har broer til både Salling og Thy.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.25",
+      "difficulty": "expert",
+      "question": "Hvilket hav ligger nord for Sibirien mellem Novaja Zemlja og Severnaja Zemlja?",
+      "correct": "Karahavet",
+      "wrong": ["Laptevhavet", "Det Østsibiriske Hav", "Barentshavet"],
+      "explanation": "Karahavet er en del af Det Arktiske Ocean og er islagt en stor del af året. Floderne Ob og Jenisej løber ud i det.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.26",
+      "difficulty": "expert",
+      "question": "Hvilket stræde ligger mellem Grønland og Baffinøen i Canada?",
+      "correct": "Davisstrædet",
+      "wrong": ["Danmarkstrædet", "Hudsonstrædet", "Beringstrædet"],
+      "explanation": "Davisstrædet forbinder Baffinbugten med Labradorhavet. Det har navn efter den engelske søfarer John Davis.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.27",
+      "difficulty": "expert",
+      "question": "Hvilket stræde ligger mellem Grønland og Island?",
+      "correct": "Danmarkstrædet",
+      "wrong": ["Davisstrædet", "Hudsonstrædet", "Naresstrædet"],
+      "explanation": "Danmarkstrædet er omkring 300 km bredt på det smalleste sted. En kold havstrøm fører drivis fra Grønland sydpå gennem strædet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.28",
+      "difficulty": "expert",
+      "question": "Hvilket stræde forbinder Det Røde Hav med Adenbugten?",
+      "correct": "Bab-el-Mandeb",
+      "wrong": ["Hormuzstrædet", "Bosporus", "Malakkastrædet"],
+      "explanation": "Navnet betyder noget i retning af 'tårernes port'. Strædet ligger mellem Yemen og Afrikas Horn.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.29",
+      "difficulty": "expert",
+      "question": "Hvilken svensk ø er kendt for Stora Alvaret og en lang bro til fastlandet?",
+      "correct": "Öland",
+      "wrong": ["Gotland", "Orust", "Hven"],
+      "explanation": "Stora Alvaret er en stor, flad kalkslette på det sydlige Öland. Broen går over til Kalmar.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.30",
+      "difficulty": "expert",
+      "question": "Hvilken øgruppe strækker sig fra Alaska ud i det nordlige Stillehav mod Kamtjatka?",
+      "correct": "Aleuterne",
+      "wrong": ["Kurilerne", "Hawaii", "Marianerne"],
+      "explanation": "Aleuterne er en kæde af mange vulkanske øer. De skiller Beringhavet fra det åbne Stillehav.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.31",
+      "difficulty": "expert",
+      "question": "Hvilket hav ligger mellem Italiens vestkyst og øerne Sardinien og Sicilien?",
+      "correct": "Det Tyrrhenske Hav",
+      "wrong": ["Adriaterhavet", "Det Ioniske Hav", "Alboranhavet"],
+      "explanation": "Havet er opkaldt efter etruskerne, som grækerne kaldte tyrrhenere. Napoli ligger ud til det.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.32",
+      "difficulty": "expert",
+      "question": "Hvilket sund skiller Lolland fra Falster?",
+      "correct": "Guldborgsund",
+      "wrong": ["Storstrømmen", "Masnedsund", "Smålandsfarvandet"],
+      "explanation": "Guldborgsund er en lang, smal vandvej. Nykøbing Falster ligger på den ene bred.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.33",
+      "difficulty": "expert",
+      "question": "Hvad hedder kappet ved Grønlands sydspids?",
+      "correct": "Kap Farvel",
+      "wrong": ["Kap Morris Jesup", "Kap Dan", "Kap Brewster"],
+      "explanation": "Kap Farvel ligger på en ø lige ud for Grønlands fastland. Kap Morris Jesup er fastlandets nordligste punkt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.34",
+      "difficulty": "expert",
+      "question": "Hvor åbner Limfjorden sig mod Nordsøen i vest?",
+      "correct": "Thyborøn",
+      "wrong": ["Hvide Sande", "Hanstholm", "Esbjerg"],
+      "explanation": "Limfjorden var lukket mod vest, indtil havet brød igennem i 1825. Thyborøn Kanal blev dannet ved en storm i 1862.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.35",
+      "difficulty": "expert",
+      "question": "Hvilken øgruppe i Nordatlanten blev i 1973 ramt af et vulkanudbrud, så byen måtte evakueres?",
+      "correct": "Vestmannaøerne",
+      "wrong": ["Færøerne", "Lofoten", "Hebriderne"],
+      "explanation": "Udbruddet skete på hovedøen Heimaey. Man reddede havnen ved at pumpe havvand på den flydende lava.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.36",
+      "difficulty": "expert",
+      "question": "Hvad kaldes den halvø, som Jylland og Slesvig-Holsten tilsammen udgør?",
+      "correct": "Den Kimbriske Halvø",
+      "wrong": ["Den Skandinaviske Halvø", "Kolahalvøen", "Kamtjatkahalvøen"],
+      "explanation": "Halvøen er opkaldt efter kimbrerne, et folk fra Jylland, som romerne kæmpede mod.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.37",
+      "difficulty": "expert",
+      "question": "På hvilken ø ligger Nordkap?",
+      "correct": "Magerøya",
+      "wrong": ["Senja", "Hinnøya", "Seiland"],
+      "explanation": "Nordkap er en stejl klippe på Magerøya. Øen er forbundet med fastlandet via en undersøisk tunnel.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.38",
+      "difficulty": "expert",
+      "question": "Hvilken ø øst for Madagaskar hører til Frankrig?",
+      "correct": "Réunion",
+      "wrong": ["Mauritius", "Zanzibar", "Sri Lanka"],
+      "explanation": "Réunion er et fransk oversøisk departement. På øen ligger den aktive vulkan Piton de la Fournaise.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.oceans-islands.expert.39",
+      "difficulty": "expert",
+      "question": "Hvilket hav ligger ved Ruslands nordvestkyst, syd for Kolahalvøen?",
+      "correct": "Det Hvide Hav",
+      "wrong": ["Karahavet", "Laptevhavet", "Det Østsibiriske Hav"],
+      "explanation": "Det Hvide Hav er næsten helt omgivet af russisk land. Havnebyen Arkhangelsk ligger ved det.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    }
+  ]
+}

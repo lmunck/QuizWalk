@@ -11,6 +11,7 @@ import {
   repeatsExisting,
   writtenQuestionProblem,
   type PoolRef,
+  type QuizLang,
   type WrittenQuestion,
 } from '@qualk/shared';
 
@@ -84,19 +85,26 @@ export function applyVerdicts(questions: WrittenQuestion[], res: Verdicts) {
 
 /**
  * Whether an article states an answer, roughly: every number in the answer is in the article,
- * or, for an answer without numbers in an English article, one of its longer words is (or a
- * word starting the same way: "castles" finds "castle"). Rough on purpose, so it only drops
- * questions the checker would fail anyway. In other languages the answer is a translation, so
- * only numbers are compared.
+ * or, for an answer without numbers in the questions' own language, one of its longer words is
+ * (or a word starting the same way: "castles" finds "castle"). Rough on purpose, so it only
+ * drops questions the checker would fail anyway. When the article is in another language than
+ * the questions, the answer is a translation, so only numbers are compared.
  */
-export function answerInArticle(answer: string, text: string, lang: string): boolean {
+export function answerInArticle(
+  answer: string,
+  text: string,
+  lang: string,
+  quizLang: QuizLang = 'en',
+): boolean {
   const a = normaliseText(answer);
   const numbers = a.match(/\d+/g) ?? [];
   if (numbers.length > 0) {
-    const inText = new Set(text.match(/\d+/g) ?? []);
-    return numbers.every((n) => inText.has(n));
+    // "1.200" in a Danish answer is 1200 in the text's digits too.
+    const digits = (s: string) => s.replace(/(\d)[.,](?=\d{3}\b)/g, '$1').match(/\d+/g) ?? [];
+    const inText = new Set(digits(text));
+    return digits(answer).every((n) => inText.has(n));
   }
-  if (lang !== 'en') return true;
+  if (lang !== quizLang) return true;
   const words = a.split(' ').filter((w) => w.length >= 4);
   if (words.length === 0) return true;
   const t = ` ${normaliseText(text)}`;
@@ -160,8 +168,9 @@ export function writeTrivia(
 }
 
 /**
- * About five questions about a place, only from its Wikipedia text. `existing` are the place's
- * questions so far (from Wikidata's facts), so none is repeated.
+ * About five questions about a place in a quiz language, only from its Wikipedia text
+ * (`place.lang` is the article's language). `existing` are the place's questions so far (from
+ * Wikidata's facts), so none is repeated.
  */
 export async function writePlace(
   llm: Llm,
@@ -169,14 +178,18 @@ export async function writePlace(
   place: { name: string; text: string; lang: string },
   count: number,
   existing: Pick<WrittenQuestion, 'question' | 'correct'>[] = [],
+  quizLang: QuizLang = 'en',
 ): Promise<WriteResult> {
   const res = await writeAndCheck(
     llm,
     models,
-    { prompt: placePrompt(place.name, place.text, place.lang, count), withDifficulty: true },
-    (qs) => placeCheckPrompt(place.name, place.text, qs),
+    {
+      prompt: placePrompt(place.name, place.text, place.lang, count, quizLang),
+      withDifficulty: true,
+    },
+    (qs) => placeCheckPrompt(place.name, place.text, qs, quizLang),
     existing,
-    (q) => answerInArticle(q.correct, place.text, place.lang),
+    (q) => answerInArticle(q.correct, place.text, place.lang, quizLang),
   );
   return { ...res, kept: res.kept.slice(0, count) };
 }

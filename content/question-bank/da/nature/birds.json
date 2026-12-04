@@ -1,0 +1,1219 @@
+{
+  "category": "nature",
+  "subcategory": "birds",
+  "lang": "da",
+  "questions": [
+    {
+      "id": "da.nature.birds.kids.01",
+      "difficulty": "kids",
+      "question": "Hos hvilken havefugl er hannen helt sort med et orangegult næb?",
+      "correct": "Solsort",
+      "wrong": ["Husskade", "Gråspurv", "Musvit"],
+      "explanation": "Hunnen er mørkebrun og ligner slet ikke hannen. Solsorten synger især tidligt om morgenen og i skumringen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.02",
+      "difficulty": "kids",
+      "question": "Hvilken fugl hamrer med næbbet på træstammer for at finde larver og lave rede?",
+      "correct": "Stor flagspætte",
+      "wrong": ["Gærdesmutte", "Ringdue", "Gøg"],
+      "explanation": "Spætten støtter sig til sin stive hale og har en meget lang tunge. Rederne laver den i et hul, den selv hakker i et træ.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.03",
+      "difficulty": "kids",
+      "question": "Hvilken fugl lægger sine æg i andre fugles reder og lader dem passe ungen?",
+      "correct": "Gøg",
+      "wrong": ["Ringdue", "Husskade", "Svale"],
+      "explanation": "Gøgen lægger ét æg i hver rede. Værtsfuglene fodrer ungen, selv om den bliver meget større end dem selv.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.04",
+      "difficulty": "kids",
+      "question": "Hvilken stor hvid fugl med røde ben og rødt næb bygger gerne sin rede oppe på et tag?",
+      "correct": "Hvid stork",
+      "wrong": ["Grå hejre", "Knopsvane", "Trane"],
+      "explanation": "Storken bygger en kæmpestor rede af grene, ofte på et tag eller en stolpe, og bruger den år efter år.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.05",
+      "difficulty": "kids",
+      "question": "Hvilken flyveudygtig fugl svømmer som en torpedo i havet ved Antarktis?",
+      "correct": "Pingvin",
+      "wrong": ["Albatros", "Lunde", "Skarv"],
+      "explanation": "Pingvinens vinger er blevet til stive luffer, som den »flyver« med under vandet. Næsten alle pingviner lever på den sydlige halvkugle.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.06",
+      "difficulty": "kids",
+      "question": "Hvilken fugl er den største i verden?",
+      "correct": "Struds",
+      "wrong": ["Kondor", "Pelikan", "Svane"],
+      "explanation": "En struds kan blive over to meter høj. Den lægger de største æg af alle nulevende fugle.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.07",
+      "difficulty": "kids",
+      "question": "Hvilken lille fugl kan svæve stille i luften og endda flyve baglæns?",
+      "correct": "Kolibri",
+      "wrong": ["Svale", "Gråspurv", "Husskade"],
+      "explanation": "Kolibriens vinger slår mange gange i sekundet, så man næsten ikke kan se dem. Kolibrier lever kun i Amerika.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.08",
+      "difficulty": "kids",
+      "question": "Hvilken stor hvid fugl med lang hals og orange næb ses ofte på danske søer og havne?",
+      "correct": "Knopsvane",
+      "wrong": ["Grågås", "Hvid stork", "Sølvmåge"],
+      "explanation": "Knoppen er den sorte bule øverst på næbbet. Svanen sejler gerne med vingerne løftet, når den vil virke truende.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.09",
+      "difficulty": "kids",
+      "question": "Hvilken fugl jager mest om natten og har store øjne, der sidder foran på hovedet?",
+      "correct": "Ugle",
+      "wrong": ["Skovskade", "Stær", "Sølvmåge"],
+      "explanation": "Uglen hører fantastisk godt og ser godt i halvmørke. Knogler og pels fra byttet gylper den op igen som små klumper, der kaldes gylp.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.10",
+      "difficulty": "kids",
+      "question": "Hos hvilken fugl har hannen en kæmpestor, farverig hale, som den kan folde ud som en vifte?",
+      "correct": "Påfugl",
+      "wrong": ["Fasan", "Papegøje", "Flamingo"],
+      "explanation": "Kun hannen har de lange, prangende fjer, som han bruger til at imponere hunnerne. Hunnen er brunlig og langt mere afdæmpet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.11",
+      "difficulty": "kids",
+      "question": "Hvad kalder man ungerne af en and?",
+      "correct": "Ællinger",
+      "wrong": ["Gæslinger", "Hvalpe", "Føl"],
+      "explanation": "Ællinger kan svømme og følge efter moren, kort efter at de er kommet ud af ægget.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.12",
+      "difficulty": "kids",
+      "question": "Hvad kaldes de bløde, bitte små fjer, der holder en fugl varm tæt ved kroppen?",
+      "correct": "Dun",
+      "wrong": ["Skæl", "Pels", "Hår"],
+      "explanation": "Dun er så let og isolerende, at vi bruger det i vinterjakker og dyner.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.13",
+      "difficulty": "kids",
+      "question": "Hvad kalder man fugle, der om efteråret flyver til varmere lande og kommer tilbage om foråret?",
+      "correct": "Trækfugle",
+      "wrong": ["Standfugle", "Rovfugle", "Havfugle"],
+      "explanation": "Storke og svaler er trækfugle. Standfugle som gråspurve og husskader bliver i Danmark hele året.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.14",
+      "difficulty": "kids",
+      "question": "Hvilke fugle bygger rede af mudder under tagudhæng og i stalde og flyver sydpå om efteråret?",
+      "correct": "Svaler",
+      "wrong": ["Spurve", "Duer", "Mejser"],
+      "explanation": "Svalerne fanger insekter i luften. De kommer tilbage til Danmark om foråret og bruger ofte den samme rede igen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.15",
+      "difficulty": "kids",
+      "question": "Hvilken kæmpe rovfugl kaldes »den flyvende dør« på grund af sit store vingefang?",
+      "correct": "Havørn",
+      "wrong": ["Musvåge", "Tårnfalk", "Spurvehøg"],
+      "explanation": "Vingefanget kan være over to meter. Havørnen lever mest af fisk og vandfugle og bor ved store søer og kyster.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.16",
+      "difficulty": "kids",
+      "question": "Hos hvilken fugl i byens søer og damme har hannen et skinnende grønt hoved?",
+      "correct": "Gråand",
+      "wrong": ["Grågås", "Knopsvane", "Blishøne"],
+      "explanation": "Hunnen er brunspættet og svær at få øje på, når hun ruger. Hannen kaldes en andrik.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.17",
+      "difficulty": "kids",
+      "question": "Hvilken fugl har en stor hudpose under næbbet, som den bruger til at fange fisk?",
+      "correct": "Pelikan",
+      "wrong": ["Flamingo", "Skarv", "Tukan"],
+      "explanation": "Posen kan rumme mange liter vand. Pelikanen skubber vandet ud igen og sluger fiskene.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.18",
+      "difficulty": "kids",
+      "question": "Hvilken lyserød fugl med lange, tynde ben står ofte på ét ben i vandet?",
+      "correct": "Flamingo",
+      "wrong": ["Tukan", "Papegøje", "Pingvin"],
+      "explanation": "Næbbet er bøjet, og med det sier flamingoen små krebsdyr og alger fra vandet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.19",
+      "difficulty": "kids",
+      "question": "Hvilken fugl i Sydamerikas regnskov har et enormt, farverigt næb?",
+      "correct": "Tukan",
+      "wrong": ["Kolibri", "Pingvin", "Grå hejre"],
+      "explanation": "Næbbet er stort, men let, fordi det indeni er luftigt som en svamp. Tukanen bruger det til at nå frugter ude på tynde grene.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.20",
+      "difficulty": "kids",
+      "question": "Hvilke farverige fugle kan lære at efterligne menneskers tale?",
+      "correct": "Papegøjer",
+      "wrong": ["Duer", "Svaner", "Ørne"],
+      "explanation": "Papegøjer lever mest i varme lande. Nogle store arter kan blive over 50 år gamle.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.21",
+      "difficulty": "kids",
+      "question": "Hvilken lille flyveudygtig fugl er symbol for New Zealand?",
+      "correct": "Kiwi",
+      "wrong": ["Emu", "Struds", "Pingvin"],
+      "explanation": "Kiwien er mest aktiv om natten og finder orme i jorden med sit lange næb. Den lægger et kæmpestort æg i forhold til sin størrelse.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.22",
+      "difficulty": "kids",
+      "question": "Hvilken stor fugl står stille ved vandkanten på lange ben og fanger fisk og frøer?",
+      "correct": "Grå hejre",
+      "wrong": ["Svane", "Skarv", "Sølvmåge"],
+      "explanation": "Hejren venter helt stille og stikker pludselig næbbet frem. Den bygger rede højt oppe i træerne, ofte mange sammen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.23",
+      "difficulty": "kids",
+      "question": "Hvilken sort fugl dykker efter fisk og sidder bagefter ofte med udbredte vinger for at tørre dem?",
+      "correct": "Skarv",
+      "wrong": ["Grågås", "Sølvmåge", "Stær"],
+      "explanation": "Skarvens fjer er ikke helt vandtætte og bliver våde, når den dykker. Så flyder den dårligere og kommer lettere ned efter fiskene.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.24",
+      "difficulty": "kids",
+      "question": "Hvilken stor hvid-grå fugl stjæler ofte mad fra turister ved den danske kyst?",
+      "correct": "Sølvmåge",
+      "wrong": ["Edderfugl", "Knopsvane", "Skarv"],
+      "explanation": "Sølvmågen har sølvgrå ryg og gult næb med en rød plet. Den æder næsten alt, også affald.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.25",
+      "difficulty": "kids",
+      "question": "Hvilken sort-hvid havfugl har et farverigt, trekantet næb og yngler i store kolonier på Færøerne?",
+      "correct": "Lunde",
+      "wrong": ["Edderfugl", "Skarv", "Sølvmåge"],
+      "explanation": "Lunden kan bære mange små fisk på tværs i næbbet ad gangen. Efter yngletiden falder de farvestrålende plader på næbbet af.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.26",
+      "difficulty": "kids",
+      "question": "Hvilken hvid rovfugl lever i Arktis og jager især lemminger?",
+      "correct": "Sneugle",
+      "wrong": ["Musvåge", "Tårnfalk", "Duehøg"],
+      "explanation": "Sneuglen jager både dag og nat, for om sommeren er det næsten lyst hele døgnet i Arktis.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.27",
+      "difficulty": "kids",
+      "question": "Hvilken sort-hvid fugl med lang hale siges at stjæle blanke ting?",
+      "correct": "Husskade",
+      "wrong": ["Solsort", "Ravn", "Stær"],
+      "explanation": "At skader stjæler blanke ting, er en gammel tro, som forskere ikke har kunnet bekræfte. Skaden bygger en stor rede med et tag af grene.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.28",
+      "difficulty": "kids",
+      "question": "Hvilken lille fugl med blå isse og gult bryst kommer ofte på foderbrættet?",
+      "correct": "Blåmejse",
+      "wrong": ["Musvit", "Rødhals", "Gråspurv"],
+      "explanation": "Blåmejsen hænger gerne med hovedet nedad i grene og ved fedtkugler. Om vinteren overnatter den ofte i fuglekasser.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.29",
+      "difficulty": "kids",
+      "question": "Til hvilket kontinent flyver de danske storke om efteråret?",
+      "correct": "Afrika",
+      "wrong": ["Sydamerika", "Australien", "Nordamerika"],
+      "explanation": "Storkene undgår lange flyvninger over havet, fordi de svæver på varm, opstigende luft.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.30",
+      "difficulty": "kids",
+      "question": "Hvilke fugle flyver i et V, når de trækker sydpå om efteråret?",
+      "correct": "Gæs",
+      "wrong": ["Spurve", "Duer", "Mejser"],
+      "explanation": "I V-formation sparer fuglene kræfter, fordi de udnytter luften fra fuglene foran. Man kan høre gæssene kalde til hinanden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.31",
+      "difficulty": "kids",
+      "question": "Hvilken lille brun fugl med orange bryst og ansigt kommer tæt på, når man graver i haven?",
+      "correct": "Rødhals",
+      "wrong": ["Solsort", "Gråspurv", "Gærdesmutte"],
+      "explanation": "Rødhalsen kan blive meget tillidsfuld og følger gerne efter spaden for at få fat i orme og insekter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.32",
+      "difficulty": "kids",
+      "question": "Hvilken lille, skinnende blå fugl styrter sig i vandet fra en gren for at fange småfisk?",
+      "correct": "Isfugl",
+      "wrong": ["Blåmejse", "Gærdesmutte", "Stær"],
+      "explanation": "Isfuglen graver sin rede i et hul i en brink ved vandet. Den sidder ofte stille og venter, før den dykker.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.33",
+      "difficulty": "kids",
+      "question": "Hvilken lille brun fugl bor tæt på mennesker og hopper rundt efter krummer ved caféborde?",
+      "correct": "Gråspurv",
+      "wrong": ["Sølvmåge", "Svale", "Ringdue"],
+      "explanation": "Gråspurven bygger gerne rede under tagsten og i huller i mure. Hannen har en sort plet på strube og bryst.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.34",
+      "difficulty": "kids",
+      "question": "Hvad gør en fugl, når den sidder på sine æg for at holde dem varme, indtil ungerne klækkes?",
+      "correct": "Ruger",
+      "wrong": ["Svæver", "Trækker", "Dykker"],
+      "explanation": "Ofte skiftes hannen og hunnen til at ruge. Æggene skal holdes varme, ellers udvikler ungerne sig ikke.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.35",
+      "difficulty": "kids",
+      "question": "Hvilken fugl tegner man ofte hvid og med en olivengren i næbbet som symbol på fred?",
+      "correct": "Due",
+      "wrong": ["Svane", "Ørn", "Ugle"],
+      "explanation": "Duer findes over hele verden, og de lever ofte tæt på mennesker i byer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.36",
+      "difficulty": "kids",
+      "question": "Hvilken stor sort fugl med kraftigt næb kendes fra nordisk mytologi som Odins fugl?",
+      "correct": "Ravn",
+      "wrong": ["Skade", "Solsort", "Gøg"],
+      "explanation": "Odins to ravne hed Hugin og Munin og fløj ud over verden for at bringe ham nyt. Ravnen er Nordens største kragefugl.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.37",
+      "difficulty": "kids",
+      "question": "Hvilken fugl viser den grimme ælling sig at være i H.C. Andersens eventyr?",
+      "correct": "Svane",
+      "wrong": ["Gås", "Hejre", "Stork"],
+      "explanation": "Eventyret fortæller om en lille fugl, der bliver drillet, men som vokser op til at blive en smuk fugl. H.C. Andersen skrev det i 1843.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.38",
+      "difficulty": "kids",
+      "question": "Hvilken sort-hvid fugl med langt rødt næb åbner muslinger ved kysten?",
+      "correct": "Strandskade",
+      "wrong": ["Lappedykker", "Knopsvane", "Skarv"],
+      "explanation": "Strandskaden bryder muslingerne op med næbbet eller stikker det ned i sandet efter orme.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.39",
+      "difficulty": "kids",
+      "question": "Hvilken fugl har gult bryst med en sort stribe ned langs midten og kommer på foderbrættet?",
+      "correct": "Musvit",
+      "wrong": ["Rødhals", "Solsort", "Gråspurv"],
+      "explanation": "Musvitten er vores største mejse. Den holder af solsikkefrø og fedtkugler.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.kids.40",
+      "difficulty": "kids",
+      "question": "Hvilken flyveudygtig fugl boede engang på øen Mauritius og er uddød?",
+      "correct": "Dodo",
+      "wrong": ["Kiwi", "Emu", "Kondor"],
+      "explanation": "Dodoen blev udryddet i 1600-tallet, efter at mennesker og deres dyr kom til øen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.01",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes det, når tusindvis af stære flyver i store, svingende flokke over marsken ved Vadehavet?",
+      "correct": "Sort sol",
+      "wrong": ["Blå time", "Nordlys", "Midnatssol"],
+      "explanation": "Fænomenet ses især forår og efterår, hvor stære samles for at overnatte i tagrør. Fuglene flyver tæt og skifter retning sammen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.02",
+      "difficulty": "mixed",
+      "question": "Hvilken havfugl er kendt for sit bløde dun, som bruges til dyre dyner og jakker?",
+      "correct": "Edderfugl",
+      "wrong": ["Knopsvane", "Skarv", "Sølvmåge"],
+      "explanation": "Hunnen plukker dun fra sit eget bryst til reden. I Island samler man dunet fra rederne, når ungerne har forladt dem.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.03",
+      "difficulty": "mixed",
+      "question": "Hvor holder kejserpingvinens han ægget varmt gennem den antarktiske vinter?",
+      "correct": "På fødderne",
+      "wrong": ["I en snehule", "Under en vinge", "På ryggen"],
+      "explanation": "Ægget ligger på fødderne under en varm hudfold, mens hunnen er ude at fiske. Hannerne står tæt sammen i flok for at holde varmen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.04",
+      "difficulty": "mixed",
+      "question": "Hvorfor er flamingoer lyserøde?",
+      "correct": "Af farvestoffer i den mad, de spiser",
+      "wrong": [
+        "Af solens stråler på fjerene",
+        "Af mineraler i det vand, de står i",
+        "De klækkes lyserøde"
+      ],
+      "explanation": "Farvestofferne kommer fra alger og små krebsdyr. Flamingoungerne er grå og bliver først lyserøde, når de vokser op.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.05",
+      "difficulty": "mixed",
+      "question": "Hvilken fugl har det største vingefang af alle nulevende fugle?",
+      "correct": "Vandrealbatros",
+      "wrong": ["Havørn", "Svane", "Struds"],
+      "explanation": "Vingefanget kan være over tre meter. Albatrossen kan svæve over havet i lange perioder uden at slå med vingerne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.06",
+      "difficulty": "mixed",
+      "question": "Hvilken fugl, der også yngler i Danmark, trækker hvert år fra Arktis til Antarktis og tilbage igen?",
+      "correct": "Havterne",
+      "wrong": ["Hvid stork", "Trane", "Sølvmåge"],
+      "explanation": "Havternen flyver mange titusind kilometer om året og får meget dagslys, fordi den følger sommeren.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.07",
+      "difficulty": "mixed",
+      "question": "Hvilken fugl er den hurtigste i et styrtdyk?",
+      "correct": "Vandrefalk",
+      "wrong": ["Havørn", "Kongeørn", "Musvåge"],
+      "explanation": "Vandrefalken styrter sig mod andre fugle med flere hundrede km/t og slår dem i luften.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.08",
+      "difficulty": "mixed",
+      "question": "Hvilken rovfugl kendes let på sin lange, dybt kløftede hale?",
+      "correct": "Rød glente",
+      "wrong": ["Musvåge", "Duehøg", "Tårnfalk"],
+      "explanation": "Glenten svæver med den kløftede hale som ror. Den lever af ådsler, mus og andre små dyr.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.09",
+      "difficulty": "mixed",
+      "question": "Hvilken lille, rund og brun fugl med halen strittende i vejret har en overraskende kraftig, trillende sang?",
+      "correct": "Gærdesmutte",
+      "wrong": ["Rødhals", "Gråspurv", "Musvit"],
+      "explanation": "Gærdesmutten er lille, men sangen er så kraftig, at man kan høre den langt væk, også om vinteren.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.10",
+      "difficulty": "mixed",
+      "question": "Hvilken uanseelig brun fugl er berømt for sin smukke sang, der ofte lyder midt i mørket?",
+      "correct": "Nattergal",
+      "wrong": ["Stær", "Gøg", "Ringdue"],
+      "explanation": "Nattergalen overvintrer i Afrika. Den er med i et af H.C. Andersens eventyr om en kejser i Kina.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.11",
+      "difficulty": "mixed",
+      "question": "Hvilken fugl synger, mens den stiger lodret til vejrs over marker og enge?",
+      "correct": "Sanglærke",
+      "wrong": ["Nattergal", "Stær", "Rødhals"],
+      "explanation": "Sanglærken bygger rede på jorden i åbent land. Sangen kan vare i flere minutter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.12",
+      "difficulty": "mixed",
+      "question": "Hvilken flyveudygtig havfugl i Nordatlanten blev udryddet i 1800-tallet?",
+      "correct": "Gejrfugl",
+      "wrong": ["Lunde", "Alk", "Skarv"],
+      "explanation": "Gejrfuglen lignede en stor, sort-hvid alk, men kunne ikke flyve. Den blev jaget for kød, fjer og æg.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.13",
+      "difficulty": "mixed",
+      "question": "Hvilken fugl tilbringer næsten hele livet i luften og menes endda at sove, mens den flyver?",
+      "correct": "Mursejler",
+      "wrong": ["Landsvale", "Tårnfalk", "Stær"],
+      "explanation": "Mursejleren lander stort set kun, når den yngler. Den kommer sent til Danmark, først i begyndelsen af maj.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.14",
+      "difficulty": "mixed",
+      "question": "Hvilken lille rovfugl står stille i luften over marker og motorveje, mens den spejder efter mus?",
+      "correct": "Tårnfalk",
+      "wrong": ["Havørn", "Fiskeørn", "Spurvehøg"],
+      "explanation": "Falken holder hovedet helt stille, mens vingerne arbejder. Den bygger ikke selv rede, men bruger gamle kragereder, hulrum i bygninger og redekasser.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.15",
+      "difficulty": "mixed",
+      "question": "Hvor mange grader kan en ugle i alt dreje hovedet fra side til side?",
+      "correct": "Cirka 270 grader",
+      "wrong": ["Cirka 90 grader", "Cirka 180 grader", "Hele 360 grader"],
+      "explanation": "Uglens øjne sidder fast i øjenhulen, så den må dreje hele hovedet. Den har dobbelt så mange halshvirvler som et menneske.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.16",
+      "difficulty": "mixed",
+      "question": "Storke har næsten ingen stemme. Hvordan hilser de på hinanden ved reden?",
+      "correct": "De klaprer med næbbet",
+      "wrong": ["De slår med vingerne", "De stamper med fødderne", "De plukker i hinandens fjer"],
+      "explanation": "Klapren lyder som en hurtig trommehvirvel og kan høres langt væk. Storken kaster hovedet helt tilbage, mens den klaprer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.17",
+      "difficulty": "mixed",
+      "question": "Hvilken rovfugl styrter sig ned i vandet med fødderne forrest for at fange sit bytte?",
+      "correct": "Fiskeørn",
+      "wrong": ["Musvåge", "Duehøg", "Tårnfalk"],
+      "explanation": "Fiskeørnen lever næsten kun af fisk, og små pigge under fødderne hjælper den med at holde det glatte bytte. Om efteråret trækker den til Afrika.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.18",
+      "difficulty": "mixed",
+      "question": "Hvilken almindelig rovfugl sidder ofte på hegnspæle langs vejene og spejder ud over markerne?",
+      "correct": "Musvåge",
+      "wrong": ["Havørn", "Fiskeørn", "Vandrefalk"],
+      "explanation": "Musvågen lever mest af mus. Den svæver ofte i store cirkler og giver et kattelignende mjav fra sig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.19",
+      "difficulty": "mixed",
+      "question": "Hvilken kæmpestor grib svæver over Andesbjergene?",
+      "correct": "Kondor",
+      "wrong": ["Gåsegrib", "Lammegrib", "Munkegrib"],
+      "explanation": "Kondoren lever mest af ådsler og kan svæve i timevis på de varme luftstrømme.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.20",
+      "difficulty": "mixed",
+      "question": "Fra hvilket kontinent stammer kalkunen oprindeligt?",
+      "correct": "Nordamerika",
+      "wrong": ["Asien", "Afrika", "Europa"],
+      "explanation": "Kalkunen blev tæmmet i Mexico og kom til Europa, efter at spanierne var nået til Amerika.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.21",
+      "difficulty": "mixed",
+      "question": "Hvor mange tæer har en struds på hver fod?",
+      "correct": "To",
+      "wrong": ["Tre", "Fire", "Fem"],
+      "explanation": "Det er usædvanligt, for de fleste fugle har fire tæer. De to tæer hjælper strudsen med at løbe hurtigt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.22",
+      "difficulty": "mixed",
+      "question": "Hvilken fugl gemmer agern til vinteren og planter dermed mange nye egetræer?",
+      "correct": "Skovskade",
+      "wrong": ["Ringdue", "Stær", "Gøg"],
+      "explanation": "Skovskaden er en farverig kragefugl med en lyseblå, sortstribet plet på vingen. De agern, den glemmer, kan spire til nye træer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.23",
+      "difficulty": "mixed",
+      "question": "Hvad bruger en fugleunge til at bryde ægskallen indefra?",
+      "correct": "En lille hård pig på næbbet",
+      "wrong": ["Skarpe klør på tæerne", "Hårde knogler i vingerne", "En hård tunge"],
+      "explanation": "Pigen kaldes æggetanden og falder af kort efter klækningen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.24",
+      "difficulty": "mixed",
+      "question": "Hvad henter mange fugle fra en kirtel ved halen og fordeler på fjerene?",
+      "correct": "Olie",
+      "wrong": ["Spyt", "Sved", "Tårevæske"],
+      "explanation": "Kirtlen hedder gumpkirtlen. Fuglen fordeler olien med næbbet, og det gør fjerene vandafvisende og smidige.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.25",
+      "difficulty": "mixed",
+      "question": "Hvad kalder man det, når en fugl taber sine gamle fjer og får nye?",
+      "correct": "Fældning",
+      "wrong": ["Rugning", "Træk", "Spil"],
+      "explanation": "De fleste fugle fælder én eller to gange om året. Ænder mister alle flyvefjer på én gang og kan ikke flyve i nogle uger.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.26",
+      "difficulty": "mixed",
+      "question": "Hvilken nordamerikansk fugl fandtes engang i milliarder, men blev jaget, til den uddøde?",
+      "correct": "Vandredue",
+      "wrong": ["Kalkun", "Kondor", "Kolibri"],
+      "explanation": "Vandreduens flokke kunne formørke himlen i timevis. Den sidste døde i en zoologisk have i 1914.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.27",
+      "difficulty": "mixed",
+      "question": "Hvilken stor flyveudygtig fugl står på Australiens våbenskjold sammen med en kænguru?",
+      "correct": "Emu",
+      "wrong": ["Struds", "Kiwi", "Kasuar"],
+      "explanation": "Hos emuen er det hannen, der ruger æggene og passer ungerne i flere måneder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.28",
+      "difficulty": "mixed",
+      "question": "Hvilke fugle fra Ny Guinea er berømte for hannernes fantastiske fjerpragt og dans?",
+      "correct": "Paradisfugle",
+      "wrong": ["Tukaner", "Kolibrier", "Fasaner"],
+      "explanation": "Hannerne danser for hunnerne og viser deres lange fjer frem. Nogle arter rydder en dansescene på skovbunden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.29",
+      "difficulty": "mixed",
+      "question": "Hvilken fugl i granskoven kan åbne kogler, fordi de to halvdele af dens næb krydser hinanden?",
+      "correct": "Korsnæb",
+      "wrong": ["Dompap", "Bogfinke", "Gråspurv"],
+      "explanation": "Fuglen bruger det skæve næb som en brækstang til at vriste frøene ud af koglerne. Korsnæb kan yngle midt om vinteren, når der er mange kogler.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.30",
+      "difficulty": "mixed",
+      "question": "Hvilken ugle med hjerteformet, hvidt ansigt yngler gerne i kirketårne og lader?",
+      "correct": "Slørugle",
+      "wrong": ["Natugle", "Mosehornugle", "Spurveugle"],
+      "explanation": "Sløruglen hører så godt, at den kan fange mus i totalt mørke. Det hjerteformede ansigt leder lyden ind til ørerne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.31",
+      "difficulty": "mixed",
+      "question": "Hvilken stor, grå fugl med rød plet på issen er kendt for sin dans og sit høje, trompeterende kald?",
+      "correct": "Trane",
+      "wrong": ["Grå hejre", "Knopsvane", "Hvid stork"],
+      "explanation": "Tranerne flyver med strakt hals, i modsætning til hejrer, der trækker halsen ind.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.32",
+      "difficulty": "mixed",
+      "question": "Hvilken sort-hvid fugl med en tynd fjertop i nakken tumler i luften over fugtige enge om foråret?",
+      "correct": "Vibe",
+      "wrong": ["Husskade", "Strandskade", "Sølvmåge"],
+      "explanation": "Vibens rede er en lille fordybning på jorden. Fuglen kaster sig mod rovdyr, der kommer for tæt på reden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.33",
+      "difficulty": "mixed",
+      "question": "Hvilken glinsende sort fugl med hvidprikket vinterdragt kan efterligne alt fra mobiltelefoner til andre fugle?",
+      "correct": "Stær",
+      "wrong": ["Ringdue", "Gråspurv", "Rødhals"],
+      "explanation": "Stæren bygger rede i hulrum, f.eks. i fuglekasser. Om efteråret samles den i enorme flokke.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.34",
+      "difficulty": "mixed",
+      "question": "Fra hvilket land stammer den sorte svane?",
+      "correct": "Australien",
+      "wrong": ["Sydafrika", "Canada", "Kina"],
+      "explanation": "Europæerne troede længe, at alle svaner var hvide, indtil de så de sorte i Australien.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.35",
+      "difficulty": "mixed",
+      "question": "Hvilken vildgås er stamfader til vores tamgås?",
+      "correct": "Grågås",
+      "wrong": ["Bramgås", "Canadagås", "Blisgås"],
+      "explanation": "Grågåsen yngler i Danmark ved søer og moser. Tamgæs er avlet fra den gennem flere tusind år.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.36",
+      "difficulty": "mixed",
+      "question": "Hvilken lille fugl kan klatre med hovedet forrest ned ad en træstamme?",
+      "correct": "Spætmejse",
+      "wrong": ["Gærdesmutte", "Rødhals", "Musvit"],
+      "explanation": "Spætmejsen murer indgangen til sit redehul delvis til med mudder, så større fugle ikke kan komme ind.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.37",
+      "difficulty": "mixed",
+      "question": "Hvilken nordisk fugl bliver hvid om vinteren, så den er sværere at få øje på i sneen?",
+      "correct": "Rype",
+      "wrong": ["Agerhøne", "Fasan", "Ringdue"],
+      "explanation": "Om sommeren er ryperne brune og plettede. De lever i fjelde og på tundra, også på Grønland og Island.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.38",
+      "difficulty": "mixed",
+      "question": "Hvor lægger lunden sit ene æg?",
+      "correct": "I en hule i jorden",
+      "wrong": ["På en nøgen klippehylde", "I et træ", "I en rede af tagrør"],
+      "explanation": "Lunder yngler især på Island og Færøerne, hvor de græsklædte skrænter giver plads til hulerne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.39",
+      "difficulty": "mixed",
+      "question": "Hvad lever edderfuglene mest af i danske farvande?",
+      "correct": "Blåmuslinger",
+      "wrong": ["Småfisk", "Tang", "Plankton"],
+      "explanation": "Edderfuglen dykker efter muslinger og sluger dem hele. Skallerne bliver knust i den kraftige muskelmave.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.mixed.40",
+      "difficulty": "mixed",
+      "question": "Hvilken sort svømmefugl med hvid pande og hvidt næb har store lappede tæer?",
+      "correct": "Blishøne",
+      "wrong": ["Skarv", "Sortand", "Troldand"],
+      "explanation": "Den hvide plet på panden kaldes en blis. Blishønen hører til rikserne og er altså ikke en and.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.01",
+      "difficulty": "expert",
+      "question": "Hvilken beigegrå due med sort halsring har bredt sig til Danmark fra Sydøsteuropa i løbet af 1900-tallet?",
+      "correct": "Tyrkerdue",
+      "wrong": ["Ringdue", "Turteldue", "Huldue"],
+      "explanation": "Tyrkerduen holder til i byer og landsbyer tæt på mennesker og kan yngle flere gange om året.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.02",
+      "difficulty": "expert",
+      "question": "Hvilken svale graver sin rede i en tunnel i lodrette sand- og lerbrinker?",
+      "correct": "Digesvale",
+      "wrong": ["Landsvale", "Bysvale", "Mursejler"],
+      "explanation": "Den ses ofte ved sandgrave og kystklinter, hvor mange par yngler tæt sammen i kolonier.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.03",
+      "difficulty": "expert",
+      "question": "Hvilken rovfugl lever overvejende af larver og pupper fra insektbo, som den graver op af jorden?",
+      "correct": "Hvepsevåge",
+      "wrong": ["Musvåge", "Duehøg", "Kærhøg"],
+      "explanation": "Den har små, stive fjerskæl omkring øjnene, som beskytter mod stik fra de insekter, den angriber.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.04",
+      "difficulty": "expert",
+      "question": "Hvilken gås med hvidt ansigt og sort hals og bryst samles i store flokke i Vadehavets marsk?",
+      "correct": "Bramgås",
+      "wrong": ["Grågås", "Sædgås", "Kortnæbbet gås"],
+      "explanation": "Mange bramgæs yngler i Arktis, og flokkene lever af græs på marsken.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.05",
+      "difficulty": "expert",
+      "question": "Hos hvilken lille fugl bygger hannen flere kuppelformede reder, hvorefter hunnen vælger en af dem?",
+      "correct": "Gærdesmutte",
+      "wrong": ["Rødhals", "Musvit", "Solsort"],
+      "explanation": "Hunnen vælger en af de runde mosreder og fôrer den med fjer, før hun lægger æggene.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.06",
+      "difficulty": "expert",
+      "question": "Hvilken havfugl lægger sit ene, pæreformede æg direkte på en smal klippehylde uden rede?",
+      "correct": "Lomvie",
+      "wrong": ["Sølvmåge", "Skarv", "Edderfugl"],
+      "explanation": "Den spidse form menes at gøre ægget mere stabilt på den skrå klippe. Lomvierne står tæt sammen på hylderne, bl.a. på Island og Færøerne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.07",
+      "difficulty": "expert",
+      "question": "Hvad fodrer duer deres nyklækkede unger med de første dage?",
+      "correct": "En mælkeagtig væske fra kroen",
+      "wrong": ["Tørrede frø", "Små insekter", "Nektar fra blomster"],
+      "explanation": "Det kaldes kromælk, og både hannen og hunnen laver det. Også flamingoer og kejserpingvinens han kan lave en lignende væske.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.08",
+      "difficulty": "expert",
+      "question": "Hvilken fugl kan dykke dybest, til mere end 500 meters dybde?",
+      "correct": "Kejserpingvin",
+      "wrong": ["Kongepingvin", "Lomvie", "Islom"],
+      "explanation": "Den kan blive under vand i over 20 minutter. Kejserpingvinen fanger fisk og blæksprutter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.09",
+      "difficulty": "expert",
+      "question": "Hvilken hejrelignende fugl gemmer sig i tagrør og lader om foråret et dybt, drønende kald høre over lang afstand?",
+      "correct": "Rørdrum",
+      "wrong": ["Grå hejre", "Hvid stork", "Rørhøg"],
+      "explanation": "Fuglen står ofte helt stille med næbbet pegende lige op, så den ligner et strå i rørskoven.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.10",
+      "difficulty": "expert",
+      "question": "Hvilken natlevende fugl med stort gab er kendt for sin monotone, snurrende sang i skumringen på heden?",
+      "correct": "Natravn",
+      "wrong": ["Nattergal", "Slørugle", "Tornskade"],
+      "explanation": "Natravnen jager natsværmere og andre insekter i luften. Den yngler direkte på jorden på heder og i plantager.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.11",
+      "difficulty": "expert",
+      "question": "Hvilken meget lille nåleskovsfugl har en gul isse med sort kant og hænger i granernes grene?",
+      "correct": "Fuglekonge",
+      "wrong": ["Gulspurv", "Gærdesmutte", "Blåmejse"],
+      "explanation": "Fuglekongen bygger en dyb skålrede af mos og spindelvæv, som hænger under en grangren.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.12",
+      "difficulty": "expert",
+      "question": "Hvilken lille fugl spidder byttedyr på pigge og pigtråd som et forråd?",
+      "correct": "Tornskade",
+      "wrong": ["Skovskade", "Husskade", "Spætmejse"],
+      "explanation": "Den ligner en lille rovfugl, men er en sangfugl. Hannen har grå isse og rødbrun ryg.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.13",
+      "difficulty": "expert",
+      "question": "Hvilken svale har hvid overgump og bygger en næsten lukket rede af mudder under tagudhæng?",
+      "correct": "Bysvale",
+      "wrong": ["Landsvale", "Digesvale", "Mursejler"],
+      "explanation": "Bysvalen har kortere hale end landsvalen og hvide fjer helt ned over tæerne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.14",
+      "difficulty": "expert",
+      "question": "Hvilken lille alkefugl, kun lidt større end en stær, yngler i enorme kolonier i Nordvestgrønland?",
+      "correct": "Søkonge",
+      "wrong": ["Lunde", "Alk", "Lomvie"],
+      "explanation": "Søkongen æder små krebsdyr og bærer dem hjem i en pose i halsen til ungerne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.15",
+      "difficulty": "expert",
+      "question": "Hos hvilken lille dykand har hannen sort overkrop, hvide sider og en hængende fjertop i nakken?",
+      "correct": "Troldand",
+      "wrong": ["Taffeland", "Hvinand", "Bjergand"],
+      "explanation": "Troldanden dykker efter smådyr som muslinger og findes både på søer og i havne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.16",
+      "difficulty": "expert",
+      "question": "Hvilken stor sort-hvid and med rødt næb yngler ofte i gamle rævehuler og kaninhuller?",
+      "correct": "Gravand",
+      "wrong": ["Gråand", "Edderfugl", "Troldand"],
+      "explanation": "Gravanden har et rustbrunt bånd om brystet. Ungerne samles ofte i store børnehaver, passet af få voksne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.17",
+      "difficulty": "expert",
+      "question": "Hvilken rosabrun fugl med stor fjertop kommer nordfra til Danmark om vinteren og æder rønnebær?",
+      "correct": "Silkehale",
+      "wrong": ["Dompap", "Stær", "Gulspurv"],
+      "explanation": "Nogle år kommer silkehalerne i store flokke, når der er for lidt føde i det nordlige Skandinavien og Rusland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.18",
+      "difficulty": "expert",
+      "question": "Hvilken brunspættet vadefugl har et langt, nedadbøjet næb og et blødt, fløjtende kald over Vadehavet?",
+      "correct": "Storspove",
+      "wrong": ["Strandskade", "Vibe", "Klyde"],
+      "explanation": "Næbbet bruger den til at stikke dybt ned i mudder og sand efter orme og krebsdyr.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.19",
+      "difficulty": "expert",
+      "question": "Hvilken sort-hvid vadefugl har et opadbøjet næb, som den fejer fra side til side gennem vandet?",
+      "correct": "Klyde",
+      "wrong": ["Storspove", "Strandskade", "Vibe"],
+      "explanation": "Klyden lever i lavt vand i marsk og ved laguner, hvor den fanger små krebsdyr og larver.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.20",
+      "difficulty": "expert",
+      "question": "Hos hvilken vadefugl har hannerne en prangende fjerkrave i forårsdragten og samles på legepladser?",
+      "correct": "Brushane",
+      "wrong": ["Rødben", "Vibe", "Strandskade"],
+      "explanation": "Hannernes kraver varierer meget i farve og mønster. Efter yngletiden mister de de store kraver.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.21",
+      "difficulty": "expert",
+      "question": "Hvilken kæmpefugl fra Madagaskar er uddød og regnes for den tungeste fugl, der nogensinde har levet?",
+      "correct": "Elefantfugl",
+      "wrong": ["Dodo", "Gejrfugl", "Kasuar"],
+      "explanation": "Den kunne veje flere hundrede kilo og lagde de største æg, man kender fra nogen fugl.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.22",
+      "difficulty": "expert",
+      "question": "Kiwien har sine næsebor et usædvanligt sted for en fugl. Hvor?",
+      "correct": "Ude ved næbbets spids",
+      "wrong": ["Ved næbroden", "Midt på næbbet", "Oven på issen"],
+      "explanation": "Kiwien snuser sig frem til orme i jorden og har en langt bedre lugtesans end de fleste fugle.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.23",
+      "difficulty": "expert",
+      "question": "Hvilken stor, mørk fugl med hvid bug og rødt næb er meget sky og bygger rede højt i træer i dybe skove?",
+      "correct": "Sort stork",
+      "wrong": ["Hvid stork", "Grå hejre", "Trane"],
+      "explanation": "Den sorte stork holder sig langt fra mennesker og trækker, ligesom den hvide, til Afrika om efteråret.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.24",
+      "difficulty": "expert",
+      "question": "Hvad hedder fuglenes stemmeorgan, der sidder, hvor luftrøret deler sig til lungerne?",
+      "correct": "Syrinx",
+      "wrong": ["Kråse", "Kro", "Luftsæk"],
+      "explanation": "Med syrinx kan sangfugle lave to toner på én gang, fordi de to halvdele kan bruges hver for sig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.25",
+      "difficulty": "expert",
+      "question": "Hvilken ørn med befjerede ben ned til tæerne jager harer og ryper i de nordiske fjelde?",
+      "correct": "Kongeørn",
+      "wrong": ["Havørn", "Fiskeørn", "Vandrefalk"],
+      "explanation": "Kongeørnen yngler højt oppe på klippeskrænter eller i store træer og jager med stor fart over åbent land.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.26",
+      "difficulty": "expert",
+      "question": "Hvilken sangfugl kan gå på bunden af hurtigt løbende bække for at fange insektlarver?",
+      "correct": "Strømstær",
+      "wrong": ["Isfugl", "Gærdesmutte", "Hvid vipstjert"],
+      "explanation": "Strømstæren er Norges nationalfugl. Den har hvid strube og bryst og ses i Danmark mest om vinteren ved strømmende åer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.27",
+      "difficulty": "expert",
+      "question": "Hvilken havfugl i familie med albatrosserne spytter stinkende maveolie mod fjender og yngler på Færøerne?",
+      "correct": "Mallemuk",
+      "wrong": ["Lunde", "Skarv", "Tejst"],
+      "explanation": "Olien kommer fra fuglens mave og bruges både som føde til ungerne og til forsvar.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.28",
+      "difficulty": "expert",
+      "question": "Hvilken falk er den største i verden?",
+      "correct": "Jagtfalk",
+      "wrong": ["Vandrefalk", "Tårnfalk", "Lærkefalk"],
+      "explanation": "Jagtfalken lever i Arktis, bl.a. i Grønland, hvor den især jager ryper og havfugle.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.29",
+      "difficulty": "expert",
+      "question": "Hvilken sort kragefugl med nøgen, lys hud ved næbroden yngler i kolonier i høje træer?",
+      "correct": "Råge",
+      "wrong": ["Ravn", "Allike", "Skovskade"],
+      "explanation": "Rågerne bygger mange reder i de samme træer og søger føde i flok ude på markerne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.30",
+      "difficulty": "expert",
+      "question": "Hvilken stor, hvid fugl med gulligt hoved og sorte vingespidser styrtdykker efter fisk fra stor højde?",
+      "correct": "Havsule",
+      "wrong": ["Sølvmåge", "Skarv", "Lomvie"],
+      "explanation": "Havsulen rammer vandet med vingerne lagt helt tilbage. På Færøerne yngler den ved Mykines.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.31",
+      "difficulty": "expert",
+      "question": "Hvad gør mange kolibrier om natten for at spare energi?",
+      "correct": "De falder i en dvalelignende tilstand",
+      "wrong": [
+        "De flyver videre til nye blomster",
+        "De spiser nektar hele natten",
+        "De sover tæt sammen i flok"
+      ],
+      "explanation": "Kropstemperaturen og stofskiftet falder kraftigt, til de varmer op igen om morgenen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.32",
+      "difficulty": "expert",
+      "question": "Hvordan sidder tæerne på papegøjer og spætter?",
+      "correct": "To peger fremad og to bagud",
+      "wrong": [
+        "Tre peger fremad og én bagud",
+        "Alle fire peger fremad",
+        "De har svømmehud mellem tæerne"
+      ],
+      "explanation": "Det giver et sikkert greb, så fuglene kan klamre sig til grene og træstammer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.33",
+      "difficulty": "expert",
+      "question": "Hvilke havfugle jager andre fugle, indtil de slipper eller kaster deres fangst op?",
+      "correct": "Kjover",
+      "wrong": ["Lunder", "Skarver", "Alke"],
+      "explanation": "Kjoverne lever bl.a. af fisk, som de på den måde tager fra måger og terner.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.34",
+      "difficulty": "expert",
+      "question": "Hvilken rovfugl flyver lavt over moser og søbredder med let hævede vinger og jager fugle, frøer og mus?",
+      "correct": "Rørhøg",
+      "wrong": ["Musvåge", "Tårnfalk", "Fiskeørn"],
+      "explanation": "Rørhøgen bygger sin rede inde i rørskoven. Hannen og hunnen ser meget forskellige ud.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.35",
+      "difficulty": "expert",
+      "question": "Hvilken måge er helt hvid som voksen, har sorte ben og lever højt mod nord i Arktis?",
+      "correct": "Ismåge",
+      "wrong": ["Sølvmåge", "Hættemåge", "Svartbag"],
+      "explanation": "Ismågen holder sig tæt på pakisen og æder bl.a. rester af sæler, som isbjørne har fanget.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.36",
+      "difficulty": "expert",
+      "question": "Hvilken måge er verdens største?",
+      "correct": "Svartbag",
+      "wrong": ["Sølvmåge", "Hættemåge", "Stormmåge"],
+      "explanation": "Svartbagen har sort ryg og yngler på øer og klipper. Den tager også æg og unger fra andre fugle.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.37",
+      "difficulty": "expert",
+      "question": "Hvilken luftakrobat kan vende alle fire tæer fremad, så den kan klamre sig til lodrette vægge?",
+      "correct": "Mursejler",
+      "wrong": ["Landsvale", "Stær", "Tårnfalk"],
+      "explanation": "Mursejleren har meget korte ben og kan næsten ikke gå. Den bruger tæerne til at hænge på væggen ved reden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.38",
+      "difficulty": "expert",
+      "question": "Hvilken fugl med plettet bryst smadrer snegle mod en sten, som den bruger som ambolt?",
+      "correct": "Sangdrossel",
+      "wrong": ["Rødhals", "Gråspurv", "Gærdesmutte"],
+      "explanation": "Man kan finde stenen omgivet af knuste sneglehuse. Sangdroslen synger ofte fra toppen af høje træer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.39",
+      "difficulty": "expert",
+      "question": "Hvilken sort alkefugl med store hvide vingeplader har røde fødder og yngler i klippehuller i Nordatlanten?",
+      "correct": "Tejst",
+      "wrong": ["Lunde", "Lomvie", "Alk"],
+      "explanation": "Tejsten har også rød mundhule, som den viser frem under sit frieri.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.birds.expert.40",
+      "difficulty": "expert",
+      "question": "Hvilken vadefugl laver en brummende, mekrende lyd med halefjerene, når den styrtdykker over engen om foråret?",
+      "correct": "Dobbeltbekkasin",
+      "wrong": ["Vibe", "Storspove", "Klyde"],
+      "explanation": "Lyden opstår, når luften strømmer forbi de stive, yderste halefjer under det stejle dyk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    }
+  ]
+}

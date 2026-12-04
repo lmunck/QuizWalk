@@ -1,13 +1,17 @@
 /**
  * Importing the Claude-written seed bank (decided 2026-11-28): reviewed JSON files in
- * content/question-bank/<category>/<subcategory>.json, run by scripts/import-question-bank.ts.
+ * content/question-bank/<category>/<subcategory>.json, and the Danish bank (2026-11-30) in
+ * content/question-bank/da/, whose files say `"lang": "da"`. Run by
+ * scripts/import-question-bank.ts.
  * The files use their own category and subcategory ids, mapped here onto the live taxonomy in
  * shared/src/categories.ts. Idempotent: each file's ids are the document ids, and a re-import
  * updates the text but never the stats, `rand` or status.
  */
 import {
+  DEFAULT_QUIZ_LANG,
   DIFFICULTIES,
   EMPTY_STATS,
+  isQuizLang,
   normaliseText,
   parsePoolKey,
   poolKey,
@@ -16,6 +20,7 @@ import {
   type BankQuestionDoc,
   type Difficulty,
   type PoolRef,
+  type QuizLang,
   type Rng,
   type TriviaCategoryId,
 } from '@qualk/shared';
@@ -147,11 +152,19 @@ export interface ImportQuestion {
 export interface ImportFile {
   category: string;
   subcategory: string;
+  /** Missing in the English files. */
+  lang?: string;
   questions: ImportQuestion[];
 }
 
 /** The live pool for a file and difficulty, or why there is none. */
-export function mapPool(file: { category: string; subcategory: string }, difficulty: string) {
+export function mapPool(
+  file: { category: string; subcategory: string; lang?: string },
+  difficulty: string,
+) {
+  const fileLang: QuizLang | undefined =
+    file.lang === undefined ? DEFAULT_QUIZ_LANG : isQuizLang(file.lang) ? file.lang : undefined;
+  if (!fileLang) return { problem: `unknown language ${file.lang}` } as const;
   const category = IMPORT_CATEGORIES[file.category];
   if (!category) return { problem: `unknown category ${file.category}` } as const;
   const subcategory = IMPORT_SUBCATEGORIES[file.category]?.[file.subcategory];
@@ -159,7 +172,8 @@ export function mapPool(file: { category: string; subcategory: string }, difficu
   if (!DIFFICULTIES.includes(difficulty as Difficulty)) {
     return { problem: `unknown difficulty ${difficulty}` } as const;
   }
-  const pool = parsePoolKey(`${category}.${subcategory}.${difficulty}`);
+  const prefix = fileLang === DEFAULT_QUIZ_LANG ? '' : `${fileLang}.`;
+  const pool = parsePoolKey(`${prefix}${category}.${subcategory}.${difficulty}`);
   return pool ? ({ pool } as const) : ({ problem: 'no such pool' } as const);
 }
 
@@ -232,14 +246,22 @@ export async function importBank(
 
   const snap = await db
     .collection(BANK)
-    .select('question', 'correct', 'category', 'subcategory', 'difficulty')
+    .select('lang', 'question', 'correct', 'category', 'subcategory', 'difficulty')
     .get();
-  const existing: Existing[] = snap.docs.map((d) => ({
-    id: d.id,
-    question: String(d.get('question') ?? ''),
-    correct: String(d.get('correct') ?? ''),
-    pool: `${d.get('category')}.${d.get('subcategory')}.${d.get('difficulty')}`,
-  }));
+  const existing: Existing[] = snap.docs.map((d) => {
+    const lang = isQuizLang(d.get('lang')) ? (d.get('lang') as QuizLang) : DEFAULT_QUIZ_LANG;
+    return {
+      id: d.id,
+      question: String(d.get('question') ?? ''),
+      correct: String(d.get('correct') ?? ''),
+      pool: poolKey({
+        category: d.get('category'),
+        subcategory: String(d.get('subcategory')),
+        difficulty: d.get('difficulty'),
+        lang,
+      }),
+    };
+  });
   const ids = new Set(existing.map((e) => e.id));
   const texts = new Map(existing.map((e) => [normaliseText(e.question), e.id]));
   const byPool = new Map<string, Existing[]>();
@@ -279,6 +301,7 @@ export async function importBank(
 
       const content = {
         kind: 'trivia',
+        lang: pool.lang ?? DEFAULT_QUIZ_LANG,
         category: pool.category,
         subcategory: pool.subcategory,
         difficulty: pool.difficulty,

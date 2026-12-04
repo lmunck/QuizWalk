@@ -1,0 +1,1227 @@
+{
+  "category": "nature",
+  "subcategory": "mammals",
+  "lang": "da",
+  "questions": [
+    {
+      "id": "da.nature.mammals.kids.01",
+      "difficulty": "kids",
+      "question": "Hvilket dyr har pigge og krøller sig sammen til en kugle, når det bliver bange?",
+      "correct": "Pindsvin",
+      "wrong": ["Egern", "Grævling", "Muldvarp"],
+      "explanation": "Pindsvinet har tusindvis af pigge. Om vinteren sover det i hi under en bunke blade eller grene.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.02",
+      "difficulty": "kids",
+      "question": "Hvilket landdyr er det største og tungeste i verden?",
+      "correct": "Elefant",
+      "wrong": ["Næsehorn", "Flodhest", "Giraf"],
+      "explanation": "Den afrikanske elefant er størst. En stor elefanthan kan veje flere ton og skal bruge meget mad hver dag.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.03",
+      "difficulty": "kids",
+      "question": "Hvilket dyr er det højeste i verden?",
+      "correct": "Giraf",
+      "wrong": ["Elefant", "Kamel", "Elg"],
+      "explanation": "Giraffen kan blive over fem meter høj og æder blade højt oppe i træerne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.04",
+      "difficulty": "kids",
+      "question": "Hvilket landdyr løber hurtigst?",
+      "correct": "Gepard",
+      "wrong": ["Løve", "Zebra", "Tiger"],
+      "explanation": "Geparden kan løbe omkring 100 km/t, men kun i korte stræk, før den må hvile.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.05",
+      "difficulty": "kids",
+      "question": "Hvilket dyr fælder træer og bygger dæmninger i åer?",
+      "correct": "Bæver",
+      "wrong": ["Odder", "Rotte", "Egern"],
+      "explanation": "Bæveren er en stor gnaver med skarpe fortænder. Den forsvandt fra Danmark for mange år siden, men er kommet tilbage til Jylland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.06",
+      "difficulty": "kids",
+      "question": "Hvad kaldes en hunhest?",
+      "correct": "Hoppe",
+      "wrong": ["Hingst", "Vallak", "Føl"],
+      "explanation": "Hoppens unge kaldes et føl, og hanhesten kaldes en hingst.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.07",
+      "difficulty": "kids",
+      "question": "Hvilket dyr kaldes Mikkel i fabler og eventyr og har rød pels og busket hale?",
+      "correct": "Ræv",
+      "wrong": ["Ulv", "Grævling", "Hare"],
+      "explanation": "Ræven bor i en grav under jorden og jager mus og andre små dyr. Den kan også leve i haver og byer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.08",
+      "difficulty": "kids",
+      "question": "Hvilket dyr samler nødder og gemmer dem til vinteren?",
+      "correct": "Egern",
+      "wrong": ["Pindsvin", "Ræv", "Rådyr"],
+      "explanation": "Egernet graver sine gemmer ned i jorden. Dem, det glemmer, kan vokse op til nye træer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.09",
+      "difficulty": "kids",
+      "question": "Hvilket pattedyr er det eneste, der virkelig kan flyve?",
+      "correct": "Flagermus",
+      "wrong": ["Egern", "Mus", "Rotte"],
+      "explanation": "Flagermusens vinger er en tynd flyvehud, der er spændt ud mellem de lange fingre.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.10",
+      "difficulty": "kids",
+      "question": "Hvilket australsk dyr hopper rundt og bærer sin unge i en pung på maven?",
+      "correct": "Kænguru",
+      "wrong": ["Zebra", "Løve", "Panda"],
+      "explanation": "Kænguruens unge er helt lille, når den fødes, og kravler selv op i morens pung. Dér drikker den mælk og vokser sig stor.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.11",
+      "difficulty": "kids",
+      "question": "Hvilket dyr graver gange under jorden og skubber små jordhøje op i græsplænen?",
+      "correct": "Muldvarp",
+      "wrong": ["Pindsvin", "Egern", "Hare"],
+      "explanation": "Muldvarpen ser dårligt, men har en fin følesans og kraftige forpoter, som den graver med.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.12",
+      "difficulty": "kids",
+      "question": "Hvilket australsk dyr sover det meste af dagen og spiser blade fra eukalyptus?",
+      "correct": "Koala",
+      "wrong": ["Kænguru", "Næbdyr", "Tasmansk djævel"],
+      "explanation": "Eukalyptusblade giver ikke meget energi, så koalaen sparer på kræfterne og sover næsten hele dagen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.13",
+      "difficulty": "kids",
+      "question": "Hvilken stor afrikansk kat lever i flok, hvor hannen har manke?",
+      "correct": "Løve",
+      "wrong": ["Leopard", "Gepard", "Tiger"],
+      "explanation": "Løver sover mange timer hver dag. Hannens manke får ham til at se større ud, når han skal imponere eller kæmpe.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.14",
+      "difficulty": "kids",
+      "question": "Hvad kalder man ungen af en hund?",
+      "correct": "Hvalp",
+      "wrong": ["Killing", "Føl", "Lam"],
+      "explanation": "Hvalpe fødes blinde og døve og drikker mælk hos moren. De åbner først øjnene efter et par uger.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.15",
+      "difficulty": "kids",
+      "question": "Hvor mange pukler har en dromedar?",
+      "correct": "Én",
+      "wrong": ["To", "Tre", "Ingen"],
+      "explanation": "Dromedaren har én pukkel, mens den baktriske kamel har to. Begge er kameler, der kan klare sig i ørkener.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.16",
+      "difficulty": "kids",
+      "question": "Hvilket sort-hvidt dyr fra Kina spiser næsten kun bambus?",
+      "correct": "Panda",
+      "wrong": ["Koala", "Zebra", "Skunk"],
+      "explanation": "Pandaen spiser mange kilo bambus hver dag og bruger det meste af sin vågne tid på at spise.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.17",
+      "difficulty": "kids",
+      "question": "Hvilket stort dyr har et eller to horn på snuden?",
+      "correct": "Næsehorn",
+      "wrong": ["Flodhest", "Elefant", "Bøffel"],
+      "explanation": "Næsehorn ser dårligt, men hører og lugter godt. De lever alene eller i små grupper.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.18",
+      "difficulty": "kids",
+      "question": "Hvilket stort afrikansk dyr tilbringer dagen i vand og går på land for at græsse om natten?",
+      "correct": "Flodhest",
+      "wrong": ["Elefant", "Næsehorn", "Gnu"],
+      "explanation": "Flodhesten er tyk og tung, men kan holde vejret under vand i flere minutter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.19",
+      "difficulty": "kids",
+      "question": "Hvilket nordamerikansk dyr forsvarer sig ved at sprøjte en ildelugtende væske?",
+      "correct": "Skunk",
+      "wrong": ["Bæver", "Vaskebjørn", "Prærieulv"],
+      "explanation": "Skunken varsler først med sine sorte og hvide striber. Hvis det ikke hjælper, sprøjter den.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.20",
+      "difficulty": "kids",
+      "question": "Hvilket hjortedyr er Europas største og har et gevir som en kæmpe skovl?",
+      "correct": "Elg",
+      "wrong": ["Krondyr", "Dådyr", "Rensdyr"],
+      "explanation": "Elgen lever i skovene i Sverige og Norge og er en god svømmer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.21",
+      "difficulty": "kids",
+      "question": "Hvilket dyr trækker julemandens slæde?",
+      "correct": "Rensdyr",
+      "wrong": ["Elg", "Hest", "Ulv"],
+      "explanation": "Rensdyr lever på tundraen i det nordlige Skandinavien. Samerne holder tamme rensdyr i store flokke.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.22",
+      "difficulty": "kids",
+      "question": "Hvilket stort, vildt rovdyr ligner en hund, lever i flok og hyler?",
+      "correct": "Ulv",
+      "wrong": ["Ræv", "Grævling", "Odder"],
+      "explanation": "En ulveflok består som regel af forældrene og deres unger. Ulvene taler sammen med hyl.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.23",
+      "difficulty": "kids",
+      "question": "Hvilket dansk dyr har et sort-hvidt stribet hoved og bor i en stor hule under jorden?",
+      "correct": "Grævling",
+      "wrong": ["Ræv", "Odder", "Pindsvin"],
+      "explanation": "Grævlingen bor i en grav med mange gange og går på jagt i skumringen. Den spiser både regnorme, frugt og små dyr.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.24",
+      "difficulty": "kids",
+      "question": "Hvilket dansk rovdyr med glat pels er en dygtig svømmer og spiser mest fisk?",
+      "correct": "Odder",
+      "wrong": ["Bæver", "Egern", "Pindsvin"],
+      "explanation": "Odderen har svømmehud mellem tæerne og en meget tæt pels, der holder huden tør under vandet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.25",
+      "difficulty": "kids",
+      "question": "Hvilket hjortedyr har hvide pletter i sommerpelsen og et gevir som skovle?",
+      "correct": "Dådyr",
+      "wrong": ["Rådyr", "Krondyr", "Elg"],
+      "explanation": "Dådyret lever vildt i mange danske skove og kan ses i f.eks. Dyrehaven nord for København.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.26",
+      "difficulty": "kids",
+      "question": "Hvilket husdyr æder græs og tygger maden to gange?",
+      "correct": "Ko",
+      "wrong": ["Gris", "Hest", "Hund"],
+      "explanation": "Koen sluger græsset, gylper det op igen og tygger det en gang til. Det kaldes at tygge drøv.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.27",
+      "difficulty": "kids",
+      "question": "Hvilket lille kæledyr har kindposer og elsker at løbe i et hjul?",
+      "correct": "Hamster",
+      "wrong": ["Marsvin", "Kanin", "Rotte"],
+      "explanation": "Hamstere fylder kindposerne med mad og bærer den hjem til hulen. De er mest aktive om natten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.28",
+      "difficulty": "kids",
+      "question": "Hvilket kæledyr har lange ører og kraftige bagben til at hoppe?",
+      "correct": "Kanin",
+      "wrong": ["Marsvin", "Hamster", "Rotte"],
+      "explanation": "Kaniner graver huler i naturen og lever i store grupper. Tamkaninen stammer fra den vilde kanin.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.29",
+      "difficulty": "kids",
+      "question": "Hvad opbevarer en kamel i sin pukkel?",
+      "correct": "Fedt",
+      "wrong": ["Vand", "Luft", "Sand"],
+      "explanation": "Puklen er fyldt med fedt, som kamelen kan leve af, når der ikke er mad. Kamelen kan også drikke meget vand på én gang.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.30",
+      "difficulty": "kids",
+      "question": "Hvilket langsomt dyr fra Sydamerika hænger i træerne og sover det meste af dagen?",
+      "correct": "Dovendyr",
+      "wrong": ["Jaguar", "Lama", "Tapir"],
+      "explanation": "Dovendyret bevæger sig langsomt for at spare på kræfterne. Der kan vokse alger i dets pels, så den ser lidt grøn ud.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.31",
+      "difficulty": "kids",
+      "question": "Hvilken abe er den største i verden?",
+      "correct": "Gorilla",
+      "wrong": ["Chimpanse", "Orangutang", "Bavian"],
+      "explanation": "Gorillaen lever i Afrika i små grupper og spiser mest planter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.32",
+      "difficulty": "kids",
+      "question": "Hvad kaldes en ung ged?",
+      "correct": "Kid",
+      "wrong": ["Lam", "Kalv", "Føl"],
+      "explanation": "Små kid er meget legesyge og klatrer gerne på alt, de kan komme op på.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.33",
+      "difficulty": "kids",
+      "question": "Hvilken abe med langt rødbrunt hår tilbringer det meste af livet oppe i regnskovens træer?",
+      "correct": "Orangutang",
+      "wrong": ["Gorilla", "Chimpanse", "Bavian"],
+      "explanation": "Orangutangen har meget lange arme og klatrer rundt i trætoppene.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.34",
+      "difficulty": "kids",
+      "question": "Hvad kaldes dyr, der kun spiser planter?",
+      "correct": "Planteædere",
+      "wrong": ["Kødædere", "Altædere", "Insektædere"],
+      "explanation": "Ko, hest og kanin er planteædere. Ulv og kat spiser kød, og altædere som grævlingen spiser begge dele.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.35",
+      "difficulty": "kids",
+      "question": "Hvilket husdyr har mennesket holdt allerlængst?",
+      "correct": "Hund",
+      "wrong": ["Kat", "Ko", "Hest"],
+      "explanation": "Hunde har fulgt mennesker i mange tusinde år og har hjulpet med jagt og vagt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.36",
+      "difficulty": "kids",
+      "question": "Hvilket sydamerikansk dyr ligner en lille kamel uden pukkel og kan spytte?",
+      "correct": "Lama",
+      "wrong": ["Tapir", "Jaguar", "Dovendyr"],
+      "explanation": "Lamaer lever i Andesbjergene og bruges til at bære læs. De kan spytte, når de er sure.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.37",
+      "difficulty": "kids",
+      "question": "Hvilken stribet kat lever i Asien?",
+      "correct": "Tiger",
+      "wrong": ["Løve", "Gepard", "Puma"],
+      "explanation": "Tigeren lever alene og jager mest i skumringen og om natten. Den er glad for vand og svømmer godt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.38",
+      "difficulty": "kids",
+      "question": "Hvad sker der med hjortens gevir hvert år?",
+      "correct": "Det falder af, og et nyt vokser frem",
+      "wrong": [
+        "Det bliver ved med at vokse hele livet",
+        "Det bliver hvidt og blødt om vinteren",
+        "Det bliver slidt ned og bliver kortere"
+      ],
+      "explanation": "Et nyt gevir vokser frem på få måneder. Hos en ung hjort bliver det nye gevir ofte større end det gamle.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.39",
+      "difficulty": "kids",
+      "question": "Hvilket kraftigt dyr med lang pels og horn lever på Grønlands tundra?",
+      "correct": "Moskusokse",
+      "wrong": ["Elg", "Bison", "Bøffel"],
+      "explanation": "Når moskusokserne bliver truet, stiller de sig i en rundkreds med ungerne i midten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.kids.40",
+      "difficulty": "kids",
+      "question": "Hvilket dyr har en lang snabel?",
+      "correct": "Elefant",
+      "wrong": ["Næsehorn", "Flodhest", "Giraf"],
+      "explanation": "Elefantens snabel er en næse og overlæbe, der er vokset sammen. Den bruger den som hånd, vandslange og snorkel.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.01",
+      "difficulty": "mixed",
+      "question": "Hvilken kat er den største i verden?",
+      "correct": "Tiger",
+      "wrong": ["Løve", "Leopard", "Jaguar"],
+      "explanation": "Tigeren er en anelse større end løven. De største tigerhanner kan veje over 200 kg.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.02",
+      "difficulty": "mixed",
+      "question": "Hvor mange halshvirvler har en giraf, ligesom de fleste andre pattedyr?",
+      "correct": "Syv",
+      "wrong": ["Tre", "Tolv", "Tyve"],
+      "explanation": "Giraffens halshvirvler er bare meget lange. Også mennesket og musen har syv.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.03",
+      "difficulty": "mixed",
+      "question": "Hvilket australsk pattedyr lægger æg?",
+      "correct": "Næbdyr",
+      "wrong": ["Vombat", "Koala", "Tasmansk djævel"],
+      "explanation": "Næbdyret lever i åer og søer. Ungerne kommer ud af æg, men slikker bagefter mælk fra morens hud, for hun har ingen patter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.04",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes egernets rede af kviste oppe i træet?",
+      "correct": "Kobel",
+      "wrong": ["Grav", "Hi", "Hytte"],
+      "explanation": "Koblen er rund og tætbygget med et lille hul i siden. Egernet har ofte flere kobler og skifter mellem dem.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.05",
+      "difficulty": "mixed",
+      "question": "Hvilken dansk hesterace er kendt for sin plettede pels?",
+      "correct": "Knabstrupper",
+      "wrong": ["Frederiksborger", "Jysk hest", "Dansk varmblod"],
+      "explanation": "Knabstrupperen er opkaldt efter Knabstrup på Vestsjælland. Den kan være plettet som en leopard og kendes fra cirkus.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.06",
+      "difficulty": "mixed",
+      "question": "Hvad blev den jyske hest oprindeligt brugt til?",
+      "correct": "Til tungt trækarbejde",
+      "wrong": ["Til galopløb", "Som ridepony til børn", "Som cirkushest"],
+      "explanation": "Den jyske hest er stor og kraftig. Den trak plove og tunge vogne på landet og i byerne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.07",
+      "difficulty": "mixed",
+      "question": "Hvad lever et pindsvin mest af?",
+      "correct": "Insekter og regnorme",
+      "wrong": ["Nødder og agern", "Græs og kløver", "Mus og fugle"],
+      "explanation": "Pindsvinet snuser sig frem i skumringen efter biller, snegle og regnorme. Derfor er det en god ven i haven.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.08",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes den lille fordybning i marken, hvor en hare ligger og hviler?",
+      "correct": "Leje",
+      "wrong": ["Kobel", "Grav", "Hi"],
+      "explanation": "Haren graver ikke huler som kaninen. Den ligger ofte ubevægelig i sit leje og stoler på sin camouflage.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.09",
+      "difficulty": "mixed",
+      "question": "Hvordan finder flagermus vej og bytte i mørke?",
+      "correct": "Ved at sende lyde ud og lytte til ekkoet",
+      "wrong": [
+        "Ved at lugte sig frem til byttet",
+        "Ved at se skarpt i mørke",
+        "Ved at følge vindens retning"
+      ],
+      "explanation": "Flagermusen udsender ultralyd, som vi ikke kan høre, og lytter efter ekkoet fra insekter og træer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.10",
+      "difficulty": "mixed",
+      "question": "Hvilken gruppe rovdyr hører odderen til?",
+      "correct": "Mårdyrene",
+      "wrong": ["Hundedyrene", "Kattedyrene", "Bjørnene"],
+      "explanation": "Til mårdyrene hører også grævling, lækat og jærv. Mårdyr har ofte lang krop og korte ben.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.11",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes hannen af krondyr?",
+      "correct": "Hjort",
+      "wrong": ["Buk", "Tyr", "Orne"],
+      "explanation": "Hunnen kaldes en hind, og ungen en kalv. Hos rådyr hedder hannen derimod en buk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.12",
+      "difficulty": "mixed",
+      "question": "På hvilken årstid er krondyrenes brunst, hvor hannerne brøler højt?",
+      "correct": "Efteråret",
+      "wrong": ["Foråret", "Sommeren", "Vinteren"],
+      "explanation": "I september og oktober kæmper hannerne om hunnerne og brøler, så det kan høres langt. Det kan bl.a. opleves i Jægersborg Dyrehave.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.13",
+      "difficulty": "mixed",
+      "question": "Hvilket hjortedyr har gevir både hos hannen og hunnen?",
+      "correct": "Rensdyr",
+      "wrong": ["Elg", "Krondyr", "Dådyr"],
+      "explanation": "Hunnerne beholder geviret længst, til kalven er født, mens hannerne fælder det tidligere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.14",
+      "difficulty": "mixed",
+      "question": "Hvilken lille gnaver fra de nordiske fjelde svinger meget i antal fra år til år?",
+      "correct": "Lemming",
+      "wrong": ["Hamster", "Egern", "Bæver"],
+      "explanation": "Nogle år er der masser af lemminger i fjeldene, andre år næsten ingen. Det er en myte, at de af sig selv styrter ud over klipper.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.15",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Europas største vilde kat?",
+      "correct": "Los",
+      "wrong": ["Vildkat", "Serval", "Karakal"],
+      "explanation": "Losen lever i skove i bl.a. Sverige og Norge og kan kendes på sorte totter på ørerne. Den jager især rådyr og harer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.16",
+      "difficulty": "mixed",
+      "question": "Hvordan skifter den typiske fjeldræv farve i løbet af året?",
+      "correct": "Hvid om vinteren, brun om sommeren",
+      "wrong": [
+        "Brun om vinteren, hvid om sommeren",
+        "Sort om vinteren, grå om sommeren",
+        "Grå om vinteren, rødbrun om sommeren"
+      ],
+      "explanation": "Hvid pels er god camouflage i sneen. Der findes også en blå type, som er mørk hele året.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.17",
+      "difficulty": "mixed",
+      "question": "Hvilken farve har isbjørnens hud under den hvide pels?",
+      "correct": "Sort",
+      "wrong": ["Hvid", "Lyserød", "Grå"],
+      "explanation": "Den sorte hud suger solens varme til sig under den tykke pels.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.18",
+      "difficulty": "mixed",
+      "question": "Hvad består et næsehorns horn af?",
+      "correct": "Keratin",
+      "wrong": ["Knogle", "Elfenben", "Tandemalje"],
+      "explanation": "Keratin er det samme stof, som vores negle og hår består af. Hornet har ingen knogle indeni.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.19",
+      "difficulty": "mixed",
+      "question": "Hvilke dyr deltager sammen med zebraerne i den store vandring i Serengeti?",
+      "correct": "Gnuer",
+      "wrong": ["Næsehorn", "Flodheste", "Giraffer"],
+      "explanation": "Enorme flokke af gnuer følger regnen og det friske græs og krydser bl.a. Marafloden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.20",
+      "difficulty": "mixed",
+      "question": "Hvilket afrikansk rovdyr er kendt for sin lyd, der minder om latter?",
+      "correct": "Hyæne",
+      "wrong": ["Leopard", "Gepard", "Sjakal"],
+      "explanation": "Den plettede hyæne »griner«, når den er ophidset eller presset. Den jager det meste af sin føde selv og er langtfra kun ådselæder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.21",
+      "difficulty": "mixed",
+      "question": "Hvilket vildt dyr er stamfader til vores tamhund?",
+      "correct": "Ulv",
+      "wrong": ["Ræv", "Sjakal", "Prærieulv"],
+      "explanation": "Hunden nedstammer fra ulve, som mennesker tæmmede for mange tusinde år siden. Alle hunderacer, fra chihuahua til schæferhund, er samme art.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.22",
+      "difficulty": "mixed",
+      "question": "Hvor mange tæer har en hest på hver fod?",
+      "correct": "Én",
+      "wrong": ["To", "Tre", "Fire"],
+      "explanation": "Hesten går på spidsen af én tå, og hoven svarer til en kraftig negl. Hestens forfædre havde flere tæer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.23",
+      "difficulty": "mixed",
+      "question": "Hvilket af disse dyr er en gnaver?",
+      "correct": "Egern",
+      "wrong": ["Spidsmus", "Flagermus", "Lækat"],
+      "explanation": "Gnavere kendes på de skarpe fortænder, som bliver ved med at vokse. Mus, rotter, egern og bævere er gnavere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.24",
+      "difficulty": "mixed",
+      "question": "Hvilket nordamerikansk dyr dypper ofte sin mad i vand, før det spiser?",
+      "correct": "Vaskebjørn",
+      "wrong": ["Bæver", "Prærieulv", "Bison"],
+      "explanation": "Vaskebjørnen føler sig for med de følsomme forpoter. Den er mest aktiv om natten og har en sort maske over øjnene.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.25",
+      "difficulty": "mixed",
+      "question": "Hvilken abe er vores nærmeste levende slægtning sammen med bonoboen?",
+      "correct": "Chimpanse",
+      "wrong": ["Gorilla", "Orangutang", "Bavian"],
+      "explanation": "Chimpanser bruger redskaber, f.eks. pinde, til at samle termitter op.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.26",
+      "difficulty": "mixed",
+      "question": "Hvilket langhåret horndyr bruges som lastdyr højt oppe i Tibets bjerge?",
+      "correct": "Jak",
+      "wrong": ["Moskusokse", "Bison", "Bøffel"],
+      "explanation": "Jakken er tilpasset kulde og tynd luft og har tæt, lang pels. Den bruges også til mælk og uld.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.27",
+      "difficulty": "mixed",
+      "question": "Hvilket lille rovdyr er berømt for sine kampe mod giftslanger som kobraer?",
+      "correct": "Mangust",
+      "wrong": ["Vaskebjørn", "Ilder", "Skunk"],
+      "explanation": "Mangusten er hurtig og har en vis modstandskraft mod slangegift.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.28",
+      "difficulty": "mixed",
+      "question": "Hvilket lille afrikansk dyr står ofte på bagbenene som vagtpost, mens resten af flokken søger føde?",
+      "correct": "Surikat",
+      "wrong": ["Ørkenrotte", "Fennek", "Jordsvin"],
+      "explanation": "Surikater lever i grupper i huler i det sydlige Afrika. Mens nogle spejder, graver de andre efter insekter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.29",
+      "difficulty": "mixed",
+      "question": "På hvilken ø lever lemurerne i naturen?",
+      "correct": "Madagaskar",
+      "wrong": ["Sri Lanka", "Borneo", "Ny Guinea"],
+      "explanation": "Næsten alle vilde lemurer lever på Madagaskar, hvor der findes mange arter, bl.a. den ringhalede lemur.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.30",
+      "difficulty": "mixed",
+      "question": "Hvilken bjørn lever vildt i de svenske og norske skove?",
+      "correct": "Brun bjørn",
+      "wrong": ["Isbjørn", "Pandabjørn", "Brillebjørn"],
+      "explanation": "Den brune bjørn spiser både bær, rødder og kød. Om vinteren sover den i hi.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.31",
+      "difficulty": "mixed",
+      "question": "Hvilken farve har en giraffs tunge?",
+      "correct": "Blålilla",
+      "wrong": ["Lyserød", "Gul", "Grøn"],
+      "explanation": "Tungen er næsten en halv meter lang og bruges til at gribe blade. Den mørke farve beskytter sandsynligvis mod solbrænding.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.32",
+      "difficulty": "mixed",
+      "question": "Hvilket husdyr går frit omkring på Færøerne og har givet øerne en uldtradition?",
+      "correct": "Får",
+      "wrong": ["Ged", "Ko", "Hest"],
+      "explanation": "Det færøske får er en gammel nordisk race, og ulden bruges til de kendte færøske trøjer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.33",
+      "difficulty": "mixed",
+      "question": "Fra hvilket land vandrede ulvene tilbage til Jylland?",
+      "correct": "Tyskland",
+      "wrong": ["Sverige", "Norge", "Holland"],
+      "explanation": "Unge ulve kan vandre flere hundrede kilometer for at finde et nyt område.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.34",
+      "difficulty": "mixed",
+      "question": "Hvad lever alle danske flagermus af?",
+      "correct": "Insekter",
+      "wrong": ["Frugt", "Blod", "Fisk"],
+      "explanation": "De fanger myg, møl og biller i flugten, og nogle arter snupper insekter fra vandoverfladen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.35",
+      "difficulty": "mixed",
+      "question": "Hvilket pungdyr lever vildt i USA og Canada?",
+      "correct": "Opossum",
+      "wrong": ["Kænguru", "Koala", "Vombat"],
+      "explanation": "Opossummen kan spille død, når den bliver truet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.36",
+      "difficulty": "mixed",
+      "question": "Hvilken stor kat slæber ofte sit bytte op i et træ for at holde det væk fra hyæner og løver?",
+      "correct": "Leopard",
+      "wrong": ["Gepard", "Tiger", "Puma"],
+      "explanation": "Leoparden kan hive et bytte, der er næsten lige så tungt som den selv, højt op i et træ. Dér kan den æde af det i flere dage.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.37",
+      "difficulty": "mixed",
+      "question": "Hvad dykker elgen efter i søer og damme?",
+      "correct": "Vandplanter",
+      "wrong": ["Fisk", "Muslinger", "Snegle"],
+      "explanation": "Elgen kan dykke flere meter ned for at nå planter og er også en god svømmer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.38",
+      "difficulty": "mixed",
+      "question": "Hvad hedder den lille ræv i Sahara med enorme ører?",
+      "correct": "Fennek",
+      "wrong": ["Fjeldræv", "Rødræv", "Sjakal"],
+      "explanation": "Ørerne afgiver varme og opfanger lyde fra små dyr.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.39",
+      "difficulty": "mixed",
+      "question": "Hvilken farve har forsiden af en bævers fortænder?",
+      "correct": "Orange",
+      "wrong": ["Hvid", "Sort", "Grøn"],
+      "explanation": "Farven kommer af jern i emaljen, som gør tænderne ekstra hårde. Fortænderne slibes af sig selv og vokser hele livet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.mixed.40",
+      "difficulty": "mixed",
+      "question": "Hvad er en sort panter?",
+      "correct": "En leopard eller jaguar med mørk pels",
+      "wrong": [
+        "En kattart helt for sig selv i Afrika",
+        "En puma med sort pels",
+        "En krydsning mellem løve og tiger"
+      ],
+      "explanation": "Pelsen er mørk på grund af et særligt arveanlæg. Hvis man ser nøje efter, kan man stadig se pletterne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.01",
+      "difficulty": "expert",
+      "question": "Hvad hedder giraffens nærmeste levende slægtning, der lever i Congos regnskov?",
+      "correct": "Okapi",
+      "wrong": ["Zebra", "Tapir", "Bøffel"],
+      "explanation": "Okapien har striber på ben og bagdel som en zebra, men er i familie med giraffen. Europæiske forskere beskrev den først omkring år 1900.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.02",
+      "difficulty": "expert",
+      "question": "Hvad hedder den lille, gyldenbrune gnaver, der bygger kuglereder i buske og sover vinteren væk?",
+      "correct": "Hasselmus",
+      "wrong": ["Husmus", "Skovmus", "Markmus"],
+      "explanation": "Hasselmusen klatrer behændigt i buske og spiser nødder, bær og blomster. Vinterhiet ligger i en rede nede på jorden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.03",
+      "difficulty": "expert",
+      "question": "Hvilket landpattedyr levede på Island, før mennesker kom dertil?",
+      "correct": "Fjeldræv",
+      "wrong": ["Rødræv", "Rensdyr", "Ulv"],
+      "explanation": "Fjeldræven kom antagelig over havisen efter sidste istid. Rensdyr, mink og mus er kommet til med mennesker.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.04",
+      "difficulty": "expert",
+      "question": "I hvilken jysk plantage blev de første bævere sat ud i 1999?",
+      "correct": "Klosterheden",
+      "wrong": ["Rold Skov", "Rebild Bakker", "Gludsted Plantage"],
+      "explanation": "Bæverne kom fra Tyskland og slog sig ned langs Flynder Å. Siden har de bredt sig til flere dele af Jylland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.05",
+      "difficulty": "expert",
+      "question": "Hvilket vildtlevende pattedyr er Europas tungeste landdyr?",
+      "correct": "Europæisk bison",
+      "wrong": ["Elg", "Brun bjørn", "Krondyr"],
+      "explanation": "En stor tyr kan veje op mod et ton. Arten uddøde i naturen i begyndelsen af 1900-tallet, men overlevede i zoologiske haver og er sat ud igen, bl.a. på Bornholm.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.06",
+      "difficulty": "expert",
+      "question": "Hvilket nordligt dyr leverer den bløde, varme underuld, der kaldes qiviut?",
+      "correct": "Moskusokse",
+      "wrong": ["Rensdyr", "Jak", "Fjeldræv"],
+      "explanation": "Qiviut er meget varm og blød og bliver spundet til dyre tørklæder og huer. Moskusoksen fælder den hvert forår.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.07",
+      "difficulty": "expert",
+      "question": "Hvad hedder verdens mindste rovdyr, som også lever i Danmark?",
+      "correct": "Brud",
+      "wrong": ["Lækat", "Ilder", "Skovmår"],
+      "explanation": "Bruden er så slank, at den kan følge musene helt ned i deres gange.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.08",
+      "difficulty": "expert",
+      "question": "Hvilket nordisk rovdyr er det største landlevende medlem af mårfamilien?",
+      "correct": "Jærv",
+      "wrong": ["Odder", "Grævling", "Skovmår"],
+      "explanation": "Jærven er kraftig, lever i fjeldene og kan nedlægge dyr, der er større end den selv. Den æder også ådsler.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.09",
+      "difficulty": "expert",
+      "question": "Til hvilken gruppe hører pindsvin og muldvarp?",
+      "correct": "Insektædere",
+      "wrong": ["Gnavere", "Hardyr", "Rovdyr"],
+      "explanation": "Pindsvin, muldvarp og spidsmus har små spidse tænder, der er gode til at knase insekter og regnorme.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.10",
+      "difficulty": "expert",
+      "question": "Hvad kendetegner en nyfødt hareunge i modsætning til en kaninunge?",
+      "correct": "Den har pels og åbne øjne",
+      "wrong": ["Den er nøgen og blind", "Den er nøgen, men kan se", "Den har pels, men er blind"],
+      "explanation": "Hareungerne fødes åbent på marken og kan bevæge sig kort efter fødslen. Kaninungerne fødes nøgne og blinde i en hule.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.11",
+      "difficulty": "expert",
+      "question": "Hvad bruger det sorte næsehorn sin spidse overlæbe til?",
+      "correct": "At gribe kviste og blade",
+      "wrong": ["At grave rødder op", "At drikke vand", "At forsvare sig"],
+      "explanation": "Det hvide næsehorn har en bred mule til at græsse. Det sorte næsehorn æder derimod blade og kviste.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.12",
+      "difficulty": "expert",
+      "question": "Hvilken slags lyd bruger elefanter til at kommunikere over flere kilometers afstand?",
+      "correct": "Infralyd",
+      "wrong": ["Ultralyd", "Klikkelyde", "Fløjtetoner"],
+      "explanation": "Infralyd er dybere end det, mennesker kan høre. Lyden kan nå flere kilometer og kan også mærkes gennem jorden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.13",
+      "difficulty": "expert",
+      "question": "Hvilket hjortedyr, der oprindeligt kommer fra Østasien, er sat ud i danske skove?",
+      "correct": "Sikahjort",
+      "wrong": ["Elg", "Rådyr", "Rensdyr"],
+      "explanation": "Sikahjorten har hvide pletter i sommerpelsen og et gevir med få grene. I brunsten fløjter hannen højt i stedet for at brøle.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.14",
+      "difficulty": "expert",
+      "question": "Hvilket landlevende pattedyr har et andet antal halshvirvler end næsten alle andre pattedyr?",
+      "correct": "Dovendyr",
+      "wrong": ["Giraf", "Kamel", "Elefant"],
+      "explanation": "Dovendyr har flere eller færre halshvirvler end andre pattedyr, afhængigt af arten. Selv giraffen har lige så mange som en mus.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.15",
+      "difficulty": "expert",
+      "question": "Hvilken dansk hesterace er opkaldt efter et kongeligt stutteri ved Hillerød?",
+      "correct": "Frederiksborger",
+      "wrong": ["Knabstrupper", "Jysk hest", "Dansk varmblod"],
+      "explanation": "Stutteriet blev grundlagt i 1500-tallet af kong Frederik 2. Racen blev brugt som ride- og kørehest ved hoffet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.16",
+      "difficulty": "expert",
+      "question": "Hvad er pandaens »tommelfinger« egentlig?",
+      "correct": "En forstørret håndrodsknogle",
+      "wrong": ["En ekstra tå på bagfoden", "En sammenvokset klo", "En lille hudflig"],
+      "explanation": "Knoglen sidder som en sjette »finger« ved siden af de fem rigtige og hjælper pandaen med at holde fast om bambusstænglerne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.17",
+      "difficulty": "expert",
+      "question": "Hvilken farve har halespidsen på en lækat, selv når den har hvid vinterpels?",
+      "correct": "Sort",
+      "wrong": ["Hvid", "Rød", "Brun"],
+      "explanation": "I den hvide vinterpels kaldes lækatten også hermelin. Pelsen er blevet brugt til kongelige kapper.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.18",
+      "difficulty": "expert",
+      "question": "Hvilken gederace giver den bløde, glinsende uld, der kaldes mohair?",
+      "correct": "Angoraged",
+      "wrong": ["Kashmirged", "Dværgged", "Saanenged"],
+      "explanation": "Angoraged har lange, krøllede lokker. Kashmirgeden giver derimod den bløde uld, som kaldes kashmir.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.19",
+      "difficulty": "expert",
+      "question": "Hvad hedder den eneste bjørn, der lever vildt i Sydamerika?",
+      "correct": "Brillebjørn",
+      "wrong": ["Pandabjørn", "Solbjørn", "Sortbjørn"],
+      "explanation": "Brillebjørnen har fået navn efter de lyse tegninger omkring øjnene. Den lever i Andesbjergene og spiser mest planter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.20",
+      "difficulty": "expert",
+      "question": "Hvor længe er en hoppe drægtig, før hun får sit føl?",
+      "correct": "Cirka elleve måneder",
+      "wrong": ["Cirka seks måneder", "Cirka otte måneder", "Cirka femten måneder"],
+      "explanation": "Føllet kan stå op og gå kort tid efter fødslen. Hesten er et flugtdyr, så ungen må hurtigt kunne følge flokken.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.21",
+      "difficulty": "expert",
+      "question": "Hvad hedder den første og største af drøvtyggernes fire mavedele?",
+      "correct": "Vommen",
+      "wrong": ["Netmaven", "Bladmaven", "Løbemaven"],
+      "explanation": "I vommen nedbryder bakterier græsset. Derefter gylper koen det op, tygger drøv og sender det videre til de næste mavedele.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.22",
+      "difficulty": "expert",
+      "question": "Hvilket af disse dyr er et uparrettået hovdyr?",
+      "correct": "Næsehorn",
+      "wrong": ["Svin", "Ko", "Flodhest"],
+      "explanation": "Hos uparrettåede hovdyr bærer den midterste tå vægten. Det gælder hestene, næsehornene og tapirerne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.23",
+      "difficulty": "expert",
+      "question": "Hvilke tænder er elefantens stødtænder egentlig?",
+      "correct": "Forlængede fortænder",
+      "wrong": ["Hjørnetænder", "Kindtænder", "Mælketænder"],
+      "explanation": "Stødtænderne vokser hele livet og bruges til at grave, løfte og kæmpe. De er lavet af elfenben.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.24",
+      "difficulty": "expert",
+      "question": "Hvilket dansk mårdyr har en gul til orange plet på struben?",
+      "correct": "Skovmår",
+      "wrong": ["Husmår", "Ilder", "Grævling"],
+      "explanation": "Husmåren har en hvid strubeplet og kan lide at bo tæt på mennesker. Skovmåren klatrer godt og holder sig til skoven.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.25",
+      "difficulty": "expert",
+      "question": "På hvilke to øer lever orangutangerne vildt?",
+      "correct": "Borneo og Sumatra",
+      "wrong": ["Java og Bali", "Sri Lanka og Madagaskar", "Ny Guinea og Celebes"],
+      "explanation": "Orangutangerne findes i regnskoven på begge øer. De bygger en ny rede af grene og blade til natten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.26",
+      "difficulty": "expert",
+      "question": "Hvad samler muldvarpen i spisekamre under jorden til vinteren?",
+      "correct": "Regnorme",
+      "wrong": ["Nødder", "Frø", "Rødder"],
+      "explanation": "Muldvarpen bider ormene, så de bliver lammede, og gemmer dem levende i et forråd.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.27",
+      "difficulty": "expert",
+      "question": "Hvad kaldes den bløde, behårede hud, der dækker et gevir, mens det vokser?",
+      "correct": "Bast",
+      "wrong": ["Fløjl", "Hinde", "Svær"],
+      "explanation": "Mens geviret vokser, får knoglen næring fra blodkar i basten. Når det er færdigt, fejer hjorten basten af mod buske og træer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.28",
+      "difficulty": "expert",
+      "question": "Hvad hedder den vilde hest, der er sat ud igen på steppen i Mongoliet?",
+      "correct": "Przewalskis hest",
+      "wrong": ["Mustang", "Brumby", "Fjordhest"],
+      "explanation": "Den forsvandt fra naturen i 1960'erne og overlevede kun i zoologiske haver, hvorfra den er sat ud igen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.29",
+      "difficulty": "expert",
+      "question": "Hvilket af disse næsehorn har kun ét horn?",
+      "correct": "Indisk næsehorn",
+      "wrong": ["Sort næsehorn", "Hvidt næsehorn", "Sumatranæsehorn"],
+      "explanation": "De to afrikanske arter har to horn. Det indiske næsehorn har en hud, der ligner panser med store folder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.30",
+      "difficulty": "expert",
+      "question": "I hvilket land lever bonoboer vildt?",
+      "correct": "DR Congo",
+      "wrong": ["Uganda", "Kenya", "Gabon"],
+      "explanation": "Bonoboen lever i regnskoven syd for Congofloden. Den ligner chimpansen, men er slankere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.31",
+      "difficulty": "expert",
+      "question": "Hvem er øverst i en flok plettede hyæner?",
+      "correct": "En hun",
+      "wrong": ["Den største han", "Den ældste han", "En indvandret han"],
+      "explanation": "Hos plettede hyæner er hunnerne større og mere aggressive end hannerne, og hannerne står nederst i rangordenen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.32",
+      "difficulty": "expert",
+      "question": "Hvor mange tænder har en voksen hund?",
+      "correct": "42",
+      "wrong": ["32", "28", "36"],
+      "explanation": "Mennesket har 32. Hunden har 42, med kraftige hjørnetænder og rovtænder, der skærer kød.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.33",
+      "difficulty": "expert",
+      "question": "Hvad er særligt ved rådyrets drægtighed?",
+      "correct": "Fostret hviler i flere måneder",
+      "wrong": [
+        "Hunnen er drægtig i næsten to år",
+        "Ungerne fødes midt om vinteren",
+        "Hannen hjælper med at passe ungerne"
+      ],
+      "explanation": "Rådyr parrer sig om sommeren, men ungerne bliver først født i maj-juni det følgende år.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.34",
+      "difficulty": "expert",
+      "question": "Hvilken ørkenantilope har lange, næsten lige horn og et sort-hvidt ansigt?",
+      "correct": "Oryx",
+      "wrong": ["Kudu", "Impala", "Gnu"],
+      "explanation": "Oryxantilopen kan klare sig længe uden at drikke og får meget af sin væske fra planterne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.35",
+      "difficulty": "expert",
+      "question": "Hvilket pungdyr er koalaens nærmeste levende slægtning?",
+      "correct": "Vombat",
+      "wrong": ["Kænguru", "Tasmansk djævel", "Opossum"],
+      "explanation": "Vombaten graver store huler med sine kraftige forpoter. Dens pung vender bagud, så den ikke fyldes med jord.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.36",
+      "difficulty": "expert",
+      "question": "Fra hvilket land stammer hunderacen grand danois egentlig?",
+      "correct": "Tyskland",
+      "wrong": ["Danmark", "Frankrig", "Storbritannien"],
+      "explanation": "Trods navnet er den ikke dansk. På tysk hedder racen »Deutsche Dogge«.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.37",
+      "difficulty": "expert",
+      "question": "Hvilken gnaver lever i bjergene, går i hi i fælles huler og advarer med skarpe fløjt?",
+      "correct": "Murmeldyr",
+      "wrong": ["Lemming", "Bæver", "Hamster"],
+      "explanation": "Murmeldyr lever i Alperne og andre bjerge. Familien ligger tæt sammen i hulen for at holde varmen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.38",
+      "difficulty": "expert",
+      "question": "Hvem af næbdyrene har giftige sporer på bagbenene?",
+      "correct": "Hannerne",
+      "wrong": ["Hunnerne", "Begge køn", "Kun ungerne"],
+      "explanation": "Giften kan give stærke smerter hos mennesker, men er ikke dødelig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.39",
+      "difficulty": "expert",
+      "question": "Hvilke farver har hunde svært ved at skelne fra hinanden?",
+      "correct": "Rød og grøn",
+      "wrong": ["Blå og gul", "Sort og hvid", "Blå og orange"],
+      "explanation": "Hunde har kun to slags tapper i øjnene mod menneskets tre. De ser blå og gul fint, men rød og grøn ligner hinanden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.mammals.expert.40",
+      "difficulty": "expert",
+      "question": "Omkring hvor meget vejer en nyfødt pandaunge?",
+      "correct": "Omkring 100 gram",
+      "wrong": ["Omkring 1 kg", "Omkring 5 kg", "Omkring 500 gram"],
+      "explanation": "Pandamoren vejer mange hundrede gange mere. Ungen er lyserød og næsten hårløs.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    }
+  ]
+}

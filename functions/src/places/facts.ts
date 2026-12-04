@@ -4,7 +4,8 @@
  * patterns, so no model writes or checks them: they cost nothing and are ready while the walk
  * is generated. The wrong answers come from the fact itself (years and heights either side of
  * it), from a fixed list of styles, or from the other new places' architects. A place with
- * FACTS_ENOUGH of them isn't sent to the writer, which saves its tokens.
+ * FACTS_ENOUGH of them isn't sent to the writer, which saves its tokens. The patterns are in
+ * each quiz language (docs/languages-design.md): English and Danish.
  */
 import {
   cleanWrittenQuestion,
@@ -13,6 +14,7 @@ import {
   writtenQuestionProblem,
   type Difficulty,
   type PlaceFact,
+  type QuizLang,
   type Rng,
   type WrittenQuestion,
 } from '@qualk/shared';
@@ -48,6 +50,24 @@ export const STYLE_CHOICES = [
   'Q186363',
   'Q173782',
 ];
+
+/**
+ * The styles' Danish names. Wikidata's Danish labels are uneven ("gotik", "barokarkitektur",
+ * "Renæssancens arkitektur", "Romansk stil"), and right and wrong answers should read alike.
+ */
+const STYLE_NAMES_DA: Record<string, string> = {
+  Q176483: 'Gotik',
+  Q840829: 'Barok',
+  Q236122: 'Renæssance',
+  Q54111: 'Nyklassicisme',
+  Q46261: 'Romansk stil',
+  Q34636: 'Jugendstil',
+  Q122960: 'Rokoko',
+  Q245188: 'Modernisme',
+  Q994776: 'Brutalisme',
+  Q186363: 'Nygotik',
+  Q173782: 'Art deco',
+};
 
 export interface PlaceFacts {
   year?: { year: number; opened: boolean };
@@ -145,25 +165,83 @@ function yearStep(age: number): number {
 const TAKES_THE =
   /^(equestrian|statue|church|cathedral|chapel|monument|memorial|tower|bridge|museum|palace|house|castle|fountain|gardens?|park|square|old|new|royal|national|former|great|little|grand|central)\b/i;
 
-const the = (name: string) =>
-  TAKES_THE.test(name) && !/^the\s/i.test(name) ? `the ${name}` : name;
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
-const list = (names: string[]) =>
-  names.length <= 1 ? (names[0] ?? '') : `${names.slice(0, -1).join(', ')} and ${names.at(-1)}`;
+const lower = (s: string) => s.charAt(0).toLowerCase() + s.slice(1);
 
-/** "baroque architecture" → "Baroque". */
-const styleName = (label: string) => cap(label.replace(/\s+(architecture|style)$/i, '').trim());
+/** The wording of the fact questions in one language. `it` is the place as it reads mid-sentence. */
+interface FactWords {
+  it: (name: string) => string;
+  and: string;
+  year: (it: string) => string;
+  opened: (it: string) => string;
+  yearSays: (It: string, year: number) => string;
+  openedSays: (It: string, year: number) => string;
+  architect: (it: string) => string;
+  architectSays: (It: string, names: string) => string;
+  style: (it: string) => string;
+  styleSays: (It: string, styles: string[], list: (xs: string[]) => string) => string;
+  /** A style's name as an answer, from its id and its Wikidata label. */
+  styleName: (id: string, label: string) => string;
+  height: (it: string) => string;
+  heightSays: (It: string, metres: number) => string;
+}
 
-/** "Gothic" and "Gothic Revival" are too close to be a right and a wrong answer. */
+const WORDS: Record<QuizLang, FactWords> = {
+  en: {
+    it: (name) => (TAKES_THE.test(name) && !/^the\s/i.test(name) ? `the ${name}` : name),
+    and: 'and',
+    year: (it) => `Which year does ${it} date from?`,
+    opened: (it) => `In which year did ${it} open?`,
+    yearSays: (It, y) => `${It} dates from ${y}.`,
+    openedSays: (It, y) => `${It} opened in ${y}.`,
+    architect: (it) => `Who designed ${it}?`,
+    architectSays: (It, names) => `${It} was designed by ${names}.`,
+    style: (it) => `In which architectural style is ${it} built?`,
+    styleSays: (It, styles, list) =>
+      styles.length > 1
+        ? `${It} is built in the ${list(styles)} styles.`
+        : `${It} is built in the ${styles[0]} style.`,
+    // "baroque architecture" → "Baroque".
+    styleName: (_id, label) => cap(label.replace(/\s+(architecture|style)$/i, '').trim()),
+    height: (it) => `How tall is ${it}?`,
+    heightSays: (It, h) => `${It} is ${h} metres tall.`,
+  },
+  da: {
+    it: (name) => name,
+    and: 'og',
+    year: (it) => `Hvilket år er ${it} fra?`,
+    opened: (it) => `Hvilket år åbnede ${it}?`,
+    yearSays: (It, y) => `${It} er fra ${y}.`,
+    openedSays: (It, y) => `${It} åbnede i ${y}.`,
+    architect: (it) => `Hvem tegnede ${it}?`,
+    architectSays: (It, names) => `${It} er tegnet af ${names}.`,
+    style: (it) => `Hvilken stilart hører ${it} til?`,
+    styleSays: (It, styles, list) =>
+      styles.length > 1
+        ? `${It} hører til stilarterne ${list(styles.map(lower))}.`
+        : `${It} hører til stilarten ${lower(styles[0] as string)}.`,
+    // "barokarkitektur" → "Barok", "Romansk stil" stays; the wrong answers' names are fixed.
+    styleName: (id, label) =>
+      STYLE_NAMES_DA[id] ?? cap(label.replace(/(?:ns|s)?\s*arkitektur$/i, '').trim()),
+    height: (it) => `Hvor høj er ${it}?`,
+    heightSays: (It, h) => `${It} er ${h} meter høj.`,
+  },
+};
+
+/**
+ * "Gothic" and "Gothic Revival", or "Gotik" and "Nygotik", are too close to be a right and a
+ * wrong answer.
+ */
 function overlaps(a: string, b: string): boolean {
-  const x = ` ${normaliseText(a)} `;
-  const y = ` ${normaliseText(b)} `;
+  const x = normaliseText(a).replace(/\s+/g, '');
+  const y = normaliseText(b).replace(/\s+/g, '');
   return x.includes(y) || y.includes(x);
 }
 
 /**
- * The fact questions for one place. `labels` names the Wikidata items; `otherArchitects` are
- * the other places' architects, for wrong answers.
+ * The fact questions for one place, in a quiz language. `labels` names the Wikidata items (in
+ * that language where Wikidata has it); `otherArchitects` are the other places' architects,
+ * for wrong answers.
  */
 export function factQuestions(
   name: string,
@@ -172,10 +250,16 @@ export function factQuestions(
   otherArchitects: string[],
   rng: Rng,
   nowYear: number,
+  lang: QuizLang = 'en',
 ): FactQuestion[] {
+  const w = WORDS[lang];
   const out: FactQuestion[] = [];
-  const it = the(name);
+  const it = w.it(name);
   const It = cap(it);
+  const list = (names: string[]) =>
+    names.length <= 1
+      ? (names[0] ?? '')
+      : `${names.slice(0, -1).join(', ')} ${w.and} ${names.at(-1)}`;
 
   if (facts.year) {
     const { year, opened } = facts.year;
@@ -189,10 +273,10 @@ export function factQuestions(
       out.push({
         fact: 'year',
         difficulty: 'mixed',
-        question: opened ? `In which year did ${it} open?` : `Which year does ${it} date from?`,
+        question: opened ? w.opened(it) : w.year(it),
         correct: String(year),
         wrong: wrong.map(String),
-        explanation: opened ? `${It} opened in ${year}.` : `${It} dates from ${year}.`,
+        explanation: opened ? w.openedSays(It, year) : w.yearSays(It, year),
       });
     }
   }
@@ -207,24 +291,19 @@ export function factQuestions(
       out.push({
         fact: 'architect',
         difficulty: 'expert',
-        question: `Who designed ${it}?`,
+        question: w.architect(it),
         correct: architects[0] as string,
         wrong,
-        explanation: `${It} was designed by ${list(architects)}.`,
+        explanation: w.architectSays(It, list(architects)),
       });
     }
   }
 
-  const styles = facts.styles
-    .map((id) => labels[id])
-    .filter((l): l is string => !!l)
-    .map(styleName);
+  const styles = facts.styles.flatMap((id) => (labels[id] ? [w.styleName(id, labels[id])] : []));
   if (styles.length > 0) {
     const wrong = shuffled(
       STYLE_CHOICES.filter((id) => !facts.styles.includes(id))
-        .map((id) => labels[id])
-        .filter((l): l is string => !!l)
-        .map(styleName)
+        .flatMap((id) => (labels[id] ? [w.styleName(id, labels[id])] : []))
         .filter((c) => !styles.some((s) => overlaps(s, c))),
       rng,
     ).slice(0, 3);
@@ -232,13 +311,10 @@ export function factQuestions(
       out.push({
         fact: 'style',
         difficulty: 'mixed',
-        question: `In which architectural style is ${it} built?`,
+        question: w.style(it),
         correct: styles[0] as string,
         wrong,
-        explanation:
-          styles.length > 1
-            ? `${It} is built in the ${list(styles)} styles.`
-            : `${It} is built in the ${styles[0]} style.`,
+        explanation: w.styleSays(It, styles, list),
       });
     }
   }
@@ -255,10 +331,10 @@ export function factQuestions(
         fact: 'height',
         // Players standing next to it can look up and guess.
         difficulty: 'kids',
-        question: `How tall is ${it}?`,
+        question: w.height(it),
         correct: `${h} m`,
         wrong: wrong.map((v) => `${v} m`),
-        explanation: `${It} is ${h} metres tall.`,
+        explanation: w.heightSays(It, h),
       });
     }
   }
@@ -271,14 +347,16 @@ export function factQuestions(
 }
 
 /**
- * Fact questions for places, by Wikidata id; places with none are left out. Two Wikidata calls:
- * the places' statements, then the names of the architects and styles they point to.
+ * Fact questions for places in a quiz language, by Wikidata id; places with none are left out.
+ * Two Wikidata calls: the places' statements, then the names of the architects and styles they
+ * point to, in that language.
  */
 export async function placeFacts(
   wiki: Wiki,
   places: { wikidata: string; name: string }[],
   rng: Rng,
   nowYear: number,
+  lang: QuizLang = 'en',
 ): Promise<Map<string, FactQuestion[]>> {
   const out = new Map<string, FactQuestion[]>();
   if (places.length === 0) return out;
@@ -293,7 +371,9 @@ export async function placeFacts(
   const items = all.flatMap((f) => [...f.architects, ...f.styles]);
   const withStyles = all.some((f) => f.styles.length > 0);
   const labels =
-    items.length > 0 ? await wiki.labels([...items, ...(withStyles ? STYLE_CHOICES : [])]) : {};
+    items.length > 0
+      ? await wiki.labels([...items, ...(withStyles ? STYLE_CHOICES : [])], lang)
+      : {};
   // Every new place's architects are wrong answers for the others.
   const architects = [
     ...new Set(all.flatMap((f) => f.architects).flatMap((id) => (labels[id] ? [labels[id]] : []))),
@@ -306,6 +386,7 @@ export async function placeFacts(
       architects,
       rng,
       nowYear,
+      lang,
     );
     if (qs.length > 0) out.set(p.wikidata, qs);
   }

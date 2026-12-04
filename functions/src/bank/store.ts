@@ -5,9 +5,11 @@
 import { createHash } from 'node:crypto';
 
 import {
+  DEFAULT_QUIZ_LANG,
   DIFFICULTIES,
   EMPTY_STATS,
   poolKey,
+  poolLang,
   shuffleAnswers,
   similarQuestions,
   type BankQuestionDoc,
@@ -15,6 +17,7 @@ import {
   type PlaceFact,
   type PoolRef,
   type ProposedQuestion,
+  type QuizLang,
   type Rng,
   type WrittenQuestion,
 } from '@qualk/shared';
@@ -61,6 +64,7 @@ export function triviaDoc(
   return {
     id: bankQuestionId(poolKey(pool), q.question),
     kind: 'trivia',
+    lang: poolLang(pool),
     category: pool.category,
     subcategory: pool.subcategory,
     difficulty: pool.difficulty,
@@ -78,16 +82,21 @@ export function triviaDoc(
   };
 }
 
-/** A place question, written from its article or built from a Wikidata fact (`q.fact`). */
+/**
+ * A place question in a quiz language (the place key says which), written from its article or
+ * built from a Wikidata fact (`q.fact`).
+ */
 export function placeDoc(
   placeKey: string,
   q: WrittenQuestion & { fact?: PlaceFact },
   source: { title: string; url: string },
   meta: NewQuestionMeta,
+  lang: QuizLang = DEFAULT_QUIZ_LANG,
 ): BankQuestionDoc & { id: string } {
   return {
     id: bankQuestionId(placeKey, q.question),
     kind: 'place',
+    lang,
     category: 'local',
     subcategory: 'place',
     difficulty: toDifficulty(q.difficulty),
@@ -133,6 +142,7 @@ export async function insertQuestions(
 const poolQuery = (db: Firestore, pool: PoolRef) =>
   db
     .collection(BANK)
+    .where('lang', '==', poolLang(pool))
     .where('category', '==', pool.category)
     .where('subcategory', '==', pool.subcategory)
     .where('difficulty', '==', pool.difficulty);

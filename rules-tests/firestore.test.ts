@@ -667,6 +667,20 @@ describe('walks (M4): categories replace topic, difficulty is one of three', () 
   });
 });
 
+describe('walks: a quiz language, English or Danish', () => {
+  it('lets the owner create a Danish walk and switch its language', async () => {
+    await assertSucceeds(setDoc(doc(creator(OWNER), 'walks/new'), walkData({ lang: 'da' })));
+    await seed('draft');
+    await assertSucceeds(updateDoc(doc(creator(OWNER), `walks/${WALK}`), { lang: 'en' }));
+  });
+
+  it('denies a language the app has no questions in', async () => {
+    await assertFails(setDoc(doc(creator(OWNER), 'walks/new'), walkData({ lang: 'sv' })));
+    await seed('draft');
+    await assertFails(updateDoc(doc(creator(OWNER), `walks/${WALK}`), { lang: 'xx' }));
+  });
+});
+
 describe('stops (M4): a stop may keep the bank question it came from', () => {
   it('lets the owner write a bankQuestionId and remove it again', async () => {
     await seed('draft');

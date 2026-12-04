@@ -136,6 +136,60 @@ describe('questions from facts', () => {
   });
 });
 
+describe('questions from facts in Danish', () => {
+  const labels = recorded.labels;
+  const others = ['Nicolai Eigtved', 'Kay Fisker', 'Vilhelm Dahlerup', 'Caspar Frederik Harsdorff'];
+
+  it('asks Amalienborg’s year, architect and style in Danish, with Danish style names', () => {
+    const facts = parseFacts(recorded.claims.Q211053!, NOW);
+    const qs = factQuestions('Amalienborg', facts, labels, others, seededRng(1), NOW, 'da');
+    expect(qs.map((q) => q.question)).toEqual([
+      'Hvilket år er Amalienborg fra?',
+      'Hvem tegnede Amalienborg?',
+      'Hvilken stilart hører Amalienborg til?',
+    ]);
+    for (const q of qs) expect(writtenQuestionProblem(q)).toBeUndefined();
+    const [y, a, s] = qs as [(typeof qs)[number], (typeof qs)[number], (typeof qs)[number]];
+    expect(y.explanation).toBe('Amalienborg er fra 1760.');
+    expect(a.explanation).toBe('Amalienborg er tegnet af Nicolai Eigtved.');
+    expect(s).toMatchObject({
+      correct: 'Rokoko',
+      explanation: 'Amalienborg hører til stilarten rokoko.',
+    });
+    const danish = ['Gotik', 'Barok', 'Renæssance', 'Nyklassicisme', 'Romansk stil', 'Jugendstil'];
+    const more = ['Modernisme', 'Brutalisme', 'Nygotik', 'Art deco'];
+    for (const w of s.wrong) expect([...danish, ...more]).toContain(w);
+  });
+
+  it('keeps Gotik out of a Nygotik question, and asks the height without "the"', () => {
+    const [style] = factQuestions(
+      'Sankt Pauls Kirke',
+      { architects: [], styles: ['Q186363'] },
+      labels,
+      [],
+      seededRng(1),
+      NOW,
+      'da',
+    );
+    expect(style!.correct).toBe('Nygotik');
+    expect(style!.wrong).not.toContain('Gotik');
+    const [h] = factQuestions(
+      'Rundetårn',
+      { heightM: 35, architects: [], styles: [] },
+      {},
+      [],
+      seededRng(2),
+      NOW,
+      'da',
+    );
+    expect(h).toMatchObject({
+      question: 'Hvor høj er Rundetårn?',
+      correct: '35 m',
+      explanation: 'Rundetårn er 35 meter høj.',
+    });
+  });
+});
+
 describe('placeFacts', () => {
   it('builds every place’s questions from two Wikidata calls, using the others’ architects', async () => {
     const wiki = recordedWiki();

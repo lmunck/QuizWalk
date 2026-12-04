@@ -14,6 +14,8 @@ import {
   formatDistance,
   formatMinutes,
   insertPositionLabel,
+  QUIZ_LANG_LABELS,
+  quizLangOf,
   plural,
   routeKey,
   stopProblems,
@@ -64,6 +66,7 @@ import {
   type Stop,
 } from '@/data/walks';
 import { PlaceSearch } from '@/features/PlaceSearch';
+import { usePinDrag } from '@/features/pinDrag';
 import { useRerouteOnSave } from '@/features/useReroute';
 import { useOffline } from '@/lib/network';
 import { currentPlace, labelFor } from '@/location/places';
@@ -86,6 +89,7 @@ export default function RouteBuilder() {
   const [confirmNewRoute, setConfirmNewRoute] = useState(false);
   const offline = useOffline();
   const rerouting = useRerouteOnSave(walk.data, stops.data, offline);
+  const pinDrag = usePinDrag();
 
   const problems = useMemo(
     () => (walk.data ? walkProblems(walk.data, stops.data) : { blocking: [], warnings: [] }),
@@ -128,6 +132,7 @@ export default function RouteBuilder() {
         list.map((s) => s.location),
       );
   const minutes = estimateWalkMinutes(distance, list.length);
+  const lang = quizLangOf(w);
 
   const add = async (location: LatLng, label?: string) => {
     if (list.length >= 12) {
@@ -202,6 +207,7 @@ export default function RouteBuilder() {
         style={StyleSheet.absoluteFill}
         initialRegion={regionFor(points, 0.008)}
         showsUserLocation
+        {...pinDrag.mapProps}
         onLongPress={(e) => void add(e.nativeEvent.coordinate)}
         onMapReady={() => {
           // One pin alone would zoom to the maximum; show the neighbourhood instead.
@@ -234,11 +240,10 @@ export default function RouteBuilder() {
         )}
         <StartMarker
           coordinate={w.start}
-          draggable
-          onDragEnd={(c) => {
+          drag={pinDrag.pin('start', { kind: 'start' }, w.start, (c) => {
             moveStart(w, list, c);
             void labelFor(c).then((label) => label && updateWalk(w.id, { startLabel: label }));
-          }}
+          })}
         />
         {list.map((s, i) => {
           const p = stopProblems(s, i + 1);
@@ -248,13 +253,15 @@ export default function RouteBuilder() {
               coordinate={s.location}
               number={i + 1}
               tone={selected === s.id ? 'selected' : p.blocking.length > 0 ? 'problem' : 'normal'}
-              draggable
+              drag={pinDrag.pin(s.id, { kind: 'stop', number: i + 1 }, s.location, (c) =>
+                updateStop(w, list, s.id, { location: c }),
+              )}
               onPress={() => select(s)}
-              onDragEnd={(c) => updateStop(w, list, s.id, { location: c })}
               label={`Stop ${i + 1}, ${s.placeName}`}
             />
           );
         })}
+        {pinDrag.overlay}
       </QMap>
 
       <View style={[styles.topBar, { top: insets.top + spacing.sm }]}>
@@ -301,7 +308,7 @@ export default function RouteBuilder() {
               <Txt variant="caption" color={colors.secondary} style={styles.flexShrink}>
                 {list.length === 0
                   ? 'No stops yet'
-                  : `${plural(list.length, 'stop')} · ${formatDistance(distance)}${routed ? '' : ' as the crow flies'} · ${formatMinutes(minutes)}`}
+                  : `${plural(list.length, 'stop')} · ${formatDistance(distance)}${routed ? '' : ' as the crow flies'} · ${formatMinutes(minutes)}${lang === 'en' ? '' : ` · ${QUIZ_LANG_LABELS[lang]} questions`}`}
               </Txt>
               {rerouting.status.kind === 'routing' ? (
                 <View

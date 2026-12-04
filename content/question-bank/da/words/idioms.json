@@ -1,0 +1,1283 @@
+{
+  "category": "words",
+  "subcategory": "idioms",
+  "lang": "da",
+  "questions": [
+    {
+      "id": "da.words.idioms.kids.01",
+      "difficulty": "kids",
+      "question": "Hvad betyder det, når man siger, at der er ”ingen ko på isen”?",
+      "correct": "Man kan være rolig",
+      "wrong": [
+        "Isen er for tynd til at gå på",
+        "Køerne skal ind fra marken",
+        "Det er for koldt at gå ud"
+      ],
+      "explanation": "Man siger det for at berolige: situationen ser måske farlig ud, men der er ingen grund til at være urolig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.02",
+      "difficulty": "kids",
+      "question": "Hvordan har man det, når man har ”sommerfugle i maven”?",
+      "correct": "Man er nervøs og spændt",
+      "wrong": [
+        "Man er blevet meget sulten",
+        "Man har spist for meget kage",
+        "Man har ondt i maven af sygdom"
+      ],
+      "explanation": "Udtrykket bruges om den kildrende fornemmelse i maven, man kan få før noget spændende, eller når man er forelsket.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.03",
+      "difficulty": "kids",
+      "question": "Hvordan er vejret, når det ”regner skomagerdrenge”?",
+      "correct": "Det styrtregner",
+      "wrong": ["Det sner med store flager", "Det er tåget og diset", "Det blæser en halv storm"],
+      "explanation": "Man bruger udtrykket om meget kraftig regn.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.04",
+      "difficulty": "kids",
+      "question": "Hvad gør man, når man ”slår to fluer med ét smæk”?",
+      "correct": "Klarer to ting med én indsats",
+      "wrong": [
+        "Rydder op i et rodet værelse",
+        "Klapper to gange i hænderne",
+        "Skræmmer insekter væk"
+      ],
+      "explanation": "Det kan fx være at aflevere et brev og købe brød på den samme tur.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.05",
+      "difficulty": "kids",
+      "question": "Hvad har morgenstund ifølge ordsproget?",
+      "correct": "Guld i mund",
+      "wrong": ["Sukker i skål", "Sol i sind", "Penge i lomme"],
+      "explanation": "Ordsproget siger, at den, der står tidligt op, kan nå meget i løbet af dagen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.06",
+      "difficulty": "kids",
+      "question": "Hvad mener man, når man kalder noget for ”kejserens nye klæder”?",
+      "correct": "Noget fint, der er tomt",
+      "wrong": ["Noget dyrt og kongeligt", "Noget gammelt og slidt", "Noget lavet af silke"],
+      "explanation": "Fra H.C. Andersens eventyr, hvor ingen voksne tør sige, at kejseren er nøgen, før et lille barn siger det højt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.07",
+      "difficulty": "kids",
+      "question": "Hvad vil det sige at have været ”den grimme ælling”?",
+      "correct": "Var overset, men blev beundret",
+      "wrong": ["Var syg, men blev rask", "Var fattig, men blev rig", "Var bange, men blev modig"],
+      "explanation": "Efter H.C. Andersens eventyr, hvor den grimme ælling til sidst viser sig at være en smuk svane.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.08",
+      "difficulty": "kids",
+      "question": "Hvad mener man, når man kalder nogen ”en prinsesse på ærten”?",
+      "correct": "En, der er meget sart og kræsen",
+      "wrong": [
+        "En, der er rig og dygtig",
+        "En, der elsker grøntsager",
+        "En, der altid har travlt"
+      ],
+      "explanation": "Efter H.C. Andersens eventyr, hvor en ægte prinsesse kan mærke en ært under mange madrasser.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.09",
+      "difficulty": "kids",
+      "question": "Hvad gør man, når man ”tager benene på nakken”?",
+      "correct": "Løber væk i en fart",
+      "wrong": ["Lægger sig til at sove", "Laver en kolbøtte", "Går i gang med at danse"],
+      "explanation": "Man bruger udtrykket, når man skynder sig væk, fx fra noget farligt eller pinligt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.10",
+      "difficulty": "kids",
+      "question": "Hvad er der med den, der har ”myrer i bukserne”?",
+      "correct": "Vedkommende kan ikke sidde stille",
+      "wrong": [
+        "Vedkommende har taget forkert tøj på",
+        "Vedkommende har fået myrebid",
+        "Vedkommende er blevet meget træt"
+      ],
+      "explanation": "Man siger det om en, der er urolig og har svært ved at sidde stille, fx i en lang time.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.11",
+      "difficulty": "kids",
+      "question": "Hvad sker der, når man ”taler for døve ører”?",
+      "correct": "Ingen lytter til det, man siger",
+      "wrong": ["Man taler for højt", "Man bliver til sidst hæs", "Man bruger tegnsprog"],
+      "explanation": "Udtrykket bruges, når ens ord ingen virkning har, fordi andre ikke vil høre efter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.12",
+      "difficulty": "kids",
+      "question": "Hvordan har man det, når man har ”en klump i halsen”?",
+      "correct": "Man er så rørt, at stemmen svigter",
+      "wrong": [
+        "Man har spist alt for hurtigt",
+        "Man er ved at blive forkølet",
+        "Man har slugt en bid forkert"
+      ],
+      "explanation": "Man kan få en klump i halsen, når man bliver meget berørt, fx af en sørgelig eller smuk begivenhed.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.13",
+      "difficulty": "kids",
+      "question": "Hvordan slutter ordsproget ”Mange bække små gør …”?",
+      "correct": "en stor å",
+      "wrong": ["et stort hav", "en lang vej", "en høj bakke"],
+      "explanation": "Ordsproget siger, at mange små bidrag til sammen kan blive til noget stort.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.14",
+      "difficulty": "kids",
+      "question": "Hvilket ordsprog bruger man om et barn, der ligner sin far eller mor?",
+      "correct": "Æblet falder ikke langt fra stammen",
+      "wrong": ["Små grise har også ører", "Hunde, der gør, bider ikke", "Skynd dig langsomt"],
+      "explanation": "Ordsproget bruges om børn, der får de samme egenskaber eller vaner som deres forældre.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.15",
+      "difficulty": "kids",
+      "question": "Hvordan har man det, når man ”hænger med hovedet”?",
+      "correct": "Man er ked af det og nedtrykt",
+      "wrong": ["Man er træt og sover", "Man leder efter noget på gulvet", "Man laver gymnastik"],
+      "explanation": "Man hænger med hovedet, når man er modløs eller ked af det.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.16",
+      "difficulty": "kids",
+      "question": "Hvad betyder det at ”spise som en hest”?",
+      "correct": "At spise rigtig meget",
+      "wrong": ["At spise meget langsomt", "At spise med fingrene", "At spise ude i det fri"],
+      "explanation": "Man siger det om en, der har en meget stor appetit.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.17",
+      "difficulty": "kids",
+      "question": "Hvordan sover man, når man ”sover som en sten”?",
+      "correct": "Dybt og roligt",
+      "wrong": ["Meget uroligt", "Kun et øjeblik", "Med åbne øjne"],
+      "explanation": "Man bruger udtrykket om en, der sover så tungt, at ingenting kan vække vedkommende.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.18",
+      "difficulty": "kids",
+      "question": "Hvad gør man, når man har ”is i maven”?",
+      "correct": "Bevarer roen",
+      "wrong": ["Spiser for meget is", "Fryser indeni", "Bliver rigtig sulten"],
+      "explanation": "Man har is i maven, når man bevarer roen i en spændt situation, hvor andre ville blive nervøse.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.19",
+      "difficulty": "kids",
+      "question": "Hvordan er en person, der har ”to venstre hænder”?",
+      "correct": "Meget klodset med hænderne",
+      "wrong": ["Altid hjælpsom", "God til at spille klaver", "Meget stærk i armene"],
+      "explanation": "Udtrykket bruges om en, der er uhændig og dårlig til praktiske ting.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.20",
+      "difficulty": "kids",
+      "question": "Hvad er man god til, hvis man har ”grønne fingre”?",
+      "correct": "At få planter til at vokse",
+      "wrong": ["At male flotte billeder", "At spille på klaver", "At lave lækker mad"],
+      "explanation": "Man har grønne fingre, når alt gror og trives i haven eller i vindueskarmen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.21",
+      "difficulty": "kids",
+      "question": "Hvad gør man, når man ”gør en myg til en elefant”?",
+      "correct": "Overdriver en lille ting",
+      "wrong": ["Tegner dyr på en tavle", "Er bange for insekter", "Besøger en dyrepark"],
+      "explanation": "Man gør en myg til en elefant, når man opfører sig, som om en lille sag var meget stor.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.22",
+      "difficulty": "kids",
+      "question": "Hvad viser man, når man ”tager hatten af for” nogen?",
+      "correct": "Respekt og beundring",
+      "wrong": ["Vrede og utålmodighed", "Træthed og kedsomhed", "Frygt og mistillid"],
+      "explanation": "Man tager hatten af for nogen, når man synes, at vedkommende har gjort noget flot.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.23",
+      "difficulty": "kids",
+      "question": "Hvad gør man, når man ”sidder med hænderne i skødet”?",
+      "correct": "Venter uden at gøre noget",
+      "wrong": ["Fryser på fingrene", "Strikker en trøje", "Læser en god bog"],
+      "explanation": "Udtrykket bruges om en, der er uvirksom, selv om der er noget at tage fat på.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.24",
+      "difficulty": "kids",
+      "question": "Hvem er ”det sorte får” i en familie?",
+      "correct": "Den, der skiller sig uheldigt ud",
+      "wrong": ["Den, der har sort hår", "Den, der bor på landet", "Den, der er mest elsket"],
+      "explanation": "Det sorte får er den, som de andre i en gruppe anser for en skuffelse eller et problem.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.25",
+      "difficulty": "kids",
+      "question": "Hvad er man, hvis man har ”lange fingre”?",
+      "correct": "En, der stjæler småting",
+      "wrong": ["En, der er god til klaver", "En, der er meget høj", "En, der bider negle"],
+      "explanation": "Man siger, at en person har lange fingre, hvis vedkommende har for vane at tage ting, der tilhører andre.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.26",
+      "difficulty": "kids",
+      "question": "Hvordan er man, når man er ”fyr og flamme”?",
+      "correct": "Meget begejstret",
+      "wrong": ["Meget bange", "Meget træt", "Meget forkølet"],
+      "explanation": "Man er fyr og flamme, når man brænder for en idé eller en plan.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.27",
+      "difficulty": "kids",
+      "question": "Hvordan er et menneske, der har ”hjertet på rette sted”?",
+      "correct": "Godhjertet og rart",
+      "wrong": ["Meget sportsligt", "Meget glemsomt", "Altid på farten"],
+      "explanation": "Udtrykket bruges om en, der er venlig og vil andre det godt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.28",
+      "difficulty": "kids",
+      "question": "Hvad sker der, når man ”taber hovedet”?",
+      "correct": "Man bliver forvirret og panisk",
+      "wrong": ["Man falder i søvn", "Man bliver meget glad", "Man glemmer sine briller"],
+      "explanation": "Man taber hovedet, når man mister overblikket og handler i panik.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.29",
+      "difficulty": "kids",
+      "question": "Hvilket ordsprog siger, at man bliver bedre af at træne?",
+      "correct": "Øvelse gør mester",
+      "wrong": ["Ude godt, men hjemme bedst", "Lige børn leger bedst", "Hver sin smag og behag"],
+      "explanation": "Ordsproget minder om, at man bliver dygtigere, jo mere man øver sig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.30",
+      "difficulty": "kids",
+      "question": "Hvad gør man, når man ”stikker en kæp i hjulet” for nogen?",
+      "correct": "Lægger forhindringer i vejen",
+      "wrong": [
+        "Hjælper vedkommende op på cyklen",
+        "Giver vedkommende en gave",
+        "Lader vedkommende vinde"
+      ],
+      "explanation": "Man stikker en kæp i hjulet, når man bevidst vanskeliggør en andens planer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.31",
+      "difficulty": "kids",
+      "question": "Hvad betyder det, at man ”sidder i suppen”?",
+      "correct": "Man er i vanskeligheder",
+      "wrong": ["Man er ved at spise middag", "Man er meget sulten", "Man er blevet rigtig glad"],
+      "explanation": "Man sidder i suppen, når man er havnet i en kedelig situation, man ikke let kommer ud af.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.32",
+      "difficulty": "kids",
+      "question": "Hvordan har man det, når man føler sig ”som en fisk i vandet”?",
+      "correct": "Helt hjemme og tryg",
+      "wrong": ["Våd og kold", "Træt og sulten", "Alene og ked af det"],
+      "explanation": "Man siger det om en, der føler sig fuldstændig i sit rette element.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.33",
+      "difficulty": "kids",
+      "question": "Hvad vil det sige at ”drukne i arbejde”?",
+      "correct": "At have alt for meget at lave",
+      "wrong": ["At arbejde ved havet", "At arbejde meget langsomt", "At kede sig på jobbet"],
+      "explanation": "Man drukner i arbejde, når opgaverne hober sig op, så man næsten ikke kan nå dem.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.34",
+      "difficulty": "kids",
+      "question": "Hvordan slutter ordsproget ”Når katten er ude, …”?",
+      "correct": "danser musene på bordet",
+      "wrong": ["sover musene i kurven", "synger fuglene i træet", "sover hunden i sofaen"],
+      "explanation": "Ordsproget siger, at andre tager sig friheder, når den, der har magten, er væk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.35",
+      "difficulty": "kids",
+      "question": "Hvordan slutter ordsproget ”Den, der ler sidst, …”?",
+      "correct": "ler bedst",
+      "wrong": ["ler højest", "ler mest", "har vundet"],
+      "explanation": "Man bruger ordsproget om, at det er enden, der afgør, hvem der kan glæde sig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.36",
+      "difficulty": "kids",
+      "question": "Hvordan slutter ordsproget ”En fugl i hånden er bedre end …”?",
+      "correct": "ti på taget",
+      "wrong": ["to i buret", "tusind i skoven", "en i luften"],
+      "explanation": "Ordsproget siger, at det er klogere at tage imod det sikre end at jagte noget større, men usikkert.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.37",
+      "difficulty": "kids",
+      "question": "Hvad betyder det, at noget kommer ”som sendt fra himlen”?",
+      "correct": "Det kommer meget belejligt",
+      "wrong": ["Det falder ned med regnen", "Det er gået i stykker", "Det kommer alt for sent"],
+      "explanation": "Man siger det om noget, der dukker op præcis, når man har brug for det.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.38",
+      "difficulty": "kids",
+      "question": "Hvad gør man, når man ”står ved sit ord”?",
+      "correct": "Holder, hvad man har lovet",
+      "wrong": ["Siger det samme om og om igen", "Taler meget højt", "Skriver sit navn under"],
+      "explanation": "Man står ved sit ord, når man gør det, man har sagt, at man ville.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.39",
+      "difficulty": "kids",
+      "question": "Hvad mener man, når man siger, at nogen ”har en skrue løs”?",
+      "correct": "Vedkommende opfører sig lidt skørt",
+      "wrong": [
+        "Vedkommende er god til at reparere",
+        "Vedkommende har mistet en nøgle",
+        "Vedkommende er altid i godt humør"
+      ],
+      "explanation": "Udtrykket bruges, når nogen opfører sig mærkeligt eller uforudsigeligt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.kids.40",
+      "difficulty": "kids",
+      "question": "Hvordan slutter ordsproget ”Efter regn kommer …”?",
+      "correct": "solskin",
+      "wrong": ["sne", "torden", "kulde"],
+      "explanation": "Ordsproget trøster med, at gode tider følger efter de dårlige.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.01",
+      "difficulty": "mixed",
+      "question": "Hvad gør man, når man ”går som katten om den varme grød”?",
+      "correct": "Taler uden om det vigtigste",
+      "wrong": ["Venter, til maden er kold", "Sniger sig ind i rummet", "Løber rundt af glæde"],
+      "explanation": "Man nærmer sig ikke sagen direkte, men går uden om den, ligesom en kat, der tøver ved den varme mad.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.02",
+      "difficulty": "mixed",
+      "question": "Hvad vil det sige at have ”en høne at plukke med nogen”?",
+      "correct": "Have noget uopgjort med vedkommende",
+      "wrong": [
+        "Skylde vedkommende en tjeneste",
+        "Skulle hjælpe vedkommende på gården",
+        "Ville gerne købe noget af vedkommende"
+      ],
+      "explanation": "Man har en høne at plukke med nogen, når man vil tage en alvorlig snak om noget, vedkommende har gjort.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.03",
+      "difficulty": "mixed",
+      "question": "Hvad gør man, når man ”køber katten i sækken”?",
+      "correct": "Køber noget uden at have set det",
+      "wrong": [
+        "Køber noget, der er stjålet",
+        "Køber noget alt for dyrt",
+        "Køber noget til en anden"
+      ],
+      "explanation": "Man køber katten i sækken, når man indgår en handel uden at kende det, man får.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.04",
+      "difficulty": "mixed",
+      "question": "Hvad gør man, når man ”maler fanden på væggen”?",
+      "correct": "Forestiller sig det værste",
+      "wrong": [
+        "Pynter sit hjem med billeder",
+        "Tegner en grim figur på en mur",
+        "Holder sig for øjnene"
+      ],
+      "explanation": "Man maler fanden på væggen, når man frygter eller taler om, at noget slemt kan ske.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.05",
+      "difficulty": "mixed",
+      "question": "Hvad mener man med ordsproget ”Tomme tønder buldrer mest”?",
+      "correct": "De, der ved mindst, taler højest",
+      "wrong": [
+        "Store ting kommer fra små begyndelser",
+        "Gamle redskaber virker bedst",
+        "Tomme lagre skal fyldes først"
+      ],
+      "explanation": "Ordsproget bruges om folk, der larmer og praler meget, men ikke har meget at byde på.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.06",
+      "difficulty": "mixed",
+      "question": "Hvad betyder det, når man siger ”så er den ged barberet”?",
+      "correct": "Så er sagen klaret",
+      "wrong": ["Så går det helt galt", "Så må man starte forfra", "Så er det tid til maden"],
+      "explanation": "Man siger det med tilfredshed, når en opgave er løst, og der ikke er mere at gøre ved den.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.07",
+      "difficulty": "mixed",
+      "question": "Hvad er ”en ulv i fåreklæder”?",
+      "correct": "En farlig person, der virker venlig",
+      "wrong": [
+        "En stærk og modig leder",
+        "En flok, der holder sammen",
+        "En hyrde, der passer sine dyr"
+      ],
+      "explanation": "Udtrykket stammer fra Bibelen (Matthæusevangeliet), hvor falske profeter beskrives som ulve i fåreklæder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.08",
+      "difficulty": "mixed",
+      "question": "Hvad er ens ”akilleshæl”?",
+      "correct": "Ens svageste punkt",
+      "wrong": ["Ens største styrke", "Ens bedste ven", "Ens ældste minde"],
+      "explanation": "Ifølge græsk sagn var helten Achilleus usårlig overalt undtagen på hælen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.09",
+      "difficulty": "mixed",
+      "question": "Hvilket ordsprog advarer mod, at for mange blander sig i det samme arbejde?",
+      "correct": "For mange kokke fordærver maden",
+      "wrong": [
+        "Der er langt fra tanke til handling",
+        "Hver sin smag og behag",
+        "Alt har en ende, kun pølsen har to"
+      ],
+      "explanation": "Ordsproget bruges, når for mange har hver sin mening om, hvordan noget skal gøres.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.10",
+      "difficulty": "mixed",
+      "question": "Hvordan slutter ordsproget ”Der er ingen røg …”?",
+      "correct": "uden ild",
+      "wrong": ["uden vind", "uden skorsten", "uden sne"],
+      "explanation": "Ordsproget siger, at rygter som regel har noget til grund.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.11",
+      "difficulty": "mixed",
+      "question": "Hvad gør man, når man ”tager bladet fra munden”?",
+      "correct": "Siger sin mening ligeud",
+      "wrong": ["Holder pause med at tale", "Spiser salat", "Undskylder for en fejl"],
+      "explanation": "Man tager bladet fra munden, når man siger tingene, som de er, uden at pakke dem ind.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.12",
+      "difficulty": "mixed",
+      "question": "Hvad betyder det at have ”en finger med i spillet”?",
+      "correct": "Være indblandet i det",
+      "wrong": ["Være dygtig til kortspil", "Have brug for en pause", "Have mistet en finger"],
+      "explanation": "Man har en finger med i spillet, når man har en andel i, hvordan noget forløber.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.13",
+      "difficulty": "mixed",
+      "question": "Hvad gør man, når man ”tager tyren ved hornene”?",
+      "correct": "Går direkte løs på et problem",
+      "wrong": ["Venter, til problemet løser sig", "Rejser ud på landet", "Redder et dyr i nød"],
+      "explanation": "Man tager tyren ved hornene, når man dristigt griber ind i noget vanskeligt i stedet for at vige udenom.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.14",
+      "difficulty": "mixed",
+      "question": "Hvad sker der, når man ”får kolde fødder”?",
+      "correct": "Man får lyst til at trække sig",
+      "wrong": [
+        "Man får dårligt blodomløb",
+        "Man kommer i bedre humør",
+        "Man får travlt om morgenen"
+      ],
+      "explanation": "Man får kolde fødder, når tvivlen melder sig, lige inden man skal gennemføre noget.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.15",
+      "difficulty": "mixed",
+      "question": "Hvad mener man med udtrykket ”der ligger en hund begravet”?",
+      "correct": "Der er noget mistænkeligt",
+      "wrong": [
+        "Der er en gammel dyregrav",
+        "Der er gemt en skat i jorden",
+        "Der er helt stille og øde"
+      ],
+      "explanation": "Udtrykket bruges, når man mistænker, at der ligger en skjult grund eller et problem bag noget.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.16",
+      "difficulty": "mixed",
+      "question": "Hvad er ”en bjørnetjeneste”?",
+      "correct": "Hjælp, der gør mere skade end gavn",
+      "wrong": ["En opgave for en stærk mand", "En gave fra en god ven", "En hjælp, der er gratis"],
+      "explanation": "Efter en fabel af La Fontaine, hvor en bjørn vil jage en flue væk fra sin vens ansigt og slår ham ihjel med en sten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.17",
+      "difficulty": "mixed",
+      "question": "Hvad gør man, når man ”hælder olie på ilden”?",
+      "correct": "Gør en strid værre",
+      "wrong": ["Hjælper med at tænde bål", "Forsøger at forlige parterne", "Laver mad til mange"],
+      "explanation": "Man hælder olie på ilden, når man ved sine ord eller handlinger gør en konflikt endnu hedere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.18",
+      "difficulty": "mixed",
+      "question": "Hvad sker der, når man ”træder i fedtefadet”?",
+      "correct": "Man siger eller gør noget pinligt",
+      "wrong": ["Man taber maden på gulvet", "Man bliver pludselig rig", "Man snubler ud af døren"],
+      "explanation": "Man træder i fedtefadet, når man ved en fejl støder nogen eller kommer i en pinlig situation.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.19",
+      "difficulty": "mixed",
+      "question": "Hvad kendetegner det, man kalder ”agurketid” i medierne?",
+      "correct": "Få nyheder, især i sommerferien",
+      "wrong": ["Mange tip om sund kost", "Mange udenlandske historier", "Udsolgte aviser"],
+      "explanation": "Agurketid er en stille periode, hvor medierne har svært ved at finde store nyheder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.20",
+      "difficulty": "mixed",
+      "question": "Hvad sker der, når man ”falder mellem to stole”?",
+      "correct": "Man mister begge muligheder",
+      "wrong": ["Man får begge muligheder", "Man falder i søvn", "Man vælger den bedste"],
+      "explanation": "Man falder mellem to stole, når man ender uden noget, fordi man ikke valgte klart.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.21",
+      "difficulty": "mixed",
+      "question": "Hvad gør man, når man ”stiller sit lys under en skæppe”?",
+      "correct": "Skjuler sine evner",
+      "wrong": ["Sparer på strømmen", "Gør rent i huset", "Fejrer en højtid"],
+      "explanation": "Udtrykket stammer fra Bibelen, hvor Jesus siger, at man ikke tænder et lys for at sætte det under en skæppe.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.22",
+      "difficulty": "mixed",
+      "question": "Hvad er det at ”kaste perler for svin”?",
+      "correct": "Spilde det fine på uforstående",
+      "wrong": ["Give gaver til de fattige", "Fodre dyr på en gård", "Handle med dyre smykker"],
+      "explanation": "Fra Bjergprædikenen i Matthæusevangeliet, hvor Jesus siger, at man ikke skal give hundene det hellige eller kaste sine perler for svin.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.23",
+      "difficulty": "mixed",
+      "question": "Hvad betyder det at have ”lig i lasten”?",
+      "correct": "Have en belastende hemmelighed",
+      "wrong": ["Sejle med meget tung fragt", "Være på en farlig rejse", "Have mistet en nær ven"],
+      "explanation": "Man har lig i lasten, når man har noget ubehageligt fra sin fortid, som kan komme frem.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.24",
+      "difficulty": "mixed",
+      "question": "Hvad sker der, når man ”trækker det korteste strå”?",
+      "correct": "Man får den dårligste lod",
+      "wrong": ["Man vinder konkurrencen", "Man bliver valgt som leder", "Man får en lille gave"],
+      "explanation": "Man trækker det korteste strå, når man taber eller må tage den kedelige opgave. Billedet er lodtrækning med strå.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.25",
+      "difficulty": "mixed",
+      "question": "Hvad vil det sige at ”sætte ræven til at vogte gæs”?",
+      "correct": "Give en upålidelig person ansvaret",
+      "wrong": [
+        "Lade eksperter tage beslutningen",
+        "Sørge for, at dyrene er i sikkerhed",
+        "Vælge den mest erfarne jæger"
+      ],
+      "explanation": "Man sætter ræven til at vogte gæs, når man overlader noget til en, som selv er en fare for det.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.26",
+      "difficulty": "mixed",
+      "question": "Hvad har man, når man ”har et es i ærmet”?",
+      "correct": "En hemmelig fordel i reserve",
+      "wrong": ["Et dyrt ur", "En gammel skade", "Et kortspil med huller"],
+      "explanation": "Udtrykket kommer fra kortspil, hvor man kan gemme et vigtigt kort til det rette øjeblik.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.27",
+      "difficulty": "mixed",
+      "question": "Hvad gør man, når man ”slår en streg over” noget?",
+      "correct": "Lægger det bag sig",
+      "wrong": ["Tegner det op", "Tæller det med", "Retter fejlen"],
+      "explanation": "Man slår en streg over noget, fx en gammel strid, når man beslutter at glemme det og komme videre.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.28",
+      "difficulty": "mixed",
+      "question": "Hvad gør man, når man ”trækker i land”?",
+      "correct": "Tager sine ord tilbage",
+      "wrong": ["Sejler hjem til havnen", "Hiver en fisk ind", "Når frem til sit mål"],
+      "explanation": "Man trækker i land, når man bakker ud af noget, man har sagt eller krævet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.29",
+      "difficulty": "mixed",
+      "question": "Hvad gør man, når man ”stikker piben ind”?",
+      "correct": "Bliver mere beskeden og giver efter",
+      "wrong": ["Tager en pause med tobakken", "Begynder at larme", "Pakker et instrument sammen"],
+      "explanation": "Man stikker piben ind, når man holder op med at prale eller true og bliver mere spagfærdig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.30",
+      "difficulty": "mixed",
+      "question": "Hvad gør man, når man ”slår til lyd for” noget?",
+      "correct": "Går åbent ind for det",
+      "wrong": ["Spiller højt", "Advarer mod det", "Lover at betale for det"],
+      "explanation": "Man slår til lyd for en sag, når man åbent anbefaler eller støtter den.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.31",
+      "difficulty": "mixed",
+      "question": "Hvad gør man, når man ”spiller sine kort rigtigt”?",
+      "correct": "Handler klogt for at få fordele",
+      "wrong": ["Taber med vilje i kortspil", "Snyder i hemmelighed", "Giver andre al æren"],
+      "explanation": "Man spiller sine kort rigtigt, når man bruger sine muligheder smart for at nå sit mål.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.32",
+      "difficulty": "mixed",
+      "question": "Hvad gør den, der ”vender kappen efter vinden”?",
+      "correct": "Skifter mening for egen fordel",
+      "wrong": ["Beskytter sig mod blæsten", "Sejler med medvind", "Venter på bedre vejr"],
+      "explanation": "Udtrykket bruges om en, der skifter holdning, så den passer til dem, der har magten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.33",
+      "difficulty": "mixed",
+      "question": "Hvad gør den, der ”kaster den første sten”?",
+      "correct": "Er den første til at anklage",
+      "wrong": [
+        "Starter en leg i skolegården",
+        "Lægger den første grundsten",
+        "Bygger et gammelt stendige"
+      ],
+      "explanation": "Fra Bibelen (Johannesevangeliet), hvor Jesus siger, at den, der er uden synd, skal kaste den første sten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.34",
+      "difficulty": "mixed",
+      "question": "Hvad gør man, når man ”vasker sine hænder”?",
+      "correct": "Frasiger sig ansvaret",
+      "wrong": ["Gør sig klar til maden", "Beder om tilgivelse", "Gør rent efter en fest"],
+      "explanation": "Efter Pontius Pilatus, som ifølge Bibelen vaskede sine hænder og erklærede sig uskyldig i Jesu død.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.35",
+      "difficulty": "mixed",
+      "question": "Hvad gør man, når man ”spiller første violin”?",
+      "correct": "Har den ledende rolle",
+      "wrong": ["Spiller i et orkester", "Hjælper en musiker", "Spiller meget dårligt"],
+      "explanation": "Man spiller første violin, når man er den vigtigste eller mest toneangivende i en gruppe.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.36",
+      "difficulty": "mixed",
+      "question": "Hvilket ordsprog siger, at den, der kommer først, bliver betjent først?",
+      "correct": "Først til mølle får først malet",
+      "wrong": ["Små grise har også ører", "Tid er penge", "Hunde, der gør, bider ikke"],
+      "explanation": "Billedet er møllen, hvor bønderne fik malet deres korn i den rækkefølge, de kom.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.37",
+      "difficulty": "mixed",
+      "question": "Hvilket ordsprog siger, at man får følgerne af sine handlinger?",
+      "correct": "Som man sår, så høster man",
+      "wrong": [
+        "Man må tage tiden, som den kommer",
+        "Der er mange veje til Rom",
+        "Ude godt, men hjemme bedst"
+      ],
+      "explanation": "Billedet kendes fra Bibelen (Galaterbrevet), og ordsproget bruges om, at ens gerninger falder tilbage på én selv.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.38",
+      "difficulty": "mixed",
+      "question": "Hvilket ordsprog advarer mod at arbejde for hurtigt?",
+      "correct": "Hastværk er lastværk",
+      "wrong": ["Tid er penge", "Hunde, der gør, bider ikke", "Der er mange veje til Rom"],
+      "explanation": "Ordsproget siger, at man let laver fejl, når man skynder sig for meget.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.39",
+      "difficulty": "mixed",
+      "question": "Hvordan er en person, der har ”en kort lunte”?",
+      "correct": "Hurtig til at blive vred",
+      "wrong": ["Meget tålmodig", "Dårlig til at huske", "Meget ordentlig"],
+      "explanation": "Billedet er en kort lunte, der hurtigt brænder ned til krudtet. Man bruger det om en, der let farer op i vrede.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.mixed.40",
+      "difficulty": "mixed",
+      "question": "Hvad gør man, når man kommer ”ud på glatis”?",
+      "correct": "Gør noget risikabelt",
+      "wrong": ["Tager på skøjter", "Besøger et koldt land", "Falder og slår sig"],
+      "explanation": "Man kommer ud på glatis, når man tager fat på et emne eller en sag, hvor det let kan gå galt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.expert.01",
+      "difficulty": "expert",
+      "question": "Hvad gør man, når man ”går over åen efter vand”?",
+      "correct": "Gør det mere besværligt end nødvendigt",
+      "wrong": [
+        "Hjælper naboen med at hente vand",
+        "Flytter til et sted med mere vand",
+        "Sparer på vandet i tørke"
+      ],
+      "explanation": "Man vælger en tung omvej, selv om det nære og lette ville gøre det.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.expert.02",
+      "difficulty": "expert",
+      "question": "Hvad gør man, når man ”skyder gråspurve med kanoner”?",
+      "correct": "Bruger overdrevent store midler",
+      "wrong": [
+        "Jager et fredet dyr",
+        "Træner til en stor konkurrence",
+        "Spilder tid på en tom jagt"
+      ],
+      "explanation": "Man bruger kanoner til at ramme noget så lille som en spurv.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.expert.03",
+      "difficulty": "expert",
+      "question": "Hvad er det at ”bære ugler til Athen”?",
+      "correct": "At gøre noget helt overflødigt",
+      "wrong": ["At rejse for at studere", "At bringe dyr til byen", "At hjælpe en ven i nød"],
+      "explanation": "Ugler hørte til gudinden Athene og var på Athens mønter, så byen havde dem i overflod.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.expert.04",
+      "difficulty": "expert",
+      "question": "Hvad vil det sige at ”gå over Rubicon”?",
+      "correct": "Tage en uigenkaldelig beslutning",
+      "wrong": [
+        "Rejse over en bred flod",
+        "Trække sig tilbage fra magten",
+        "Slutte fred med en fjende"
+      ],
+      "explanation": "Julius Cæsar førte i år 49 f.Kr. sine tropper over floden Rubicon og startede dermed en borgerkrig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.expert.05",
+      "difficulty": "expert",
+      "question": "Hvad kalder man noget, der ser ufarligt ud, men skjuler en fare indeni?",
+      "correct": "En trojansk hest",
+      "wrong": ["En gordisk knude", "Et sisyfosarbejde", "En pyrrhussejr"],
+      "explanation": "I sagnet skjulte grækerne soldater i en stor trækhest, som trojanerne selv bragte ind i byen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.expert.06",
+      "difficulty": "expert",
+      "question": "Hvad gør man, når man ”hugger den gordiske knude over”?",
+      "correct": "Løser et problem drastisk",
+      "wrong": ["Bryder et løfte", "Binder to ting sammen", "Giver op og går sin vej"],
+      "explanation": "Ifølge sagnet løste Alexander den Store en umulig knude ved at hugge den over med sit sværd.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.expert.07",
+      "difficulty": "expert",
+      "question": "Hvad er ”en pyrrhussejr”?",
+      "correct": "En sejr med alt for store tab",
+      "wrong": ["En sejr uden modstand", "En hurtig sejr i et kapløb", "En sejr vundet ved snyd"],
+      "explanation": "Efter kong Pyrrhus af Epirus, hvis sejre over romerne i 280 og 279 f.Kr. kostede ham meget store tab.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.expert.08",
+      "difficulty": "expert",
+      "question": "Hvad betyder ”Damokles’ sværd”?",
+      "correct": "En truende fare, der hænger over én",
+      "wrong": [
+        "En våbenhvile mellem fjender",
+        "En æresgave fra en konge",
+        "Et sværd, som en gud har givet"
+      ],
+      "explanation": "Efter sagnet om Damokles, der sad til bords med et sværd hængende over hovedet i et enkelt hestehår.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.expert.09",
+      "difficulty": "expert",
+      "question": "Hvad gør man, når man ”åbner Pandoras æske”?",
+      "correct": "Udløser en række problemer",
+      "wrong": ["Finder en skjult skat", "Løser en gammel gåde", "Giver en gave til en ven"],
+      "explanation": "I den græske myte slipper Pandora alverdens onder ud af et lukket kar.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.expert.10",
+      "difficulty": "expert",
+      "question": "Hvad er et ”sisyfosarbejde”?",
+      "correct": "Et endeløst og frugtesløst slid",
+      "wrong": ["Et kunstnerisk arbejde", "Et job i en bjergmine", "Et let og hurtigt arbejde"],
+      "explanation": "Efter Sisyfos i den græske myte, der evigt måtte rulle en stor sten op ad en bakke, men stenen trillede altid ned igen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.expert.11",
+      "difficulty": "expert",
+      "question": "Hvad vil det sige at ”rense Augias’ stald”?",
+      "correct": "Rydde op i et stort forfald",
+      "wrong": ["Bygge en ny gård", "Fodre en flok store dyr", "Sælge en gammel hestestald"],
+      "explanation": "Herakles skulle i en af sine prøvelser rense kong Augias’ enorme stald på én dag.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.expert.12",
+      "difficulty": "expert",
+      "question": "Hvad er ”Ariadnes tråd”?",
+      "correct": "En hjælp til at finde vej ud",
+      "wrong": ["Et tegn på kærlighed", "En gammel vævetradition", "En hemmelig kode"],
+      "explanation": "Ariadne gav helten Theseus en tråd, så han kunne finde ud af labyrinten på Kreta efter kampen mod Minotauros.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.expert.13",
+      "difficulty": "expert",
+      "question": "Hvad er ”sirenesang”?",
+      "correct": "Forførende, farlig tale",
+      "wrong": ["En rolig vuggevise", "En kraftig alarmlyd", "En sang fra en kirke"],
+      "explanation": "I Odysseen lokker sirenerne sømænd til at sejle i døden med deres sang.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.expert.14",
+      "difficulty": "expert",
+      "question": "Hvad er en ”salomonisk dom”?",
+      "correct": "En klog og retfærdig afgørelse",
+      "wrong": ["En streng og hård straf", "En dom afsagt i hast", "En gave fra en konge"],
+      "explanation": "Fra Bibelen: kong Salomon afgjorde, hvem af to kvinder der var barnets rigtige mor.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.expert.15",
+      "difficulty": "expert",
+      "question": "Hvad er ”et judaskys”?",
+      "correct": "Et kys, der skjuler forræderi",
+      "wrong": [
+        "Et kys som tak for hjælp",
+        "Et kys til afsked på en rejse",
+        "Et kys fra en gammel ven"
+      ],
+      "explanation": "Judas forrådte ifølge Bibelen Jesus med et kys.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.expert.16",
+      "difficulty": "expert",
+      "question": "Hvad er ”skriften på væggen”?",
+      "correct": "Et tydeligt varsel om ulykke",
+      "wrong": ["Graffiti på en mur", "Et gammelt forbud", "En hemmelig kodeskrift"],
+      "explanation": "Fra Daniels Bog, hvor en hånd skriver på væggen, at kong Belsazars rige er dømt til at falde.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.expert.17",
+      "difficulty": "expert",
+      "question": "I H.C. Andersens ”Det er ganske vist” vokser et rygte, så en fjer bliver til hvor mange høns?",
+      "correct": "Fem",
+      "wrong": ["Tre", "Syv", "Ti"],
+      "explanation": "Rygtet vokser, hver gang det bliver fortalt videre. Derfor siger man, at en fjer kan blive til fem høns, om sladder, der gør en lille sag stor.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.expert.18",
+      "difficulty": "expert",
+      "question": "Hvad er ”en Jean de France” i overført betydning?",
+      "correct": "En, der efteraber fremmede skikke",
+      "wrong": [
+        "En, der laver fransk mad hjemme",
+        "En, der oversætter franske bøger",
+        "En, der rejser rundt og handler"
+      ],
+      "explanation": "Efter Holbergs komedie ”Jean de France” fra 1722 om Hans Frandsen, der kommer hjem fra Paris og opfører sig overdrevent fransk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.expert.19",
+      "difficulty": "expert",
+      "question": "Hvad er ”en politisk kandestøber”?",
+      "correct": "En, der politiserer uden indsigt",
+      "wrong": [
+        "En politiker fra en stor familie",
+        "En skuespiller i en komedie",
+        "En dygtig politisk forhandler"
+      ],
+      "explanation": "Udtrykket stammer fra Holbergs komedie ”Den politiske kandestøber” fra 1722 om en kandestøber, der fører sig frem som politiker.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.expert.20",
+      "difficulty": "expert",
+      "question": "Hvad gør man, når man ”sejler sin egen sø”?",
+      "correct": "Går sine egne veje",
+      "wrong": ["Er alene på ferie", "Fisker uden net", "Bygger en egen båd"],
+      "explanation": "Man sejler sin egen sø, når man handler selvstændigt og uden at tage hensyn til andre.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.expert.21",
+      "difficulty": "expert",
+      "question": "Hvad gør man, når man ”sætter alle sejl til”?",
+      "correct": "Bruger alle sine kræfter",
+      "wrong": ["Går i havn", "Tager på skovtur", "Venter på bedre vejr"],
+      "explanation": "Udtrykket kommer fra søfarten, hvor man hejser alle sejl for at komme hurtigst muligt frem.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.expert.22",
+      "difficulty": "expert",
+      "question": "Hvad gælder for en sag, der ”står i stampe”?",
+      "correct": "Den kommer ingen vegne",
+      "wrong": ["Den går i fuld fart", "Den er blevet færdig", "Den er blevet kasseret"],
+      "explanation": "Man bruger udtrykket om noget, der går i stå eller ikke rykker sig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.expert.23",
+      "difficulty": "expert",
+      "question": "Hvad betyder det at sælge noget ”for en ret linser”?",
+      "correct": "Give noget stort for noget småt",
+      "wrong": [
+        "Handle billigt ind hos bageren",
+        "Spise en billig middag på kro",
+        "Betale med mange små mønter"
+      ],
+      "explanation": "Fra Bibelen: Esau solgte sin førstefødselsret til sin bror Jakob for en ret linser.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.expert.24",
+      "difficulty": "expert",
+      "question": "Hvem omtaler man som ”den fortabte søn”?",
+      "correct": "En, der vender angrende hjem",
+      "wrong": [
+        "En, der arver gården",
+        "En, der rejser til udlandet",
+        "En, der bliver væk for evigt"
+      ],
+      "explanation": "Fra Lukasevangeliet: en søn bruger sin arv op, men bliver modtaget kærligt, da han vender hjem.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.expert.25",
+      "difficulty": "expert",
+      "question": "Hvad gør man, når man ”fisker i rørte vande”?",
+      "correct": "Udnytter uro til egen fordel",
+      "wrong": ["Fanger fisk efter en storm", "Rører rundt i en gryde", "Redder en druknende"],
+      "explanation": "Man fisker i rørte vande, når man drager nytte af en uklar eller urolig situation.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.expert.26",
+      "difficulty": "expert",
+      "question": "Hvordan slutter ordsproget ”Nød lærer nøgen kvinde …”?",
+      "correct": "at spinde",
+      "wrong": ["at synge", "at bygge", "at bage"],
+      "explanation": "Ordsproget siger, at nød kan få en til at lære nye færdigheder for at klare sig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.expert.27",
+      "difficulty": "expert",
+      "question": "Hvordan slutter ordsproget ”Spar i tide, så har du i …”?",
+      "correct": "nøde",
+      "wrong": ["lomme", "kiste", "lade"],
+      "explanation": "Ordsproget råder til at lægge til side i gode tider. ”Tide” og ”nøde” er gamle bøjningsformer af tid og nød.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.expert.28",
+      "difficulty": "expert",
+      "question": "Hvordan slutter ordsproget ”Når nøden er størst, er …”?",
+      "correct": "hjælpen nærmest",
+      "wrong": ["håbet størst", "vejen kortest", "regningen lavest"],
+      "explanation": "Ordsproget trøster med, at hjælp ofte kommer i sidste øjeblik.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.expert.29",
+      "difficulty": "expert",
+      "question": "Hvilket ordsprog beskriver, at venner hjælper hinanden gensidigt?",
+      "correct": "Den ene hånd vasker den anden",
+      "wrong": ["Hver sin smag og behag", "Tid er penge", "Alle gode gange tre"],
+      "explanation": "Ordsproget bruges om gensidige tjenester, nogle gange også om dem, der dækker over hinanden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.expert.30",
+      "difficulty": "expert",
+      "question": "Hvilket ordsprog advarer mod at drage store konklusioner ud fra ét tegn?",
+      "correct": "En svale gør ingen sommer",
+      "wrong": ["Alle gode gange tre", "Bedre sent end aldrig", "Hver sin smag og behag"],
+      "explanation": "Én svale er ikke nok til at vise, at sommeren er kommet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.expert.31",
+      "difficulty": "expert",
+      "question": "Hvad er ”en svanesang”?",
+      "correct": "Et sidste, afsluttende værk",
+      "wrong": [
+        "En sang om de hvide svaner",
+        "En smuk vuggevise til børn",
+        "En gammel folkesang fra landet"
+      ],
+      "explanation": "Efter den gamle forestilling, at svanen synger smukt, lige før den dør.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.expert.32",
+      "difficulty": "expert",
+      "question": "Hvad gør man, når man ”går til Canossa”?",
+      "correct": "Underkaster sig ydmygt",
+      "wrong": ["Begynder et nyt liv", "Besøger en gammel ven", "Straffer en fjende hårdt"],
+      "explanation": "Kong Henrik 4. af Tyskland gik i 1077 til pave Gregor 7. ved borgen Canossa for at blive løst fra kirkens band.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.expert.33",
+      "difficulty": "expert",
+      "question": "Hvad er det at stå ”mellem Skylla og Charybdis”?",
+      "correct": "Fanget mellem to farer",
+      "wrong": ["I en hyggelig havn", "På vej hjem fra krig", "Midt i et stort hav"],
+      "explanation": "I Odysseen skal Odysseus sejle mellem uhyret Skylla og strømhvirvlen Charybdis.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.expert.34",
+      "difficulty": "expert",
+      "question": "Hvad er ”et vink med en vognstang”?",
+      "correct": "En meget tydelig antydning",
+      "wrong": ["En diskret hentydning", "En høflig invitation", "En venlig hilsen"],
+      "explanation": "Man bruger udtrykket om et vink, der er så tydeligt, at ingen kan tage fejl.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.expert.35",
+      "difficulty": "expert",
+      "question": "Hvad gør man, når man ”kæmper mod vejrmøller”?",
+      "correct": "Kæmper mod noget indbildt",
+      "wrong": ["Arbejder på en mølle", "Kæmper for et godt formål", "Bygger anlæg til energi"],
+      "explanation": "Efter Cervantes’ roman ”Don Quijote”, hvis hovedperson angriber vejrmøller, fordi han tror, de er kæmper.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.words.idioms.expert.36",
+      "difficulty": "expert",
+      "question": "Hvad gør man, når man ”bringer noget til torvs”?",
+      "correct": "Gør det offentligt kendt",
+      "wrong": ["Sælger det på markedet", "Gemmer det væk", "Smider det ud"],
+      "explanation": "Man bringer noget til torvs, når man får en sag frem i offentligheden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    }
+  ]
+}

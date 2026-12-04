@@ -1,0 +1,1215 @@
+{
+  "category": "history",
+  "subcategory": "middle-ages",
+  "lang": "da",
+  "questions": [
+    {
+      "id": "da.history.middle-ages.kids.01",
+      "difficulty": "kids",
+      "question": "Hvad hed Harald Blåtands far, som var konge i Danmark?",
+      "correct": "Gorm den Gamle",
+      "wrong": ["Svend Tveskæg", "Knud den Store", "Valdemar Sejr"],
+      "explanation": "Gorm den Gamle regnes for den første konge i den slægt der styrede Danmark i vikingetiden. Han lod en lille runesten rejse til minde om dronning Thyra.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.02",
+      "difficulty": "kids",
+      "question": "I hvilken lille by i Jylland står to berømte runesten fra vikingetiden?",
+      "correct": "Jelling",
+      "wrong": ["Viborg", "Skagen", "Esbjerg"],
+      "explanation": "Stenene står ved siden af en kirke og to store gravhøje. Stedet er på UNESCOs liste over verdensarv.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.03",
+      "difficulty": "kids",
+      "question": "Hvad faldt ifølge sagnet ned fra himlen under et slag i Estland i 1219?",
+      "correct": "Et flag",
+      "wrong": ["Et sværd", "En krone", "En kirkeklokke"],
+      "explanation": "Flaget var Dannebrog. Ifølge sagnet var danskerne ved at tabe, men da flaget faldt ned, fik de nyt mod og vandt. Dannebrog regnes for et af verdens ældste flag.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.04",
+      "difficulty": "kids",
+      "question": "Hvilken form har vikingeborgen Trelleborg set oppefra?",
+      "correct": "Rund",
+      "wrong": ["Firkantet", "Trekantet", "Stjerneformet"],
+      "explanation": "Trelleborg ved Slagelse er en ringborg med en rund vold og porte mod de fire verdenshjørner. Den blev bygget omkring år 980.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.05",
+      "difficulty": "kids",
+      "question": "Hvem byggede ifølge overleveringen den første borg i København i 1167?",
+      "correct": "Absalon",
+      "wrong": ["Harald Blåtand", "Valdemar Sejr", "Knud den Store"],
+      "explanation": "Absalon var biskop i Roskilde og kong Valdemar den Stores nære ven. Borgen lå på Slotsholmen og skulle beskytte byen mod sørøvere fra landene syd for Østersøen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.06",
+      "difficulty": "kids",
+      "question": "Hvilken dansk vikingekonge blev også konge over England?",
+      "correct": "Knud den Store",
+      "wrong": ["Gorm den Gamle", "Harald Blåtand", "Valdemar Sejr"],
+      "explanation": "Knud den Store blev konge af England i 1016. Senere blev han også konge af Norge, så han herskede over et stort rige omkring Nordsøen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.07",
+      "difficulty": "kids",
+      "question": "I hvilken by kan man se rigtige vikingeskibe fra 1000-tallet på et museum ved fjorden?",
+      "correct": "Roskilde",
+      "wrong": ["Odense", "Esbjerg", "Herning"],
+      "explanation": "Skibene blev fundet i Roskilde Fjord. Stykkerne er sat sammen igen og kan ses på Vikingeskibsmuseet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.08",
+      "difficulty": "kids",
+      "question": "Hvad var Danevirke?",
+      "correct": "En lang forsvarsvold mod syd",
+      "wrong": ["Et vikingeskib i Roskilde", "En kirke i Ribe", "En markedsplads ved havet"],
+      "explanation": "Danevirke var en lang vold af jord, træ og sten ved rigets sydgrænse. Den skulle gøre det svært for fjender at komme ind i landet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.09",
+      "difficulty": "kids",
+      "question": "Hvad kalder man en stor sten som en viking lod rejse til minde om en død?",
+      "correct": "Runesten",
+      "wrong": ["Slibesten", "Møllesten", "Tærskelsten"],
+      "explanation": "På runestenene er der hugget en tekst, ofte om hvem der rejste stenen og for hvem. I Danmark kendes der over 200 runesten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.10",
+      "difficulty": "kids",
+      "question": "Hvad blev en rig viking begravet i på Ladby på Fyn?",
+      "correct": "Et skib",
+      "wrong": ["En grotte", "Et stentårn", "En kirke"],
+      "explanation": "Høvdingen fik sit skib med i graven, sammen med heste og hunde. Ladbyskibet er cirka 22 meter langt og kan ses på et museum på stedet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.11",
+      "difficulty": "kids",
+      "question": "Hvad betyder kong Svends tilnavn Tveskæg?",
+      "correct": "Delt skæg",
+      "wrong": ["Rødt skæg", "Meget langt skæg", "Hvidt skæg"],
+      "explanation": "Tve betyder to, og navnet tyder på et skæg der var delt i to spidser. Svend var søn af Harald Blåtand og far til Knud den Store.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.12",
+      "difficulty": "kids",
+      "question": "Hvad kalder man de gamle malerier på væggene og lofterne i mange danske kirker?",
+      "correct": "Kalkmalerier",
+      "wrong": ["Oliemalerier", "Træsnit", "Akvareller"],
+      "explanation": "Kalkmalerierne blev malet direkte på kirkernes kalkede mure i middelalderen. Mange fortæller historier fra Bibelen for folk der ikke selv kunne læse.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.13",
+      "difficulty": "kids",
+      "question": "Hvem gav ifølge sagaerne Grønland dets navn for at lokke folk dertil?",
+      "correct": "Erik den Røde",
+      "wrong": ["Knud den Store", "Harald Blåtand", "Svend Tveskæg"],
+      "explanation": "Erik den Røde kom fra Island og slog sig ned på Grønland omkring år 985. Han håbede at et grønt navn ville få flere til at flytte med.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.14",
+      "difficulty": "kids",
+      "question": "Hvem nåede omkring år 1000 til Amerika, længe før Columbus?",
+      "correct": "Leif den Lykkelige",
+      "wrong": ["Gorm den Gamle", "Valdemar Sejr", "Ansgar"],
+      "explanation": "Leif, søn af Erik den Røde, sejlede fra Grønland og kaldte landet Vinland. Der er fundet rester af vikingehuse i Canada.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.15",
+      "difficulty": "kids",
+      "question": "Hvad kaldes de krigsrejser hvor kristne riddere drog mod Jerusalem og Det Hellige Land?",
+      "correct": "Korstog",
+      "wrong": ["Vikingetogter", "Handelsrejser", "Opdagelsesrejser"],
+      "explanation": "Det første korstog begyndte i 1096, og i næsten 200 år drog riddere og soldater fra hele Europa mod øst. Korset var deres tegn.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.16",
+      "difficulty": "kids",
+      "question": "Hvilken ung pige ledede i 1400-tallet franske soldater i kamp mod englænderne?",
+      "correct": "Jeanne d'Arc",
+      "wrong": ["Dagmar", "Kleopatra", "Marie Antoinette"],
+      "explanation": "Jeanne d'Arc var bondepige, men fik den franske kronprins' tillid og hjalp Frankrig til sejre i Hundredårskrigen. Hun blev kun cirka 19 år.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.17",
+      "difficulty": "kids",
+      "question": "Hvad opfandt tyskeren Johannes Gutenberg omkring år 1450?",
+      "correct": "Trykpressen",
+      "wrong": ["Kikkerten", "Uret", "Kompasset"],
+      "explanation": "Gutenberg brugte løse bogstaver af metal som kunne bruges igen og igen. Så kunne mange flere få bøger, og de blev billigere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.18",
+      "difficulty": "kids",
+      "question": "Hvad kaldes det brede bælte af vand rundt om en borg?",
+      "correct": "Voldgrav",
+      "wrong": ["Sluse", "Kanal", "Fjordarm"],
+      "explanation": "Voldgraven gjorde det svært for fjender at komme tæt på muren og tårnene. Man kan se voldgrave ved mange danske slotte og herregårde.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.19",
+      "difficulty": "kids",
+      "question": "Hvad kaldes en bro som man kunne hæve for at holde fjender ude af en borg?",
+      "correct": "Vindebro",
+      "wrong": ["Hængebro", "Jernbro", "Stenbro"],
+      "explanation": "Vindebroen blev hævet med kæder eller tov. Når den var oppe, kunne ingen komme over voldgraven og ind ad porten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.20",
+      "difficulty": "kids",
+      "question": "Hvad kaldte man en ridders unge hjælper der selv skulle lære at blive ridder?",
+      "correct": "Væbner",
+      "wrong": ["Skjald", "Smed", "Hofnar"],
+      "explanation": "En væbner bar ridderens rustning og skjold og lærte at kæmpe og ride. Når han var dygtig nok, kunne han selv blive slået til ridder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.21",
+      "difficulty": "kids",
+      "question": "Hvilket langt våben brugte en ridder når han red mod fjenden?",
+      "correct": "Lanse",
+      "wrong": ["Bumerang", "Riffel", "Harpun"],
+      "explanation": "En lanse er et langt spyd som ridderen holdt under armen og ramte modstanderen med. Den var lavet af træ med en spids af jern.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.22",
+      "difficulty": "kids",
+      "question": "Hvad skrev munkene med i middelalderen?",
+      "correct": "Fjerpen",
+      "wrong": ["Kuglepen", "Filtpen", "Skrivemaskine"],
+      "explanation": "Fjerpennen var ofte lavet af en gåsefjer der blev skåret til. Munkene skrev i hånden på pergament, som var lavet af dyrehud.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.23",
+      "difficulty": "kids",
+      "question": "Hvilke dyr bar de lopper som spredte pesten i middelalderen?",
+      "correct": "Rotter",
+      "wrong": ["Fugle", "Heste", "Køer"],
+      "explanation": "Lopperne kunne hoppe fra rotterne over på mennesker og smitte dem. Pesten smittede også fra menneske til menneske og spredtes derfor hurtigt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.24",
+      "difficulty": "kids",
+      "question": "Hvilket land havde samuraikrigere i middelalderen?",
+      "correct": "Japan",
+      "wrong": ["Kina", "Indien", "Korea"],
+      "explanation": "Samuraierne var krigere der tjente en herre og fulgte en streng æreskodeks. De kæmpede med sværd og bue og bar rustning af små plader.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.25",
+      "difficulty": "kids",
+      "question": "Hvilket træ brugte vikingerne mest til at bygge deres skibe?",
+      "correct": "Eg",
+      "wrong": ["Palme", "Bambus", "Ibenholt"],
+      "explanation": "Egetræ er stærkt og kan holde til meget. Vikingerne kløvede stammerne i planker så skibet blev både let og stærkt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.26",
+      "difficulty": "kids",
+      "question": "Hvilket fabeldyr var ofte skåret ud som pynt på forstavnen af et langskib?",
+      "correct": "Drage",
+      "wrong": ["Enhjørning", "Grif", "Fønix"],
+      "explanation": "Et dragehoved på stavnen skulle skræmme fjenderne. De største krigsskibe blev på oldnordisk kaldt drager.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.27",
+      "difficulty": "kids",
+      "question": "Hvilket brætspil spillede vikingerne?",
+      "correct": "Hnefatafl",
+      "wrong": ["Ludo", "Matador", "Kinaskak"],
+      "explanation": "I hnefatafl forsvarer den ene spiller en konge, og den anden prøver at fange ham. Spillebrikker og brætter er fundet mange steder i vikingetidens byer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.28",
+      "difficulty": "kids",
+      "question": "Hvad levede de fleste vikinger af?",
+      "correct": "Landbrug",
+      "wrong": ["Minedrift", "Bogtryk", "Glasblæsning"],
+      "explanation": "De fleste var bønder med marker, dyr og en gård. Kun nogle få tog på togt, og endnu færre blev rigtig rige.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.29",
+      "difficulty": "kids",
+      "question": "Hvad plyndrede vikingerne ofte i England fordi der var guld og sølv?",
+      "correct": "Klostre",
+      "wrong": ["Vindmøller", "Bagerier", "Skoler"],
+      "explanation": "Klostrene lå ofte ved kysten og havde dyre ting af guld og sølv. Munkene havde ingen soldater til at forsvare sig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.30",
+      "difficulty": "kids",
+      "question": "Hvad kaldes en rustning af mange små, sammenflettede jernringe?",
+      "correct": "Brynje",
+      "wrong": ["Hjelm", "Kappe", "Skjold"],
+      "explanation": "En brynje kunne tage af for hug fra et sværd. Den vejede mange kilo, og smeden skulle lave tusindvis af små ringe.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.31",
+      "difficulty": "kids",
+      "question": "Hvad brugte vikingerne til at betale med når de handlede?",
+      "correct": "Afvejet sølv",
+      "wrong": ["Papirsedler", "Kakaobønner", "Muslingeskaller"],
+      "explanation": "Vikingerne vejede ofte stykker af sølv på en lille vægt. Smykker og mønter blev klippet i stykker så prisen passede.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.32",
+      "difficulty": "kids",
+      "question": "Hvilke tre lande kom vikingerne især fra?",
+      "correct": "Danmark, Norge og Sverige",
+      "wrong": [
+        "Danmark, Tyskland og Polen",
+        "Norge, Finland og Rusland",
+        "Island, Irland og Skotland"
+      ],
+      "explanation": "Danske vikinger sejlede især mod England og Frankrig. Svenske vikinger rejste mod øst, og de norske mod vest til Island og Grønland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.33",
+      "difficulty": "kids",
+      "question": "Hvad kaldte vikingerne et møde hvor frie mænd talte sammen og dømte i sager?",
+      "correct": "Ting",
+      "wrong": ["Gilde", "Marked", "Fest"],
+      "explanation": "På tinget blev love vedtaget, og stridigheder blev afgjort. Ordet ting findes også i navnet Folketinget.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.34",
+      "difficulty": "kids",
+      "question": "Hvilket område i Frankrig har fået navn efter vikinger?",
+      "correct": "Normandiet",
+      "wrong": ["Bretagne", "Provence", "Alsace"],
+      "explanation": "Vikinger slog sig ned dér omkring år 900. Navnet betyder nordmændenes land, og indbyggerne blev kaldt normannere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.35",
+      "difficulty": "kids",
+      "question": "Hvad kaldte man kvinder der levede i et kloster?",
+      "correct": "Nonner",
+      "wrong": ["Prinsesser", "Væbnere", "Sygeplejersker"],
+      "explanation": "Nonner bad, arbejdede og passede ofte syge og fattige. Mange klostre havde både have, værksted og bibliotek.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.36",
+      "difficulty": "kids",
+      "question": "Hvilke dyr trak ofte ploven hos vikingebønderne?",
+      "correct": "Okser",
+      "wrong": ["Elefanter", "Kameler", "Ulve"],
+      "explanation": "Okserne var stærke og rolige og kunne trække ploven gennem jorden. Heste blev mest brugt til at ride på.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.37",
+      "difficulty": "kids",
+      "question": "Hvad viser tegneserier ofte på vikingers hjelme selv om det er en myte?",
+      "correct": "Horn",
+      "wrong": ["Fjer", "Pigge", "Krone"],
+      "explanation": "Vikingernes hjelme var runde og simple. Myten om hornene kommer fra kunst og teater i 1800-tallet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.38",
+      "difficulty": "kids",
+      "question": "Hvad kaldte man det når to riddere til hest red mod hinanden i en kamp for sjov og ære?",
+      "correct": "Dyst",
+      "wrong": ["Parade", "Kapløb", "Maskebal"],
+      "explanation": "Dysten var en del af ridderturneringerne. Tilskuerne jublede, og vinderen fik ære og nogle gange en præmie.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.39",
+      "difficulty": "kids",
+      "question": "Hvad lagde vikingerne ofte på taget af deres huse?",
+      "correct": "Strå",
+      "wrong": ["Skifer", "Kobber", "Glasplader"],
+      "explanation": "Taget var lavet af strå, tagrør eller tørv. Husene var lange og lave, og ilden brændte midt i rummet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.kids.40",
+      "difficulty": "kids",
+      "question": "Hvad kaldes den store pest der dræbte mange europæere i middelalderen?",
+      "correct": "Den sorte død",
+      "wrong": ["Den røde død", "Den grå død", "Den gule død"],
+      "explanation": "Sygdommen kom til Europa omkring 1347 og dræbte mellem en tredjedel og halvdelen af befolkningen. Mange byer og landsbyer blev næsten tomme.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.01",
+      "difficulty": "mixed",
+      "question": "Hvilken konge gjorde ifølge Jellingstenen danerne kristne?",
+      "correct": "Harald Blåtand",
+      "wrong": ["Gorm den Gamle", "Svend Tveskæg", "Knud den Store"],
+      "explanation": "Harald lod stenen rejse omkring år 965 til minde om sine forældre. Den siger at han vandt hele Danmark og Norge og gjorde danerne kristne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.02",
+      "difficulty": "mixed",
+      "question": "Hvilken by regnes for Danmarks ældste?",
+      "correct": "Ribe",
+      "wrong": ["Viborg", "Roskilde", "Odense"],
+      "explanation": "Der har været marked og håndværk ved Ribe Å siden omkring år 700. Arkæologer har fundet perler, kamme og mønter som viser handel med store dele af Europa.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.03",
+      "difficulty": "mixed",
+      "question": "Ved hvilken fjord lå vikingebyen Hedeby?",
+      "correct": "Slien",
+      "wrong": ["Limfjorden", "Roskilde Fjord", "Isefjord"],
+      "explanation": "Hedeby var en af Nordens største handelsbyer i vikingetiden og var forbundet med Danevirke. Skibe kunne sejle ad Slien fra Østersøen helt ind til byen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.04",
+      "difficulty": "mixed",
+      "question": "Hvilken kirkelig titel fik Absalon i 1178?",
+      "correct": "Ærkebiskop",
+      "wrong": ["Pave", "Kardinal", "Abbed"],
+      "explanation": "Som ærkebiskop i Lund var Absalon Danmarks øverste kirkemand. Han var også kongens vigtigste rådgiver og hærfører.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.05",
+      "difficulty": "mixed",
+      "question": "Hvilke berømte ord indleder fortalen til Jyske Lov fra 1241?",
+      "correct": "Med lov skal land bygges",
+      "wrong": [
+        "Med sværd skal land vindes",
+        "Med tro skal land bygges",
+        "Med kirken skal land styres"
+      ],
+      "explanation": "Jyske Lov gjaldt i Jylland og på Fyn. Fortalen siger også at kongen ikke må ændre loven uden landets vilje.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.06",
+      "difficulty": "mixed",
+      "question": "Hvilken rig handelsby indtog Valdemar Atterdag i 1361?",
+      "correct": "Visby",
+      "wrong": ["Kalmar", "Riga", "Lübeck"],
+      "explanation": "Visby på Gotland var rig på handel. Kongen vandt et stort slag foran bymuren og tog byen, og det vakte vrede i Hansaen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.07",
+      "difficulty": "mixed",
+      "question": "I hvilket århundrede nåede den sorte død til Danmark?",
+      "correct": "1300-tallet",
+      "wrong": ["1000-tallet", "1200-tallet", "1500-tallet"],
+      "explanation": "Pesten kom til landet omkring 1349–1350. Mange gårde blev forladt, og det tog lang tid før befolkningen voksede igen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.08",
+      "difficulty": "mixed",
+      "question": "Hvem skrev omkring år 1200 danmarkshistorien Gesta Danorum?",
+      "correct": "Saxo Grammaticus",
+      "wrong": ["Snorre Sturluson", "Absalon", "Ansgar"],
+      "explanation": "Saxo var Absalons sekretær og skrev bogen på latin. Den indeholder bl.a. sagnet om prins Amled, der senere blev til Shakespeares Hamlet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.09",
+      "difficulty": "mixed",
+      "question": "Hvilken dansk konge blev myrdet i Finderup Lade i 1286?",
+      "correct": "Erik Klipping",
+      "wrong": ["Valdemar Sejr", "Valdemar Atterdag", "Christoffer 1."],
+      "explanation": "Mordet blev aldrig helt opklaret. Marsk Stig og andre stormænd blev dømt fredløse, og sagen levede videre i mange folkeviser.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.10",
+      "difficulty": "mixed",
+      "question": "Hvorfor blev fem skibe sænket i Roskilde Fjord omkring år 1070?",
+      "correct": "For at spærre sejlrenden",
+      "wrong": ["Efter en stor skibsulykke", "Som en gave til en kirke", "Fordi de var for gamle"],
+      "explanation": "Skibene blev fyldt med sten og sænket ved Skuldelev. Det skulle hindre fjendtlige skibe i at sejle ind mod Roskilde. De blev udgravet i 1962.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.11",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes det område i England hvor dansk lov og skik herskede i vikingetiden?",
+      "correct": "Danelagen",
+      "wrong": ["Normandiet", "Vinland", "Dyflinn"],
+      "explanation": "Danelagen lå i det østlige og nordlige England. Mange stednavne med endelserne -by og -thorpe stammer fra de danske bosættere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.12",
+      "difficulty": "mixed",
+      "question": "Hvilken byggestil prægede de fleste danske landsbykirker i 1100-tallet?",
+      "correct": "Romansk",
+      "wrong": ["Barok", "Rokoko", "Klassicisme"],
+      "explanation": "Romanske kirker har runde buer og tykke mure, ofte af kridtsten eller granit. I Danmark blev der bygget over tusind af dem i 1100- og 1200-tallet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.13",
+      "difficulty": "mixed",
+      "question": "Hvad kaldte man de sølvbetalinger englænderne gav vikinger for at slippe for angreb?",
+      "correct": "Danegæld",
+      "wrong": ["Vikingetold", "Sejrsskat", "Korsfarerskat"],
+      "explanation": "Især kong Æthelred betalte store summer i sølv. Mange engelske sølvmønter fra den tid er fundet i Skandinavien.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.14",
+      "difficulty": "mixed",
+      "question": "Hvad kaldte man ufrie mennesker uden rettigheder i vikingetiden?",
+      "correct": "Trælle",
+      "wrong": ["Jarler", "Skjalde", "Bønder"],
+      "explanation": "Trælle arbejdede for deres herre og kunne sælges. Mange var krigsfanger fra togter, og nogle blev solgt langt væk i Europa og Mellemøsten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.15",
+      "difficulty": "mixed",
+      "question": "Hvem dræbte i 1340 den tyske greve Gert af Holsten i Randers?",
+      "correct": "Niels Ebbesen",
+      "wrong": ["Marsk Stig", "Absalon", "Valdemar Atterdag"],
+      "explanation": "Niels Ebbesen og hans mænd trængte ind til greven om natten. Han blev siden en folkehelt i kampen mod de holstenske herrer i Danmark.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.16",
+      "difficulty": "mixed",
+      "question": "Hvilken dansk konge blev dræbt i Sankt Albani Kirke i Odense i 1086?",
+      "correct": "Knud den Hellige",
+      "wrong": ["Knud den Store", "Knud Lavard", "Knud 6."],
+      "explanation": "Kong Knud 4. havde mødt modstand fra bønder og stormænd. Kort efter sin død blev han regnet for helgen, og Sankt Knuds Kirke i Odense er opkaldt efter ham.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.17",
+      "difficulty": "mixed",
+      "question": "Fra hvilket land kom Valdemar Sejrs første dronning Dagmar?",
+      "correct": "Bøhmen",
+      "wrong": ["Norge", "Sverige", "Polen"],
+      "explanation": "Dagmar blev gift med kongen i 1205 og døde allerede i 1212. Folkeviserne beskriver hende som en mild og afholdt dronning.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.18",
+      "difficulty": "mixed",
+      "question": "Hvad kaldte vikingerne Konstantinopel?",
+      "correct": "Miklagård",
+      "wrong": ["Holmgård", "Jorvik", "Birka"],
+      "explanation": "Miklagård betyder den store by. Mange vikinger fra Sverige rejste dertil ad floderne i øst og tjente som soldater for den byzantinske kejser.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.19",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Islands gamle tingforsamling, der blev grundlagt omkring år 930?",
+      "correct": "Altinget",
+      "wrong": ["Folketinget", "Landstinget", "Rigsdagen"],
+      "explanation": "Altinget mødtes hvert år på Thingvellir. Dér blev love vedtaget og stridigheder afgjort. Island havde ingen konge, men en lovsigemand.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.20",
+      "difficulty": "mixed",
+      "question": "Hvilken normannisk hertug blev konge af England efter slaget ved Hastings i 1066?",
+      "correct": "Vilhelm Erobreren",
+      "wrong": ["Richard Løvehjerte", "Knud den Store", "Alfred den Store"],
+      "explanation": "Vilhelm var efterkommer af vikinger der havde slået sig ned i Normandiet. Efter sejren kom der normannisk adel og nye borge til England.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.21",
+      "difficulty": "mixed",
+      "question": "Hvem blev kronet til kejser af paven juledag år 800?",
+      "correct": "Karl den Store",
+      "wrong": ["Knud den Store", "Otto den Store", "Vilhelm Erobreren"],
+      "explanation": "Karl den Store herskede over det meste af Vesteuropa. Hans rige kaldes Frankerriget, og han regnes for en af Europas vigtigste herskere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.22",
+      "difficulty": "mixed",
+      "question": "Hvilken engelsk konge måtte i 1215 gå med til Magna Carta?",
+      "correct": "Johan uden Land",
+      "wrong": ["Richard Løvehjerte", "Henrik 8.", "Vilhelm Erobreren"],
+      "explanation": "Adelen ville begrænse kongens magt. Magna Carta slog bl.a. fast at ingen fri mand måtte fængsles uden lovlig dom.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.23",
+      "difficulty": "mixed",
+      "question": "Hvilke to lande kæmpede mod hinanden i Hundredårskrigen?",
+      "correct": "England og Frankrig",
+      "wrong": ["England og Danmark", "Frankrig og Tyskland", "Frankrig og Spanien"],
+      "explanation": "Krigen varede fra 1337 til 1453 med pauser. Den blev ført om den franske trone og om områder i Frankrig som engelske konger havde arvet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.24",
+      "difficulty": "mixed",
+      "question": "Hvilken by befriede Jeanne d'Arc i 1429 fra en engelsk belejring?",
+      "correct": "Orléans",
+      "wrong": ["Paris", "Lyon", "Calais"],
+      "explanation": "Sejren ved Orléans vendte krigen til fordel for Frankrig. Jeanne blev siden fanget, dømt og døde i 1431. I 1920 blev hun erklæret helgen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.25",
+      "difficulty": "mixed",
+      "question": "Hvilket rige erobrede Konstantinopel i 1453?",
+      "correct": "Det Osmanniske Rige",
+      "wrong": ["Det Hellige Romerske Rige", "Republikken Venedig", "Det Persiske Rige"],
+      "explanation": "Byen faldt til sultan Mehmed 2. efter en lang belejring. Dermed var Det Byzantinske Rige, som havde holdt i over tusind år, slut.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.26",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes det middelalderlige handelsforbund af byer, ledet af Lübeck?",
+      "correct": "Hansaen",
+      "wrong": ["Vikingeforbundet", "Nordlauget", "Købmandsrådet"],
+      "explanation": "Hansaen handlede med korn, tømmer, fisk og pelsværk i hele Nordeuropa. Den var så mægtig at den i 1360'erne kunne gå i krig mod en dansk konge.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.27",
+      "difficulty": "mixed",
+      "question": "Hvilken konge af Mali rejste i 1324 til Mekka med så meget guld at guldprisen i Kairo faldt?",
+      "correct": "Mansa Musa",
+      "wrong": ["Sundiata Keita", "Shaka Zulu", "Hannibal"],
+      "explanation": "Han blev så berømt at et europæisk kort fra 1375 viser ham med en stor guldklump. Han lod også moskeer bygge, bl.a. i Timbuktu.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.28",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes middelalderens system hvor kongen gav jord til adelsmænd mod troskab og krigstjeneste?",
+      "correct": "Feudalisme",
+      "wrong": ["Kapitalisme", "Demokrati", "Enevælde"],
+      "explanation": "Adelsmændene fik et len og lovede til gengæld at stille riddere. Bønderne på jorden arbejdede for deres herre og skulle betale afgifter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.29",
+      "difficulty": "mixed",
+      "question": "Hvilken titel havde den militære leder der i praksis styrede Japan i middelalderen?",
+      "correct": "Shogun",
+      "wrong": ["Mikado", "Maharaja", "Sultan"],
+      "explanation": "Kejseren var landets øverste, men shogunen havde magten og hæren. Samuraierne tjente shogunen eller en lokal fyrste.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.30",
+      "difficulty": "mixed",
+      "question": "Hvilken muslimsk sultan kæmpede mod Richard Løvehjerte under det tredje korstog?",
+      "correct": "Saladin",
+      "wrong": ["Harun al-Rashid", "Suleiman den Prægtige", "Mehmed 2."],
+      "explanation": "Saladin generobrede Jerusalem i 1187. Både han og Richard var kendt som dygtige hærførere, og de sluttede til sidst en våbenhvile.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.31",
+      "difficulty": "mixed",
+      "question": "Hvilket sprog brugte kirken og de lærde i middelalderens Vesteuropa?",
+      "correct": "Latin",
+      "wrong": ["Græsk", "Tysk", "Fransk"],
+      "explanation": "Latin gjorde det muligt for lærde fra mange lande at forstå hinanden. Almindelige mennesker talte deres eget sprog.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.32",
+      "difficulty": "mixed",
+      "question": "Hvilket våben gav englænderne store sejre i Hundredårskrigen?",
+      "correct": "Langbuen",
+      "wrong": ["Armbrøsten", "Kanonen", "Lansen"],
+      "explanation": "En dygtig bueskytte kunne sende flere pile i minuttet. I slagene ved Crécy og Agincourt faldt mange franske riddere for engelske pile.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.33",
+      "difficulty": "mixed",
+      "question": "Hvad kaldte man en digter der på vers priste konger og høvdinge i vikingetiden?",
+      "correct": "Skjald",
+      "wrong": ["Trubadur", "Munk", "Herold"],
+      "explanation": "Skjaldekvad havde bogstavrim og strenge regler for versemålet. Mange blev først skrevet ned på Island flere hundrede år senere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.34",
+      "difficulty": "mixed",
+      "question": "I hvilken italiensk by ligger det universitet der regnes for Europas ældste?",
+      "correct": "Bologna",
+      "wrong": ["Rom", "Venedig", "Firenze"],
+      "explanation": "Universitetet regnes traditionelt for grundlagt i 1088 og var især berømt for jura. Studerende fra hele Europa rejste dertil.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.35",
+      "difficulty": "mixed",
+      "question": "Hvilken engelsk konge i 800-tallet er kendt for sin kamp mod de danske vikinger?",
+      "correct": "Alfred den Store",
+      "wrong": ["Edvard Bekenderen", "Richard Løvehjerte", "Johan uden Land"],
+      "explanation": "Alfred holdt stand i Wessex da vikingerne havde erobret store dele af England. Han byggede befæstede byer og en flåde og lod bøger oversætte.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.36",
+      "difficulty": "mixed",
+      "question": "Hvad kaldte man vikingernes brede handelsskib der var bygget til at fragte last?",
+      "correct": "Knarr",
+      "wrong": ["Karavel", "Galej", "Kogge"],
+      "explanation": "En knarr var bredere og dybere end et langskib og havde mere plads til varer. Med en knarr kunne man sejle helt til Island og Grønland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.37",
+      "difficulty": "mixed",
+      "question": "Vikingernes angreb på klostret Lindisfarne regnes ofte for vikingetidens begyndelse. Hvilket år var det?",
+      "correct": "793",
+      "wrong": ["711", "843", "1066"],
+      "explanation": "Klostret lå på en ø ud for Englands nordøstkyst. Angrebet chokerede Europa, for ingen havde ventet at søfolk fra nord kunne komme så langt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.38",
+      "difficulty": "mixed",
+      "question": "Hvilken landsdel generobrede Valdemar Atterdag fra Sverige i 1360?",
+      "correct": "Skåne",
+      "wrong": ["Småland", "Uppland", "Dalarna"],
+      "explanation": "Skåne havde været under den svenske konge siden 1332. Med generobringen fik Danmark igen magten over begge sider af Øresund.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.39",
+      "difficulty": "mixed",
+      "question": "I hvilket land blev det store Osebergskib fundet i en gravhøj?",
+      "correct": "Norge",
+      "wrong": ["Danmark", "Sverige", "Island"],
+      "explanation": "Skibet blev begravet i 834 sammen med to kvinder og mange smukt udskårne ting, bl.a. en vogn og flere slæder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.mixed.40",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes en rejse til et helligt sted som Jerusalem eller Rom?",
+      "correct": "Pilgrimsrejse",
+      "wrong": ["Handelsrejse", "Krigstogt", "Opdagelsesrejse"],
+      "explanation": "Mange middelalderlige kristne gik til fods til hellige steder for at bede og få tilgivelse. Pilgrimmene fik ofte et mærke som bevis på rejsen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.01",
+      "difficulty": "expert",
+      "question": "Hvilket navn havde Tallinn da Valdemar Sejr landede der i 1219?",
+      "correct": "Lyndanisse",
+      "wrong": ["Holmgård", "Dorpat", "Memel"],
+      "explanation": "Danskerne byggede en borg på bakken Toompea. Byen fik senere navnet Reval, og det estiske navn Tallinn menes at betyde danskernes borg.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.02",
+      "difficulty": "expert",
+      "question": "Hvor kom egetræet til langskibet Skuldelev 2 fra?",
+      "correct": "Irland",
+      "wrong": ["Norge", "Sverige", "Tyskland"],
+      "explanation": "Årringene i plankerne viser at træet voksede i området ved Dublin. Skibet blev bygget omkring 1042 og endte senere i Roskilde Fjord.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.03",
+      "difficulty": "expert",
+      "question": "Hvilken af vikingetidens danske ringborge var den største?",
+      "correct": "Aggersborg",
+      "wrong": ["Trelleborg", "Fyrkat", "Nonnebakken"],
+      "explanation": "Aggersborg ved Limfjorden havde en indre diameter på cirka 240 meter, næsten dobbelt så meget som Trelleborg. Den blev bygget omkring år 980.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.04",
+      "difficulty": "expert",
+      "question": "Hvilken dansk konge lod omkring år 808 Danevirke udbygge mod Karl den Store?",
+      "correct": "Godfred",
+      "wrong": ["Gorm den Gamle", "Harald Blåtand", "Svend Estridsen"],
+      "explanation": "Godfred frygtede frankernes magt og sikrede grænsen mod syd med en lang vold. Samme år ødelagde han handelsbyen Reric og flyttede købmændene til Hedeby.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.05",
+      "difficulty": "expert",
+      "question": "Hvilken ø i Østersøen erobrede Valdemar den Store og Absalon i 1168?",
+      "correct": "Rygen",
+      "wrong": ["Øland", "Gotland", "Åland"],
+      "explanation": "Danskerne indtog borgen Arkona, og venderne på øen blev tvunget til at blive kristne. Rygen kom derefter under dansk overhøjhed.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.06",
+      "difficulty": "expert",
+      "question": "Hvilken by blev i begyndelsen af 1100-tallet sæde for Nordens første ærkebiskop?",
+      "correct": "Lund",
+      "wrong": ["Roskilde", "Ribe", "Uppsala"],
+      "explanation": "Lund lå dengang i Danmark. Ærkebiskoppen styrede kirken i hele Norden indtil Norge og Sverige fik egne ærkebiskopper senere i samme århundrede.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.07",
+      "difficulty": "expert",
+      "question": "Hvad hedder Vordingborg Slots berømte tårn, som Valdemar Atterdag lod bygge?",
+      "correct": "Gåsetårnet",
+      "wrong": ["Rundetårn", "Blåtårn", "Sankt Olai Tårn"],
+      "explanation": "Ifølge sagnet satte kongen en gylden gås på tårnet for at håne hansestæderne, som han kaldte kaglende gæs.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.08",
+      "difficulty": "expert",
+      "question": "Hvad er Lindholm Høje ved Aalborg?",
+      "correct": "En stor gravplads",
+      "wrong": ["En ringborg", "En handelsby", "Et kloster"],
+      "explanation": "Der ligger hundredvis af gravsteder, mange markeret med skibsformede stensætninger. Pladsen blev brugt fra jernalderen og til slutningen af vikingetiden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.09",
+      "difficulty": "expert",
+      "question": "Ved hvilken by ligger ringborgen Fyrkat?",
+      "correct": "Hobro",
+      "wrong": ["Randers", "Viborg", "Thisted"],
+      "explanation": "Fyrkat blev bygget omkring år 980. Ved borgen er et af husene genopført i fuld størrelse.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.10",
+      "difficulty": "expert",
+      "question": "Hvilken dansk konge blev døbt i Ingelheim i 826?",
+      "correct": "Harald Klak",
+      "wrong": ["Gorm den Gamle", "Harald Blåtand", "Horik"],
+      "explanation": "Harald Klak søgte støtte hos kejser Ludvig den Fromme i kampen om magten i Danmark. Munken Ansgar fulgte med ham hjem for at prædike.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.11",
+      "difficulty": "expert",
+      "question": "Til hvem solgte Valdemar Atterdag Danmarks besiddelser i Estland i 1346?",
+      "correct": "Den Tyske Orden",
+      "wrong": ["Hansaen", "Sverige", "Polen"],
+      "explanation": "Kongen havde brug for penge til at genvinde sit rige og fik 19.000 mark sølv. Dermed sluttede over hundrede års dansk styre i Nordestland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.12",
+      "difficulty": "expert",
+      "question": "Hvilken fred gav i 1370 Hansaen stor magt over handelen i Skåne efter krigen mod Valdemar Atterdag?",
+      "correct": "Freden i Stralsund",
+      "wrong": ["Freden i Roskilde", "Freden i Lübeck", "Freden i Kiel"],
+      "explanation": "Hansaen havde vundet krigen og fik fri handel og i 15 år fire borge i Skåne, bl.a. Helsingborg.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.13",
+      "difficulty": "expert",
+      "question": "Ved hvilket slag i 1227 mistede Valdemar Sejr magten i Nordtyskland?",
+      "correct": "Bornhøved",
+      "wrong": ["Fotevik", "Lyndanisse", "Kolberger Heide"],
+      "explanation": "Valdemars fjender var blevet stærke efter at han var blevet fanget i 1223. Efter nederlaget måtte kongen endegyldigt opgive sine erobringer syd for Ejderen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.14",
+      "difficulty": "expert",
+      "question": "Hvilken tysk greve tog Valdemar Sejr til fange på Lyø i 1223?",
+      "correct": "Henrik af Schwerin",
+      "wrong": ["Albrecht af Orlamünde", "Adolf 4. af Holsten", "Gert af Holsten"],
+      "explanation": "Greven overfaldt kongen og hans søn om natten efter en jagt og førte dem til Tyskland. Danmark måtte betale en stor løsesum og opgive land for at få dem fri.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.15",
+      "difficulty": "expert",
+      "question": "Hvem blev Danmarks eneste konge efter slaget på Grathe Hede i 1157?",
+      "correct": "Valdemar den Store",
+      "wrong": ["Knud Magnussen", "Erik Lam", "Erik Emune"],
+      "explanation": "I årene før havde tre konger kæmpet om tronen. Svend Grathe faldt, og Valdemar blev konge med Absalon som sin nærmeste mand.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.16",
+      "difficulty": "expert",
+      "question": "I hvilken by på Sjælland ligger Absalon begravet?",
+      "correct": "Sorø",
+      "wrong": ["Ringsted", "Roskilde", "Køge"],
+      "explanation": "Absalon ligger i klosterkirken i Sorø. Klostret var grundlagt af hans slægt, og han gav det til cistercienserne. Han døde i 1201.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.17",
+      "difficulty": "expert",
+      "question": "Hvilken dansk konge fordrev i 1013 den engelske konge Æthelred og blev selv konge?",
+      "correct": "Svend Tveskæg",
+      "wrong": ["Gorm den Gamle", "Harald Blåtand", "Svend Estridsen"],
+      "explanation": "Svend døde kun få måneder efter. Hans søn Knud, senere kaldet den Store, tog i 1015 til England for at gøre kravet gældende.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.18",
+      "difficulty": "expert",
+      "question": "Hvem var Valdemar den Stores far, som blev dræbt i 1131?",
+      "correct": "Knud Lavard",
+      "wrong": ["Erik Emune", "Niels", "Svend Grathe"],
+      "explanation": "Knud Lavard var hertug af Slesvig og blev dræbt af sin fætter Magnus ved Haraldsted. Hans søn Valdemar blev konge i 1157, og Knud blev helgen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.19",
+      "difficulty": "expert",
+      "question": "Hvilken fransk by belejrede vikinger i 885–886 uden at indtage den?",
+      "correct": "Paris",
+      "wrong": ["Rouen", "Lyon", "Orléans"],
+      "explanation": "Vikingerne sejlede op ad Seinen med hundredvis af skibe. Byen holdt stand bag sine mure, og kongen betalte til sidst vikingerne så de rejste videre.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.20",
+      "difficulty": "expert",
+      "question": "Hvem fik i 911 af den franske konge lov til at slå sig ned ved Seinens munding?",
+      "correct": "Rollo",
+      "wrong": ["Ragnar Lodbrog", "Knud den Store", "Erik den Røde"],
+      "explanation": "Rollo blev den første hersker over Normandiet og lod sig døbe. Vilhelm Erobreren nedstammede fra ham.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.21",
+      "difficulty": "expert",
+      "question": "Hvilken angelsaksisk konge faldt ved Hastings i 1066?",
+      "correct": "Harald Godwinson",
+      "wrong": ["Edvard Bekenderen", "Æthelred den Rådvilde", "Edmund Jernside"],
+      "explanation": "Knap tre uger før havde Harald besejret den norske konge Harald Hårdråde ved Stamford Bridge. Hans trætte hær måtte så marchere sydpå mod normannerne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.22",
+      "difficulty": "expert",
+      "question": "Hvad hed den kejserlige livvagt i Byzans, hvor mange nordboer tjente?",
+      "correct": "Væringegarden",
+      "wrong": ["Janitsharerne", "Ørnegarden", "Den Sorte Garde"],
+      "explanation": "Væringerne fik god løn og var kendt for deres troskab. Flere runesten er rejst til minde om mænd der døde i ”Grækenland”, nordboernes navn for Byzans.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.23",
+      "difficulty": "expert",
+      "question": "Hvad hed Dublin på oldnordisk?",
+      "correct": "Dyflinn",
+      "wrong": ["Jorvik", "Birka", "Hedeby"],
+      "explanation": "Vikinger anlagde en befæstet havn ved Dublin i 841. Byen blev et stort handelssted, bl.a. for slaver og sølv, og havde norrøne konger i flere hundrede år.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.24",
+      "difficulty": "expert",
+      "question": "Hvilken norsk konge faldt i slaget ved Stiklestad i 1030?",
+      "correct": "Olav den Hellige",
+      "wrong": ["Harald Hårfager", "Olav Tryggvason", "Håkon den Gode"],
+      "explanation": "Olav havde mistet støtte hos stormændene og kæmpede mod bønder og Knud den Stores allierede. Kort efter blev han helgen og kaldt Norges evige konge.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.25",
+      "difficulty": "expert",
+      "question": "Hvem skrev omkring 1230 kongesagaerne Heimskringla?",
+      "correct": "Snorre Sturluson",
+      "wrong": ["Saxo Grammaticus", "Sven Aggesen", "Adam af Bremen"],
+      "explanation": "Snorre var islænding og en af sin tids mægtigste mænd. Heimskringla fortæller om Norges konger fra oldtid til 1100-tallet og er en vigtig kilde.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.26",
+      "difficulty": "expert",
+      "question": "På hvilken canadisk ø har man fundet rester af vikingehuse fra omkring år 1000?",
+      "correct": "Newfoundland",
+      "wrong": ["Vancouver Island", "Prince Edward Island", "Cape Breton"],
+      "explanation": "Fundet ved L'Anse aux Meadows viser at nordboer var i Amerika omkring 500 år før Columbus. Stedet er på UNESCOs verdensarvsliste.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.27",
+      "difficulty": "expert",
+      "question": "I hvilket år erobrede korsfarerne Jerusalem under det første korstog?",
+      "correct": "1099",
+      "wrong": ["1066", "1187", "1204"],
+      "explanation": "Byen faldt i juli 1099 efter godt en måneds belejring. Korsfarerne grundlagde derefter Kongeriget Jerusalem.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.28",
+      "difficulty": "expert",
+      "question": "Hvilken kristen by plyndrede korsfarerne i 1204 under det fjerde korstog?",
+      "correct": "Konstantinopel",
+      "wrong": ["Jerusalem", "Rom", "Venedig"],
+      "explanation": "Korsfarerne var kommet i gæld til Venedig og endte med at angribe byen i stedet for Egypten. Mange skatte blev ført til Vesteuropa.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.29",
+      "difficulty": "expert",
+      "question": "Hvilken engelsk konge vandt slaget ved Agincourt i 1415?",
+      "correct": "Henrik 5.",
+      "wrong": ["Edvard 3.", "Richard Løvehjerte", "Henrik 8."],
+      "explanation": "Den lille engelske hær besejrede en langt større fransk hær. Sejren banede vejen for at Henrik i 1420 blev udpeget som arving til den franske trone.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.30",
+      "difficulty": "expert",
+      "question": "I hvilken by blev Karl 7. kronet til konge af Frankrig i 1429?",
+      "correct": "Reims",
+      "wrong": ["Paris", "Versailles", "Rouen"],
+      "explanation": "Jeanne d'Arc stod ved hans side. Reims var den traditionelle by for kroninger, og med kroningen fik Karl nyt mod og støtte blandt franskmændene.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.31",
+      "difficulty": "expert",
+      "question": "Hvad er Domesday Book, som Vilhelm Erobreren lod lave i 1086?",
+      "correct": "En optælling af jord og ejendom",
+      "wrong": ["En lovbog for kirken", "En liste over korsfarere", "En krønike om Hastings"],
+      "explanation": "Kongens mænd rejste rundt og skrev ned hvem der ejede jord, huse og dyr. Det gav kongen overblik over skatterne og er en vigtig kilde for historikere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.32",
+      "difficulty": "expert",
+      "question": "Hvilken by var Karl den Stores vigtigste residens og er også hans gravsted?",
+      "correct": "Aachen",
+      "wrong": ["Paris", "Rom", "Köln"],
+      "explanation": "Karl lod et stort palads opføre, og paladsets kapel er bevaret som en del af domkirken. Aachen blev i århundreder sted for kroning af tyske konger.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.33",
+      "difficulty": "expert",
+      "question": "I hvilken tysk by trykte Johannes Gutenberg sin berømte bibel?",
+      "correct": "Mainz",
+      "wrong": ["Köln", "Nürnberg", "Augsburg"],
+      "explanation": "Gutenberg kom fra Mainz og lånte penge af en forretningsmand til at betale sit værksted. Bibelen blev færdig omkring 1455.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.34",
+      "difficulty": "expert",
+      "question": "I hvilken by lå Visdommens Hus i den islamiske guldalder?",
+      "correct": "Bagdad",
+      "wrong": ["Damaskus", "Córdoba", "Samarkand"],
+      "explanation": "I Bagdad blev bøger fra Grækenland, Indien og Persien samlet og oversat til arabisk. Lærde byggede videre på dem i matematik, medicin og astronomi.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.35",
+      "difficulty": "expert",
+      "question": "Hvem besejrede ungarerne ved Lechfeld i 955?",
+      "correct": "Otto 1.",
+      "wrong": ["Karl den Store", "Henrik 4.", "Frederik Barbarossa"],
+      "explanation": "Sejren standsede ungarernes plyndringstogter ind i Tyskland. Otto blev i 962 kronet til kejser og regnes ofte for grundlæggeren af Det Hellige Romerske Rige.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.36",
+      "difficulty": "expert",
+      "question": "Hvilken tysk kejser gik i 1077 til Canossa for at få paven til at ophæve sin bandlysning?",
+      "correct": "Henrik 4.",
+      "wrong": ["Otto 1.", "Frederik Barbarossa", "Karl 5."],
+      "explanation": "Henrik stod flere dage i sne og kulde uden for borgen før paven gav efter. Striden om hvem der skulle udpege biskopper, varede i mange år efter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.37",
+      "difficulty": "expert",
+      "question": "Hvilken kejser lod Hagia Sofia i Konstantinopel bygge i 500-tallet?",
+      "correct": "Justinian 1.",
+      "wrong": ["Konstantin den Store", "Theodosius 2.", "Karl den Store"],
+      "explanation": "Kirken blev færdig i 537 og var i næsten tusind år verdens største kirke. Efter 1453 blev den gjort til moské.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.38",
+      "difficulty": "expert",
+      "question": "Hvilket rige byggede Angkor Wat i 1100-tallet?",
+      "correct": "Khmerriget",
+      "wrong": ["Paganriget", "Majapahitriget", "Champariget"],
+      "explanation": "Kong Suryavarman 2. lod templet bygge i Cambodja. Det er et af verdens største religiøse bygningsværker.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.39",
+      "difficulty": "expert",
+      "question": "Hvem standsede i 732 en arabisk hær ved Poitiers og Tours?",
+      "correct": "Karl Martel",
+      "wrong": ["Karl den Store", "Pippin den Lille", "Klodevig"],
+      "explanation": "Karl Martel var frankisk hofmajor og Karl den Stores farfar. Slaget regnes traditionelt for et vendepunkt der standsede den arabiske fremrykning i Vesteuropa.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.middle-ages.expert.40",
+      "difficulty": "expert",
+      "question": "Hvilken pave opfordrede i 1095 til det første korstog?",
+      "correct": "Urban 2.",
+      "wrong": ["Gregor 7.", "Innocens 3.", "Leo 3."],
+      "explanation": "Paven talte til en stor menneskemængde i Clermont i Frankrig. Han lovede tilgivelse til dem der drog til Jerusalem for at hjælpe de kristne i øst.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    }
+  ]
+}

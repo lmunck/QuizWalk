@@ -1,0 +1,1177 @@
+{
+  "category": "nature",
+  "subcategory": "plants",
+  "lang": "da",
+  "questions": [
+    {
+      "id": "da.nature.plants.kids.01",
+      "difficulty": "kids",
+      "question": "Hvilket løvtræ bærer frugter, der kaldes agern?",
+      "correct": "Eg",
+      "wrong": ["Bøg", "Birk", "Ask"],
+      "explanation": "Et agern har en lille skål øverst, og der kan vokse et nyt egetræ op af det, hvis det får lov at ligge og spire.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.02",
+      "difficulty": "kids",
+      "question": "Hvad kalder man det, når planternes grønne blade bruger sollys til at lave sukker af vand og luft?",
+      "correct": "Fotosyntese",
+      "wrong": ["Forbrænding", "Fordampning", "Forrådnelse"],
+      "explanation": "Ordet fotosyntese betyder sammensætning ved hjælp af lys. Det er planternes måde at lave deres egen mad på.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.03",
+      "difficulty": "kids",
+      "question": "Hvilken plante har hår, der svier, hvis man rører ved dem, og gror gerne ved gamle huse og hegn?",
+      "correct": "Brændenælde",
+      "wrong": ["Kløver", "Mælkebøtte", "Vejbred"],
+      "explanation": "Hårene fungerer som små sprøjter med en væske, der giver svie på huden. Mange sommerfuglelarver lever af bladene.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.04",
+      "difficulty": "kids",
+      "question": "Hvad hedder den gule blomst på græsplænen, der bliver til en »pusteblomst« med små faldskærme?",
+      "correct": "Mælkebøtte",
+      "wrong": ["Smørblomst", "Tusindfryd", "Kløver"],
+      "explanation": "Hvert lille frø har sin egen fnuggede faldskærm, så vinden kan føre det langt væk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.05",
+      "difficulty": "kids",
+      "question": "Hvilket træ kendes på sin hvide bark, der skaller af i tynde stykker?",
+      "correct": "Birk",
+      "wrong": ["Bøg", "Rødgran", "Eg"],
+      "explanation": "Birkens blade er små og tandede, og stammen får sorte revner nederst, når træet bliver gammelt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.06",
+      "difficulty": "kids",
+      "question": "Hvilken plante fra Nordamerika fanger fluer ved at klappe sine blade sammen om dem?",
+      "correct": "Venus' fluefanger",
+      "wrong": ["Vedbend", "Tagrør", "Kløver"],
+      "explanation": "Bladene lukker sig som en fælde, når et insekt rører ved små følehår. Planten får ekstra næring fra insekterne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.07",
+      "difficulty": "kids",
+      "question": "Hvilken tornet plante fra ørkenen gemmer vand i sin tykke stængel?",
+      "correct": "Kaktus",
+      "wrong": ["Bregne", "Bambus", "Vedbend"],
+      "explanation": "Kaktussen klarer lange tørkeperioder, fordi den kan lagre vand i stænglen. De fleste kaktusarter vokser vildt i Amerika.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.08",
+      "difficulty": "kids",
+      "question": "Hvad hedder de farvede blade, som en blomst har rundt om sin midte?",
+      "correct": "Kronblade",
+      "wrong": ["Løvblade", "Rodblade", "Barkblade"],
+      "explanation": "Kronbladene lokker bier og andre insekter til. Under dem sidder ofte små grønne bægerblade.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.09",
+      "difficulty": "kids",
+      "question": "Hvad bruger planterne til at suge vand og næring op af jorden?",
+      "correct": "Rødder",
+      "wrong": ["Blade", "Blomster", "Frø"],
+      "explanation": "Rødderne holder også planten fast i jorden, så den ikke vælter i blæsten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.10",
+      "difficulty": "kids",
+      "question": "Hvad hedder det grønne stof i bladene, der fanger sollyset?",
+      "correct": "Klorofyl",
+      "wrong": ["Kalk", "Harpiks", "Sukker"],
+      "explanation": "Klorofylet giver bladene deres grønne farve. Det er med klorofyl, at planterne omsætter lys til energi.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.11",
+      "difficulty": "kids",
+      "question": "Hvilken giftig svamp har en rød hat med hvide prikker?",
+      "correct": "Fluesvamp",
+      "wrong": ["Kantarel", "Karl Johan", "Champignon"],
+      "explanation": "Fluesvampen er giftig, så den skal man lade stå. Den vokser ofte under birk og gran.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.12",
+      "difficulty": "kids",
+      "question": "Hvilken gul, spiselig svamp med folder under hatten finder man i skoven om sommeren og efteråret?",
+      "correct": "Kantarel",
+      "wrong": ["Fluesvamp", "Stinksvamp", "Champignon"],
+      "explanation": "Kantarellen vokser i skovbunden i flokke og dufter svagt af abrikos.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.13",
+      "difficulty": "kids",
+      "question": "Hvilket træ har blade med spidse lapper og frø med vinger, der snurrer ned som små helikoptere?",
+      "correct": "Ahorn",
+      "wrong": ["Birk", "Eg", "Poppel"],
+      "explanation": "Vingerne får frøene til at svæve langt væk fra træet, når vinden tager fat.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.14",
+      "difficulty": "kids",
+      "question": "Hvilken plante med store, fjerformede blade vokser i skyggen på skovbunden og folder sine unge blade ud fra en krølle?",
+      "correct": "Bregne",
+      "wrong": ["Mos", "Lyng", "Siv"],
+      "explanation": "Bregner har eksisteret meget længere end de blomstrende planter og vokser bedst, hvor der er fugtigt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.15",
+      "difficulty": "kids",
+      "question": "Hvilken lille hvid blomst med en hængende klokke titter op af jorden allerede i februar eller marts?",
+      "correct": "Vintergæk",
+      "wrong": ["Rose", "Georgine", "Solsikke"],
+      "explanation": "Vintergækken vokser fra et løg under jorden og kan blomstre, mens jorden endnu er frosset.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.16",
+      "difficulty": "kids",
+      "question": "Hvad kan man tælle på en savet træstamme for at se, hvor mange år træet har levet?",
+      "correct": "Årringe",
+      "wrong": ["Knopper", "Grene", "Rødder"],
+      "explanation": "Hvert år lægger træet en ny ring. Brede ringe fortæller om gode vækstår, smalle om hårde år.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.17",
+      "difficulty": "kids",
+      "question": "Hvilken lille busk med lilla blomster dækker store, åbne områder i Jylland om sensommeren?",
+      "correct": "Hedelyng",
+      "wrong": ["Lavendel", "Raps", "Kløver"],
+      "explanation": "Hedelyng vokser på sandet, næringsfattig jord, og bierne henter nektar i blomsterne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.18",
+      "difficulty": "kids",
+      "question": "Hvilken meget høj plante med hvide blomsterskærme kan give forbrændingslignende sår på huden, hvis man rører ved den i solen?",
+      "correct": "Kæmpebjørneklo",
+      "wrong": ["Brændenælde", "Tidsel", "Lupin"],
+      "explanation": "Planten har bredt sig langs vandløb og veje i Danmark. Man skal holde sig væk fra den og sige det til en voksen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.19",
+      "difficulty": "kids",
+      "question": "Hvad skal et frø helst have for at begynde at spire?",
+      "correct": "Vand og varme",
+      "wrong": ["Sne og is", "Salt og sand", "Kulde og tørke"],
+      "explanation": "Mange frø kan ligge i jorden i årevis og vente på de rigtige forhold, før de spirer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.20",
+      "difficulty": "kids",
+      "question": "Hvilket lille træ har klaser af orange-røde bær, som drosler og andre fugle elsker om efteråret?",
+      "correct": "Røn",
+      "wrong": ["Birk", "Pil", "Bøg"],
+      "explanation": "Rønnens blade er fjerformede, og om foråret blomstrer den med hvide skærme.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.21",
+      "difficulty": "kids",
+      "question": "Hvilken gruppe af træer hører gran og fyr til?",
+      "correct": "Nåletræer",
+      "wrong": ["Løvtræer", "Palmer", "Buske"],
+      "explanation": "De fleste nåletræer er grønne hele året og vokser godt i kolde egne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.22",
+      "difficulty": "kids",
+      "question": "Hvilket træ med lange, smalle blade og bøjelige grene gror ofte ved vand og bruges til at flette kurve af?",
+      "correct": "Pil",
+      "wrong": ["Eg", "Fyr", "Bøg"],
+      "explanation": "Pilegrene kaldes vidjer. De kan flettes til kurve og hegn.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.23",
+      "difficulty": "kids",
+      "question": "Hvilken høj plante med en fjeragtig top vokser i vandkanten ved søer og bruges til stråtage?",
+      "correct": "Tagrør",
+      "wrong": ["Lyng", "Kløver", "Mos"],
+      "explanation": "Tagrør vokser i store bælter ved søer og kyster. Mange gamle gårde i Danmark har tag af rør.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.24",
+      "difficulty": "kids",
+      "question": "Hvilken blød, grøn plante uden rigtige rødder danner tæpper på sten og træstammer?",
+      "correct": "Mos",
+      "wrong": ["Bregne", "Siv", "Kløver"],
+      "explanation": "Mos suger vand direkte ind gennem bladene. Det vokser bedst, hvor der er fugtigt og skyggefuldt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.25",
+      "difficulty": "kids",
+      "question": "Hvilken luftart afgiver planterne i dagtimerne, som vi mennesker skal bruge for at trække vejret?",
+      "correct": "Ilt",
+      "wrong": ["Kuldioxid", "Kvælstof", "Brint"],
+      "explanation": "Planterne afgiver ilt, når de laver sukker i bladene. Derfor er grønne områder vigtige for luften.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.26",
+      "difficulty": "kids",
+      "question": "Hvilken plante med lilla totter og skarpe torne på bladene vokser på marker og ved veje?",
+      "correct": "Tidsel",
+      "wrong": ["Lavendel", "Vejbred", "Kløver"],
+      "explanation": "Tidslen bruger tornene til at holde planteædere væk. Frøene har fnug, og vinden fører dem af sted.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.27",
+      "difficulty": "kids",
+      "question": "Hvilken skarpt rød blomst med tynde, papiragtige kronblade vokser i kornmarker og ved vejkanter?",
+      "correct": "Valmue",
+      "wrong": ["Kornblomst", "Tusindfryd", "Mælkebøtte"],
+      "explanation": "Valmuens frø kan ligge i jorden i mange år og spirer, når jorden bliver gravet op.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.28",
+      "difficulty": "kids",
+      "question": "Hvilket løvtræ har glat, lysegrå bark og små trekantede nødder?",
+      "correct": "Bøg",
+      "wrong": ["Eg", "Birk", "Ask"],
+      "explanation": "Bøgeskove er smukke i maj, når de nye, lysegrønne blade springer ud.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.29",
+      "difficulty": "kids",
+      "question": "Hvad gemmer en kogle mellem sine skæl, som egern og spætter gerne æder?",
+      "correct": "Frø",
+      "wrong": ["Rødder", "Knopper", "Blomster"],
+      "explanation": "Når koglen er moden, åbner skællene sig, og frøene falder ud.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.30",
+      "difficulty": "kids",
+      "question": "Hvad kaldes de røde, kødfulde frugter på vilde roser, som sidder på busken hen over vinteren?",
+      "correct": "Hyben",
+      "wrong": ["Slåen", "Brombær", "Rønnebær"],
+      "explanation": "Hyben er rosens frugter. Fuglene æder dem om vinteren, når der er lidt andet at finde.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.31",
+      "difficulty": "kids",
+      "question": "Hvad vokser først ud af et frø, når det spirer?",
+      "correct": "Rod",
+      "wrong": ["Blomst", "Blad", "Frugt"],
+      "explanation": "Roden søger ned i jorden efter vand, og derefter skyder stænglen op mod lyset.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.32",
+      "difficulty": "kids",
+      "question": "Hvilken plante flyder på søer med store, runde blade og smukke blomster på vandet?",
+      "correct": "Åkande",
+      "wrong": ["Dunhammer", "Tagrør", "Vandpest"],
+      "explanation": "Åkanden sidder fast i bunden med lange stængler. Bladene flyder, så planten kan få lys.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.33",
+      "difficulty": "kids",
+      "question": "Hvilken plante ved vandkanten har en lang, brun, fløjlsblød top på en stiv stængel?",
+      "correct": "Dunhammer",
+      "wrong": ["Åkande", "Vandpest", "Kløver"],
+      "explanation": "Den brune kolbe består af tusindvis af små blomster. Om efteråret går den i opløsning i fnug.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.34",
+      "difficulty": "kids",
+      "question": "Hvilken lille blomst med hvide kronblade og gul midte vokser på græsplæner nærmest hele sommeren?",
+      "correct": "Tusindfryd",
+      "wrong": ["Valmue", "Vintergæk", "Solsikke"],
+      "explanation": "Tusindfrydens blomst lukker sig om natten og i regnvejr.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.35",
+      "difficulty": "kids",
+      "question": "Hvilken plante med tre blade siger man giver held, hvis man finder en med fire?",
+      "correct": "Kløver",
+      "wrong": ["Bregne", "Vejbred", "Brændenælde"],
+      "explanation": "Kløver er god føde for bier og kreaturer. Et firkløver er sjældent at finde.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.36",
+      "difficulty": "kids",
+      "question": "Hvad kaldes den øverste del af et træ, hvor grene og blade sidder?",
+      "correct": "Krone",
+      "wrong": ["Rod", "Bark", "Stamme"],
+      "explanation": "Trækronen er tættest på sollyset og har de fleste blade.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.37",
+      "difficulty": "kids",
+      "question": "Hvilket afrikansk træ har en kæmpetyk stamme og få grene, så det næsten ligner en flaske?",
+      "correct": "Baobab",
+      "wrong": ["Eg", "Palme", "Bambus"],
+      "explanation": "Baobabbens tykke stamme kan gemme store mængder vand til tørtiden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.38",
+      "difficulty": "kids",
+      "question": "Hvilken plante med hule, stive stængler hører til græsserne og kan vokse flere decimeter på et døgn?",
+      "correct": "Bambus",
+      "wrong": ["Palme", "Bregne", "Kaktus"],
+      "explanation": "Bambus bruges i Asien til både stilladser og møbler.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.39",
+      "difficulty": "kids",
+      "question": "Hvilken grøn slyngplante klatrer op ad mure og træer og har blade hele året?",
+      "correct": "Vedbend",
+      "wrong": ["Mos", "Lyng", "Bregne"],
+      "explanation": "Vedbend holder fast med små rodtråde. Blomsterne kommer sent på efteråret og er vigtige for insekter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.kids.40",
+      "difficulty": "kids",
+      "question": "Hvilken slags skov vokser nær ækvator, hvor der er varmt og vådt hele året?",
+      "correct": "Regnskov",
+      "wrong": ["Nåleskov", "Bøgeskov", "Fjeldskov"],
+      "explanation": "Regnskoven er fuld af høje træer, og i trækronerne lever mange dyr.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.mixed.01",
+      "difficulty": "mixed",
+      "question": "Hvilken lille kødædende plante i danske moser fanger insekter på klæbrige dråber på sine røde blade?",
+      "correct": "Soldug",
+      "wrong": ["Kæruld", "Dunhammer", "Revling"],
+      "explanation": "Insekterne sidder fast i dråberne, og bladet krøller sig langsomt sammen om dem.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.mixed.02",
+      "difficulty": "mixed",
+      "question": "Hvilken plante kan opsuge mange gange sin egen vægt i vand og danner tykke, bløde tæpper i sure moser?",
+      "correct": "Tørvemos",
+      "wrong": ["Vandpest", "Siv", "Kæruld"],
+      "explanation": "Døde rester af tørvemos hober sig op i moserne og kan blive til tørv. Fordi det er surt og iltfattigt, nedbrydes de langsomt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.mixed.03",
+      "difficulty": "mixed",
+      "question": "Hvilket nåletræ taber sine nåle om efteråret og bliver gult?",
+      "correct": "Lærk",
+      "wrong": ["Rødgran", "Ene", "Nordmannsgran"],
+      "explanation": "Lærken springer ud med friske, lysegrønne nåle hvert forår.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.mixed.04",
+      "difficulty": "mixed",
+      "question": "Hvilken plante vokser som en rund busk højt oppe i trækroner og suger vand fra træet?",
+      "correct": "Mistelten",
+      "wrong": ["Vedbend", "Bregne", "Humle"],
+      "explanation": "Misteltenen har selv grønne blade, men tager vand og salte fra det træ, den sidder på.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.mixed.05",
+      "difficulty": "mixed",
+      "question": "Hvilket træ fra Kina har viftelignende blade, som bliver klart gule om efteråret?",
+      "correct": "Ginkgo",
+      "wrong": ["Poppel", "Birk", "Ahorn"],
+      "explanation": "Ginkgo plantes i parker og langs gader, fordi den tåler byluft godt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.mixed.06",
+      "difficulty": "mixed",
+      "question": "Hvad kalder man de hængende, gule blomsterstande, der dingler fra hassel og birk om foråret?",
+      "correct": "Rakler",
+      "wrong": ["Kogler", "Knopper", "Bælge"],
+      "explanation": "Raklerne er træets hanblomster og hænger i grenene i marts og april.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.mixed.07",
+      "difficulty": "mixed",
+      "question": "Hvilken grov, sejlivet græsart med lange udløbere plantes for at holde sandet fast i de danske klitter?",
+      "correct": "Hjælme",
+      "wrong": ["Tagrør", "Hvede", "Kløver"],
+      "explanation": "Hjælmen overlever at blive dækket af sand og vokser op igen, så den kan binde klitterne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.mixed.08",
+      "difficulty": "mixed",
+      "question": "Hvilket træ i Sydeuropa leverer kork, som skrælles af stammen uden at træet dør?",
+      "correct": "Korkeg",
+      "wrong": ["Platan", "Pinje", "Poppel"],
+      "explanation": "Barken vokser ud igen, og der kan høstes ny kork efter nogle år.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.mixed.09",
+      "difficulty": "mixed",
+      "question": "Hvordan spredes pollen hos de fleste græsser og hos birk?",
+      "correct": "Med vinden",
+      "wrong": ["Med fugle", "Med bier", "Med vand"],
+      "explanation": "Vindbestøvede planter har små, uanselige blomster og producerer enorme mængder pollen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.mixed.10",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes en skov med én træart i lige rækker, som er anlagt til at give tømmer?",
+      "correct": "Plantage",
+      "wrong": ["Urskov", "Krat", "Park"],
+      "explanation": "Mange jyske plantager blev anlagt i 1800-tallet på øde hede.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.mixed.11",
+      "difficulty": "mixed",
+      "question": "Hvilken lille skovplante med kløverlignende blade og hvide, svagt lyserøde blomster vokser i bøgeskoven om foråret?",
+      "correct": "Skovsyre",
+      "wrong": ["Vintergæk", "Liljekonval", "Bingelurt"],
+      "explanation": "Bladene smager syrligt, og de folder sig sammen om natten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.mixed.12",
+      "difficulty": "mixed",
+      "question": "Hvilken lille gul blomst med en krave af grønne blade under blomsten springer ud i parker og skove i februar og marts?",
+      "correct": "Erantis",
+      "wrong": ["Vintergæk", "Påskelilje", "Mælkebøtte"],
+      "explanation": "Erantis kommer fra Sydeuropa og er plantet i haver, men har bredt sig til skove og parker.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.mixed.13",
+      "difficulty": "mixed",
+      "question": "Hvilken plante i moser har bløde, hvide totter, der ligner bomuld?",
+      "correct": "Kæruld",
+      "wrong": ["Dunhammer", "Lyng", "Tagrør"],
+      "explanation": "Totterne er frøenes fnug, som vinden kan føre væk. Kæruld vokser på våd, sur jord.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.mixed.14",
+      "difficulty": "mixed",
+      "question": "Hvilken buskrose fra Østasien med rynkede blade, store lyserøde blomster og mange torne har bredt sig voldsomt langs de danske kyster?",
+      "correct": "Rynket rose",
+      "wrong": ["Hunderose", "Hvidtjørn", "Slåen"],
+      "explanation": "Rynket rose fortrænger den hjemlige natur i klitterne. Mange steder bliver den bekæmpet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.mixed.15",
+      "difficulty": "mixed",
+      "question": "Hvilken stikkende busk med nåle, der ofte vokser smal som en søjle, hører til på den jyske hede?",
+      "correct": "Ene",
+      "wrong": ["Rødgran", "Hvidtjørn", "Buksbom"],
+      "explanation": "Ene vokser langsomt og klarer sig godt, hvor der græsses, for dyrene lader den stå.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.mixed.16",
+      "difficulty": "mixed",
+      "question": "Hvilken lav, krybende hedeplante med nåleagtige blade har små sorte bær?",
+      "correct": "Revling",
+      "wrong": ["Hedelyng", "Tyttebær", "Gyvel"],
+      "explanation": "Revling hører til lyngfamilien og vokser både på heder og ved moser.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.mixed.17",
+      "difficulty": "mixed",
+      "question": "Hvilken svamp i danske skove er dødeligt giftig og kan forveksles med spiselige svampe?",
+      "correct": "Grøn fluesvamp",
+      "wrong": ["Karl Johan", "Kantarel", "Champignon"],
+      "explanation": "Svampen er dødeligt giftig, selv i små mængder, og man skal lade alle ukendte svampe stå.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.mixed.18",
+      "difficulty": "mixed",
+      "question": "Hvilken spiselig svamp har en brun hat, en tyk lys fod og små rør i stedet for lameller under hatten?",
+      "correct": "Karl Johan",
+      "wrong": ["Kantarel", "Champignon", "Fluesvamp"],
+      "explanation": "Svampen vokser i skove under både løvtræer og nåletræer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.mixed.19",
+      "difficulty": "mixed",
+      "question": "Hvad er den svamp, vi plukker i skoven, egentlig set fra svampens side?",
+      "correct": "Dens frugtlegeme",
+      "wrong": ["Dens rod", "Dens blad", "Dens frø"],
+      "explanation": "Resten af svampen er et net af fine tråde under jorden. Frugtlegemet sender sporer ud.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.mixed.20",
+      "difficulty": "mixed",
+      "question": "Hvilken luftart optager planterne fra luften, når de laver sukker i bladene?",
+      "correct": "Kuldioxid",
+      "wrong": ["Ilt", "Kvælstof", "Brint"],
+      "explanation": "Luften giver kuldioxid, rødderne giver vand, og lyset giver energien til at lave sukker.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.mixed.21",
+      "difficulty": "mixed",
+      "question": "Hvilken plante spreder sine frø ved at klistre små kroge fast i pelsen på forbipasserende dyr?",
+      "correct": "Burre",
+      "wrong": ["Mælkebøtte", "Ahorn", "Lind"],
+      "explanation": "Burrens kroge inspirerede opfindelsen af burrelåsen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.mixed.22",
+      "difficulty": "mixed",
+      "question": "Hvilket lavt, buskagtigt nåletræ blev plantet i stor stil i de jyske klitter og på heden?",
+      "correct": "Bjergfyr",
+      "wrong": ["Nordmannsgran", "Lærk", "Ene"],
+      "explanation": "Bjergfyr tåler vind og sandet jord og har holdt mange klitter på plads.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.mixed.23",
+      "difficulty": "mixed",
+      "question": "Hvilket løvtræ vokser højest op ad de norske bjerge, helt op ved trægrænsen?",
+      "correct": "Fjeldbirk",
+      "wrong": ["Eg", "Bøg", "Ask"],
+      "explanation": "Fjeldbirken er lav, krum og hårdfør og tåler både kulde og vind.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.mixed.24",
+      "difficulty": "mixed",
+      "question": "Hvilket område stammer nordmannsgranen oprindeligt fra?",
+      "correct": "Kaukasus",
+      "wrong": ["Norge", "Kina", "Alperne"],
+      "explanation": "Navnet kommer fra den finske biolog Alexander von Nordmann og har intet med Norge at gøre.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.mixed.25",
+      "difficulty": "mixed",
+      "question": "Hvilken plantefamilie hører gøgeurterne på danske enge til?",
+      "correct": "Orkidéer",
+      "wrong": ["Liljer", "Græsser", "Skærmplanter"],
+      "explanation": "Mange vilde orkidéer er fredede i Danmark.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.mixed.26",
+      "difficulty": "mixed",
+      "question": "Hvilken højt voksende, giftig plante har lange klaser af rødlilla, rørformede blomster med pletter indeni?",
+      "correct": "Fingerbøl",
+      "wrong": ["Stokrose", "Kongelys", "Gyldenris"],
+      "explanation": "Planten indeholder stoffer, der virker på hjertet og bruges i hjertemedicin.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.mixed.27",
+      "difficulty": "mixed",
+      "question": "Hvilket nåletræ har lange nåle, der sidder to og to, og en rødlig bark øverst i kronen?",
+      "correct": "Skovfyr",
+      "wrong": ["Rødgran", "Lærk", "Ene"],
+      "explanation": "Skovfyr trives på sandet jord og er almindelig i mange danske skove.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.mixed.28",
+      "difficulty": "mixed",
+      "question": "Hvilket løvtræ kendes på sine sorte knopper og blade, der består af mange småblade i en lang række?",
+      "correct": "Ask",
+      "wrong": ["Eg", "Bøg", "Lind"],
+      "explanation": "Asketræets ved er sejt og stærkt og er blevet brugt til værktøjsskafter og redskaber.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.mixed.29",
+      "difficulty": "mixed",
+      "question": "Hvilket træ i Danmark har blade, der dirrer selv ved svag vind, fordi bladstilkene er flade?",
+      "correct": "Bævreasp",
+      "wrong": ["Birk", "El", "Lind"],
+      "explanation": "Bævreasp hører til poppelslægten og spreder sig med rodskud.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.mixed.30",
+      "difficulty": "mixed",
+      "question": "Hvilken tornet busk blomstrer hvidt, før bladene springer ud, og har blåsorte, sure bær?",
+      "correct": "Slåen",
+      "wrong": ["Hyld", "Hassel", "Hvidtjørn"],
+      "explanation": "Slåen vokser i hegn og skovbryn og blomstrer tidligt om foråret.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.mixed.31",
+      "difficulty": "mixed",
+      "question": "Hvorfor gror der næsten ingen planter på bunden af en tæt bøgeskov midt på sommeren?",
+      "correct": "For lidt lys",
+      "wrong": ["For meget vand", "For meget varme", "For lidt luft"],
+      "explanation": "Bøgens tætte løv holder det meste af lyset tilbage. Derfor blomstrer forårsblomsterne, før bladene springer ud.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.mixed.32",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes den tykke hovedrod, der vokser lige ned i jorden hos mange urter?",
+      "correct": "Pælerod",
+      "wrong": ["Rodknold", "Udløber", "Rodhår"],
+      "explanation": "Pæleroden går dybt ned og henter vand i tørre perioder. Den er svær at grave helt op.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.mixed.33",
+      "difficulty": "mixed",
+      "question": "Hvordan formerer bregner sig?",
+      "correct": "Med sporer",
+      "wrong": ["Med frø", "Med nødder", "Med kogler"],
+      "explanation": "Sporerne sidder i små brune prikker på undersiden af bladene og fyger væk, når de er modne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.mixed.34",
+      "difficulty": "mixed",
+      "question": "Hvilket mørkegrønt nåletræ har giftige nåle og røde frøkapper, der ligner bær?",
+      "correct": "Taks",
+      "wrong": ["Lærk", "Rødgran", "Skovfyr"],
+      "explanation": "Næsten hele træet er giftigt, også frøene inde i de røde frøkapper.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.mixed.35",
+      "difficulty": "mixed",
+      "question": "Hvilken tropisk plante har verdens største enkeltblomst og lugter af rådnende kød?",
+      "correct": "Rafflesia",
+      "wrong": ["Orkidé", "Åkande", "Solsikke"],
+      "explanation": "Rafflesia har ingen blade eller rødder og snylter på vinranker i Sydøstasiens regnskove.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.mixed.36",
+      "difficulty": "mixed",
+      "question": "Hvilken svamp lugter af ådsel, så fluer lokkes til og hjælper med at sprede dens sporer?",
+      "correct": "Stinksvamp",
+      "wrong": ["Kantarel", "Karl Johan", "Champignon"],
+      "explanation": "Stinksvampen starter som et hvidligt »hekseæg« i jorden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.mixed.37",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes de første blade, som en lille spire folder ud, før de rigtige blade kommer?",
+      "correct": "Kimblade",
+      "wrong": ["Kronblade", "Bægerblade", "Løvblade"],
+      "explanation": "Kimbladene indeholder madforråd, som spiren lever af i begyndelsen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.01",
+      "difficulty": "expert",
+      "question": "Hvad kaldes de små, grønne cellelegemer i planterne, hvor lysets energi bliver brugt til at lave sukker?",
+      "correct": "Kloroplaster",
+      "wrong": ["Mitokondrier", "Cellekerner", "Vakuoler"],
+      "explanation": "Kloroplasterne indeholder det grønne farvestof, der fanger lyset. Dyreceller har ingen kloroplaster.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.02",
+      "difficulty": "expert",
+      "question": "Hvilket stof findes både i svampes cellevægge og i insekters ydre skelet?",
+      "correct": "Kitin",
+      "wrong": ["Cellulose", "Lignin", "Keratin"],
+      "explanation": "Kitin er et sejt stof, som også findes i skallen på krebsdyr.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.03",
+      "difficulty": "expert",
+      "question": "Hvilken type mose får næsten alt sit vand fra regnen og er derfor sur og næringsfattig?",
+      "correct": "Højmose",
+      "wrong": ["Lavmose", "Ellesump", "Kær"],
+      "explanation": "Midten hvælver sig op som en kuppel, og vandet kommer kun fra himlen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.04",
+      "difficulty": "expert",
+      "question": "Hvad kaldes den gamle skovdrift, hvor man skærer træerne helt ned ved roden, så de skyder igen og giver brænde?",
+      "correct": "Stævning",
+      "wrong": ["Plukhugst", "Renafdrift", "Skovrejsning"],
+      "explanation": "Stævnede træer vokser op som flere stammer fra samme rod. Hassel og el blev ofte drevet på den måde.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.05",
+      "difficulty": "expert",
+      "question": "Hvad kaldes samlivet mellem svampetråde og trærødder, hvor begge parter får gavn?",
+      "correct": "Mykorrhiza",
+      "wrong": ["Snylteri", "Nitrifikation", "Kompostering"],
+      "explanation": "Svampen får sukker fra træet, og træet får hjælp til at optage vand og salte.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.06",
+      "difficulty": "expert",
+      "question": "Hvad hedder de mikroskopiske åbninger i bladets overhud, hvor planten optager luft og afgiver vanddamp?",
+      "correct": "Spalteåbninger",
+      "wrong": ["Barkporer", "Rodhår", "Ledningsstrenge"],
+      "explanation": "To lukkeceller åbner og lukker spalten efter behov, så planten ikke tørrer ud.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.07",
+      "difficulty": "expert",
+      "question": "Hvilken plante med leddelte stængler, der indeholder kisel, og små skæl i kranse vokser i fugtig skov og på marker?",
+      "correct": "Padderok",
+      "wrong": ["Bregne", "Siv", "Star"],
+      "explanation": "Padderokker er en meget gammel plantegruppe og kan have to slags skud, nogle brune og nogle grønne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.08",
+      "difficulty": "expert",
+      "question": "Hvad kaldes det, når en plante vokser eller bøjer sig mod lyset?",
+      "correct": "Fototropisme",
+      "wrong": ["Geotropisme", "Hydrotropisme", "Kemotropisme"],
+      "explanation": "Plantehormonet auxin samler sig på skyggesiden, så den side vokser hurtigst.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.09",
+      "difficulty": "expert",
+      "question": "Hvilken kødædende vandplante i danske søer fanger små krebsdyr i bittesmå sugefælder?",
+      "correct": "Blærerod",
+      "wrong": ["Vandpest", "Tusindblad", "Hornblad"],
+      "explanation": "Fælderne åbner sig, når et dyr rører ved et følehår, og dyret suges ind.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.10",
+      "difficulty": "expert",
+      "question": "Hvilken sygdom, som spredes af barkbiller, har ramt Europas elmetræer hårdt?",
+      "correct": "Elmesyge",
+      "wrong": ["Æbleskurv", "Kartoffelskimmel", "Kornrust"],
+      "explanation": "Sygdommen skyldes en svamp, som barkbillerne bærer med sig fra træ til træ.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.11",
+      "difficulty": "expert",
+      "question": "Hvilken vandret plantedel bruger fx hvid anemone til at overleve vinteren og brede sig?",
+      "correct": "Jordstængel",
+      "wrong": ["Løg", "Rodknold", "Pælerod"],
+      "explanation": "Fra jordstænglen skyder nye blade og blomster op hvert forår.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.12",
+      "difficulty": "expert",
+      "question": "Hvad er det, vi kalder enebær, botanisk set?",
+      "correct": "Kogler",
+      "wrong": ["Rigtige bær", "Nødder", "Bælge"],
+      "explanation": "Skællene i den lille kogle vokser sammen og bliver kødfulde og blåsorte.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.13",
+      "difficulty": "expert",
+      "question": "Hvad hedder det væv, der fører sukker fra bladene til resten af planten?",
+      "correct": "Floem",
+      "wrong": ["Xylem", "Kambium", "Epidermis"],
+      "explanation": "Xylem fører i stedet vand og salte opad fra rødderne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.14",
+      "difficulty": "expert",
+      "question": "Hvad kalder man arter, der er de første til at vokse op på ryddet jord eller en opgravet mark?",
+      "correct": "Pionerplanter",
+      "wrong": ["Skyggearter", "Nedbrydere", "Snyltere"],
+      "explanation": "Pionerplanter er hårdføre og hurtigtvoksende og tåler fuld sol og magert jordbund.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.15",
+      "difficulty": "expert",
+      "question": "Hvad er »islandsk mos« i virkeligheden?",
+      "correct": "Lav",
+      "wrong": ["Bregne", "Alge", "Græs"],
+      "explanation": "Den hører til lavene og vokser på fjeld og hede i Norden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.16",
+      "difficulty": "expert",
+      "question": "Hvilken hovformet, hård svamp på bøgestammer blev tidligere brugt til at tænde ild med?",
+      "correct": "Tøndersvamp",
+      "wrong": ["Kantarel", "Stinksvamp", "Blækhat"],
+      "explanation": "Svampens indre blev tørret og bearbejdet til fnug, der let kunne gløde.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.17",
+      "difficulty": "expert",
+      "question": "Hvad kendetegner stænglerne hos star-planterne i moser og på enge?",
+      "correct": "De er trekantede i tværsnit",
+      "wrong": ["De er runde og hule", "De er flade og brede", "De er firkantede"],
+      "explanation": "Star hører til halvgræsserne og vokser typisk på fugtig jord.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.18",
+      "difficulty": "expert",
+      "question": "Hvilken saltelskende plante med saftige, leddelte stængler vokser på de laveste, hyppigt oversvømmede dele af strandengen?",
+      "correct": "Kveller",
+      "wrong": ["Strandkål", "Marehalm", "Strandasters"],
+      "explanation": "Kveller er blandt de første planter, der slår rod på nyt, saltvandspåvirket slik.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.19",
+      "difficulty": "expert",
+      "question": "Hvilke farvestoffer står bag de gule og orange efterårsfarver i bladene?",
+      "correct": "Karotenoider",
+      "wrong": ["Antocyaner", "Tanniner", "Cellulose"],
+      "explanation": "Farvestofferne er der hele sommeren, men det grønne dækker dem, indtil det nedbrydes.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.20",
+      "difficulty": "expert",
+      "question": "Hvilken af Danmarks hjemmehørende egearter har bladene på lange stilke og agern, der sidder næsten uden stilk?",
+      "correct": "Vintereg",
+      "wrong": ["Stilkeg", "Rødeg", "Korkeg"],
+      "explanation": "Stilkegen har det omvendt: næsten stilkløse blade og agern på lange stilke.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.21",
+      "difficulty": "expert",
+      "question": "Hvilken blegbrun plante i dybe, skyggefulde skove har ingen grønne blade og får sin næring fra svampe i jorden?",
+      "correct": "Rederod",
+      "wrong": ["Skovsyre", "Bingelurt", "Springknap"],
+      "explanation": "De sammenfiltrede rødder ligner en fuglerede. Planten har brug for svampene i jorden for at leve.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.22",
+      "difficulty": "expert",
+      "question": "Hvad hedder den del af blomsten, hvor pollen skal lande, for at der kan dannes frø?",
+      "correct": "Støvfang",
+      "wrong": ["Støvdrager", "Frugtknude", "Bæger"],
+      "explanation": "Støvfanget sidder øverst på griflen. Pollenkornet danner et lille rør ned til frugtknuden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.23",
+      "difficulty": "expert",
+      "question": "Hvad kaldes den plantegruppe, hvor frøene ligger frit på skæl i stedet for at være lukket inde i en frugtknude?",
+      "correct": "Nøgenfrøede",
+      "wrong": ["Dækfrøede", "Sporeplanter", "Mosser"],
+      "explanation": "Til gruppen hører gran og fyr. De fleste andre træer og blomster er dækfrøede.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.24",
+      "difficulty": "expert",
+      "question": "Hvad kaldes flerårige urter, hvis overjordiske dele visner om efteråret, men kommer igen fra roden?",
+      "correct": "Stauder",
+      "wrong": ["Enårige", "Toårige", "Sukkulenter"],
+      "explanation": "Mange haveblomster som pæoner og iris er stauder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.25",
+      "difficulty": "expert",
+      "question": "Hvorfor kan planterester og træ holde sig i tusindvis af år nede i en mose?",
+      "correct": "Der er surt og næsten ingen ilt",
+      "wrong": ["Der er meget salt", "Der er meget varmt", "Der er tørt som sand"],
+      "explanation": "Nedbrydere som svampe og bakterier kan næsten ikke leve uden ilt. Derfor er gamle fund fra moser så godt bevarede.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.26",
+      "difficulty": "expert",
+      "question": "Hvilket stof lagrer planter som energireserve, fx i frø og rodknolde?",
+      "correct": "Stivelse",
+      "wrong": ["Glykogen", "Cellulose", "Kitin"],
+      "explanation": "Dyr lagrer i stedet energi som glykogen og fedt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.27",
+      "difficulty": "expert",
+      "question": "Hvilken vintergrøn dansk busk har blanke, takkede blade med torne og røde bær?",
+      "correct": "Kristtjørn",
+      "wrong": ["Hvidtjørn", "Slåen", "Hassel"],
+      "explanation": "Bladene er læderagtige og sidder på hele vinteren. Planten er giftig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.28",
+      "difficulty": "expert",
+      "question": "Hvilket stof fra barken på visse træer blev udgangspunkt for aspirin?",
+      "correct": "Salicin",
+      "wrong": ["Morfin", "Koffein", "Nikotin"],
+      "explanation": "Stoffet blev først udvundet af pilebark. Aspirin er et kunstigt fremstillet stof, der ligner det.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.29",
+      "difficulty": "expert",
+      "question": "Hvor sidder det område, som får græsblade til at vokse, så plænen kan klippes igen og igen?",
+      "correct": "Ved bladets bund",
+      "wrong": ["I bladspidsen", "Midt på bladet", "I blomsterstanden"],
+      "explanation": "Derfor skader det græs at blive klippet langt mindre end planter, der vokser fra spidsen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.30",
+      "difficulty": "expert",
+      "question": "Hvilken plantefamilie har »blomster«, der i virkeligheden består af mange små blomster samlet i én blomsterstand?",
+      "correct": "Kurvblomster",
+      "wrong": ["Skærmplanter", "Læbeblomster", "Ærteblomster"],
+      "explanation": "Hvert af de ydre »kronblade« er selv en lille blomst. Det er en af de største plantefamilier.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.31",
+      "difficulty": "expert",
+      "question": "Hvilket stof giver birkens bark dens hvide farve?",
+      "correct": "Betulin",
+      "wrong": ["Kalk", "Harpiks", "Tannin"],
+      "explanation": "Betulinet ligger i barkens yderste lag og beskytter træet mod sol og svampe.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.32",
+      "difficulty": "expert",
+      "question": "Hvilket næringsstof mangler i de sure moser og får kødædende planter til at fange insekter?",
+      "correct": "Kvælstof",
+      "wrong": ["Kalk", "Jern", "Kalium"],
+      "explanation": "Insekterne giver planten kvælstof, som moserne har lidt af.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.33",
+      "difficulty": "expert",
+      "question": "Hvilken gulblomstret skovplante får sine modne kapsler til at slynge frøene langt væk ved den mindste berøring?",
+      "correct": "Springknap",
+      "wrong": ["Bingelurt", "Skovsyre", "Gul anemone"],
+      "explanation": "Kapslen krøller pludselig sammen og kaster frøene ud. Planten vokser på fugtig skovbund.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.34",
+      "difficulty": "expert",
+      "question": "Hvilken gruppe er svampene nærmere beslægtet med end planterne?",
+      "correct": "Dyr",
+      "wrong": ["Alger", "Mosser", "Bregner"],
+      "explanation": "Både svampe og dyr må skaffe sig færdig føde og kan ikke lave sukker ud af lys. Slægtskabet kan ses i deres DNA.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.35",
+      "difficulty": "expert",
+      "question": "Hvad kaldes det yderste, lyse ved i en træstamme, der leder vand op til kronen?",
+      "correct": "Splintved",
+      "wrong": ["Kerneved", "Bark", "Marv"],
+      "explanation": "Inderst ligger det mørkere kerneved, som er dødt og giver stammen styrke.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.36",
+      "difficulty": "expert",
+      "question": "Hvilket af disse træer har blade, der sidder to og to lige over for hinanden på grenene?",
+      "correct": "Ask",
+      "wrong": ["Eg", "Bøg", "Birk"],
+      "explanation": "De modsatte knopper og blade er en nem måde at kende ask på om vinteren.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.37",
+      "difficulty": "expert",
+      "question": "Hvilket af disse træer har stive, spidse nåle, der er firkantede i tværsnit og kan rulles mellem fingrene?",
+      "correct": "Rødgran",
+      "wrong": ["Taks", "Skovfyr", "Ædelgran"],
+      "explanation": "Nålene sidder enkeltvis rundt om kviste. Taks og ædelgran har flade nåle.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.38",
+      "difficulty": "expert",
+      "question": "Hvilket løvtræ trives i våd jord i moser og ved åer og har små, kogleformede, træagtige frugtstande?",
+      "correct": "Rødel",
+      "wrong": ["Bøg", "Ask", "Birk"],
+      "explanation": "Rødel er en af de træarter, der kan tåle at stå med fødderne i vand.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.39",
+      "difficulty": "expert",
+      "question": "Hvad kaldes planter som bromelier, der vokser på træernes grene i troperne uden at tage næring fra dem?",
+      "correct": "Epifytter",
+      "wrong": ["Snyltere", "Slyngplanter", "Sukkulenter"],
+      "explanation": "Epifytterne henter vand og næring fra regn, luft og nedfaldne blade.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.plants.expert.40",
+      "difficulty": "expert",
+      "question": "Hvad kaldes det øverste lag i en tæt skov i troperne, hvor de fleste blade og blomster sidder?",
+      "correct": "Kronetaget",
+      "wrong": ["Underskoven", "Skovbunden", "Buskadset"],
+      "explanation": "Her får bladene mest lys, og mange dyr lever deroppe.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    }
+  ]
+}

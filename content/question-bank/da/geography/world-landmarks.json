@@ -1,0 +1,1179 @@
+{
+  "category": "geography",
+  "subcategory": "world-landmarks",
+  "lang": "da",
+  "questions": [
+    {
+      "id": "da.geography.world-landmarks.kids.01",
+      "difficulty": "kids",
+      "question": "Hvilken by ligger Eiffeltårnet i?",
+      "correct": "Paris",
+      "wrong": ["London", "Rom", "Madrid"],
+      "explanation": "Eiffeltårnet står ved Seinen i Paris. Man kan tage elevator eller trapper op til de øverste etager.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.kids.02",
+      "difficulty": "kids",
+      "question": "I hvilken by sidder Den Lille Havfrue på sin sten?",
+      "correct": "København",
+      "wrong": ["Aarhus", "Odense", "Aalborg"],
+      "explanation": "Statuen af bronze sidder ved Langelinie i havnen i København. Den er lavet efter H.C. Andersens eventyr.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.kids.03",
+      "difficulty": "kids",
+      "question": "I hvilken by står Frihedsgudinden?",
+      "correct": "New York",
+      "wrong": ["Washington", "Los Angeles", "Chicago"],
+      "explanation": "Frihedsgudinden står på en lille ø i havnen ved New York. Hun var en gave fra Frankrig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.kids.04",
+      "difficulty": "kids",
+      "question": "Hvad holder Frihedsgudinden højt i sin ene hånd?",
+      "correct": "En fakkel",
+      "wrong": ["Et sværd", "Et flag", "En blomst"],
+      "explanation": "Fakkelen står for frihed og oplysning. I den anden hånd holder hun en tavle.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.kids.05",
+      "difficulty": "kids",
+      "question": "Hvorfor er Frihedsgudinden grøn?",
+      "correct": "Kobberet har reageret med luften",
+      "wrong": [
+        "Hun er malet grøn hvert år",
+        "Der vokser mos på hele statuen",
+        "Hun er hugget ud af grøn sten"
+      ],
+      "explanation": "Statuen er lavet af kobber. Med årene dannes der et grønt lag på kobber, når det er ude i luft og regn.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.kids.06",
+      "difficulty": "kids",
+      "question": "Sfinksen ved pyramiderne har et menneskehoved. Hvilket dyrs krop har den?",
+      "correct": "Løvens",
+      "wrong": ["Tyrens", "Hestens", "Ørnens"],
+      "explanation": "Den store sfinks ved Giza er hugget ud af kalksten. Den har en løves krop og ligger og vogter over området.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.kids.07",
+      "difficulty": "kids",
+      "question": "Hvad blev det store Colosseum i Rom brugt til?",
+      "correct": "Opvisninger med gladiatorer",
+      "wrong": ["Et stort marked", "Et kongeligt palads", "En havn for skibe"],
+      "explanation": "Colosseum var en kæmpe arena med plads til titusinder af tilskuere, som så kampe og forestillinger.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.kids.08",
+      "difficulty": "kids",
+      "question": "Hvilken by ligger Big Ben i?",
+      "correct": "London",
+      "wrong": ["Dublin", "Edinburgh", "Manchester"],
+      "explanation": "Big Ben er egentlig navnet på den store klokke i tårnet ved Parlamentet i London. Mange bruger navnet om hele tårnet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.kids.09",
+      "difficulty": "kids",
+      "question": "I hvilket land ligger Taj Mahal, den hvide bygning med fire tårne rundt om?",
+      "correct": "Indien",
+      "wrong": ["Kina", "Egypten", "Thailand"],
+      "explanation": "Taj Mahal er et gravmæle af hvid marmor ved floden Yamuna.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.kids.10",
+      "difficulty": "kids",
+      "question": "I hvilket land ligger Det Skæve Tårn i Pisa?",
+      "correct": "Italien",
+      "wrong": ["Frankrig", "Spanien", "Grækenland"],
+      "explanation": "Tårnet begyndte at hælde, mens det blev bygget, fordi jorden under det er blød.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.kids.11",
+      "difficulty": "kids",
+      "question": "Hvad forestiller den store hvide statue med udstrakte arme højt over Rio de Janeiro?",
+      "correct": "Jesus Kristus",
+      "wrong": ["Christoffer Columbus", "Poseidon", "Napoleon"],
+      "explanation": "Statuen hedder Cristo Redentor og står øverst på bjerget Corcovado. Den er lavet af beton og klædt med sæbesten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.kids.12",
+      "difficulty": "kids",
+      "question": "I hvilket land er fire præsidenters ansigter hugget ind i en klippevæg?",
+      "correct": "USA",
+      "wrong": ["Canada", "Mexico", "Storbritannien"],
+      "explanation": "Ansigterne på Mount Rushmore er hugget i granit i delstaten South Dakota. De er mange meter høje.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.kids.13",
+      "difficulty": "kids",
+      "question": "Hvilken bro i London kan åbne i midten, så store skibe kan sejle igennem?",
+      "correct": "Tower Bridge",
+      "wrong": ["Golden Gate Bridge", "Rialtobroen", "Øresundsbroen"],
+      "explanation": "Tower Bridge går over Themsen. Midterstykket kan løftes op i to dele, så høje skibe kan komme forbi.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.kids.14",
+      "difficulty": "kids",
+      "question": "Hvilken form har glasbygningen ved indgangen til Louvre i Paris?",
+      "correct": "En pyramide",
+      "wrong": ["En kugle", "En terning", "En kegle"],
+      "explanation": "Glaspyramiden står i gården foran museet Louvre og er indgang til museet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.kids.15",
+      "difficulty": "kids",
+      "question": "Hvad består det gamle Stonehenge i Sydengland af?",
+      "correct": "Store sten sat op i en kreds",
+      "wrong": ["Tårne af mursten", "Træhytter i en ring", "Jernsøjler i en række"],
+      "explanation": "Nogle af stenene vejer mange tons. De blev slæbt til stedet for flere tusind år siden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.kids.16",
+      "difficulty": "kids",
+      "question": "Hvilket lands præsident bor og arbejder i Det Hvide Hus?",
+      "correct": "USA",
+      "wrong": ["Canada", "Frankrig", "Storbritannien"],
+      "explanation": "Det Hvide Hus ligger i Washington, D.C. og er både bolig og kontor for USA's præsident.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.kids.17",
+      "difficulty": "kids",
+      "question": "Hvad bruges et fyrtårn til?",
+      "correct": "At vise skibe vej med lys",
+      "wrong": ["At fange fisk", "At lave strøm", "At måle vindens styrke"],
+      "explanation": "Et fyrtårn lyser og sender lysglimt, så skibe kan se, hvor kysten er, og undgå at sejle på grund.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.kids.18",
+      "difficulty": "kids",
+      "question": "Hvad kan man lave med en stor dæmning i en flod?",
+      "correct": "Strøm",
+      "wrong": ["Benzin", "Sne", "Papir"],
+      "explanation": "Vandet løber gennem turbiner i dæmningen og laver elektricitet. Dæmningen kan også holde vand tilbage til marker og drikkevand.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.kids.19",
+      "difficulty": "kids",
+      "question": "Hvad kaldes det høje, tynde tårn ved en moské?",
+      "correct": "Minaret",
+      "wrong": ["Pagode", "Obelisk", "Kuppel"],
+      "explanation": "Fra minaretten kaldte man oprindelig til bøn. Nogle moskeer har flere minareter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.kids.20",
+      "difficulty": "kids",
+      "question": "Hvad kaldes den spidse top på mange kirketårne?",
+      "correct": "Et spir",
+      "wrong": ["En kuppel", "En mast", "En pagode"],
+      "explanation": "Et spir peger op mod himlen. Mange danske kirker har et tårn med spir.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.kids.21",
+      "difficulty": "kids",
+      "question": "I hvilken amerikansk by ligger den store hængebro Golden Gate Bridge?",
+      "correct": "San Francisco",
+      "wrong": ["Los Angeles", "New York", "Seattle"],
+      "explanation": "Broen går over indsejlingen til San Francisco Bay og er malet i den rødlige farve International Orange.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.kids.22",
+      "difficulty": "kids",
+      "question": "I hvilket land ligger Den Forbudte By, der engang var kejserens palads?",
+      "correct": "Kina",
+      "wrong": ["Japan", "Indien", "Thailand"],
+      "explanation": "Den Forbudte By ligger midt i Beijing og har mange hundrede bygninger og gårde.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.kids.23",
+      "difficulty": "kids",
+      "question": "I hvilken by står Brandenburger Tor, den store port med søjler?",
+      "correct": "Berlin",
+      "wrong": ["München", "Hamborg", "Wien"],
+      "explanation": "Øverst på porten står en vogn med fire heste og en gudinde.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.kids.24",
+      "difficulty": "kids",
+      "question": "I hvilken by ligger Akropolis med det gamle tempel Parthenon?",
+      "correct": "Athen",
+      "wrong": ["Rom", "Istanbul", "Kairo"],
+      "explanation": "Akropolis betyder 'den høje by'. Klippen rejser sig midt i Athen, og templet Parthenon står øverst.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.kids.25",
+      "difficulty": "kids",
+      "question": "I hvilken australsk by ligger det store operahus, hvis tage ligner hvide sejl?",
+      "correct": "Sydney",
+      "wrong": ["Melbourne", "Perth", "Brisbane"],
+      "explanation": "Operahuset ligger helt nede ved vandet i Sydneys havn.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.kids.26",
+      "difficulty": "kids",
+      "question": "I hvilken by i Jylland ligger Legoland?",
+      "correct": "Billund",
+      "wrong": ["Vejle", "Silkeborg", "Herning"],
+      "explanation": "Legoland ligger i Billund, hvor Lego også kommer fra. Her er modeller bygget af millioner af legoklodser.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.kids.27",
+      "difficulty": "kids",
+      "question": "Hvilket slot ved Helsingør er kendt som Hamlets slot?",
+      "correct": "Kronborg",
+      "wrong": ["Egeskov", "Koldinghus", "Rosenborg"],
+      "explanation": "Shakespeares skuespil Hamlet foregår på slottet i Helsingør, som på engelsk hedder Elsinore.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.kids.28",
+      "difficulty": "kids",
+      "question": "På hvilket slot i København holder Folketinget til?",
+      "correct": "Christiansborg",
+      "wrong": ["Amalienborg", "Rosenborg", "Frederiksborg"],
+      "explanation": "Christiansborg ligger på Slotsholmen. Her ligger også Højesteret og statsministerens kontor.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.kids.29",
+      "difficulty": "kids",
+      "question": "Hvilken by har friluftsmuseet Den Gamle By, med huse fra gamle danske byer?",
+      "correct": "Aarhus",
+      "wrong": ["Odense", "Aalborg", "Esbjerg"],
+      "explanation": "I Den Gamle By i Aarhus kan man gå rundt i gamle gader og se, hvordan danskerne boede og arbejdede.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.kids.30",
+      "difficulty": "kids",
+      "question": "Hvilket slot på Fyn ligger ude i en sø og har store haver og en hæklabyrint?",
+      "correct": "Egeskov",
+      "wrong": ["Koldinghus", "Frederiksborg", "Kronborg"],
+      "explanation": "Egeskov er et vandslot fra renæssancen. Det står i søen på egepæle.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.kids.31",
+      "difficulty": "kids",
+      "question": "Hvilket slot i Hillerød ligger på tre små øer i en sø?",
+      "correct": "Frederiksborg Slot",
+      "wrong": ["Amalienborg", "Christiansborg", "Fredensborg Slot"],
+      "explanation": "Frederiksborg Slot rummer Det Nationalhistoriske Museum.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.kids.32",
+      "difficulty": "kids",
+      "question": "Hvilken sport er bakken Holmenkollen ved Oslo kendt for?",
+      "correct": "Skihop",
+      "wrong": ["Bobslæde", "Skøjteløb", "Curling"],
+      "explanation": "Skihopbakken ligger på en høj over Oslo, og fra toppen er der udsigt over byen og fjorden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.kids.33",
+      "difficulty": "kids",
+      "question": "Hvilken dansk ø har ruinen af borgen Hammershus?",
+      "correct": "Bornholm",
+      "wrong": ["Fanø", "Samsø", "Ærø"],
+      "explanation": "Hammershus ligger højt oppe på en klippe ved Bornholms nordvestkyst.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.kids.34",
+      "difficulty": "kids",
+      "question": "I hvilken by ligger Kreml, den store befæstede borg med røde mure?",
+      "correct": "Moskva",
+      "wrong": ["Sankt Petersborg", "Warszawa", "Minsk"],
+      "explanation": "Bag Kremls høje mure med tårne ligger blandt andet kirker, paladser og regeringsbygninger.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.kids.35",
+      "difficulty": "kids",
+      "question": "I hvilken by ligger H.C. Andersens barndomshjem?",
+      "correct": "Odense",
+      "wrong": ["Svendborg", "Nyborg", "Kolding"],
+      "explanation": "H.C. Andersen blev født i Odense, og i byen kan man besøge hans hjem og et stort museum om ham.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.kids.36",
+      "difficulty": "kids",
+      "question": "Hvad kendetegner husene langs Nyhavn i København?",
+      "correct": "De er malet i mange farver",
+      "wrong": ["De er alle sorte", "De er bygget af glas", "De er alle hvide"],
+      "explanation": "Nyhavn er en gammel kanal med træskibe langs kajen. H.C. Andersen boede i flere af husene.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.kids.37",
+      "difficulty": "kids",
+      "question": "Hvilken by ligger Empire State Building i?",
+      "correct": "New York",
+      "wrong": ["Boston", "Philadelphia", "Miami"],
+      "explanation": "Skyskraberen ligger på Manhattan, og fra toppen kan man se ud over hele byen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.kids.38",
+      "difficulty": "kids",
+      "question": "Hvad kaldes en stor, stærk bygning med tårne og tykke mure fra middelalderen?",
+      "correct": "En borg",
+      "wrong": ["En hytte", "En silo", "En pavillon"],
+      "explanation": "Borge skulle beskytte dem, der boede i dem, mod fjender. Mange havde voldgrav og vindebro.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.01",
+      "difficulty": "mixed",
+      "question": "I hvilket land ligger ruinbyen Machu Picchu højt oppe i bjergene?",
+      "correct": "Peru",
+      "wrong": ["Mexico", "Chile", "Bolivia"],
+      "explanation": "Machu Picchu ligger i Andesbjergene, mere end 2.000 meter over havet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.02",
+      "difficulty": "mixed",
+      "question": "I hvilken by ligger kirken Sagrada Família, med mange spir og en facade, der ligner dryppende sten?",
+      "correct": "Barcelona",
+      "wrong": ["Madrid", "Sevilla", "Valencia"],
+      "explanation": "Kirken er tegnet af arkitekten Antoni Gaudí, som arbejdede på den i over 40 år.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.03",
+      "difficulty": "mixed",
+      "question": "I hvilket land ligger den klippehuggede by Petra?",
+      "correct": "Jordan",
+      "wrong": ["Egypten", "Syrien", "Saudi-Arabien"],
+      "explanation": "Petra er hugget ind i rødlige sandstensklipper og var nabatæernes hovedstad.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.04",
+      "difficulty": "mixed",
+      "question": "Hvilken dansk arkitekt tegnede Sydney Opera House?",
+      "correct": "Jørn Utzon",
+      "wrong": ["Arne Jacobsen", "Vilhelm Lauritzen", "Henning Larsen"],
+      "explanation": "Jørn Utzon vandt konkurrencen om operahuset. Tagene er formet som store skaller eller sejl.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.05",
+      "difficulty": "mixed",
+      "question": "Hvad hedder den store plads i Moskva lige ved Kreml?",
+      "correct": "Den Røde Plads",
+      "wrong": ["Markuspladsen", "Tahrirpladsen", "Trafalgar Square"],
+      "explanation": "På pladsen står Skt. Basils Katedral med de farvede løgkupler.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.06",
+      "difficulty": "mixed",
+      "question": "I hvilken by ligger skyskraberen Burj Khalifa?",
+      "correct": "Dubai",
+      "wrong": ["Abu Dhabi", "Doha", "Riyadh"],
+      "explanation": "Burj Khalifa er en tynd, spids skyskraber i Dubai ved Den Persiske Golf.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.07",
+      "difficulty": "mixed",
+      "question": "Hvad hedder den store kirke med kuplen i Vatikanstaten?",
+      "correct": "Peterskirken",
+      "wrong": ["Pantheon", "Lateranbasilikaen", "Markuskirken"],
+      "explanation": "Peterskirken er en af de største kirker i verden, og kuplen er blandt andet tegnet af Michelangelo.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.08",
+      "difficulty": "mixed",
+      "question": "Hvilket slot nær Paris har en berømt Spejlsal og store barokhaver?",
+      "correct": "Versailles",
+      "wrong": ["Fontainebleau", "Chambord", "Chantilly"],
+      "explanation": "Slottet Versailles ligger lidt uden for Paris. Spejlsalen har store spejle over for vinduerne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.09",
+      "difficulty": "mixed",
+      "question": "I hvilken by står Atomium, et bygningsværk formet som et stort atom?",
+      "correct": "Bruxelles",
+      "wrong": ["Antwerpen", "Amsterdam", "Luxembourg"],
+      "explanation": "Atomium består af ni store kugler forbundet af rør og blev bygget til en verdensudstilling.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.10",
+      "difficulty": "mixed",
+      "question": "Hvilken by har Markuspladsen med Markuskirken og et højt klokketårn?",
+      "correct": "Venedig",
+      "wrong": ["Firenze", "Verona", "Rom"],
+      "explanation": "Markuspladsen, Piazza San Marco, ligger midt i Venedig ved Dogepaladset.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.11",
+      "difficulty": "mixed",
+      "question": "Hvilken bred gade i Paris går fra Place de la Concorde op til Triumfbuen?",
+      "correct": "Champs-Élysées",
+      "wrong": ["Rue de Rivoli", "Boulevard Saint-Germain", "Rue Montmartre"],
+      "explanation": "Champs-Élysées er knap 2 km lang og har brede fortove med butikker og caféer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.12",
+      "difficulty": "mixed",
+      "question": "Hvad var de ældste dele af Den Kinesiske Mur ofte bygget af?",
+      "correct": "Stampet jord",
+      "wrong": ["Marmor", "Jern", "Glas"],
+      "explanation": "De ældste mure var ofte af stampet jord. Senere blev store dele bygget af sten og mursten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.13",
+      "difficulty": "mixed",
+      "question": "I hvilken by ligger Hagia Sofia, som har været både kirke og moské?",
+      "correct": "Istanbul",
+      "wrong": ["Athen", "Ankara", "Kairo"],
+      "explanation": "Hagia Sofia har en enorm kuppel og ligger ved Bosporus, hvor Europa møder Asien.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.14",
+      "difficulty": "mixed",
+      "question": "I hvilket land ligger ruinbyen Chichén Itzá med pyramiden El Castillo?",
+      "correct": "Mexico",
+      "wrong": ["Guatemala", "Peru", "Honduras"],
+      "explanation": "Pyramiden El Castillo har trapper på alle fire sider og ligger på Yucatánhalvøen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.15",
+      "difficulty": "mixed",
+      "question": "Hvad er de fleste moai-statuer på Påskeøen hugget ud af?",
+      "correct": "Vulkansk sten",
+      "wrong": ["Marmor", "Kalksten", "Træ"],
+      "explanation": "De fleste er hugget i en blød vulkansk sten fra vulkanen Rano Raraku.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.16",
+      "difficulty": "mixed",
+      "question": "Ved hvilken storby ligger pyramiderne i Giza?",
+      "correct": "Kairo",
+      "wrong": ["Alexandria", "Luxor", "Assuan"],
+      "explanation": "Pyramiderne ligger i udkanten af Kairo, på kanten af ørkenen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.17",
+      "difficulty": "mixed",
+      "question": "Hvilken form har Washington-monumentet i Washington, D.C.?",
+      "correct": "En høj obelisk",
+      "wrong": ["En pyramide", "En kuppel", "En trappe"],
+      "explanation": "Washington-monumentet er en høj, firkantet stensøjle med en spids top.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.18",
+      "difficulty": "mixed",
+      "question": "Hvilken gammel borg ved Themsen i London rummer de britiske kronjuveler?",
+      "correct": "Tower of London",
+      "wrong": ["Windsor Castle", "Hampton Court", "Warwick Castle"],
+      "explanation": "Tower of London har været både fæstning, fængsel og skatkammer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.19",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes de tempeltårne med mange tage over hinanden, som man ser i Kina og Japan?",
+      "correct": "Pagoder",
+      "wrong": ["Minareter", "Obelisker", "Kupler"],
+      "explanation": "En pagode har flere etager med små tage, der buer opad i kanten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.20",
+      "difficulty": "mixed",
+      "question": "Hvad var Det Skæve Tårn i Pisa oprindeligt bygget som?",
+      "correct": "Et klokketårn",
+      "wrong": ["Et fyrtårn", "Et vagttårn", "Et observatorium"],
+      "explanation": "Tårnet står ved siden af domkirken på den store katedralplads i Pisa.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.21",
+      "difficulty": "mixed",
+      "question": "Ved hvilken indisk by ligger Taj Mahal?",
+      "correct": "Agra",
+      "wrong": ["Delhi", "Mumbai", "Jaipur"],
+      "explanation": "Taj Mahal ligger ved floden Yamuna i byen Agra.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.22",
+      "difficulty": "mixed",
+      "question": "Hvilken bygning i Berlin har en glaskuppel, som man kan gå op i?",
+      "correct": "Rigsdagsbygningen",
+      "wrong": ["Brandenburger Tor", "Berliner Dom", "Slottet Charlottenburg"],
+      "explanation": "Glaskuplen på Rigsdagsbygningen, Reichstag, har en spiralgang, så man kan se ud over byen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.23",
+      "difficulty": "mixed",
+      "question": "Hvilken by har domkirken Stephansdom med det mønstrede tegltag?",
+      "correct": "Wien",
+      "wrong": ["Prag", "Budapest", "Salzburg"],
+      "explanation": "Stephansdom ligger midt i Wiens gamle bykerne og har et tag med farvede teglsten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.24",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes de røde porte foran japanske shintohelligdomme?",
+      "correct": "Torii",
+      "wrong": ["Pagoder", "Stupaer", "Bastioner"],
+      "explanation": "En torii markerer overgangen fra den almindelige verden til det hellige sted.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.25",
+      "difficulty": "mixed",
+      "question": "Hvad er særligt ved gangen op i Rundetårn i København?",
+      "correct": "Den er en skrå spiralgang uden trin",
+      "wrong": [
+        "Den er en rulletrappe af glas",
+        "Den består af en stige af reb",
+        "Den er en lodret elevatorskakt"
+      ],
+      "explanation": "Man kan gå op ad den lange, skrå gang helt til toppen. Rundetårn er også et gammelt observatorium.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.26",
+      "difficulty": "mixed",
+      "question": "Hvilket slot i København består af fire ens palæer rundt om en ottekantet plads?",
+      "correct": "Amalienborg",
+      "wrong": ["Christiansborg", "Rosenborg", "Charlottenborg"],
+      "explanation": "Amalienborg er kongefamiliens residens. På pladsen står rytterstatuen af Frederik 5.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.27",
+      "difficulty": "mixed",
+      "question": "Hvad opbevares på Rosenborg Slot i København?",
+      "correct": "De danske kronjuveler",
+      "wrong": ["Nobelprisens medaljer", "Nationalbankens guld", "Folketingets arkiv"],
+      "explanation": "Rosenborg er et renæssanceslot i Kongens Have. I kælderen ligger kronjuvelerne og kongernes regalier.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.28",
+      "difficulty": "mixed",
+      "question": "I hvilken kirke ligger mange af Danmarks konger og dronninger begravet?",
+      "correct": "Roskilde Domkirke",
+      "wrong": ["Ribe Domkirke", "Aarhus Domkirke", "Vor Frue Kirke"],
+      "explanation": "Roskilde Domkirke har kapeller med kongegrave, og den står på UNESCO's verdensarvsliste.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.29",
+      "difficulty": "mixed",
+      "question": "Hvorfor blev Rubjerg Knude Fyr flyttet længere ind i landet?",
+      "correct": "Havet åd af klinten, som det stod på",
+      "wrong": [
+        "Der skulle bygges en havn",
+        "Det stod i vejen for en vej",
+        "Turisterne kunne ikke finde det"
+      ],
+      "explanation": "Fyret blev rullet omkring 70 meter ind i landet på skinner, så det ikke styrtede ned i havet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.30",
+      "difficulty": "mixed",
+      "question": "Hvilken sagnfigur sidder i en kælder under Kronborg?",
+      "correct": "Holger Danske",
+      "wrong": ["Rolf Krake", "Ragnar Lodbrog", "Kong Gorm"],
+      "explanation": "Ifølge sagnet sover Holger Danske og vågner, hvis Danmark er i fare.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.31",
+      "difficulty": "mixed",
+      "question": "Hvad står tilbage af Den Tilsandede Kirke ved Skagen?",
+      "correct": "Kirkens hvidkalkede tårn",
+      "wrong": ["Kirkens kor og alter", "Hele kirkeskibet", "Kirkens mure uden tag"],
+      "explanation": "Flyvesand fyldte kirken, så den blev lukket og revet ned. Tårnet fik lov at stå som sømærke for skibene.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.32",
+      "difficulty": "mixed",
+      "question": "I hvilken by står de fire store, hvide figurer Mennesket ved Havet?",
+      "correct": "Esbjerg",
+      "wrong": ["Skagen", "Thisted", "Ringkøbing"],
+      "explanation": "Svend Wiig Hansens fire 9 meter høje mænd sidder ved Sædding Strand og kigger ud over havet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.33",
+      "difficulty": "mixed",
+      "question": "Hvad kan man gå op på udenpå Operahuset i Oslo?",
+      "correct": "Det skrånende tag",
+      "wrong": ["Et glastårn", "En guldkuppel", "En flydende bro"],
+      "explanation": "Operahusets hvide skrå tag går helt ned til vandet. Man kan gå op ad det og få udsigt over Oslofjorden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.34",
+      "difficulty": "mixed",
+      "question": "Hvad kan man se på Vasamuseet i Stockholm?",
+      "correct": "Et gammelt krigsskib",
+      "wrong": ["Et vikingeskib", "En gammel ubåd", "Et polarskib"],
+      "explanation": "Vasa sank på sin første sejlads og blev hævet over 300 år senere. Næsten hele skibet er bevaret.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.35",
+      "difficulty": "mixed",
+      "question": "I hvilken by ligger Hallgrímskirkja, hvis tårn ligner basaltsøjler?",
+      "correct": "Reykjavík",
+      "wrong": ["Akureyri", "Tórshavn", "Bergen"],
+      "explanation": "Kirkens facade er formet efter basaltsøjler, som man ser mange steder på Island.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.36",
+      "difficulty": "mixed",
+      "question": "I hvilken norsk by ligger Nidarosdomen?",
+      "correct": "Trondheim",
+      "wrong": ["Bergen", "Stavanger", "Tromsø"],
+      "explanation": "Nidarosdomen er en gotisk domkirke, som blev bygget over Skt. Olavs grav.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.37",
+      "difficulty": "mixed",
+      "question": "Hvad er Stockholms Stadshus bygget af?",
+      "correct": "Røde mursten",
+      "wrong": ["Granit", "Marmor", "Beton"],
+      "explanation": "Stadshuset ved Mälaren er bygget af millioner af mursten. Tårnet har tre kroner øverst.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.38",
+      "difficulty": "mixed",
+      "question": "I hvilken by står det kendte Hollywood-skilt på en bakke?",
+      "correct": "Los Angeles",
+      "wrong": ["San Francisco", "Las Vegas", "San Diego"],
+      "explanation": "Skiltet står på bjerget Mount Lee over Hollywood-kvarteret.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.39",
+      "difficulty": "mixed",
+      "question": "Hvilken by har kunstmuseet ARoS med den regnbuefarvede rundgang på taget?",
+      "correct": "Aarhus",
+      "wrong": ["Odense", "Aalborg", "Roskilde"],
+      "explanation": "Rundgangen på taget hedder Your rainbow panorama og er lavet af kunstneren Olafur Eliasson.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.mixed.40",
+      "difficulty": "mixed",
+      "question": "Hvordan krydser Øresundsforbindelsen den del af sundet, der ligger nærmest København?",
+      "correct": "Gennem en tunnel",
+      "wrong": ["Over en klapbro", "Med en færge", "Med en svævebane"],
+      "explanation": "Fra Sverige går forbindelsen over en bro og videre i en tunnel under vandet til Amager, så den ikke generer fly og skibe.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.01",
+      "difficulty": "expert",
+      "question": "På hvilken ø ligger det store buddhistiske tempel Borobudur?",
+      "correct": "Java",
+      "wrong": ["Sumatra", "Bali", "Borneo"],
+      "explanation": "Borobudur er bygget som en stor trappepyramide med mange relieffer og buddhastatuer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.02",
+      "difficulty": "expert",
+      "question": "I hvilken spansk by ligger paladskomplekset Alhambra?",
+      "correct": "Granada",
+      "wrong": ["Sevilla", "Toledo", "Valencia"],
+      "explanation": "Alhambra er et palads og en fæstning fra maurernes tid og har fine ornamenter og gårde med vand.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.03",
+      "difficulty": "expert",
+      "question": "I hvilken tysk delstat ligger Neuschwanstein, der har inspireret Disneys eventyrslot?",
+      "correct": "Bayern",
+      "wrong": ["Sachsen", "Hessen", "Thüringen"],
+      "explanation": "Slottet ligger på en klippe nær Füssen, tæt på Alperne og grænsen til Østrig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.04",
+      "difficulty": "expert",
+      "question": "I hvilket land ligger ruinerne af den gamle by Persepolis?",
+      "correct": "Iran",
+      "wrong": ["Irak", "Tyrkiet", "Egypten"],
+      "explanation": "Persepolis var et stort ceremonielt kompleks med søjlehaller og trapper med relieffer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.05",
+      "difficulty": "expert",
+      "question": "Hvilken gudinde var Parthenon-templet på Akropolis tilegnet?",
+      "correct": "Athene",
+      "wrong": ["Artemis", "Afrodite", "Hera"],
+      "explanation": "Athene var Athens skytsgudinde, og i templet stod en kæmpe statue af hende i guld og elfenben.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.06",
+      "difficulty": "expert",
+      "question": "I hvilket land ligger Lalibela, hvor kirker er hugget ud af den faste klippe?",
+      "correct": "Etiopien",
+      "wrong": ["Egypten", "Kenya", "Sudan"],
+      "explanation": "Kirkerne i Lalibela er hugget ned i klippen oppefra og ligger i dybe grave i jorden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.07",
+      "difficulty": "expert",
+      "question": "I hvilken spansk by ligger Mezquita, en moské med en skov af røde og hvide buer, der senere blev katedral?",
+      "correct": "Córdoba",
+      "wrong": ["Sevilla", "Toledo", "Valencia"],
+      "explanation": "Inde i Mezquita står hundredvis af søjler, der bærer de stribede buer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.08",
+      "difficulty": "expert",
+      "question": "I hvilken tysk by ligger den gotiske domkirke med to høje spir tæt ved Rhinen?",
+      "correct": "Köln",
+      "wrong": ["Düsseldorf", "Frankfurt", "Mainz"],
+      "explanation": "Kölner Dom ligger lige ved banegården og er et af Tysklands mest besøgte steder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.09",
+      "difficulty": "expert",
+      "question": "Hvilken flod krydser Karlsbroen i Prag?",
+      "correct": "Moldau",
+      "wrong": ["Elben", "Oder", "Donau"],
+      "explanation": "Karlsbroen er en gammel stenbro med statuer langs siderne og tårne i begge ender.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.10",
+      "difficulty": "expert",
+      "question": "I hvilket land ligger borgen Himeji, kaldet Den Hvide Hejre?",
+      "correct": "Japan",
+      "wrong": ["Kina", "Sydkorea", "Vietnam"],
+      "explanation": "Himeji er en af Japans bedst bevarede borge og har hvidt pudsede mure og mange tage.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.11",
+      "difficulty": "expert",
+      "question": "I hvilket land ligger Bagan, hvor tusinder af pagoder og templer står på en slette?",
+      "correct": "Myanmar",
+      "wrong": ["Thailand", "Cambodja", "Sri Lanka"],
+      "explanation": "Mange af templerne i Bagan er af mursten og stammer fra middelalderen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.12",
+      "difficulty": "expert",
+      "question": "I hvilket land ligger Hassan 2.-moskeen, der delvis står ude over Atlanterhavet?",
+      "correct": "Marokko",
+      "wrong": ["Tunesien", "Algeriet", "Libyen"],
+      "explanation": "Moskeen i Casablanca har en meget høj minaret, og en del af gulvet er af glas.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.13",
+      "difficulty": "expert",
+      "question": "I hvilket land ligger Meteora, hvor klostre er bygget oven på høje klippespir?",
+      "correct": "Grækenland",
+      "wrong": ["Italien", "Bulgarien", "Tyrkiet"],
+      "explanation": "Munkene byggede klostrene højt oppe på klippespirene for at være i fred.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.14",
+      "difficulty": "expert",
+      "question": "I hvilken by ligger Vinterpaladset, der rummer Eremitagemuseet?",
+      "correct": "Sankt Petersborg",
+      "wrong": ["Moskva", "Riga", "Tallinn"],
+      "explanation": "Vinterpaladset er grønt og hvidt og ligger ved floden Neva.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.15",
+      "difficulty": "expert",
+      "question": "Hvad er der midt i toppen af kuplen i Pantheon i Rom?",
+      "correct": "Et åbent rundt hul",
+      "wrong": ["En guldkugle", "Et glasmaleri", "Et kors"],
+      "explanation": "Hullet kaldes oculus og lukker lys ind. Regnen falder også ind og løber væk gennem gulvet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.16",
+      "difficulty": "expert",
+      "question": "I hvilken by ligger den neogotiske parlamentsbygning med den høje kuppel ved Donau?",
+      "correct": "Budapest",
+      "wrong": ["Wien", "Bratislava", "Beograd"],
+      "explanation": "Parlamentet ligger lige ved floden og har en stor kuppel og mange små spir.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.17",
+      "difficulty": "expert",
+      "question": "I hvilket land ligger Kinderdijk, hvor en række gamle vindmøller står langs vandløb og diger?",
+      "correct": "Holland",
+      "wrong": ["Belgien", "Tyskland", "Frankrig"],
+      "explanation": "Møllerne i Kinderdijk blev bygget for at pumpe vandet væk fra lavt land.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.18",
+      "difficulty": "expert",
+      "question": "I hvilket land ligger Millau-viadukten, en meget høj skråstagsbro over en dal?",
+      "correct": "Frankrig",
+      "wrong": ["Spanien", "Schweiz", "Italien"],
+      "explanation": "Viadukten går over Tarndalen i Sydfrankrig og bæres af syv høje, slanke piller.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.19",
+      "difficulty": "expert",
+      "question": "I hvilken amerikansk by ligger buen Gateway Arch ved Mississippi?",
+      "correct": "St. Louis",
+      "wrong": ["Chicago", "Kansas City", "Memphis"],
+      "explanation": "Buen er lavet af rustfrit stål og står som en port mod vest.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.20",
+      "difficulty": "expert",
+      "question": "I hvilken by ligger tvillingetårnene Petronas Towers?",
+      "correct": "Kuala Lumpur",
+      "wrong": ["Singapore", "Bangkok", "Jakarta"],
+      "explanation": "De to tårne er forbundet med en bro højt oppe.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.21",
+      "difficulty": "expert",
+      "question": "På hvilken høj i Paris ligger kirken Sacré-Cœur?",
+      "correct": "Montmartre",
+      "wrong": ["Montparnasse", "Belleville", "Pigalle"],
+      "explanation": "Den hvide kirke ligger på byens højeste punkt og kan ses fra store dele af Paris.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.22",
+      "difficulty": "expert",
+      "question": "Hvad hedder det enorme tempelkompleks ved Luxor med en sal fyldt med kæmpesøjler?",
+      "correct": "Karnak",
+      "wrong": ["Edfu", "Kom Ombo", "Philae"],
+      "explanation": "I den store søjlesal står 134 kæmpesøjler dækket af relieffer og hieroglyffer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.23",
+      "difficulty": "expert",
+      "question": "På hvilken ø ligger paladsruinerne Knossos?",
+      "correct": "Kreta",
+      "wrong": ["Rhodos", "Cypern", "Sicilien"],
+      "explanation": "Knossos var et enormt palads med mange rum og er kendt for sine farvestrålende vægmalerier.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.24",
+      "difficulty": "expert",
+      "question": "I hvilken indisk by står Gateway of India, den store stenport ved havnen?",
+      "correct": "Mumbai",
+      "wrong": ["Delhi", "Kolkata", "Chennai"],
+      "explanation": "Porten står ud til vandet i Mumbais havn og er et af byens mest kendte vartegn.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.25",
+      "difficulty": "expert",
+      "question": "I hvilket land ligger den store moské i Djenné, som er bygget af ler?",
+      "correct": "Mali",
+      "wrong": ["Niger", "Senegal", "Nigeria"],
+      "explanation": "Moskeen er bygget af soltørrede lersten, og leret må jævnligt pudses på igen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.26",
+      "difficulty": "expert",
+      "question": "På hvilken ø i Seinen ligger Notre-Dame i Paris?",
+      "correct": "Île de la Cité",
+      "wrong": ["Île Saint-Louis", "Île Seguin", "Île de Ré"],
+      "explanation": "Île de la Cité er en lille ø i Seinen, hvor Paris engang begyndte.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.27",
+      "difficulty": "expert",
+      "question": "Hvad hedder Marmorkirken i København egentlig?",
+      "correct": "Frederiks Kirke",
+      "wrong": ["Vor Frue Kirke", "Holmens Kirke", "Sankt Petri Kirke"],
+      "explanation": "Byggeriet begyndte i norsk marmor, men blev for dyrt, og kirken blev først gjort færdig over 100 år senere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.28",
+      "difficulty": "expert",
+      "question": "Ved hvilken sjællandsk by ligger vikingeborgen Trelleborg?",
+      "correct": "Slagelse",
+      "wrong": ["Næstved", "Holbæk", "Ringsted"],
+      "explanation": "Ved borgen ligger et vikingemuseum og et genopført langhus.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.29",
+      "difficulty": "expert",
+      "question": "Hvilken by har Vor Frue Kirke med fem tårne, der danner et kors?",
+      "correct": "Kalundborg",
+      "wrong": ["Roskilde", "Ribe", "Viborg"],
+      "explanation": "Kirken har et tårn i midten og ét på hver arm af korset.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.30",
+      "difficulty": "expert",
+      "question": "Hvilken københavnsk kirke har et spir med en udvendig, snoet trappe?",
+      "correct": "Vor Frelsers Kirke",
+      "wrong": ["Marmorkirken", "Grundtvigs Kirke", "Holmens Kirke"],
+      "explanation": "Man kan gå op ad trappen udenpå spiret til toppen. Kirken ligger på Christianshavn.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.31",
+      "difficulty": "expert",
+      "question": "Hvilken sønderjysk by er kendt for sine ens gule murstenshuse og står på UNESCO's verdensarvsliste?",
+      "correct": "Christiansfeld",
+      "wrong": ["Tønder", "Haderslev", "Aabenraa"],
+      "explanation": "Byen blev grundlagt af Brødremenigheden og har en stor kirkesal og rolige gader med gule huse.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.32",
+      "difficulty": "expert",
+      "question": "Hvad hedder den lille halvø i Tórshavn med gamle huse med græstag, hvor Færøernes regering har kontorer?",
+      "correct": "Tinganes",
+      "wrong": ["Kirkjubøur", "Nólsoy", "Vestmanna"],
+      "explanation": "Tinganes er Færøernes gamle tingplads. De gamle træhuse med græstag ligger helt ude ved havnen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.33",
+      "difficulty": "expert",
+      "question": "Hvilken by ligger søfæstningen Suomenlinna, også kaldet Sveaborg, ud for?",
+      "correct": "Helsinki",
+      "wrong": ["Turku", "Tampere", "Mariehamn"],
+      "explanation": "Fæstningen ligger på flere øer ud for Helsinki og står på UNESCO's verdensarvsliste.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.34",
+      "difficulty": "expert",
+      "question": "Hvilken farve har Helsinkis domkirke, som ligger højt over Senatstorvet?",
+      "correct": "Hvid med grønne kupler",
+      "wrong": ["Rød mursten med guldkuppel", "Grå granit med blå kupler", "Gul med sorte tårne"],
+      "explanation": "Domkirken er tegnet i nyklassicistisk stil og kan ses langt væk fra havnen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.35",
+      "difficulty": "expert",
+      "question": "Hvad er Grundtvigs Kirke på Bispebjerg i København bygget af?",
+      "correct": "Gule teglsten",
+      "wrong": ["Granit", "Beton", "Træ"],
+      "explanation": "Den høje, takkede facade ligner orgelpiber, og der er brugt millioner af sten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.36",
+      "difficulty": "expert",
+      "question": "Hvilken form har fæstningen Kastellet i København set fra luften?",
+      "correct": "En femtakket stjerne",
+      "wrong": ["Et kors", "En cirkel", "En firkant"],
+      "explanation": "De fem spidser er bastioner, så forsvarerne kunne skyde langs voldene fra flere sider.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.37",
+      "difficulty": "expert",
+      "question": "I hvilken amerikansk by ligger tårnet Space Needle?",
+      "correct": "Seattle",
+      "wrong": ["Portland", "San Francisco", "Denver"],
+      "explanation": "Tårnet blev bygget til en verdensudstilling, og toppen ligner en flyvende tallerken.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.world-landmarks.expert.38",
+      "difficulty": "expert",
+      "question": "Hvilken by har pariserhjulet Riesenrad i forlystelsesparken Prater?",
+      "correct": "Wien",
+      "wrong": ["Berlin", "Prag", "Budapest"],
+      "explanation": "Riesenrad er et af verdens ældste pariserhjul og har store, røde kabiner.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    }
+  ]
+}

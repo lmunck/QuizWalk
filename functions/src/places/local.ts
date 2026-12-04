@@ -12,8 +12,18 @@
  *
  * A place is recorded once either has been at it, even when nothing good came out of the
  * writer, so it isn't tried again on every walk.
+ *
+ * Each quiz language is separate (docs/languages-design.md): a place has its own key, record,
+ * questions and background write per language, and a Danish place's questions are written from
+ * its Danish article where there is one.
  */
-import { placeKeyFor, QUESTIONS_PER_PLACE } from '@qualk/shared';
+import {
+  DEFAULT_QUIZ_LANG,
+  isQuizLang,
+  placeKeyFor,
+  QUESTIONS_PER_PLACE,
+  type QuizLang,
+} from '@qualk/shared';
 import { FieldValue, GeoPoint, Timestamp } from 'firebase-admin/firestore';
 import { logger } from 'firebase-functions';
 
@@ -58,6 +68,8 @@ export type PlaceWriteStatus = 'queued' | 'running' | 'done' | 'failed';
 /** placeWrites/{placeKey} */
 export interface PlaceWriteDoc {
   place: { wikidata: string; wikipedia?: string; name: string; location: GeoPoint };
+  /** The language to write in. Missing in writes queued before languages: English. */
+  lang?: QuizLang;
   status: PlaceWriteStatus;
   requestedAt: Timestamp;
   updatedAt: Timestamp;
@@ -67,21 +79,22 @@ export interface PlaceWriteDoc {
   error?: string;
 }
 
-const keyOf = (p: OsmFeature) => placeKeyFor(p.wikidata as string);
+const keyOf = (p: OsmFeature, lang: QuizLang) => placeKeyFor(p.wikidata as string, lang);
 
 /** Places with a Wikidata id, each once, in the order given. */
 function documented(places: OsmFeature[]): OsmFeature[] {
   const out = new Map<string, OsmFeature>();
-  for (const p of places) if (p.wikidata && !out.has(keyOf(p))) out.set(keyOf(p), p);
+  for (const p of places) if (p.wikidata && !out.has(p.wikidata)) out.set(p.wikidata, p);
   return [...out.values()];
 }
 
-/** What is known about each place, by place key, without writing anything. */
+/** What is known about each place in a language, by place key, without writing anything. */
 export async function placeInfo(
   svc: Services,
   places: OsmFeature[],
+  lang: QuizLang = DEFAULT_QUIZ_LANG,
 ): Promise<Map<string, PlaceInfo>> {
-  const keys = documented(places).map(keyOf);
+  const keys = documented(places).map((p) => keyOf(p, lang));
   const out = new Map<string, PlaceInfo>();
   if (keys.length === 0) return out;
   const snaps = await svc.db.getAll(...keys.map((k) => svc.db.collection(PLACES).doc(k)));
@@ -110,6 +123,7 @@ export async function placeInfo(
 export async function addFactQuestions(
   svc: Services,
   places: OsmFeature[],
+  lang: QuizLang = DEFAULT_QUIZ_LANG,
 ): Promise<Map<string, number>> {
   const out = new Map<string, number>();
   const fresh = documented(places).slice(0, MAX_FACT_PLACES);
@@ -122,6 +136,7 @@ export async function addFactQuestions(
         fresh.map((p) => ({ wikidata: p.wikidata as string, name: p.name })),
         svc.rng,
         new Date(svc.now()).getUTCFullYear(),
+        lang,
       ),
       FACTS_DEADLINE_MS,
     );
@@ -136,11 +151,11 @@ export async function addFactQuestions(
     fresh.map(async (p) => {
       const qs = found.get(p.wikidata as string);
       if (!qs?.length) return;
-      const key = keyOf(p);
+      const key = keyOf(p, lang);
       const source = { title: 'Wikidata', url: `https://www.wikidata.org/wiki/${p.wikidata}` };
       const added = await insertQuestions(
         svc.db,
-        qs.map((q) => placeDoc(key, q, source, meta)),
+        qs.map((q) => placeDoc(key, q, source, meta, lang)),
       );
       await svc.db
         .collection(PLACES)
@@ -169,19 +184,27 @@ export async function addFactQuestions(
 export async function preparePlaces(
   svc: Services,
   places: OsmFeature[],
+  lang: QuizLang = DEFAULT_QUIZ_LANG,
 ): Promise<Map<string, PlaceInfo>> {
-  const infos = await placeInfo(svc, places);
-  const fresh = documented(places).filter((p) => infos.get(keyOf(p))?.state === 'unknown');
-  const facts = await addFactQuestions(svc, fresh);
+  const infos = await placeInfo(svc, places, lang);
+  const fresh = documented(places).filter((p) => infos.get(keyOf(p, lang))?.state === 'unknown');
+  const facts = await addFactQuestions(svc, fresh, lang);
   for (const [key, n] of facts) infos.set(key, { state: 'ready', wantsWriter: n < FACTS_ENOUGH });
   return infos;
 }
 
 const day = (ms: number) => new Date(ms).toISOString().slice(0, 10);
 
-/** Queues the writer for one place unless it is queued, running, done, or today's cap is reached. */
-export async function requestPlaceWrite(svc: Services, place: OsmFeature): Promise<boolean> {
-  const ref = svc.db.collection(PLACE_WRITES).doc(keyOf(place));
+/**
+ * Queues the writer for one place in a language unless it is queued, running, done, or
+ * today's cap is reached.
+ */
+export async function requestPlaceWrite(
+  svc: Services,
+  place: OsmFeature,
+  lang: QuizLang = DEFAULT_QUIZ_LANG,
+): Promise<boolean> {
+  const ref = svc.db.collection(PLACE_WRITES).doc(keyOf(place, lang));
   const dailyRef = svc.db.doc(DAILY_DOC);
   const nowMs = svc.now();
   return svc.db.runTransaction(async (tx) => {
@@ -200,6 +223,7 @@ export async function requestPlaceWrite(svc: Services, place: OsmFeature): Promi
         name: place.name,
         location: new GeoPoint(place.location.latitude, place.location.longitude),
       },
+      lang,
       status: 'queued',
       requestedAt: now,
       updatedAt: now,
@@ -217,18 +241,19 @@ export async function queueWriter(
   svc: Services,
   places: OsmFeature[],
   infos: Map<string, PlaceInfo>,
+  lang: QuizLang = DEFAULT_QUIZ_LANG,
   max = MAX_WRITES_PER_CALL,
 ): Promise<number> {
   const wanted = documented(places)
-    .filter((p) => infos.get(keyOf(p))?.wantsWriter)
+    .filter((p) => infos.get(keyOf(p, lang))?.wantsWriter)
     .slice(0, max);
-  const results = await Promise.allSettled(wanted.map((p) => requestPlaceWrite(svc, p)));
+  const results = await Promise.allSettled(wanted.map((p) => requestPlaceWrite(svc, p, lang)));
   let queued = 0;
   results.forEach((r, i) => {
     if (r.status === 'fulfilled') queued += r.value ? 1 : 0;
     else
       logger.warn('Queueing a place write failed', {
-        place: keyOf(wanted[i]!),
+        place: keyOf(wanted[i]!, lang),
         err: String(r.reason),
       });
   });
@@ -243,11 +268,14 @@ async function writeFromArticle(
   svc: Services & { llm: NonNullable<Services['llm']> },
   key: string,
   place: PlaceWriteDoc['place'],
+  lang: QuizLang,
 ): Promise<{ added: number; dropped: number; costUsd: number }> {
   const { db } = svc;
-  const texts = await placeTexts(svc.wiki, [
-    { wikidata: place.wikidata, wikipedia: place.wikipedia },
-  ]);
+  const texts = await placeTexts(
+    svc.wiki,
+    [{ wikidata: place.wikidata, wikipedia: place.wikipedia }],
+    lang,
+  );
   const text = texts.get(place.wikidata);
   const record = (added: number, source?: { title: string; url: string }) =>
     db
@@ -275,13 +303,14 @@ async function writeFromArticle(
     { name: place.name, ...text },
     QUESTIONS_PER_PLACE,
     existing.map((q) => ({ question: q.question, correct: q.correct })),
+    lang,
   );
   const costUsd = await recordSpend(db, 'place', res.usage, svc.now());
   const source = { title: text.title, url: text.url };
   const added = await insertQuestions(
     db,
     res.kept.map((q) =>
-      placeDoc(key, q, source, { models: svc.models, rand: svc.rng, nowMs: svc.now() }),
+      placeDoc(key, q, source, { models: svc.models, rand: svc.rng, nowMs: svc.now() }, lang),
     ),
   );
   await record(added, source);
@@ -299,17 +328,18 @@ export async function runPlaceWrite(
   const llm = svc.llm;
   if (!llm) return undefined;
   const ref = svc.db.collection(PLACE_WRITES).doc(key);
-  const place = await svc.db.runTransaction(async (tx) => {
+  const job = await svc.db.runTransaction(async (tx) => {
     const snap = await tx.get(ref);
     const cur = snap.data() as PlaceWriteDoc | undefined;
     if (cur?.status !== 'queued') return undefined;
     tx.update(ref, { status: 'running', updatedAt: Timestamp.fromMillis(svc.now()) });
-    return cur.place;
+    return cur;
   });
-  if (!place) return undefined;
+  if (!job) return undefined;
+  const lang = isQuizLang(job.lang) ? job.lang : DEFAULT_QUIZ_LANG;
 
   try {
-    const res = await writeFromArticle({ ...svc, llm }, key, place);
+    const res = await writeFromArticle({ ...svc, llm }, key, job.place, lang);
     await ref.update({ status: 'done', ...res, updatedAt: FieldValue.serverTimestamp() });
     return { added: res.added };
   } catch (err) {

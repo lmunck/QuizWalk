@@ -1,0 +1,1177 @@
+{
+  "category": "history",
+  "subcategory": "explorers-empires",
+  "lang": "da",
+  "questions": [
+    {
+      "id": "da.history.explorers-empires.kids.01",
+      "difficulty": "kids",
+      "question": "Hvem sejlede i 1492 over Atlanterhavet og nåede Amerika uden at vide det?",
+      "correct": "Kristoffer Columbus",
+      "wrong": ["Vasco da Gama", "James Cook", "Roald Amundsen"],
+      "explanation": "Columbus ville til Asien, men landede på en ø i Caribien. Han fik støtte af det spanske kongepar.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.kids.02",
+      "difficulty": "kids",
+      "question": "Hvilket skib sejlede Columbus selv med over Atlanterhavet i 1492?",
+      "correct": "Santa Maria",
+      "wrong": ["Mayflower", "Endeavour", "Victoria"],
+      "explanation": "Santa Maria var det største af de tre skibe. Det løb på grund ved Haiti juleaften og kom aldrig hjem.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.kids.03",
+      "difficulty": "kids",
+      "question": "Hvilket land troede Columbus at han var kommet til da han landede i Amerika?",
+      "correct": "Indien",
+      "wrong": ["Egypten", "Grønland", "Australien"],
+      "explanation": "Columbus mente at han var sejlet mod vest hele vejen til Asien. Derfor kaldte han de indfødte for indianere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.kids.04",
+      "difficulty": "kids",
+      "question": "Hvilket land besøgte købmandssønnen Marco Polo og fortalte om da han kom hjem til Venedig?",
+      "correct": "Kina",
+      "wrong": ["Brasilien", "Island", "Mexico"],
+      "explanation": "Marco Polo rejste i 1200-tallet over land til Kina og tjente den mongolske kejser. Hans bog gjorde europæerne nysgerrige på Asien.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.kids.05",
+      "difficulty": "kids",
+      "question": "Hvem samlede de mongolske stammer og skabte et kæmpestort rige i Asien i 1200-tallet?",
+      "correct": "Djengis Khan",
+      "wrong": ["Attila", "Karl den Store", "Alexander den Store"],
+      "explanation": "Djengis Khans rytterhære erobrede store dele af Asien. Efter hans død nåede riget helt fra Kina til Østeuropa.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.kids.06",
+      "difficulty": "kids",
+      "question": "Hvilke dyr red mongolernes krigere på da de erobrede store dele af Asien?",
+      "correct": "Heste",
+      "wrong": ["Elefanter", "Æsler", "Lamaer"],
+      "explanation": "Mongolerne voksede op på hesteryg og kunne skyde med bue mens de red. Det gjorde deres hære hurtige.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.kids.07",
+      "difficulty": "kids",
+      "question": "Hvad kaldes den gamle handelsrute over land mellem Kina og Europa?",
+      "correct": "Silkevejen",
+      "wrong": ["Jernvejen", "Sølvvejen", "Bomuldsvejen"],
+      "explanation": "Silkevejen var et net af ruter gennem Asiens ørkener og bjerge. Ud over silke blev der handlet med krydderier og papir.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.kids.08",
+      "difficulty": "kids",
+      "question": "Hvilket folk byggede byen Tenochtitlan midt i en sø i Mexico?",
+      "correct": "Aztekerne",
+      "wrong": ["Egypterne", "Romerne", "Inkaerne"],
+      "explanation": "Tenochtitlan var aztekernes hovedstad med kanaler og store templer. Spanierne erobrede byen i 1521.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.kids.09",
+      "difficulty": "kids",
+      "question": "Hvilket folk byggede bjergbyen Machu Picchu højt oppe i Andesbjergene?",
+      "correct": "Inkaerne",
+      "wrong": ["Aztekerne", "Vikingerne", "Romerne"],
+      "explanation": "Inkaerne boede i bjergene i Sydamerika. De byggede veje, broer og stenbyer uden hjul og uden jern.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.kids.10",
+      "difficulty": "kids",
+      "question": "Hvem ledede den ekspedition som for første gang sejlede jorden rundt?",
+      "correct": "Ferdinand Magellan",
+      "wrong": ["Kristoffer Columbus", "James Cook", "Vasco da Gama"],
+      "explanation": "Magellan døde undervejs, og kun ét af de fem skibe nåede hjem til Spanien. Rejsen varede tre år.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.kids.11",
+      "difficulty": "kids",
+      "question": "Hvilket land sejlede Vasco da Gama for da han fandt søvejen rundt om Afrika til Indien?",
+      "correct": "Portugal",
+      "wrong": ["Spanien", "Italien", "Frankrig"],
+      "explanation": "Vasco da Gama sejlede fra Lissabon. Den nye søvej gjorde Portugal til en rig handelsmagt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.kids.12",
+      "difficulty": "kids",
+      "question": "Hvad ville europæerne især købe i Asien fordi det var sjældent og dyrt i Europa?",
+      "correct": "Krydderier",
+      "wrong": ["Kul", "Brænde", "Mursten"],
+      "explanation": "Peber, kanel og nelliker gav maden smag og var et tegn på rigdom. Jagten på krydderier fik europæerne til at finde nye søveje.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.kids.13",
+      "difficulty": "kids",
+      "question": "Hvad brugte søfolk til at finde retningen når de sejlede ud på åbent hav?",
+      "correct": "Et kompas",
+      "wrong": ["Et termometer", "Et stopur", "En lup"],
+      "explanation": "Kompasnålen peger mod nord. Sammen med stjernerne hjalp den søfolk med at holde kursen når der ikke var land i sigte.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.kids.14",
+      "difficulty": "kids",
+      "question": "Hvilket lands østkyst udforskede englænderen James Cook i 1770?",
+      "correct": "Australien",
+      "wrong": ["Brasilien", "Indien", "Japan"],
+      "explanation": "Cook sejlede langs kysten og gjorde krav på den for den britiske konge. Senere oprettede briterne en straffekoloni dér.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.kids.15",
+      "difficulty": "kids",
+      "question": "Hvad hedder det store vandfald i Afrika som David Livingstone opkaldte efter en britisk dronning?",
+      "correct": "Victoriafaldene",
+      "wrong": ["Niagarafaldene", "Iguazufaldene", "Rhinfaldet"],
+      "explanation": "Livingstone var læge og missionær. I 1855 blev han den første europæer der så faldene.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.kids.16",
+      "difficulty": "kids",
+      "question": "Hvem nåede som den første frem til Sydpolen i 1911?",
+      "correct": "Roald Amundsen",
+      "wrong": ["Robert Scott", "Ernest Shackleton", "Fridtjof Nansen"],
+      "explanation": "Nordmanden Amundsen kom frem med hundespand og ski. Englænderen Scott nåede polen en måned senere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.kids.17",
+      "difficulty": "kids",
+      "question": "Hvad hed det skib som Nansen lod bygge så det kunne fryse fast i isen og drive med den?",
+      "correct": "Fram",
+      "wrong": ["Titanic", "Kon-Tiki", "Endeavour"],
+      "explanation": "Fram havde en rund bund, så isen pressede skibet op i stedet for at knuse det. Det drev med isen i tre år.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.kids.18",
+      "difficulty": "kids",
+      "question": "Hvilket stræde mellem Asien og Amerika er opkaldt efter en dansk søfarer?",
+      "correct": "Beringstrædet",
+      "wrong": ["Magellanstrædet", "Gibraltarstrædet", "Øresund"],
+      "explanation": "Vitus Bering var søofficer i den russiske flåde og sejlede gennem strædet i 1728. Også Beringhavet er opkaldt efter ham.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.kids.19",
+      "difficulty": "kids",
+      "question": "Hvilket land rejste præsten Hans Egede til i 1721 for at fortælle om kristendommen?",
+      "correct": "Grønland",
+      "wrong": ["Island", "Færøerne", "Canada"],
+      "explanation": "Hans Egede var norskfødt præst. Han grundlagde den første dansk-norske koloni i Grønland og blev kaldt Grønlands apostel.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.kids.20",
+      "difficulty": "kids",
+      "question": "Hvad kørte polarforskeren Knud Rasmussen med over isen på sine lange rejser?",
+      "correct": "Hundeslæde",
+      "wrong": ["Snescooter", "Rensdyrslæde", "Ski"],
+      "explanation": "Knud Rasmussen lærte af inuitterne at køre med hunde. På sine rejser kørte han tusinder af kilometer over isen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.kids.21",
+      "difficulty": "kids",
+      "question": "I hvilken verdensdel lå Danmarks koloni Trankebar?",
+      "correct": "Asien",
+      "wrong": ["Afrika", "Sydamerika", "Australien"],
+      "explanation": "Trankebar lå på Indiens sydøstkyst. Danmark fik byen i 1620 og beholdt den i godt 200 år.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.kids.22",
+      "difficulty": "kids",
+      "question": "De danske øer i Vestindien var Sankt Croix, Sankt Thomas og hvilken tredje?",
+      "correct": "Sankt Jan",
+      "wrong": ["Sankt Lucia", "Sankt Maarten", "Sankt Kitts"],
+      "explanation": "Sankt Jan var den mindste af de tre øer og blev dansk i 1718.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.kids.23",
+      "difficulty": "kids",
+      "question": "I hvilken verdensdel havde Danmark handelsforter på Guldkysten?",
+      "correct": "Afrika",
+      "wrong": ["Asien", "Sydamerika", "Australien"],
+      "explanation": "Guldkysten lå i Vestafrika. Danskerne handlede dér med guld og elfenben og havde flere forter langs kysten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.kids.24",
+      "difficulty": "kids",
+      "question": "Hvad dyrkede man mest på plantagerne på de danske øer i Vestindien?",
+      "correct": "Sukkerrør",
+      "wrong": ["Hvede", "Kartofler", "Ris"],
+      "explanation": "Sukker var meget værd i Europa. Sukkerrørene blev presset i møller på plantagerne, og saften blev kogt til sukker.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.kids.25",
+      "difficulty": "kids",
+      "question": "Hvad blev mange afrikanere tvunget til at være på plantagerne i Vestindien?",
+      "correct": "Slaver",
+      "wrong": ["Købmænd", "Soldater", "Sømænd"],
+      "explanation": "Slaverne blev bragt over havet mod deres vilje og arbejdede hårdt uden løn. Danmark forbød slavehandelen i 1792.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.kids.26",
+      "difficulty": "kids",
+      "question": "Hvem gjorde sig selv til kejser af Frankrig i 1804?",
+      "correct": "Napoleon",
+      "wrong": ["Ludvig 14.", "Karl den Store", "Julius Cæsar"],
+      "explanation": "Napoleon var kommet til magten som officer efter den franske revolution. Han satte selv kronen på sit hoved.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.kids.27",
+      "difficulty": "kids",
+      "question": "I hvilket land frøs og sultede Napoleons hær under et stort felttog i 1812?",
+      "correct": "Rusland",
+      "wrong": ["Spanien", "Italien", "Sverige"],
+      "explanation": "Napoleon drog østpå med en hær på flere hundrede tusind mand. Kun en lille del kom tilbage efter den lange og kolde march.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.kids.28",
+      "difficulty": "kids",
+      "question": "Hvem blev den første præsident i USA?",
+      "correct": "George Washington",
+      "wrong": ["Abraham Lincoln", "Thomas Jefferson", "Benjamin Franklin"],
+      "explanation": "Washington havde været øverstkommanderende general i uafhængighedskrigen. Han blev valgt til præsident i 1789.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.kids.29",
+      "difficulty": "kids",
+      "question": "Hvilket dyr brugte inkaerne til at bære last i bjergene?",
+      "correct": "Lama",
+      "wrong": ["Kamel", "Æsel", "Hest"],
+      "explanation": "Lamaen er stærk og klarer sig godt højt oppe i Andesbjergene. Inkaerne brugte også dens uld til tøj.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.kids.30",
+      "difficulty": "kids",
+      "question": "Hvilken grøntsag kom til Europa fra Amerika efter Columbus' rejser?",
+      "correct": "Kartoffel",
+      "wrong": ["Gulerod", "Kål", "Løg"],
+      "explanation": "Kartoflen blev dyrket af inkaerne. I Europa blev den en vigtig fødevare, også i Danmark.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.kids.31",
+      "difficulty": "kids",
+      "question": "Hvilket sprog taler man i Brasilien fordi landet engang var en europæisk koloni?",
+      "correct": "Portugisisk",
+      "wrong": ["Spansk", "Engelsk", "Fransk"],
+      "explanation": "Portugiserne kom til Brasilien i 1500. I resten af Sydamerika taler de fleste spansk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.kids.32",
+      "difficulty": "kids",
+      "question": "Hvilket skib sejlede de engelske pilgrimme over Atlanterhavet med i 1620?",
+      "correct": "Mayflower",
+      "wrong": ["Fram", "Santa Maria", "Endeavour"],
+      "explanation": "Omkring 100 mennesker var med på rejsen fra England. De grundlagde en koloni i Massachusetts.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.kids.33",
+      "difficulty": "kids",
+      "question": "Hvilket land gjorde de amerikanske kolonier oprør mod i 1776?",
+      "correct": "Storbritannien",
+      "wrong": ["Frankrig", "Spanien", "Holland"],
+      "explanation": "Kolonisterne ville ikke betale skatter som de ikke selv havde været med til at bestemme. Krigen sluttede i 1783 med amerikansk sejr.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.kids.34",
+      "difficulty": "kids",
+      "question": "Hvad ledte de spanske erobrere især efter i Mellem- og Sydamerika?",
+      "correct": "Guld",
+      "wrong": ["Olie", "Kul", "Elfenben"],
+      "explanation": "Spanierne hørte rygter om guldbyen El Dorado. De fandt store mængder guld og sølv hos aztekerne og inkaerne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.kids.35",
+      "difficulty": "kids",
+      "question": "Hvilke dyr havde folk i Amerika aldrig set før spanierne kom med dem?",
+      "correct": "Heste",
+      "wrong": ["Bisoner", "Lamaer", "Kalkuner"],
+      "explanation": "Der var ingen heste i Amerika før europæerne kom. Senere blev mange indianske folk dygtige ryttere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.kids.36",
+      "difficulty": "kids",
+      "question": "Hvilket hav kaldte Magellan for \"det fredelige hav\"?",
+      "correct": "Stillehavet",
+      "wrong": ["Atlanterhavet", "Nordsøen", "Det Indiske Ocean"],
+      "explanation": "Magellan kom ind i havet efter en stormfuld sejlads syd om Sydamerika. Vandet var roligt, og på dansk blev navnet til Stillehavet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.kids.37",
+      "difficulty": "kids",
+      "question": "Hvilken sygdom fik søfolk på lange rejser når der manglede frisk frugt og grønt?",
+      "correct": "Skørbug",
+      "wrong": ["Mæslinger", "Gul feber", "Stivkrampe"],
+      "explanation": "Mangel på C-vitamin gør kroppen svag, og tænderne kan falde ud. Citroner og kål kunne forhindre sygdommen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.01",
+      "difficulty": "mixed",
+      "question": "I hvilket år nåede Vasco da Gama Indien ad søvejen rundt om Afrika?",
+      "correct": "1498",
+      "wrong": ["1453", "1519", "1588"],
+      "explanation": "Han sejlede fra Lissabon i 1497 og rundede Afrikas sydspids. Rejsen åbnede en direkte søvej til Asiens krydderier.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.02",
+      "difficulty": "mixed",
+      "question": "Hvilken portugiser sejlede i 1488 som den første europæer rundt om Afrikas sydspids?",
+      "correct": "Bartolomeu Dias",
+      "wrong": ["Vasco da Gama", "Ferdinand Magellan", "Henrik Søfareren"],
+      "explanation": "Dias blev drevet rundt om sydspidsen af en storm. Forbjerget fik navnet Kap Det Gode Håb fordi det gav håb om en søvej til Indien.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.03",
+      "difficulty": "mixed",
+      "question": "Hvilken spansk erobrer styrtede aztekernes rige i Mexico i 1521?",
+      "correct": "Hernán Cortés",
+      "wrong": ["Francisco Pizarro", "Kristoffer Columbus", "Ferdinand Magellan"],
+      "explanation": "Cortés havde kun få hundrede mand, men fik hjælp af aztekernes fjender. Sygdomme fra Europa svækkede også aztekerne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.04",
+      "difficulty": "mixed",
+      "question": "Hvilken spansk erobrer styrtede inkariget i Peru i 1530'erne?",
+      "correct": "Francisco Pizarro",
+      "wrong": ["Hernán Cortés", "Kristoffer Columbus", "Ferdinand Magellan"],
+      "explanation": "Pizarro tog inkaernes hersker til fange og krævede en enorm løsesum i guld. Hovedstaden Cuzco faldt i 1533.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.05",
+      "difficulty": "mixed",
+      "question": "Hvilken af Djengis Khans efterkommere blev kejser af Kina og samlede landet under mongolsk styre?",
+      "correct": "Kublai Khan",
+      "wrong": ["Batu Khan", "Hulagu Khan", "Timur Lenk"],
+      "explanation": "Kublai var Djengis Khans barnebarn. Han grundlagde Yuan-dynastiet og var den kejser Marco Polo tjente.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.06",
+      "difficulty": "mixed",
+      "question": "Hvilken osmannisk sultan fik tilnavnet den Prægtige og regerede i 1500-tallet?",
+      "correct": "Suleiman 1.",
+      "wrong": ["Mehmed 2.", "Selim 1.", "Osman 1."],
+      "explanation": "Under Suleiman nåede Det Osmanniske Rige sin største magt. Han var også kendt som en stor lovgiver.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.07",
+      "difficulty": "mixed",
+      "question": "Hvilken kinesisk admiral førte kæmpestore flåder til Indien og Østafrika i begyndelsen af 1400-tallet?",
+      "correct": "Zheng He",
+      "wrong": ["Kublai Khan", "Marco Polo", "Konfucius"],
+      "explanation": "Zheng Hes flåder var større end noget europæerne havde dengang. Efter 1433 stoppede rejserne, og flåden fik lov at forfalde.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.08",
+      "difficulty": "mixed",
+      "question": "Hvilken marokkansk rejsende besøgte store dele af den muslimske verden i 1300-tallet?",
+      "correct": "Ibn Battuta",
+      "wrong": ["Marco Polo", "Vasco da Gama", "Saladin"],
+      "explanation": "Ibn Battuta var på farten i næsten 30 år. Han rejste fra Nordafrika til Mekka, Indien og Kina.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.09",
+      "difficulty": "mixed",
+      "question": "Hvilken portugisisk prins støttede i 1400-tallet de tidlige rejser langs Afrikas vestkyst?",
+      "correct": "Henrik Søfareren",
+      "wrong": ["Manuel 1.", "Ferdinand af Aragon", "Filip 2."],
+      "explanation": "Tilnavnet til trods sejlede prins Henrik næsten aldrig selv. Han sendte skib efter skib sydpå langs Afrikas kyst.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.10",
+      "difficulty": "mixed",
+      "question": "Hvor blev Ferdinand Magellan dræbt i 1521?",
+      "correct": "På Filippinerne",
+      "wrong": ["I Brasilien", "I Chile", "På Madagaskar"],
+      "explanation": "Magellan faldt i en kamp med lokale krigere på øen Mactan. Kun ét af hans fem skibe nåede hjem til Spanien.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.11",
+      "difficulty": "mixed",
+      "question": "Hvor blev den britiske kaptajn James Cook dræbt i 1779?",
+      "correct": "På Hawaii",
+      "wrong": ["På Tahiti", "I New Zealand", "I Australien"],
+      "explanation": "Cook var på sin tredje rejse i Stillehavet. En strid med indbyggerne på Hawaii endte med hans død.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.12",
+      "difficulty": "mixed",
+      "question": "Hvem opsporede i 1871 den længe savnede David Livingstone i Afrika?",
+      "correct": "Henry Morton Stanley",
+      "wrong": ["Richard Burton", "John Speke", "James Cook"],
+      "explanation": "Stanley var journalist og blev sendt af en avis. De mødtes ved Tanganyikasøen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.13",
+      "difficulty": "mixed",
+      "question": "I hvilket år trådte Danmarks forbud mod slavehandel i kraft?",
+      "correct": "1803",
+      "wrong": ["1750", "1848", "1864"],
+      "explanation": "Forbuddet blev vedtaget i 1792, men plantageejerne fik ti års frist. Slaveriet på øerne varede til 1848.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.14",
+      "difficulty": "mixed",
+      "question": "Hvilken generalguvernør erklærede i 1848 slaverne i Dansk Vestindien for frie?",
+      "correct": "Peter von Scholten",
+      "wrong": ["Ernst Schimmelmann", "Ove Gjedde", "Niels Juel"],
+      "explanation": "Slaverne på Sankt Croix havde samlet sig ved Frederiksted og krævede frihed. Von Scholten gav dem den uden at vente på kongens svar.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.15",
+      "difficulty": "mixed",
+      "question": "I hvilket år solgte Danmark Dansk Vestindien til USA?",
+      "correct": "1917",
+      "wrong": ["1864", "1920", "1945"],
+      "explanation": "Danmark fik 25 millioner dollars for de tre øer. Salget blev sat til folkeafstemning i Danmark.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.16",
+      "difficulty": "mixed",
+      "question": "Hvilken vare hentede Asiatisk Kompagni mest hjem fra Kina?",
+      "correct": "Te",
+      "wrong": ["Guld", "Bomuld", "Tobak"],
+      "explanation": "En rejse til Kina og hjem igen tog over et år. Ud over te kom skibene hjem med porcelæn og silke.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.17",
+      "difficulty": "mixed",
+      "question": "Under hvilken dansk konge fik Danmark kolonien Trankebar i Indien i 1620?",
+      "correct": "Christian 4.",
+      "wrong": ["Frederik 2.", "Christian 5.", "Frederik 3."],
+      "explanation": "Christian 4. ville give Danmark del i handelen med Asien. Det Ostindiske Kompagni blev stiftet i 1616.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.18",
+      "difficulty": "mixed",
+      "question": "Hvem var den eneste der kom levende hjem fra den danske ekspedition til Arabien i 1760'erne?",
+      "correct": "Carsten Niebuhr",
+      "wrong": ["Vitus Bering", "Jens Munk", "Hans Egede"],
+      "explanation": "Frederik 5. sendte ekspeditionen ud i 1761. Niebuhrs bog om rejsen blev berømt i hele Europa.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.19",
+      "difficulty": "mixed",
+      "question": "Hvilken senere hovedstad grundlagde Hans Egede i Grønland i 1728?",
+      "correct": "Godthåb",
+      "wrong": ["Julianehåb", "Egedesminde", "Jakobshavn"],
+      "explanation": "Byen hedder på grønlandsk Nuuk. Egede flyttede sin koloni dertil fra Håbets Ø ude ved kysten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.20",
+      "difficulty": "mixed",
+      "question": "Hvilken dansk polarforsker rejste i 1921–24 fra Grønland tværs gennem arktisk Canada til Alaska?",
+      "correct": "Knud Rasmussen",
+      "wrong": ["Ludvig Mylius-Erichsen", "Ejnar Mikkelsen", "Vitus Bering"],
+      "explanation": "Turen hedder Den 5. Thuleekspedition. Undervejs studerede Rasmussen inuitternes sprog, sagn og levevis.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.21",
+      "difficulty": "mixed",
+      "question": "Hvilken nordmand krydsede som den første Grønlands indlandsis på ski i 1888?",
+      "correct": "Fridtjof Nansen",
+      "wrong": ["Roald Amundsen", "Knud Rasmussen", "Thor Heyerdahl"],
+      "explanation": "Nansen og fem mænd gik fra øst mod vest over isen. Rejsen gjorde ham berømt, og senere fik han Nobels fredspris for sit arbejde for flygtninge.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.22",
+      "difficulty": "mixed",
+      "question": "Hvem sejlede som den første hele vejen gennem Nordvestpassagen nord om Canada?",
+      "correct": "Roald Amundsen",
+      "wrong": ["Fridtjof Nansen", "Robert Scott", "Jens Munk"],
+      "explanation": "Amundsen brugte tre år på turen, 1903–06, med det lille skib Gjøa. Nordvestpassagen havde i århundreder været et mål for søfarere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.23",
+      "difficulty": "mixed",
+      "question": "Hvem skrev det meste af USA's uafhængighedserklæring i 1776?",
+      "correct": "Thomas Jefferson",
+      "wrong": ["George Washington", "Benjamin Franklin", "John Adams"],
+      "explanation": "Jefferson var kun 33 år. Erklæringen siger at alle mennesker er skabt lige.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.24",
+      "difficulty": "mixed",
+      "question": "Hvilken bygning stormede folk i Paris den 14. juli 1789?",
+      "correct": "Bastillen",
+      "wrong": ["Louvre", "Versailles", "Notre-Dame"],
+      "explanation": "Bastillen var et symbol på kongens magt. Stormen på den regnes som begyndelsen på den franske revolution.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.25",
+      "difficulty": "mixed",
+      "question": "Hvilken fransk konge blev afsat under revolutionen og døde i 1793?",
+      "correct": "Ludvig 16.",
+      "wrong": ["Ludvig 14.", "Ludvig 15.", "Napoleon 3."],
+      "explanation": "Ludvig 16. blev dømt for forræderi mod nationen. Hans dronning, Marie Antoinette, døde samme år.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.26",
+      "difficulty": "mixed",
+      "question": "Hvilket slag i 1815 endte Napoleons magt for altid?",
+      "correct": "Waterloo",
+      "wrong": ["Austerlitz", "Trafalgar", "Leipzig"],
+      "explanation": "Wellingtons hær og preusserne under Blücher slog Napoleon syd for Bruxelles. Det var hans sidste slag.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.27",
+      "difficulty": "mixed",
+      "question": "Hvilken ø blev Napoleon sendt i fangenskab på efter sit sidste nederlag i 1815?",
+      "correct": "Sankt Helena",
+      "wrong": ["Korsika", "Malta", "Sicilien"],
+      "explanation": "Sankt Helena ligger langt ude i Sydatlanten. Napoleon døde dér i 1821.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.28",
+      "difficulty": "mixed",
+      "question": "Hvilket handelskompagni kom i 1700- og 1800-tallet til at herske over store dele af Indien?",
+      "correct": "Det Britiske Ostindiske Kompagni",
+      "wrong": ["Hudson's Bay Company", "Asiatisk Kompagni", "Det Hollandske Vestindiske Kompagni"],
+      "explanation": "Kompagniet havde sin egen hær og styrede store områder. I 1858 overtog den britiske stat magten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.29",
+      "difficulty": "mixed",
+      "question": "Hvilken by overtog Storbritannien fra Kina i 1842 efter den første opiumskrig?",
+      "correct": "Hongkong",
+      "wrong": ["Macao", "Singapore", "Shanghai"],
+      "explanation": "Kina tabte krigen og måtte afstå øen. Briterne havde solgt opium i Kina, og kinesiske myndigheder forsøgte at stoppe det.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.30",
+      "difficulty": "mixed",
+      "question": "Hvilket folk byggede den store by Chichén Itzá på Yucatánhalvøen?",
+      "correct": "Mayaerne",
+      "wrong": ["Aztekerne", "Inkaerne", "Olmekerne"],
+      "explanation": "Mayaerne havde skrift, en avanceret kalender og trappepyramider. Chichén Itzá var en vigtig by i mange hundrede år.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.31",
+      "difficulty": "mixed",
+      "question": "Hvordan førte inkaerne regnskab i et rige uden skrift?",
+      "correct": "Med knuder på snore",
+      "wrong": ["På lertavler", "På papyrus", "Med tegn i sten"],
+      "explanation": "Systemet hedder quipu. Forskellige knuder og farver stod for tal og varer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.32",
+      "difficulty": "mixed",
+      "question": "Hvad hed hovedbyen på Sankt Thomas da øen var dansk?",
+      "correct": "Charlotte Amalie",
+      "wrong": ["Christiansted", "Frederiksted", "Cruz Bay"],
+      "explanation": "Byen er opkaldt efter dronning Charlotte Amalie, Christian 5.s hustru. Havnen var et vigtigt knudepunkt for handel og skibsfart.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.33",
+      "difficulty": "mixed",
+      "question": "Hvilket land sendte Den Store Armada mod England i 1588?",
+      "correct": "Spanien",
+      "wrong": ["Frankrig", "Sverige", "Holland"],
+      "explanation": "Kong Filip 2. ville invadere England. Storm og engelske skibe slog flåden tilbage, og mange skibe forliste.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.34",
+      "difficulty": "mixed",
+      "question": "Hvilken britisk politiker kæmpede i mange år for at stoppe slavehandelen?",
+      "correct": "William Wilberforce",
+      "wrong": ["Horatio Nelson", "Benjamin Disraeli", "Charles Dickens"],
+      "explanation": "Wilberforce talte i næsten 20 år mod slavehandelen i parlamentet før den blev forbudt. Han døde i 1833, samme år som slaveriet blev afskaffet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.35",
+      "difficulty": "mixed",
+      "question": "Hvilket rige herskede over det meste af Indien i 1600-tallet?",
+      "correct": "Mogulriget",
+      "wrong": ["Det Osmanniske Rige", "Inkariget", "Aztekerriget"],
+      "explanation": "Mogulerne var muslimske herskere med rødder i Centralasien. Deres tid var kendt for kunst, byggeri og stor rigdom.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.36",
+      "difficulty": "mixed",
+      "question": "Hvilken kejser lod Taj Mahal bygge til sin afdøde hustru?",
+      "correct": "Shah Jahan",
+      "wrong": ["Akbar", "Babur", "Aurangzeb"],
+      "explanation": "Shah Jahan lod gravmælet bygge af hvid marmor i Agra i 1600-tallet. Byggeriet tog over 20 år.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.37",
+      "difficulty": "mixed",
+      "question": "Hvilken amerikansk præsident underskrev i 1863 erklæringen om slavernes frihed?",
+      "correct": "Abraham Lincoln",
+      "wrong": ["Ulysses Grant", "Thomas Jefferson", "Andrew Jackson"],
+      "explanation": "Erklæringen kom midt under den amerikanske borgerkrig. Slaveriet blev forbudt i hele USA i 1865.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.38",
+      "difficulty": "mixed",
+      "question": "Hvilket spansk kongepar betalte for Columbus' rejse i 1492?",
+      "correct": "Isabella og Ferdinand",
+      "wrong": ["Filip 1. og Johanna", "Filip 2. og Maria", "Alfons 10. og Violante"],
+      "explanation": "Isabella og Ferdinand havde netop drevet maurerne ud af Spanien. De ville nu konkurrere med Portugal om handlen med Asien.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.39",
+      "difficulty": "mixed",
+      "question": "Hvilke øer blev i 1500-tallet kaldt Krydderiøerne fordi nelliker og muskat voksede dér?",
+      "correct": "Molukkerne",
+      "wrong": ["Maldiverne", "Seychellerne", "Kanarieøerne"],
+      "explanation": "Molukkerne ligger i Indonesien. Portugisere og hollændere kæmpede om kontrollen over krydderihandelen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.mixed.40",
+      "difficulty": "mixed",
+      "question": "Hvilken belgisk konge fik i 1885 Congo som sin personlige besiddelse?",
+      "correct": "Leopold 2.",
+      "wrong": ["Albert 1.", "Vilhelm 1.", "Oscar 2."],
+      "explanation": "Leopolds styre var brutalt, og mange mennesker døde som tvangsarbejdere. Efter international kritik overtog Belgien landet i 1908.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.01",
+      "difficulty": "expert",
+      "question": "Hvad hed traktaten fra 1494 der delte verden uden for Europa mellem Spanien og Portugal?",
+      "correct": "Tordesillastraktaten",
+      "wrong": ["Madridtraktaten", "Lissabontraktaten", "Utrechttraktaten"],
+      "explanation": "Grænsen gik som en linje fra pol til pol gennem Atlanterhavet. Derfor blev Brasilien portugisisk, og Spanien fik krav på resten af Amerika.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.02",
+      "difficulty": "expert",
+      "question": "I hvilken bugt i Canada overvintrede Jens Munk og hans mænd i 1619–20?",
+      "correct": "Hudsonbugten",
+      "wrong": ["Baffinbugten", "Diskobugten", "Davisstrædet"],
+      "explanation": "Sygdom og kulde dræbte næsten hele besætningen. Munk kom hjem til Danmark med kun to overlevende.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.03",
+      "difficulty": "expert",
+      "question": "Hvilken oldtidsskrift hjalp Carsten Niebuhrs afskrifter fra Persepolis med at få tydet?",
+      "correct": "Kileskrift",
+      "wrong": ["Hieroglyffer", "Runer", "Linear B"],
+      "explanation": "Niebuhr skrev indskrifterne af med stor nøjagtighed. Hans afskrifter hjalp senere forskere med at tyde oldpersisk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.04",
+      "difficulty": "expert",
+      "question": "Hvem håbede Hans Egede at finde da han rejste til Grønland i 1721?",
+      "correct": "Nordboernes efterkommere",
+      "wrong": ["Irske munke", "Hollandske hvalfangere", "Russiske pelsjægere"],
+      "explanation": "Egede ville prædike den lutherske tro for nordboerne, men de var for længst forsvundet. I stedet missionerede han blandt inuit.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.05",
+      "difficulty": "expert",
+      "question": "Hvilket område kortlagde Danmark-ekspeditionen i 1906–08?",
+      "correct": "Nordøstgrønland",
+      "wrong": ["Sydgrønland", "Vestgrønland", "Spitsbergen"],
+      "explanation": "Ekspeditionen kortlagde den sidste ukendte del af Grønlands kyst. Den blev ledet af forfatteren Ludvig Mylius-Erichsen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.06",
+      "difficulty": "expert",
+      "question": "Hvem af Mylius-Erichsens ledsagere blev fundet død i 1908 sammen med en dagbog?",
+      "correct": "Jørgen Brønlund",
+      "wrong": ["Peter Freuchen", "Knud Rasmussen", "Ejnar Mikkelsen"],
+      "explanation": "Brønlund var grønlandsk fanger og kateket. Hans dagbog fortalte at Mylius-Erichsen og Høeg Hagen var omkommet på hjemturen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.07",
+      "difficulty": "expert",
+      "question": "Hvilken østgrønlandsk bygd grundlagde Ejnar Mikkelsen i 1925?",
+      "correct": "Scoresbysund",
+      "wrong": ["Thule", "Julianehåb", "Jakobshavn"],
+      "explanation": "Mikkelsen flyttede familier fra Angmagssalik længere mod nord. Bygden ligger ved det enorme fjordsystem Scoresby Sund.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.08",
+      "difficulty": "expert",
+      "question": "Hvad hed den danske korvet der sejlede jorden rundt i 1845–47?",
+      "correct": "Galathea",
+      "wrong": ["Dannebrog", "Fylla", "Hejmdal"],
+      "explanation": "Ekspeditionen havde naturforskere med om bord. Den blev ledet af kommandør Steen Bille.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.09",
+      "difficulty": "expert",
+      "question": "Hvilken britisk missionær virkede fra 1800 i den danske koloni Serampore i Indien?",
+      "correct": "William Carey",
+      "wrong": ["David Livingstone", "Robert Moffat", "Hudson Taylor"],
+      "explanation": "Det Britiske Ostindiske Kompagni ville ikke have missionærer i sine områder, så Carey søgte til den danske by. Han oversatte Bibelen til flere indiske sprog.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.10",
+      "difficulty": "expert",
+      "question": "Hvilken øgruppe i Bengalbugten forsøgte Danmark flere gange at gøre til koloni?",
+      "correct": "Nikobarerne",
+      "wrong": ["Andamanerne", "Maldiverne", "Seychellerne"],
+      "explanation": "Forsøgene mislykkedes fordi mange kolonister døde af sygdomme som malaria. Danmark opgav øerne i 1868.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.11",
+      "difficulty": "expert",
+      "question": "Hvilket land købte Danmark Sankt Croix af i 1733?",
+      "correct": "Frankrig",
+      "wrong": ["Spanien", "Holland", "England"],
+      "explanation": "Øen var næsten ubeboet da Det Vestindiske Kompagni købte den. Den blev siden Dansk Vestindiens vigtigste sukkerø.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.12",
+      "difficulty": "expert",
+      "question": "Hvilken kinesisk havneby var Asiatisk Kompagnis vigtigste handelsplads?",
+      "correct": "Kanton",
+      "wrong": ["Peking", "Shanghai", "Hongkong"],
+      "explanation": "Fra 1757 måtte europæiske købmænd kun handle i Kanton. Her havde danskerne en handelsstation ved floden ligesom de andre europæere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.13",
+      "difficulty": "expert",
+      "question": "Hvad hed det danske hovedfort ved Accra på Guldkysten?",
+      "correct": "Christiansborg",
+      "wrong": ["Fredensborg", "Dansborg", "Sønderborg"],
+      "explanation": "Fortet var base for den danske handel i Vestafrika. Danmark solgte det og de andre forter til Storbritannien i 1850.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.14",
+      "difficulty": "expert",
+      "question": "I hvilket år forbød Storbritannien slavehandel i hele sit imperium?",
+      "correct": "1807",
+      "wrong": ["1792", "1833", "1848"],
+      "explanation": "Briterne brugte derefter krigsskibe til at stoppe slaveskibe. Selve slaveriet blev først afskaffet i 1833.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.15",
+      "difficulty": "expert",
+      "question": "Hvilken konference i 1884–85 fastlagde reglerne for hvordan europæerne kunne dele Afrika?",
+      "correct": "Berlinkonferencen",
+      "wrong": ["Wienerkongressen", "Versaillesfreden", "Yaltakonferencen"],
+      "explanation": "Ingen afrikanere deltog i konferencen. Bagefter delte europæiske lande næsten hele Afrika mellem sig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.16",
+      "difficulty": "expert",
+      "question": "Hvem var aztekernes hersker da Cortés kom til Tenochtitlan i 1519?",
+      "correct": "Montezuma 2.",
+      "wrong": ["Atahualpa", "Pachacuti", "Cuauhtémoc"],
+      "explanation": "Montezuma tog imod Cortés i sin hovedstad. Spanierne tog ham til fange, og han døde i 1520.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.17",
+      "difficulty": "expert",
+      "question": "Hvilken by plyndrede mongolerne i 1258 og gjorde dermed en ende på kalifatet dér?",
+      "correct": "Bagdad",
+      "wrong": ["Damaskus", "Kairo", "Konstantinopel"],
+      "explanation": "Mongolerne blev ledet af Djengis Khans barnebarn Hulagu. Bagdad havde i århundreder været kaliffernes hovedstad.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.18",
+      "difficulty": "expert",
+      "question": "Hvilken by belejrede osmannerne uden held i både 1529 og 1683?",
+      "correct": "Wien",
+      "wrong": ["Budapest", "Rom", "Venedig"],
+      "explanation": "Wien var de habsburgske kejseres hovedstad. Ved den anden belejring kom en hær under Polens konge Jan Sobieski byen til undsætning.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.19",
+      "difficulty": "expert",
+      "question": "Hvilken portugisisk søfarer kom i 1500 til Brasilien på vej mod Indien?",
+      "correct": "Pedro Álvares Cabral",
+      "wrong": ["Bartolomeu Dias", "Vasco da Gama", "Amerigo Vespucci"],
+      "explanation": "Cabral sejlede langt mod vest for at undgå vindstille ved Afrika. Han gik i land og tog landet i besiddelse for Portugal.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.20",
+      "difficulty": "expert",
+      "question": "Hvilke øer kortlagde James Cook i 1769–70 før han nåede Australien?",
+      "correct": "New Zealand",
+      "wrong": ["Hawaii", "Japan", "Fiji"],
+      "explanation": "Cook sejlede rundt om begge de store øer og tegnede et kort over kysten. Kortet var bemærkelsesværdigt nøjagtigt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.21",
+      "difficulty": "expert",
+      "question": "Hvad hedder den lovbog som Napoleon lod indføre i 1804 og som mange lande tog til forbillede?",
+      "correct": "Code civil",
+      "wrong": ["Code noir", "Lex Salica", "Corpus Juris"],
+      "explanation": "Lovbogen slog fast at alle mænd var lige for loven. Den påvirkede lovgivningen i mange lande i Europa.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.22",
+      "difficulty": "expert",
+      "question": "Hvilken revolutionsleder stod bag Skrækregimet i Frankrig 1793–94?",
+      "correct": "Robespierre",
+      "wrong": ["Talleyrand", "Marat", "Lafayette"],
+      "explanation": "Robespierre var den ledende skikkelse i Velfærdsudvalget. Skrækregimet endte da han selv blev styrtet i juli 1794.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.23",
+      "difficulty": "expert",
+      "question": "Hvilken fransk adelsmand kæmpede som general for amerikanerne i uafhængighedskrigen?",
+      "correct": "Lafayette",
+      "wrong": ["Talleyrand", "Mirabeau", "Montgolfier"],
+      "explanation": "Lafayette kom til Amerika som 19-årig og blev en nær ven af George Washington. Senere deltog han i den franske revolution.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.24",
+      "difficulty": "expert",
+      "question": "Hvad hed Shackletons skib som blev knust af isen i Weddellhavet i 1915?",
+      "correct": "Endurance",
+      "wrong": ["Discovery", "Nimrod", "Terra Nova"],
+      "explanation": "Besætningen overlevede og kom først til Elephant Island. Shackleton sejlede derefter i en lille båd for at hente hjælp.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.25",
+      "difficulty": "expert",
+      "question": "Hvilken engelsk opdagelsesrejsende fandt i 1858 en stor sø og mente at den var Nilens kilde?",
+      "correct": "John Speke",
+      "wrong": ["Richard Burton", "Henry Morton Stanley", "David Livingstone"],
+      "explanation": "Speke opkaldte søen efter dronning Victoria. Hans rejsefælle Richard Burton var uenig, og striden blev bitter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.26",
+      "difficulty": "expert",
+      "question": "I hvilken indisk havneby gik Vasco da Gama i land på sin første rejse til Indien?",
+      "correct": "Calicut",
+      "wrong": ["Goa", "Madras", "Surat"],
+      "explanation": "Calicut var et centrum for krydderihandel. Mødet med den lokale hersker gik ikke godt, og efter tre måneder sejlede Vasco da Gama hjem.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.27",
+      "difficulty": "expert",
+      "question": "Hvem førte Magellans skib Victoria hjem til Spanien i 1522?",
+      "correct": "Juan Sebastián Elcano",
+      "wrong": ["Antonio Pigafetta", "Juan de Cartagena", "Gonzalo Gómez de Espinosa"],
+      "explanation": "Skibet kom hjem med kun 18 mand. Sejladsen var den første rundt om hele jorden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.28",
+      "difficulty": "expert",
+      "question": "Hvilken tysk videnskabsmand deltog i Danmark-ekspeditionen og fik senere idéen om kontinenternes drift?",
+      "correct": "Alfred Wegener",
+      "wrong": ["Erich von Drygalski", "Otto Nordenskjöld", "Alexander von Humboldt"],
+      "explanation": "Wegener var meteorolog og tog flere gange til Grønland. Hans idé om kontinentaldrift blev først accepteret efter hans død.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.29",
+      "difficulty": "expert",
+      "question": "Hvilken dansk polarforsker grundlagde sammen med Knud Rasmussen handelsstationen Thule?",
+      "correct": "Peter Freuchen",
+      "wrong": ["Lauge Koch", "Ejnar Mikkelsen", "Jens Munk"],
+      "explanation": "Freuchen var eventyrer og forfatter og gift med en inuitkvinde. Han boede i mange år i Thule.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.30",
+      "difficulty": "expert",
+      "question": "Hvilken dansk finansminister og plantageejer ledte kommissionen bag forbuddet mod slavehandel i 1792?",
+      "correct": "Ernst Schimmelmann",
+      "wrong": ["Johann Struensee", "Peder Griffenfeld", "Ove Høegh-Guldberg"],
+      "explanation": "Kommissionen mente at antallet af slaver på øerne kunne holdes oppe uden nye slaver fra Afrika. Derfor kunne handelen stoppes.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.31",
+      "difficulty": "expert",
+      "question": "Hvad hed søslaget i 1571 hvor en kristen flåde besejrede osmannerne?",
+      "correct": "Lepanto",
+      "wrong": ["Preveza", "Djerba", "Zonchio"],
+      "explanation": "Flåden kom fra Den Hellige Liga med blandt andre Spanien, Venedig og paven. Slaget stoppede dog ikke osmannernes magt i Middelhavet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.32",
+      "difficulty": "expert",
+      "question": "Hvilken inkahersker blev taget til fange af Pizarro i Cajamarca i 1532?",
+      "correct": "Atahualpa",
+      "wrong": ["Montezuma 2.", "Pachacuti", "Huáscar"],
+      "explanation": "Atahualpa lovede at fylde et rum med guld for at blive frigivet. Spanierne tog guldet og dræbte ham alligevel.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.33",
+      "difficulty": "expert",
+      "question": "Hvilken engelsk søfarer blev i 1611 sat ud i en lille båd af sit oprørske mandskab og forsvandt for altid?",
+      "correct": "Henry Hudson",
+      "wrong": ["Willem Barents", "John Cabot", "Martin Frobisher"],
+      "explanation": "Hudson ledte efter en vej til Asien. Både en canadisk bugt og en amerikansk flod er opkaldt efter ham.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.34",
+      "difficulty": "expert",
+      "question": "Hvilken britisk forretningsmand drømte om en jernbane fra Kapstaden til Kairo og fik en koloni opkaldt efter sig?",
+      "correct": "Cecil Rhodes",
+      "wrong": ["Henry Morton Stanley", "Lord Kitchener", "Robert Baden-Powell"],
+      "explanation": "Rhodes tjente en formue på diamanter i Sydafrika og blev premierminister i Kapkolonien.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.35",
+      "difficulty": "expert",
+      "question": "Hvem sejlede i 1853 til Japan med amerikanske krigsskibe for at tvinge landet til at åbne sine havne?",
+      "correct": "Matthew Perry",
+      "wrong": ["Ulysses Grant", "John Paul Jones", "William Bligh"],
+      "explanation": "Perrys sorte skibe skræmte japanerne. Han vendte tilbage året efter, og i 1854 måtte Japan åbne to havne for amerikanske skibe.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.36",
+      "difficulty": "expert",
+      "question": "Hvilken konge støttede Hans Egedes mission til Grønland i 1721?",
+      "correct": "Frederik 4.",
+      "wrong": ["Christian 5.", "Christian 6.", "Christian 7."],
+      "explanation": "Frederik 4. havde allerede i 1706 sendt missionærer til Trankebar. Det var den første protestantiske mission i Indien.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.37",
+      "difficulty": "expert",
+      "question": "Hvilken svensk opdagelsesrejsende sejlede som den første gennem Nordøstpassagen i 1878–79?",
+      "correct": "Adolf Erik Nordenskiöld",
+      "wrong": ["Sven Hedin", "Salomon August Andrée", "Roald Amundsen"],
+      "explanation": "Nordenskiöld sejlede med skibet Vega nord om Sibirien. Skibet sad fast i isen om vinteren, men kom frem til Stillehavet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.38",
+      "difficulty": "expert",
+      "question": "Hvordan forsøgte svenskeren Andrée at nå Nordpolen i 1897?",
+      "correct": "I en luftballon",
+      "wrong": ["På hundeslæde", "Med en ubåd", "På ski"],
+      "explanation": "Andrée og to andre steg til vejrs fra Spitsbergen, men ballonen gik ned på isen. Deres sidste lejr blev først fundet i 1930.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.39",
+      "difficulty": "expert",
+      "question": "Hvem fulgte med Nansen på ski da de forlod Fram for at nå Nordpolen i 1895?",
+      "correct": "Hjalmar Johansen",
+      "wrong": ["Otto Sverdrup", "Roald Amundsen", "Carsten Borchgrevink"],
+      "explanation": "Nansen og Johansen nåede længere nord end nogen før. De overlevede derefter en vinter på Frans Josefs Land.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.explorers-empires.expert.40",
+      "difficulty": "expert",
+      "question": "Hvilken hollænder grundlagde Kapkolonien i Sydafrika i 1652?",
+      "correct": "Jan van Riebeeck",
+      "wrong": ["Abel Tasman", "Willem Barents", "Peter Stuyvesant"],
+      "explanation": "Van Riebeeck skulle anlægge en forsyningsstation for skibe på vej til Asien. Det blev begyndelsen på europæisk bosættelse i Sydafrika.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    }
+  ]
+}

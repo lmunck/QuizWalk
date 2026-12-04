@@ -129,8 +129,9 @@ service cloud.firestore {
     // Fields the owner edits while a walk is a draft or ready. Status, join code and the
     // open/end times are set by functions (and by the owner's one end write).
     function walkEditableKeys() {
-      return ['title', 'ownerName', 'categories', 'difficulty', 'modes', 'maxPlayers', 'whenText',
-              'start', 'startLabel', 'shape', 'route', 'stopCount', 'distanceM', 'updatedAt'];
+      return ['title', 'ownerName', 'categories', 'difficulty', 'lang', 'modes', 'maxPlayers',
+              'whenText', 'start', 'startLabel', 'shape', 'route', 'stopCount', 'distanceM',
+              'updatedAt'];
     }
 
     function validWalkFields(d) {
@@ -145,7 +146,9 @@ service cloud.firestore {
         && (!('whenText' in d) || (d.whenText is string && d.whenText.size() <= 60))
         // Generated walks: missing or empty categories mean Auto (spec §6).
         && (!('categories' in d) || (d.categories is list && d.categories.size() <= 12))
-        && (!('difficulty' in d) || d.difficulty in ['kids', 'mixed', 'expert']);
+        && (!('difficulty' in d) || d.difficulty in ['kids', 'mixed', 'expert'])
+        // The quiz language (docs/languages-design.md). Missing means English.
+        && (!('lang' in d) || d.lang in ['en', 'da']);
     }
 
     match /walks/{walkId} {

@@ -1,0 +1,1199 @@
+{
+  "category": "nature",
+  "subcategory": "sea-life",
+  "lang": "da",
+  "questions": [
+    {
+      "id": "da.nature.sea-life.kids.01",
+      "difficulty": "kids",
+      "question": "Hvilket dyr er det største, der nogensinde har levet på Jorden?",
+      "correct": "Blåhval",
+      "wrong": ["Pukkelhval", "Kaskelot", "Spækhugger"],
+      "explanation": "Blåhvalen er et pattedyr og tungere end noget andet dyr, vi kender.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.02",
+      "difficulty": "kids",
+      "question": "Hvad kaldes den lille, buttede hval, som lever i de danske farvande?",
+      "correct": "Marsvin",
+      "wrong": ["Narhval", "Spækhugger", "Hvidhval"],
+      "explanation": "Marsvinet er en tandhval på under to meter og dermed langt mindre end de store hvaler.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.03",
+      "difficulty": "kids",
+      "question": "Hvilket havdyr har otte arme og tre hjerter?",
+      "correct": "Blæksprutte",
+      "wrong": ["Søstjerne", "Vandmand", "Strandkrabbe"],
+      "explanation": "To af blækspruttens hjerter pumper blod gennem gællerne, og det tredje sender det rundt i resten af kroppen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.04",
+      "difficulty": "kids",
+      "question": "Hvor mange arme har en almindelig søstjerne fra de danske kyster?",
+      "correct": "Fem",
+      "wrong": ["Tre", "Seks", "Otte"],
+      "explanation": "Armene sidder i en stjerne rundt om munden, som ligger på undersiden af søstjernen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.05",
+      "difficulty": "kids",
+      "question": "Hvordan bevæger en strandkrabbe sig oftest hen over sandet?",
+      "correct": "Sidelæns",
+      "wrong": ["Baglæns", "Ved at hoppe", "Ved at rulle"],
+      "explanation": "Krabbens ben bøjer bedst til siden, så den går på tværs i stedet for fremad.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.06",
+      "difficulty": "kids",
+      "question": "Hvad hedder den ufarlige vandmand med fire ringe, som ofte skyller op på danske strande?",
+      "correct": "Øregople",
+      "wrong": ["Brandmand", "Kompasgople", "Portugisisk krigsskib"],
+      "explanation": "Øregoplen kan næsten ikke stikke os. Brandmanden har derimod lange tråde, der kan svie.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.07",
+      "difficulty": "kids",
+      "question": "Hvor hviler sælerne i Vadehavet, når vandet har trukket sig tilbage ved ebbe?",
+      "correct": "På sandbankerne",
+      "wrong": ["I klitterne", "På markerne", "I skovene"],
+      "explanation": "Sælerne ligger i flokke på sandbankerne og hviler, indtil vandet kommer tilbage.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.08",
+      "difficulty": "kids",
+      "question": "Hvad kaldes det, når havet stiger og falder med flod og ebbe?",
+      "correct": "Tidevand",
+      "wrong": ["Dønning", "Brænding", "Havstrøm"],
+      "explanation": "Ved ebbe trækker vandet sig langt ud i Vadehavet, så havbunden bliver tør.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.09",
+      "difficulty": "kids",
+      "question": "Hvad bruger en fisk til at få ilt ud af vandet?",
+      "correct": "Gæller",
+      "wrong": ["Lunger", "Næsebor", "Finner"],
+      "explanation": "Vandet strømmer ind gennem munden og ud over gællerne, som optager ilten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.10",
+      "difficulty": "kids",
+      "question": "Hvilken flad fisk med klare orange pletter ligger på havbunden i Nordsøen?",
+      "correct": "Rødspætte",
+      "wrong": ["Torsk", "Sild", "Hornfisk"],
+      "explanation": "Rødspætten kan skifte farve, så den ligner havbunden, og begge øjne sidder på samme side.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.11",
+      "difficulty": "kids",
+      "question": "Hvad er blåhvalens vigtigste føde?",
+      "correct": "Krill",
+      "wrong": ["Sæler", "Torsk", "Tang"],
+      "explanation": "Krill er små rejelignende krebsdyr. Blåhvalen filtrerer dem fra vandet med sine barder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.12",
+      "difficulty": "kids",
+      "question": "Hvad er en delfin, selv om den lever i vandet hele livet?",
+      "correct": "Et pattedyr",
+      "wrong": ["En fisk", "Et krybdyr", "En padde"],
+      "explanation": "Delfiner har lunger, føder levende unger og giver dem mælk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.13",
+      "difficulty": "kids",
+      "question": "Hvilken haj er verdens største fisk?",
+      "correct": "Hvalhaj",
+      "wrong": ["Hvid haj", "Tigerhaj", "Hammerhaj"],
+      "explanation": "Hvalhajen kan blive over ti meter lang, men er ufarlig og lever af plankton.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.14",
+      "difficulty": "kids",
+      "question": "Hvilken lille fisk svømmer lodret og har en krøllet hale?",
+      "correct": "Søhest",
+      "wrong": ["Ål", "Sild", "Skrubbe"],
+      "explanation": "Søhesten bruger halen til at holde fast i tang og søgræs.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.15",
+      "difficulty": "kids",
+      "question": "Hvilken orange og hvid fisk bor mellem en søanemones fangarme og kendes fra filmen om Nemo?",
+      "correct": "Klovnefisk",
+      "wrong": ["Papegøjefisk", "Sværdfisk", "Søhest"],
+      "explanation": "Klovnefisken har et slimlag, så den ikke bliver stukket, og anemonens tråde beskytter den mod fjender.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.16",
+      "difficulty": "kids",
+      "question": "Hvad er koraller i virkeligheden?",
+      "correct": "Dyr",
+      "wrong": ["Planter", "Sten", "Tang"],
+      "explanation": "Små koraldyr, polypper, bygger kalkskeletter, og tilsammen danner de et koralrev.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.17",
+      "difficulty": "kids",
+      "question": "Hvor lægger en havskildpadde sine æg?",
+      "correct": "I sandet på en strand",
+      "wrong": ["I tangen på havbunden", "Inde i et koralrev", "Fastgjort til sten"],
+      "explanation": "Ungerne klækkes i sandet og kravler selv ned til havet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.18",
+      "difficulty": "kids",
+      "question": "Hvad kaldes de to lange, hvide spidser, der hænger ned fra hvalrossens mund?",
+      "correct": "Stødtænder",
+      "wrong": ["Horn", "Kløer", "Pigge"],
+      "explanation": "Hvalrossen, der bl.a. lever ved Grønland, bruger dem til at hive sig op på isen og til at slås med andre hvalrosser.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.19",
+      "difficulty": "kids",
+      "question": "Hvilken arktisk hval har en lang, spiralsnoet tand, der stikker frem som et horn?",
+      "correct": "Narhval",
+      "wrong": ["Hvidhval", "Grønlandshval", "Marsvin"],
+      "explanation": "Tanden vokser ud gennem overlæben og kan blive over to meter lang.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.20",
+      "difficulty": "kids",
+      "question": "Hvilken fisk ligner en slange og kan leve i åer, søer og havet?",
+      "correct": "Ål",
+      "wrong": ["Gedde", "Aborre", "Ørred"],
+      "explanation": "Ålen kan endda kravle et stykke over våd jord for at komme fra en sø til en anden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.21",
+      "difficulty": "kids",
+      "question": "Hvad gør en laks, når den skal gyde?",
+      "correct": "Svømmer op ad den å, hvor den blev født",
+      "wrong": [
+        "Svømmer ud i det dybe Atlanterhav",
+        "Bliver på havbunden hele vinteren",
+        "Svømmer ned til Middelhavet"
+      ],
+      "explanation": "Laksen finder hjem på lugten og kan springe op ad små vandfald.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.22",
+      "difficulty": "kids",
+      "question": "Hvilket dyr efterlader de små, snoede sandpølser på stranden ved ebbe?",
+      "correct": "Sandorm",
+      "wrong": ["Regnorm", "Strandkrabbe", "Søstjerne"],
+      "explanation": "Sandormen æder sand for at få føde ud af det, og hobene på stranden er det, den ikke kan bruge.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.23",
+      "difficulty": "kids",
+      "question": "Hvilken brun tang har små luftfyldte blærer, der smælder, når man klemmer på dem?",
+      "correct": "Blæretang",
+      "wrong": ["Sukkertang", "Tarmtang", "Savtang"],
+      "explanation": "Luftblærerne holder tangen oprejst i vandet, så den får lys.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.24",
+      "difficulty": "kids",
+      "question": "Hvilken sort-hvid delfin med høj rygfinne er den største af alle delfiner?",
+      "correct": "Spækhugger",
+      "wrong": ["Marsvin", "Hvidhval", "Grindehval"],
+      "explanation": "Spækhuggeren jager i flok og hører til delfinerne, ikke til de store hvaler med barder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.25",
+      "difficulty": "kids",
+      "question": "Hvilken rovfisk i danske søer har en lang, flad snude og mange skarpe tænder?",
+      "correct": "Gedde",
+      "wrong": ["Aborre", "Skalle", "Karpe"],
+      "explanation": "Gedden ligger stille mellem vandplanter og skyder frem mod sit bytte.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.26",
+      "difficulty": "kids",
+      "question": "Hvilken hval er kendt for at synge lange sange og springe op af vandet?",
+      "correct": "Pukkelhval",
+      "wrong": ["Kaskelot", "Marsvin", "Spækhugger"],
+      "explanation": "Det er hannerne, der synger, og sangene kan høres langt væk under vand.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.27",
+      "difficulty": "kids",
+      "question": "Hvad trækker en hval vejret gennem, når den kommer op til overfladen?",
+      "correct": "Et blæsehul",
+      "wrong": ["Gæller ved halsen", "Små huller i finnerne", "En spalte under munden"],
+      "explanation": "En hval er et pattedyr og skal op til overfladen for at få luft.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.28",
+      "difficulty": "kids",
+      "question": "Hvad flytter en eremitkrebs ind i for at beskytte sin bløde bagkrop?",
+      "correct": "Et tomt sneglehus",
+      "wrong": ["Et hul i en klippe", "Et stykke tang", "En bunke sand"],
+      "explanation": "Når krebsen vokser, skifter den til et større hus.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.29",
+      "difficulty": "kids",
+      "question": "Hvad kaldes en stor flok fisk, der svømmer tæt sammen?",
+      "correct": "Stime",
+      "wrong": ["Hjord", "Kuld", "Bande"],
+      "explanation": "I en stime er det sværere for et rovdyr at udvælge en enkelt fisk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.30",
+      "difficulty": "kids",
+      "question": "Hvad lever en sæl mest af?",
+      "correct": "Fisk",
+      "wrong": ["Tang", "Græs", "Frugt"],
+      "explanation": "Sælerne dykker efter fisk og kan holde vejret i lang tid.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.31",
+      "difficulty": "kids",
+      "question": "Hvilken fisk fra Nordsøen har en lille skægtråd på hagen?",
+      "correct": "Torsk",
+      "wrong": ["Sild", "Rødspætte", "Makrel"],
+      "explanation": "Torsken bruger skægtråden til at føle sig frem efter mad på bunden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.32",
+      "difficulty": "kids",
+      "question": "Hvilken lille, sølvskinnende fisk lever i store flokke i Nordsøen og Østersøen?",
+      "correct": "Sild",
+      "wrong": ["Torsk", "Rødspætte", "Gedde"],
+      "explanation": "Sild spiser plankton og er føde for torsk, sæler og mange fugle.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.33",
+      "difficulty": "kids",
+      "question": "Hvor mange ben, medregnet de to klosakse, har en krabbe?",
+      "correct": "Ti",
+      "wrong": ["Seks", "Otte", "Tolv"],
+      "explanation": "Krabber hører til de tifodede krebsdyr.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.34",
+      "difficulty": "kids",
+      "question": "Hvilken fisk puster sig op som en bold, når den bliver truet?",
+      "correct": "Kuglefisk",
+      "wrong": ["Sværdfisk", "Rokke", "Ål"],
+      "explanation": "Den sluger vand og bliver så stor og rund, at rovfisk har svært ved at sluge den.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.35",
+      "difficulty": "kids",
+      "question": "Hvilken flad fisk med brede, vingeformede finner og lang tynd hale svæver hen over havbunden?",
+      "correct": "Rokke",
+      "wrong": ["Rødspætte", "Torsk", "Sild"],
+      "explanation": "Rokkens mund sidder på undersiden, og øjnene sidder oppe på ryggen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.36",
+      "difficulty": "kids",
+      "question": "Hvad kaldes fiskenes helt små unger?",
+      "correct": "Yngel",
+      "wrong": ["Kalve", "Killinger", "Hvalpe"],
+      "explanation": "Yngel er helt små fisk, som lige er klækket fra rognen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.37",
+      "difficulty": "kids",
+      "question": "Hvilken stribet ferskvandsfisk har en pigget rygfinne og røde bugfinner?",
+      "correct": "Aborre",
+      "wrong": ["Gedde", "Karpe", "Ørred"],
+      "explanation": "Aborren er almindelig i danske søer og lever af mindre fisk og insektlarver.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.38",
+      "difficulty": "kids",
+      "question": "Hvilken arktisk hval kaldes »havets kanariefugl«, fordi den kvidrer og piber?",
+      "correct": "Hvidhval",
+      "wrong": ["Narhval", "Pukkelhval", "Marsvin"],
+      "explanation": "Hvidhvalen lever i farvandet ved Grønland og er næsten helt hvid som voksen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.39",
+      "difficulty": "kids",
+      "question": "Hvad bruger hvalrossen de tykke knurhår til?",
+      "correct": "At føle efter muslinger på bunden",
+      "wrong": ["At hænge sig fast på isen", "At lave lyde i vand", "At holde varmen"],
+      "explanation": "Knurhårene er meget følsomme, så hvalrossen kan finde føde i mørkt vand.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.kids.40",
+      "difficulty": "kids",
+      "question": "Hvilken slank fisk med langt næb kommer ind til de danske kyster om foråret?",
+      "correct": "Hornfisk",
+      "wrong": ["Torsk", "Rødspætte", "Makrel"],
+      "explanation": "Hornfisken gyder i ålegræsset, hvor æggene sidder fast med små klæbrige tråde.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.01",
+      "difficulty": "mixed",
+      "question": "Hvor svømmer de europæiske ål hen for at gyde?",
+      "correct": "Sargassohavet",
+      "wrong": ["Middelhavet", "Barentshavet", "Østersøen"],
+      "explanation": "Ålene svømmer flere tusind kilometer over Atlanterhavet, og de voksne ål dør efter gydningen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.02",
+      "difficulty": "mixed",
+      "question": "Hvilken usædvanlig farve har knoglerne hos en hornfisk?",
+      "correct": "Grønne",
+      "wrong": ["Røde", "Gule", "Sorte"],
+      "explanation": "Farven skyldes et farvestof i knoglerne og er ufarlig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.03",
+      "difficulty": "mixed",
+      "question": "Hvad hedder den største sæl, der lever i danske farvande?",
+      "correct": "Gråsæl",
+      "wrong": ["Spættet sæl", "Ringsæl", "Klapmyds"],
+      "explanation": "Hannerne kan blive over to meter lange.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.04",
+      "difficulty": "mixed",
+      "question": "Hvad er verdens største tandhval?",
+      "correct": "Kaskelot",
+      "wrong": ["Spækhugger", "Narhval", "Hvidhval"],
+      "explanation": "Kaskelotten kan dykke over en kilometer ned.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.05",
+      "difficulty": "mixed",
+      "question": "Hvad består en hajs skelet af?",
+      "correct": "Brusk",
+      "wrong": ["Knogler", "Kitin", "Horn"],
+      "explanation": "Rokker har også brusk i skelettet, og derfor kaldes de bruskfisk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.06",
+      "difficulty": "mixed",
+      "question": "Hvad skyldes tidevandet først og fremmest?",
+      "correct": "Månens tyngdekraft",
+      "wrong": ["Vinden over havet", "Havstrømmene", "Jordskælv"],
+      "explanation": "Månen trækker i havet, så vandet stiger og falder, og Solen forstærker eller dæmper virkningen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.07",
+      "difficulty": "mixed",
+      "question": "Hvordan finder tandhvaler som marsvin fisk i mørkt og uklart vand?",
+      "correct": "Med ekkolokalisering",
+      "wrong": ["Med lugtesansen", "Ved at mærke fiskens varme", "Med øjne, der lyser i mørke"],
+      "explanation": "De sender korte klik ud og lytter efter ekkoet, der kastes tilbage fra byttet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.08",
+      "difficulty": "mixed",
+      "question": "Hvilket stort, fredeligt havdyr, som lever af søgræs, findes i varme floder og kystfarvande?",
+      "correct": "Manat",
+      "wrong": ["Hvalros", "Spækhugger", "Gråsæl"],
+      "explanation": "Manaten kaldes en søko og er i familie med elefanter, ikke med hvaler.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.09",
+      "difficulty": "mixed",
+      "question": "Hvad hedder havpattedyret, der minder om en sæl, men har små ørelapper og kan gå på sine forfinner?",
+      "correct": "Søløve",
+      "wrong": ["Hvalros", "Marsvin", "Manat"],
+      "explanation": "Søløver har ydre ører, og det har rigtige sæler ikke.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.10",
+      "difficulty": "mixed",
+      "question": "Hvilken dyregruppe hører blæksprutter til?",
+      "correct": "Bløddyr",
+      "wrong": ["Krebsdyr", "Pighuder", "Fisk"],
+      "explanation": "Bløddyr omfatter også snegle og muslinger.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.11",
+      "difficulty": "mixed",
+      "question": "Hvad lever søstjernerne i de danske farvande mest af?",
+      "correct": "Muslinger",
+      "wrong": ["Tang", "Plankton", "Sand"],
+      "explanation": "Søstjernen folder sig om muslingen og trækker skallerne fra hinanden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.12",
+      "difficulty": "mixed",
+      "question": "Hvad sker der med en ung rødspættes ene øje, mens den vokser?",
+      "correct": "Det vandrer over",
+      "wrong": ["Det bliver blindt", "Det vokser sammen", "Det skifter farve"],
+      "explanation": "Derfor ligger den voksne rødspætte på siden med begge øjne opad.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.13",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes vand, der er en blanding af ferskvand og saltvand, som i Østersøen?",
+      "correct": "Brakvand",
+      "wrong": ["Smeltevand", "Kildevand", "Tidevand"],
+      "explanation": "Brakvand findes, hvor floder munder ud i havet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.14",
+      "difficulty": "mixed",
+      "question": "Hvad kalder man de små alger og dyr, der svæver rundt i vandet?",
+      "correct": "Plankton",
+      "wrong": ["Tang", "Bundfauna", "Havgræs"],
+      "explanation": "Plankton er føde for alt fra muslinger og sild til de største hvaler.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.15",
+      "difficulty": "mixed",
+      "question": "Hvilken plante gror på blød bund i danske fjorde og giver skjul til fiskeyngel?",
+      "correct": "Ålegræs",
+      "wrong": ["Tagrør", "Åkande", "Vandpest"],
+      "explanation": "Ålegræs er en blomsterplante, ikke en tang, og den blomstrer under vandet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.16",
+      "difficulty": "mixed",
+      "question": "Hvilken dyregruppe tilhører søstjerner og søpindsvin?",
+      "correct": "Pighuder",
+      "wrong": ["Bløddyr", "Krebsdyr", "Nældedyr"],
+      "explanation": "Pighuderne har en kropsbygning med fem ens dele omkring midten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.17",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes vandmændenes stikkeceller?",
+      "correct": "Nældeceller",
+      "wrong": ["Gifttænder", "Sugekopper", "Brodhår"],
+      "explanation": "Når man rører brandmandens tråde, skyder nældecellerne små giftbrodde ud.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.18",
+      "difficulty": "mixed",
+      "question": "Hvorfor er der ingen planter eller alger på de store dybder i havet?",
+      "correct": "Sollyset når ikke ned",
+      "wrong": ["Vandet er for varmt", "Der er for lidt salt", "Trykket er for lavt"],
+      "explanation": "Planter og alger kræver lys, så de fleste dybhavsdyr lever af det, der synker ned ovenfra.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.19",
+      "difficulty": "mixed",
+      "question": "Hvad spiser voksne grønne havskildpadder mest?",
+      "correct": "Søgræs og tang",
+      "wrong": ["Krabber", "Små fisk", "Muslinger"],
+      "explanation": "De græsser på havbunden, så søgræsengene holdes korte.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.20",
+      "difficulty": "mixed",
+      "question": "Cirka hvor lang kan en blåhval blive?",
+      "correct": "30 meter",
+      "wrong": ["10 meter", "15 meter", "50 meter"],
+      "explanation": "Det svarer til to-tre busser, der holder efter hinanden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.21",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes de små, gennemsigtige ungål, der efter en lang rejse over Atlanterhavet når de danske kyster?",
+      "correct": "Glasål",
+      "wrong": ["Smolt", "Ålekvabbe", "Hundestejle"],
+      "explanation": "Glasålene vokser op i vores åer, søer og fjorde.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.22",
+      "difficulty": "mixed",
+      "question": "Hvilken fisk i Nordsøen har en »fiskestang« foran på hovedet?",
+      "correct": "Havtaske",
+      "wrong": ["Rokke", "Skrubbe", "Hornfisk"],
+      "explanation": "Havtasken ligger stille på bunden og lokker fisk til med en lille hudlap, der ligner et stykke agn.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.23",
+      "difficulty": "mixed",
+      "question": "Hvilken fisk graver sig ned i sandet på lavt vand ved danske strande og har giftige pigge, der kan stikke badegæster?",
+      "correct": "Fjæsing",
+      "wrong": ["Hornfisk", "Skrubbe", "Tobis"],
+      "explanation": "Stikket er meget smertefuldt, så man bør gå med badesko, hvor fjæsingen findes.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.24",
+      "difficulty": "mixed",
+      "question": "Hvad bruger en fisk sidelinjen til?",
+      "correct": "Til at mærke bevægelser i vandet",
+      "wrong": ["Til at lave lyd", "Til at trække vejret", "Til at svømme hurtigere"],
+      "explanation": "Sidelinjen ses som en tynd streg langs fiskens side og hjælper den med at holde sammen med stimen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.25",
+      "difficulty": "mixed",
+      "question": "Hvad bruger mange fisk svømmeblæren til?",
+      "correct": "Til at holde sig svævende i vandet",
+      "wrong": ["Til at fordøje maden", "Til at holde varmen", "Til at lagre fedt"],
+      "explanation": "Hajer har ingen svømmeblære, men en stor, fedtrig lever, der hjælper dem med at holde sig oppe.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.26",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes det, at dybhavsdyr selv kan lave lys?",
+      "correct": "Bioluminescens",
+      "wrong": ["Ekkolokalisering", "Fotosyntese", "Kamuflage"],
+      "explanation": "Lyset bruges til at lokke bytte til eller skræmme fjender væk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.27",
+      "difficulty": "mixed",
+      "question": "Hvilken fisk med en sugeskive på maven har en han, der vogter æggene?",
+      "correct": "Stenbider",
+      "wrong": ["Hornfisk", "Rødspætte", "Sild"],
+      "explanation": "Hannen bliver ved rognen, til den klækker, og vifter frisk vand hen over den med finnerne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.28",
+      "difficulty": "mixed",
+      "question": "Hvad lever marsvinet mest af?",
+      "correct": "Småfisk",
+      "wrong": ["Plankton", "Krabber", "Tang"],
+      "explanation": "Marsvinet æder fx sild, tobis og små torsk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.29",
+      "difficulty": "mixed",
+      "question": "Hvilken hval har barder i stedet for tænder?",
+      "correct": "Pukkelhval",
+      "wrong": ["Kaskelot", "Spækhugger", "Narhval"],
+      "explanation": "Barderne sidder i overkæben og fungerer som en si.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.30",
+      "difficulty": "mixed",
+      "question": "Hvilken haj menes at kunne blive flere hundrede år gammel?",
+      "correct": "Grønlandshaj",
+      "wrong": ["Hvid haj", "Hammerhaj", "Tigerhaj"],
+      "explanation": "Den lever i det iskolde vand ved Grønland og vokser meget langsomt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.31",
+      "difficulty": "mixed",
+      "question": "Hvilken næsten rund, flad fisk ligner et kæmpe hoved med finner?",
+      "correct": "Månefisk",
+      "wrong": ["Kuglefisk", "Rokke", "Havtaske"],
+      "explanation": "Månefisken kan veje over et ton og lever mest af vandmænd.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.32",
+      "difficulty": "mixed",
+      "question": "Hvilken fladfisk kan svømme op i åerne og leve i ferskvand?",
+      "correct": "Skrubbe",
+      "wrong": ["Rødspætte", "Pighvar", "Helleflynder"],
+      "explanation": "Skrubben findes både i havet, i fjorde og ofte et stykke oppe i åerne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.33",
+      "difficulty": "mixed",
+      "question": "Hvordan sidder halefinnen på en hval?",
+      "correct": "Vandret",
+      "wrong": ["Lodret", "Skrå", "Den har ingen"],
+      "explanation": "En hval svømmer ved at slå halen op og ned, mens en fisk slår den fra side til side.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.34",
+      "difficulty": "mixed",
+      "question": "Hvilken slags vand skal tropiske koralrev have for at trives?",
+      "correct": "Varmt, klart og lavt vand",
+      "wrong": [
+        "Koldt, klart og dybt vand",
+        "Varmt, mudret og dybt vand",
+        "Koldt, mudret og lavt vand"
+      ],
+      "explanation": "Korallerne har alger i sig, som skal bruge sollys.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.35",
+      "difficulty": "mixed",
+      "question": "Hvad lever kaskelotten mest af?",
+      "correct": "Blæksprutter",
+      "wrong": ["Krill", "Sæler", "Tang"],
+      "explanation": "Kaskelotten dykker langt ned for at jage blæksprutter, og huden har ofte ar efter deres sugekopper.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.36",
+      "difficulty": "mixed",
+      "question": "Hvad hedder den lille fisk fra danske vande, hvor hannen bygger rede og vogter æggene?",
+      "correct": "Hundestejle",
+      "wrong": ["Aborre", "Skalle", "Ål"],
+      "explanation": "I yngletiden får hannen rød strube og bug og lokker hunnerne hen til reden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.37",
+      "difficulty": "mixed",
+      "question": "Hvordan vokser en krabbe med sin stive skal?",
+      "correct": "Den smider skallen og får en ny",
+      "wrong": ["Skallen vokser med", "Skallen bliver tyndere", "Den vokser kun i længden"],
+      "explanation": "Lige efter skalskiftet er krabben blød og sårbar, indtil den nye skal er hærdet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.38",
+      "difficulty": "mixed",
+      "question": "Hvordan kan en delfin sove uden at drukne?",
+      "correct": "Halvdelen af hjernen sover ad gangen",
+      "wrong": [
+        "Den sover på havbunden",
+        "Den holder vejret i flere timer",
+        "Den sover på en sandbanke"
+      ],
+      "explanation": "Den ene hjernehalvdel hviler, mens den anden sørger for, at delfinen kommer op for at ånde.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.39",
+      "difficulty": "mixed",
+      "question": "Hvilket lille havdyr ligner en musling, men er i virkeligheden et krebsdyr?",
+      "correct": "Rur",
+      "wrong": ["Strandsnegl", "Søstjerne", "Sandorm"],
+      "explanation": "Rurer sidder fast på sten og pæle og fanger plankton med benene.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.mixed.40",
+      "difficulty": "mixed",
+      "question": "Hvilken farve har blodet hos en blæksprutte?",
+      "correct": "Blåt",
+      "wrong": ["Rødt", "Grønt", "Gult"],
+      "explanation": "Blæksprutter binder ilt med kobber, og det gør blodet blåligt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.01",
+      "difficulty": "expert",
+      "question": "Hvilken sæl ved Grønland kan puste en rød ballon ud af næsen?",
+      "correct": "Klapmyds",
+      "wrong": ["Ringsæl", "Remmesæl", "Gråsæl"],
+      "explanation": "Hannens næsepose bruges som signal, når hannerne skal imponere eller true hinanden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.02",
+      "difficulty": "expert",
+      "question": "Hvilken sæl får normalt sine unger i Vadehavet om sommeren?",
+      "correct": "Spættet sæl",
+      "wrong": ["Gråsæl", "Remmesæl", "Ringsæl"],
+      "explanation": "Sælungerne kan svømme få timer efter fødslen. Gråsælerne får deres unger om vinteren.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.03",
+      "difficulty": "expert",
+      "question": "Hvad kaldes en ål, der er blevet sølvskinnende og skal svømme til Sargassohavet?",
+      "correct": "Blankål",
+      "wrong": ["Gulål", "Glasål", "Ålekvabbe"],
+      "explanation": "Blankålen holder op med at spise og vandrer ud om efteråret.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.04",
+      "difficulty": "expert",
+      "question": "Hvordan er marsvinets tænder formet?",
+      "correct": "Spadeformede",
+      "wrong": ["Kegleformede", "Savtakkede", "Kamformede"],
+      "explanation": "Delfiners tænder er kegleformede, mens marsvinets flade tænder minder om små spader.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.05",
+      "difficulty": "expert",
+      "question": "Hvad hedder verdens næststørste fisk, der lever af plankton?",
+      "correct": "Brugde",
+      "wrong": ["Hammerhaj", "Tigerhaj", "Sildehaj"],
+      "explanation": "Brugden svømmer med åben mund og ses af og til i danske farvande.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.06",
+      "difficulty": "expert",
+      "question": "Hvilken arktisk bardehval menes at blive ældre end alle andre pattedyr?",
+      "correct": "Grønlandshval",
+      "wrong": ["Blåhval", "Pukkelhval", "Kaskelot"],
+      "explanation": "Den lever hele året ved isen og kan bryde tynd is med sin kraftige pande.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.07",
+      "difficulty": "expert",
+      "question": "Hvad bruger søstjerner til at bevæge sig og holde fast med?",
+      "correct": "Rørfødder",
+      "wrong": ["Børster", "Små finner", "Muskelben"],
+      "explanation": "Rørfødderne er små, vandfyldte sugefødder på undersiden af armene.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.08",
+      "difficulty": "expert",
+      "question": "Hvilken krabbe fra Stillehavet blev udsat i Barentshavet og har siden bredt sig langs Norges kyst?",
+      "correct": "Kongekrabbe",
+      "wrong": ["Taskekrabbe", "Strandkrabbe", "Kinesisk uldhåndskrabbe"],
+      "explanation": "Kongekrabben kan have et benspænd på over en meter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.09",
+      "difficulty": "expert",
+      "question": "Hvad kaldes de små porer på hajens snude, der opfanger svage elektriske felter?",
+      "correct": "Lorenzinis ampuller",
+      "wrong": ["Sidelinjen", "Gællespalterne", "Næseborene"],
+      "explanation": "Hajer kan mærke elektriske felter fra et bytte, selv om det ligger skjult i sandet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.10",
+      "difficulty": "expert",
+      "question": "Hvad bruger blåmuslingen til at fæste sig til sten og pæle?",
+      "correct": "Byssustråde",
+      "wrong": ["Sugekopper", "Rørfødder", "Nældetråde"],
+      "explanation": "Trådene dannes af et sejt stof fra en kirtel i muslingens fod.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.11",
+      "difficulty": "expert",
+      "question": "Hvad kaldes det, når højvandet er ekstra højt omkring ny- og fuldmåne?",
+      "correct": "Springflod",
+      "wrong": ["Stormflod", "Ebbe", "Dønning"],
+      "explanation": "Her står Sol, Måne og Jord på linje, så tidevandskræfterne fra Sol og Måne forstærker hinanden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.12",
+      "difficulty": "expert",
+      "question": "Hvilken sæl har en lang, hestelignende snude?",
+      "correct": "Gråsæl",
+      "wrong": ["Spættet sæl", "Ringsæl", "Remmesæl"],
+      "explanation": "Den spættede sæl har et rundt hoved med kort snude.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.13",
+      "difficulty": "expert",
+      "question": "Hvilket dyr har den største hjerne af alle dyr?",
+      "correct": "Kaskelot",
+      "wrong": ["Blåhval", "Elefant", "Spækhugger"],
+      "explanation": "Kaskelottens hjerne vejer omkring otte kilo.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.14",
+      "difficulty": "expert",
+      "question": "Hvilken hval fanger fisk ved at svømme i spiral og blæse et net af bobler?",
+      "correct": "Pukkelhval",
+      "wrong": ["Narhval", "Kaskelot", "Grindehval"],
+      "explanation": "Boblerne driver fiskene sammen, så hvalen kan sluge dem med åben mund.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.15",
+      "difficulty": "expert",
+      "question": "Hvor mange rygfinner har en torsk?",
+      "correct": "Tre",
+      "wrong": ["En", "To", "Fire"],
+      "explanation": "Torsken har også to gattefinner.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.16",
+      "difficulty": "expert",
+      "question": "Hvilken fladfisk har begge øjne på venstre side af hovedet?",
+      "correct": "Pighvar",
+      "wrong": ["Rødspætte", "Tunge", "Helleflynder"],
+      "explanation": "Pighvaren ligger på højre side. Rødspætte, tunge og helleflynder har øjnene på højre side.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.17",
+      "difficulty": "expert",
+      "question": "Hvad kaldes den unge laks, når den er klar til at forlade åen og svømme ud i havet?",
+      "correct": "Smolt",
+      "wrong": ["Yngel", "Glasål", "Blankål"],
+      "explanation": "Smolten bliver sølvfarvet og vænner sig til saltvand.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.18",
+      "difficulty": "expert",
+      "question": "Hvad kaldes det stadie hos en vandmand, der sidder fast på havbunden som en lille blomst?",
+      "correct": "Polyp",
+      "wrong": ["Meduse", "Puppe", "Rogn"],
+      "explanation": "Polyppen deler sig i tynde skiver, som hver svømmer væk som en lille vandmand.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.19",
+      "difficulty": "expert",
+      "question": "Hvilken kæbeløs, ålelignende fisk har en rund sugemund med tænder?",
+      "correct": "Lampret",
+      "wrong": ["Ålekvabbe", "Ål", "Hornfisk"],
+      "explanation": "Lampretter er en meget gammel gruppe af hvirveldyr, og flere arter suger sig fast på større fisk som snyltere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.20",
+      "difficulty": "expert",
+      "question": "Hvilken af disse fisk føder levende unger i stedet for at lægge rogn?",
+      "correct": "Ålekvabbe",
+      "wrong": ["Torsk", "Sild", "Rødspætte"],
+      "explanation": "Ungerne udvikler sig inde i moderen og fødes som små, færdige fisk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.21",
+      "difficulty": "expert",
+      "question": "Hvilken bruskfisk, der er i familie med rokkerne, har en lang, flad snude med tænder i begge sider?",
+      "correct": "Savfisk",
+      "wrong": ["Sværdfisk", "Hammerhaj", "Manta"],
+      "explanation": "Snuden bruges til at slå efter fisk og til at grave i bunden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.22",
+      "difficulty": "expert",
+      "question": "Hvad kaldes det fedtfyldte organ i panden på tandhvaler, der samler lydbølger?",
+      "correct": "Melonen",
+      "wrong": ["Blæsehullet", "Barden", "Rygfinnen"],
+      "explanation": "Melonen samler klikkene til en stråle, som hvalen sender frem.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.23",
+      "difficulty": "expert",
+      "question": "Hvilken sæl lever i en ferskvandssø i Finland?",
+      "correct": "Ringsæl",
+      "wrong": ["Gråsæl", "Spættet sæl", "Klapmyds"],
+      "explanation": "Saimaa-ringsælen har været afskåret fra havet siden istiden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.24",
+      "difficulty": "expert",
+      "question": "Hvilken slank, pindformet fisk fra danske farvande er nær i familie med søhesten?",
+      "correct": "Tangnål",
+      "wrong": ["Hornfisk", "Tobis", "Ål"],
+      "explanation": "Ligesom hos søhesten er det hannen, der bærer æggene, til ungerne klækkes.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.25",
+      "difficulty": "expert",
+      "question": "Hvad er et portugisisk krigsskib egentlig?",
+      "correct": "En koloni af små dyr",
+      "wrong": ["En enkelt stor vandmand", "En slags blæksprutte", "En havplante"],
+      "explanation": "Det driver med vinden ved hjælp af en gasfyldt blære og har lange fangtråde med nældeceller.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.26",
+      "difficulty": "expert",
+      "question": "Hvad hedder verdens største sæl?",
+      "correct": "Sydlig søelefant",
+      "wrong": ["Nordlig søelefant", "Klapmyds", "Havleopard"],
+      "explanation": "Hannerne kan veje flere ton.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.27",
+      "difficulty": "expert",
+      "question": "Hvilken lille finne uden stråler sidder bag rygfinnen på laks og ørred?",
+      "correct": "Fedtfinnen",
+      "wrong": ["Gattefinnen", "Brystfinnen", "Halefinnen"],
+      "explanation": "Fedtfinnen findes hos laksefisk og flere andre fisk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.28",
+      "difficulty": "expert",
+      "question": "Hvad kaldes den tandbesatte rasp, som havsnegle skraber føde af klipperne med?",
+      "correct": "Radula",
+      "wrong": ["Byssus", "Sifon", "Mantel"],
+      "explanation": "Radulaen kaldes også raspetungen, og dens små tænder slides og fornyes hele tiden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.29",
+      "difficulty": "expert",
+      "question": "Hvor mange blæsehuller har en bardehval?",
+      "correct": "To",
+      "wrong": ["Et", "Tre", "Ingen"],
+      "explanation": "Tandhvaler har kun ét blæsehul.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.30",
+      "difficulty": "expert",
+      "question": "Hvad kaldes de steder på dybhavets bund, hvor varmt vand vælder op, og dyr lever af kemisk energi i stedet for sollys?",
+      "correct": "Hydrotermiske kilder",
+      "wrong": ["Dybhavsgrave", "Tidevandsrender", "Kontinentalsokler"],
+      "explanation": "Her lever bl.a. rørorme sammen med bakterier, der udnytter svovl fra kilderne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.31",
+      "difficulty": "expert",
+      "question": "Hvilken dyregruppe tilhører sandormen i Vadehavet?",
+      "correct": "Børsteorme",
+      "wrong": ["Rundorme", "Fladorme", "Igler"],
+      "explanation": "Sandormen har små børster langs kroppen, som den bruger til at bevæge sig og grave med.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.32",
+      "difficulty": "expert",
+      "question": "Ål vandrer fra ferskvand ud i havet for at gyde. Hvad kalder man den slags fisk?",
+      "correct": "Katadrome fisk",
+      "wrong": ["Anadrome fisk", "Bundlevende fisk", "Stimefisk"],
+      "explanation": "Laks gør det modsatte og kaldes anadrome fisk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.33",
+      "difficulty": "expert",
+      "question": "Hvilken farve har en nyfødt hvidhval?",
+      "correct": "Grå",
+      "wrong": ["Hvid", "Sort", "Gul"],
+      "explanation": "Hvidhvalen skifter fra grå til næsten hvid, efterhånden som den bliver voksen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.34",
+      "difficulty": "expert",
+      "question": "Hvad kaldes det lag i vandet, hvor temperaturen falder hurtigt, og som adskiller varmt og koldt vand?",
+      "correct": "Springlag",
+      "wrong": ["Strømkant", "Bundlag", "Vandskel"],
+      "explanation": "Springlaget hindrer vandet i at blande sig og kan bidrage til iltsvind.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.35",
+      "difficulty": "expert",
+      "question": "Hvilket landdyr er hvalernes nærmeste nulevende slægtning?",
+      "correct": "Flodhest",
+      "wrong": ["Elefant", "Isbjørn", "Svin"],
+      "explanation": "Hvaler og flodheste nedstammer fra en fælles forfader.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.36",
+      "difficulty": "expert",
+      "question": "Hvad kalder man dyr og planter, der lever på eller i havbunden?",
+      "correct": "Bentos",
+      "wrong": ["Plankton", "Nekton", "Neuston"],
+      "explanation": "Muslinger, orme og tang hører til bentos.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.37",
+      "difficulty": "expert",
+      "question": "Hvad er en hajs hud dækket af?",
+      "correct": "Små tandlignende skæl",
+      "wrong": ["Glat hud uden skæl", "Hårlignende pigge", "Hornplader"],
+      "explanation": "Skællene er opbygget som tænder og gør huden ru som sandpapir.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.nature.sea-life.expert.38",
+      "difficulty": "expert",
+      "question": "Hvilken farve forsvinder først fra sollyset, når man dykker ned i havet?",
+      "correct": "Rød",
+      "wrong": ["Blå", "Grøn", "Violet"],
+      "explanation": "Det røde lys opsuges i de øverste meter, mens det blå lys når længst ned.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    }
+  ]
+}

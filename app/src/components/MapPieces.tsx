@@ -88,24 +88,46 @@ function useTracks(deps: unknown[]): boolean {
   return settled !== key;
 }
 
+/**
+ * A pin the creator can drag (features/pinDrag.tsx). `preselect` lets Apple Maps drag a pin
+ * nobody has tapped yet; `hidden` hides it while its lifted copy is drawn above the finger.
+ */
+export interface PinDrag {
+  preselect: boolean;
+  hidden: boolean;
+  onStart: (c: LatLng) => void;
+  onMove: (c: LatLng) => void;
+  onEnd: (c: LatLng) => void;
+}
+
+function dragProps(drag: PinDrag | undefined) {
+  if (!drag) return {};
+  return {
+    draggable: true,
+    isPreselected: drag.preselect,
+    opacity: drag.hidden ? 0 : 1,
+    onDragStart: (e: { nativeEvent: { coordinate: LatLng } }) =>
+      drag.onStart(e.nativeEvent.coordinate),
+    onDrag: (e: { nativeEvent: { coordinate: LatLng } }) => drag.onMove(e.nativeEvent.coordinate),
+    onDragEnd: (e: { nativeEvent: { coordinate: LatLng } }) => drag.onEnd(e.nativeEvent.coordinate),
+  };
+}
+
 /** The meeting point: an ink circle with "S" (spec §14: ink is the start pin). */
 export function StartMarker({
   coordinate,
-  draggable,
-  onDragEnd,
+  drag,
   onPress,
 }: {
   coordinate: LatLng;
-  draggable?: boolean;
-  onDragEnd?: (c: LatLng) => void;
+  drag?: PinDrag;
   onPress?: () => void;
 }) {
   const tracks = useTracks([]);
   return (
     <Marker
       coordinate={coordinate}
-      draggable={draggable}
-      onDragEnd={(e) => onDragEnd?.(e.nativeEvent.coordinate)}
+      {...dragProps(drag)}
       onPress={onPress}
       anchor={{ x: 0.5, y: 0.5 }}
       tracksViewChanges={tracks}
@@ -127,16 +149,14 @@ export function StopMarker({
   coordinate,
   number,
   tone = 'normal',
-  draggable,
-  onDragEnd,
+  drag,
   onPress,
   label,
 }: {
   coordinate: LatLng;
   number: number;
   tone?: StopTone;
-  draggable?: boolean;
-  onDragEnd?: (c: LatLng) => void;
+  drag?: PinDrag;
   onPress?: () => void;
   label?: string;
 }) {
@@ -153,8 +173,7 @@ export function StopMarker({
   return (
     <Marker
       coordinate={coordinate}
-      draggable={draggable}
-      onDragEnd={(e) => onDragEnd?.(e.nativeEvent.coordinate)}
+      {...dragProps(drag)}
       onPress={onPress}
       anchor={{ x: 0.5, y: 0.5 }}
       tracksViewChanges={tracks}

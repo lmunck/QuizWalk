@@ -1,0 +1,1211 @@
+{
+  "category": "geography",
+  "subcategory": "mountains-rivers",
+  "lang": "da",
+  "questions": [
+    {
+      "id": "da.geography.mountains-rivers.kids.01",
+      "difficulty": "kids",
+      "question": "Hvad hedder verdens højeste bjerg over havets overflade?",
+      "correct": "Mount Everest",
+      "wrong": ["K2", "Mont Blanc", "Kilimanjaro"],
+      "explanation": "Mount Everest ligger i bjergkæden Himalaya i Asien og er omkring 8.800 meter højt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.02",
+      "difficulty": "kids",
+      "question": "Hvad hedder hullet øverst på en vulkan, hvor lavaen kommer op?",
+      "correct": "Krateret",
+      "wrong": ["Grotten", "Kløften", "Tunnelen"],
+      "explanation": "Krateret er en skålformet fordybning i toppen af vulkanen. Her sprøjter lava, aske og gas ud under et udbrud.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.03",
+      "difficulty": "kids",
+      "question": "Hvad kalder man den glødende, flydende sten, der løber ud af en vulkan?",
+      "correct": "Lava",
+      "wrong": ["Mudder", "Grus", "Sand"],
+      "explanation": "Lava er smeltet sten, der kan være over 1.000 grader varm. Når den køler af, bliver den til hård sten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.04",
+      "difficulty": "kids",
+      "question": "Hvad hedder verdens største varme ørken?",
+      "correct": "Sahara",
+      "wrong": ["Gobi", "Atacama", "Kalahari"],
+      "explanation": "Sahara dækker det meste af det nordlige Afrika og er næsten lige så stor som hele Europa.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.05",
+      "difficulty": "kids",
+      "question": "Hvilken flod løber gennem Paris?",
+      "correct": "Seinen",
+      "wrong": ["Themsen", "Rhinen", "Donau"],
+      "explanation": "Seinen slynger sig gennem Paris og ud i Den Engelske Kanal. Eiffeltårnet står tæt på floden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.06",
+      "difficulty": "kids",
+      "question": "Hvilken flod løber gennem London?",
+      "correct": "Themsen",
+      "wrong": ["Seinen", "Elben", "Donau"],
+      "explanation": "Themsen løber gennem London og ud i Nordsøen. Tower Bridge går over floden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.07",
+      "difficulty": "kids",
+      "question": "Hvor højt er Danmarks højeste punkt, cirka?",
+      "correct": "Cirka 170 meter",
+      "wrong": ["Cirka 17 meter", "Cirka 700 meter", "Cirka 1.700 meter"],
+      "explanation": "Danmark er et fladt land. De højeste punkter ligger i Østjylland og er lige over 170 meter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.08",
+      "difficulty": "kids",
+      "question": "Hvilken af disse byer ligger tættest på Himmelbjerget?",
+      "correct": "Silkeborg",
+      "wrong": ["Aalborg", "Esbjerg", "Kolding"],
+      "explanation": "Himmelbjerget ligger mellem Silkeborg og Ry i Det Midtjyske Søhøjland og er et populært udflugtsmål.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.09",
+      "difficulty": "kids",
+      "question": "Hvad hedder Danmarks længste å?",
+      "correct": "Gudenåen",
+      "wrong": ["Skjern Å", "Storå", "Suså"],
+      "explanation": "Gudenåen er over 150 km lang. Den løber gennem Silkeborg og Randers og ud i Randers Fjord.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.10",
+      "difficulty": "kids",
+      "question": "Hvilken lang flod løber gennem Egypten og ud i Middelhavet?",
+      "correct": "Nilen",
+      "wrong": ["Amazonfloden", "Donau", "Rhinen"],
+      "explanation": "Nilen er en af verdens længste floder. Langs den ligger det meste af Egyptens landbrug og byer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.11",
+      "difficulty": "kids",
+      "question": "Hvilken flod løber gennem regnskoven i Sydamerika?",
+      "correct": "Amazonfloden",
+      "wrong": ["Nilen", "Mississippi", "Ganges"],
+      "explanation": "Amazonfloden fører mere vand end nogen anden flod i verden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.12",
+      "difficulty": "kids",
+      "question": "Hvilken bjergkæde fylder det meste af Schweiz og Østrig?",
+      "correct": "Alperne",
+      "wrong": ["Pyrenæerne", "Karpaterne", "Ural"],
+      "explanation": "Alperne er kendt for skiferie, gletsjere og toppe på over 4.000 meter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.13",
+      "difficulty": "kids",
+      "question": "Hvilken lang bjergkæde ligger langs Sydamerikas vestkyst?",
+      "correct": "Andesbjergene",
+      "wrong": ["Alperne", "Himalaya", "Klippebjergene"],
+      "explanation": "Andesbjergene er verdens længste bjergkæde på land, omkring 7.000 km lang.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.14",
+      "difficulty": "kids",
+      "question": "Hvilken bjergkæde i Asien har verdens højeste bjerge?",
+      "correct": "Himalaya",
+      "wrong": ["Alperne", "Andesbjergene", "Ural"],
+      "explanation": "Himalaya betyder 'sneens bolig' på sanskrit. Her ligger Mount Everest og mange andre af verdens højeste toppe.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.15",
+      "difficulty": "kids",
+      "question": "Hvilken vulkan ligger på øen Sicilien?",
+      "correct": "Etna",
+      "wrong": ["Vesuv", "Fuji", "Hekla"],
+      "explanation": "Etna er omkring 3.300 meter høj og har udbrud ret ofte.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.16",
+      "difficulty": "kids",
+      "question": "Hvilket land er kendt for sine gejsere og varme kilder?",
+      "correct": "Island",
+      "wrong": ["Norge", "Finland", "Irland"],
+      "explanation": "På Island sprøjter gejsere varmt vand højt op i luften. Ordet gejser kommer af navnet på den islandske kilde Geysir.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.17",
+      "difficulty": "kids",
+      "question": "Hvilket kendt vandfald ligger på grænsen mellem USA og Canada?",
+      "correct": "Niagarafaldene",
+      "wrong": ["Victoriafaldene", "Gullfoss", "Rhinfaldet"],
+      "explanation": "Enorme mængder vand styrter ned over Niagarafaldene hvert sekund. Mange turister tager med en båd helt tæt på.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.18",
+      "difficulty": "kids",
+      "question": "Hvad hedder Afrikas højeste bjerg?",
+      "correct": "Kilimanjaro",
+      "wrong": ["Mount Kenya", "Taffelbjerget", "Mont Blanc"],
+      "explanation": "Kilimanjaro i Tanzania er en sovende vulkan på knap 5.900 meter. Den ligger kun lidt syd for ækvator.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.19",
+      "difficulty": "kids",
+      "question": "Hvad dækker størstedelen af Grønland?",
+      "correct": "Et tykt lag is",
+      "wrong": ["Tæt skov", "Åbne græsstepper", "Store sandørkener"],
+      "explanation": "Indlandsisen dækker omkring fire femtedele af Grønland og er flere kilometer tyk nogle steder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.20",
+      "difficulty": "kids",
+      "question": "Hvad kalder man en kæmpe flod af is, der langsomt glider ned ad et bjerg?",
+      "correct": "En gletsjer",
+      "wrong": ["En lavine", "Et isbjerg", "En snedrive"],
+      "explanation": "En gletsjer flytter sig så langsomt, at man ikke kan se det med det blotte øje. Der er gletsjere i Alperne, i Norge og på Island.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.21",
+      "difficulty": "kids",
+      "question": "Hvad er Råbjerg Mile i Nordjylland?",
+      "correct": "En vandrende sandklit",
+      "wrong": ["En gammel vulkan", "En dyb slugt", "En lille gletsjer"],
+      "explanation": "Råbjerg Mile er en kæmpe sandklit, som vinden flytter flere meter hvert år.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.22",
+      "difficulty": "kids",
+      "question": "Hvorfor kan man flyde let i Det Døde Hav?",
+      "correct": "Vandet er meget salt",
+      "wrong": ["Vandet er meget varmt", "Vandet er meget dybt", "Vandet er meget koldt"],
+      "explanation": "Det Døde Hav har mange gange mere salt end almindeligt havvand. Saltet gør vandet så tungt, at man flyder ovenpå.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.23",
+      "difficulty": "kids",
+      "question": "I hvilket land ligger vulkanen Fuji?",
+      "correct": "Japan",
+      "wrong": ["Kina", "Sydkorea", "Indonesien"],
+      "explanation": "Fuji er Japans højeste bjerg og formet som en næsten perfekt kegle.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.24",
+      "difficulty": "kids",
+      "question": "Hvad har for det meste formet Danmarks bakker og søer?",
+      "correct": "Isen under istiden",
+      "wrong": ["Vulkanudbrud", "Jordskælv", "Meteornedslag"],
+      "explanation": "For omkring 20.000 år siden dækkede tyk is det meste af Danmark. Da den smeltede, efterlod den bakker, dale og søer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.25",
+      "difficulty": "kids",
+      "question": "Hvad kaldes en grøn plet med vand og palmer midt i en ørken?",
+      "correct": "En oase",
+      "wrong": ["Et delta", "En lagune", "En fjord"],
+      "explanation": "I en oase kommer der vand op af jorden. Derfor kan der gro planter og bo mennesker, selv om der er tørt rundt om.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.26",
+      "difficulty": "kids",
+      "question": "I hvilket land ligger Vänern, en af Europas største søer?",
+      "correct": "Sverige",
+      "wrong": ["Norge", "Finland", "Danmark"],
+      "explanation": "Vänern er Sveriges største sø og så stor, at man ikke kan se over til den anden side.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.27",
+      "difficulty": "kids",
+      "question": "Hvad kaldes en meget dyb og smal dal med stejle klippevægge?",
+      "correct": "En kløft",
+      "wrong": ["En klit", "En holm", "En bugt"],
+      "explanation": "En kløft bliver skåret ud af en flod gennem meget lang tid. Nogle kløfter er over en kilometer dybe.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.28",
+      "difficulty": "kids",
+      "question": "Hvad hedder Alpernes højeste bjerg?",
+      "correct": "Mont Blanc",
+      "wrong": ["Matterhorn", "Zugspitze", "Eiger"],
+      "explanation": "Mont Blanc er omkring 4.800 meter højt og dækket af sne og is hele året.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.29",
+      "difficulty": "kids",
+      "question": "I hvilket land ligger kløften Grand Canyon?",
+      "correct": "USA",
+      "wrong": ["Canada", "Mexico", "Australien"],
+      "explanation": "Grand Canyon i staten Arizona er mere end 1,5 kilometer dyb og flere hundrede kilometer lang.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.30",
+      "difficulty": "kids",
+      "question": "Hvilken stor flod løber gennem det nordlige Indien?",
+      "correct": "Ganges",
+      "wrong": ["Nilen", "Donau", "Mississippi"],
+      "explanation": "Ganges udspringer i Himalaya og løber ud i Den Bengalske Bugt. Millioner af mennesker bor langs floden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.31",
+      "difficulty": "kids",
+      "question": "Hvad kalder man de store sandbakker i en ørken?",
+      "correct": "Sanddyner",
+      "wrong": ["Oaser", "Kratere", "Kløfter"],
+      "explanation": "Vinden blæser sandet sammen til dyner. Nogle sanddyner i Sahara er over hundrede meter høje.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.32",
+      "difficulty": "kids",
+      "question": "Hvilken stor flod løber fra Alperne gennem Tyskland og Holland ud i Nordsøen?",
+      "correct": "Rhinen",
+      "wrong": ["Seinen", "Themsen", "Volga"],
+      "explanation": "Rhinen er en af Europas travleste vandveje, og mange store skibe sejler på den.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.33",
+      "difficulty": "kids",
+      "question": "I hvilket land løber det meste af Amazonfloden?",
+      "correct": "Brasilien",
+      "wrong": ["Argentina", "Chile", "Mexico"],
+      "explanation": "Det meste af Amazonfloden og regnskoven ligger i Brasilien. Floden udspringer dog i Andesbjergene i Peru.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.34",
+      "difficulty": "kids",
+      "question": "I hvilket land ligger den store røde klippe Uluru?",
+      "correct": "Australien",
+      "wrong": ["New Zealand", "Sydafrika", "Indien"],
+      "explanation": "Uluru, også kaldet Ayers Rock, ligger midt i Australiens indre og skifter farve gennem dagen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.35",
+      "difficulty": "kids",
+      "question": "På grænsen mellem Kina og hvilket land ligger Mount Everest?",
+      "correct": "Nepal",
+      "wrong": ["Indien", "Pakistan", "Bhutan"],
+      "explanation": "Everest står på grænsen mellem Nepal og Kina. På nepalesisk hedder bjerget Sagarmatha.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.36",
+      "difficulty": "kids",
+      "question": "Hvad kalder man smeltet sten dybt nede i jorden, før den kommer op gennem en vulkan?",
+      "correct": "Magma",
+      "wrong": ["Aske", "Granit", "Kalk"],
+      "explanation": "Magma er smeltet sten dybt nede. Når den kommer op til overfladen, kaldes den lava.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.37",
+      "difficulty": "kids",
+      "question": "Hvilket land kaldes 'de tusind søers land'?",
+      "correct": "Finland",
+      "wrong": ["Sverige", "Norge", "Island"],
+      "explanation": "Finland har langt flere end tusind søer. Mange ligger midt i skovene, hvor man kan bade og sejle i kano.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.38",
+      "difficulty": "kids",
+      "question": "Hvilken bjergkæde adskiller Frankrig og Spanien?",
+      "correct": "Pyrenæerne",
+      "wrong": ["Alperne", "Karpaterne", "Ural"],
+      "explanation": "Pyrenæerne løber fra Atlanterhavet til Middelhavet. Det lille land Andorra ligger oppe i bjergene.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.39",
+      "difficulty": "kids",
+      "question": "Hvad kaldes det område, hvor en flod deler sig i mange arme, før den når havet?",
+      "correct": "Et delta",
+      "wrong": ["En kløft", "En oase", "En kilde"],
+      "explanation": "Nilen danner et stort, grønt delta i Egypten. Navnet kommer af det græske bogstav delta, som ligner en trekant.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.kids.40",
+      "difficulty": "kids",
+      "question": "Hvilket kontinent er næsten helt dækket af is?",
+      "correct": "Antarktis",
+      "wrong": ["Australien", "Afrika", "Europa"],
+      "explanation": "Antarktis ligger omkring Sydpolen. Isen er flere kilometer tyk nogle steder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.01",
+      "difficulty": "mixed",
+      "question": "Hvilken flod løber gennem Wien?",
+      "correct": "Donau",
+      "wrong": ["Rhinen", "Elben", "Seinen"],
+      "explanation": "Donau løber gennem fire hovedstæder: Wien, Bratislava, Budapest og Beograd.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.02",
+      "difficulty": "mixed",
+      "question": "Hvilken flod løber gennem Rom?",
+      "correct": "Tiberen",
+      "wrong": ["Arno", "Po", "Donau"],
+      "explanation": "Tiberen løber gennem Rom og ud i Middelhavet. Sagnet om Romulus og Remus udspiller sig ved Tiberen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.03",
+      "difficulty": "mixed",
+      "question": "Hvilken flod løber gennem Hamborg?",
+      "correct": "Elben",
+      "wrong": ["Rhinen", "Oder", "Donau"],
+      "explanation": "Elben udspringer i Tjekkiet, løber gennem Hamborg og videre ud i Nordsøen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.04",
+      "difficulty": "mixed",
+      "question": "Hvilken flod har gravet Grand Canyon?",
+      "correct": "Coloradofloden",
+      "wrong": ["Mississippifloden", "Missourifloden", "Columbiafloden"],
+      "explanation": "Coloradofloden har skåret sig ned gennem klipperne i millioner af år, så kløften er op mod 1,8 km dyb.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.05",
+      "difficulty": "mixed",
+      "question": "Mellem hvilke to lande ligger Victoriafaldene?",
+      "correct": "Zambia og Zimbabwe",
+      "wrong": ["Kenya og Tanzania", "Angola og Namibia", "Sydafrika og Botswana"],
+      "explanation": "Faldene er omkring 1,7 km brede. Lokalt kaldes de Mosi-oa-Tunya, 'røgen, der tordner'.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.06",
+      "difficulty": "mixed",
+      "question": "Hvilken sø er verdens dybeste?",
+      "correct": "Bajkalsøen",
+      "wrong": ["Victoriasøen", "Det Kaspiske Hav", "Ladogasøen"],
+      "explanation": "Bajkalsøen i Sibirien er over 1.600 meter dyb og rummer omkring en femtedel af al ferskvand i verdens søer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.07",
+      "difficulty": "mixed",
+      "question": "Hvilket vandområde er verdens største sø, selv om det kaldes et hav?",
+      "correct": "Det Kaspiske Hav",
+      "wrong": ["Det Døde Hav", "Det Røde Hav", "Aralsøen"],
+      "explanation": "Det Kaspiske Hav ligger mellem Europa og Asien og har ingen naturlig forbindelse til verdenshavene.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.08",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Tysklands højeste bjerg?",
+      "correct": "Zugspitze",
+      "wrong": ["Brocken", "Feldberg", "Watzmann"],
+      "explanation": "Zugspitze ligger i Alperne ved grænsen til Østrig og er knap 3.000 meter høj.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.09",
+      "difficulty": "mixed",
+      "question": "Hvilken islandsk vulkans udbrud i 2010 lukkede store dele af Europas luftrum?",
+      "correct": "Eyjafjallajökull",
+      "wrong": ["Hekla", "Katla", "Askja"],
+      "explanation": "Asken fra Eyjafjallajökull steg op i flyvehøjde, så tusindvis af fly måtte blive på jorden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.10",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Sveriges højeste bjerg?",
+      "correct": "Kebnekaise",
+      "wrong": ["Galdhøpiggen", "Åreskutan", "Sylarna"],
+      "explanation": "Kebnekaise ligger i Lappland, nord for polarcirklen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.11",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Skandinaviens højeste bjerg?",
+      "correct": "Galdhøpiggen",
+      "wrong": ["Snøhetta", "Hallingskarvet", "Kebnekaise"],
+      "explanation": "Galdhøpiggen i Jotunheimen i Norge er omkring 2.470 meter højt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.12",
+      "difficulty": "mixed",
+      "question": "Hvor ligger vulkanen Krakatau?",
+      "correct": "Indonesien",
+      "wrong": ["Filippinerne", "Japan", "Chile"],
+      "explanation": "Krakatau ligger i Sundastrædet mellem Java og Sumatra. Udbruddet i 1883 kunne høres næsten 5.000 km væk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.13",
+      "difficulty": "mixed",
+      "question": "I hvilken amerikansk nationalpark ligger gejseren Old Faithful?",
+      "correct": "Yellowstone",
+      "wrong": ["Yosemite", "Grand Canyon", "Everglades"],
+      "explanation": "Old Faithful sprøjter varmt vand højt op med jævne mellemrum. Parken er fuld af varme kilder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.14",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Danmarks største sø?",
+      "correct": "Arresø",
+      "wrong": ["Furesø", "Mossø", "Esrum Sø"],
+      "explanation": "Arresø i Nordsjælland dækker omkring 40 km², men den er meget lavvandet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.15",
+      "difficulty": "mixed",
+      "question": "Hvilken sø nord for København er Danmarks dybeste?",
+      "correct": "Furesø",
+      "wrong": ["Arresø", "Esrum Sø", "Bagsværd Sø"],
+      "explanation": "Furesø er op til omkring 37 meter dyb og blev dannet af smeltevand under isen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.16",
+      "difficulty": "mixed",
+      "question": "Hvor højt er Himmelbjerget, cirka?",
+      "correct": "Cirka 150 meter",
+      "wrong": ["Cirka 250 meter", "Cirka 350 meter", "Cirka 80 meter"],
+      "explanation": "Himmelbjerget er 147 meter højt og rejser sig stejlt over søerne ved Silkeborg og Ry. Danmarks højeste punkter er godt 20 meter højere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.17",
+      "difficulty": "mixed",
+      "question": "I hvilken dansk landsdel ligger Mols Bjerge?",
+      "correct": "Djursland",
+      "wrong": ["Thy", "Vendsyssel", "Sydfyn"],
+      "explanation": "Mols Bjerge er et bakkelandskab fra istiden og en del af Nationalpark Mols Bjerge.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.18",
+      "difficulty": "mixed",
+      "question": "Hvilke to lande deler Gobiørkenen?",
+      "correct": "Mongoliet og Kina",
+      "wrong": ["Kasakhstan og Usbekistan", "Rusland og Kina", "Indien og Pakistan"],
+      "explanation": "Gobi er en kold ørken med strenge vintre. Her er der mest sten og lidt sand, og der er fundet mange dinosaurfossiler.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.19",
+      "difficulty": "mixed",
+      "question": "Hvilken ørken dækker store dele af Botswana?",
+      "correct": "Kalahari",
+      "wrong": ["Gobi", "Thar", "Atacama"],
+      "explanation": "Kalahari er et tørt, sandet område i det sydlige Afrika.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.20",
+      "difficulty": "mixed",
+      "question": "Hvilket bjerg er verdens næsthøjeste?",
+      "correct": "K2",
+      "wrong": ["Kangchenjunga", "Lhotse", "Makalu"],
+      "explanation": "K2 ligger i Karakoram-bjergene i Asien og er kendt som et af de sværeste bjerge at bestige.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.21",
+      "difficulty": "mixed",
+      "question": "Hvilken amerikansk flod løber gennem New Orleans?",
+      "correct": "Mississippi",
+      "wrong": ["Hudson", "Potomac", "Columbia"],
+      "explanation": "Mississippi er mere end 3.000 km lang og løber fra Minnesota til Den Mexicanske Golf.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.22",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Afrikas største sø målt på areal?",
+      "correct": "Victoriasøen",
+      "wrong": ["Tanganyikasøen", "Tchadsøen", "Malawisøen"],
+      "explanation": "Victoriasøen deles af Uganda, Kenya og Tanzania. Den er større end hele Danmark.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.23",
+      "difficulty": "mixed",
+      "question": "Hvilken sø ligger højt i Andesbjergene på grænsen mellem Peru og Bolivia?",
+      "correct": "Titicacasøen",
+      "wrong": ["Maracaibosøen", "Nicaraguasøen", "Atitlánsøen"],
+      "explanation": "Titicacasøen ligger omkring 3.800 meter over havet og er en af verdens højest beliggende store søer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.24",
+      "difficulty": "mixed",
+      "question": "I hvilket land ligger Loch Ness?",
+      "correct": "Skotland",
+      "wrong": ["Wales", "Irland", "England"],
+      "explanation": "Loch Ness er en lang, dyb sø i det skotske Højland. Den er kendt for sagnet om uhyret Nessie.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.25",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Europas længste flod?",
+      "correct": "Volga",
+      "wrong": ["Donau", "Rhinen", "Dnepr"],
+      "explanation": "Volga er omkring 3.500 km lang og løber gennem Rusland ud i Det Kaspiske Hav.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.26",
+      "difficulty": "mixed",
+      "question": "Hvilket hav munder Donau ud i?",
+      "correct": "Sortehavet",
+      "wrong": ["Østersøen", "Middelhavet", "Adriaterhavet"],
+      "explanation": "Donau udspringer i Schwarzwald i Tyskland og danner et stort delta, mest i Rumænien, før den når havet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.27",
+      "difficulty": "mixed",
+      "question": "Hvilken flod er Kinas længste?",
+      "correct": "Yangtze",
+      "wrong": ["Den Gule Flod", "Mekong", "Brahmaputra"],
+      "explanation": "Yangtze er over 6.000 km lang. Den løber fra Tibets højland til Shanghai og havet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.28",
+      "difficulty": "mixed",
+      "question": "Hvad hedder Sveriges næststørste sø?",
+      "correct": "Vättern",
+      "wrong": ["Mälaren", "Siljan", "Storsjön"],
+      "explanation": "Vättern er en meget dyb og klar sø øst for Vänern, mellem Stockholm og Göteborg.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.29",
+      "difficulty": "mixed",
+      "question": "Hvilken flod løber fra Schweiz gennem Lyon ud i Middelhavet?",
+      "correct": "Rhône",
+      "wrong": ["Loire", "Seinen", "Rhinen"],
+      "explanation": "Rhône har sit udspring ved en gletsjer i Alperne og løber gennem Genèvesøen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.30",
+      "difficulty": "mixed",
+      "question": "Hvilken flod løber gennem Norditalien til Adriaterhavet?",
+      "correct": "Po",
+      "wrong": ["Tiberen", "Arno", "Rhône"],
+      "explanation": "Po er Italiens længste flod og løber gennem den frugtbare Poslette.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.31",
+      "difficulty": "mixed",
+      "question": "Hvilken flod danner en stor del af grænsen mellem USA og Mexico?",
+      "correct": "Rio Grande",
+      "wrong": ["Mississippi", "Missouri", "Columbia"],
+      "explanation": "Rio Grande danner omkring 2.000 km af grænsen og løber ud i Den Mexicanske Golf.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.32",
+      "difficulty": "mixed",
+      "question": "Hvilken flod løber ud i Det Døde Hav?",
+      "correct": "Jordanfloden",
+      "wrong": ["Nilen", "Eufrat", "Tigris"],
+      "explanation": "Jordanfloden ender i Det Døde Hav, som ligger mere end 400 meter under havets overflade.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.33",
+      "difficulty": "mixed",
+      "question": "Hvilken flod løber gennem Bagdad?",
+      "correct": "Tigris",
+      "wrong": ["Eufrat", "Jordanfloden", "Nilen"],
+      "explanation": "Tigris og Eufrat løber begge gennem Irak og flyder sammen i den sydlige del af landet, før de når Den Persiske Golf.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.34",
+      "difficulty": "mixed",
+      "question": "Hvilken flod løber gennem Berlin?",
+      "correct": "Spree",
+      "wrong": ["Oder", "Weser", "Main"],
+      "explanation": "Spree løber gennem Berlin og munder ud i Havel. Museumsøen ligger mellem to af flodens arme.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.35",
+      "difficulty": "mixed",
+      "question": "Hvilken bjergkæde ligger i Marokko, Algeriet og Tunesien?",
+      "correct": "Atlasbjergene",
+      "wrong": ["Pyrenæerne", "Kaukasus", "Hindu Kush"],
+      "explanation": "Atlasbjergene skiller Middelhavskysten fra Sahara. Marokkos Toubkal er Nordafrikas højeste top.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.36",
+      "difficulty": "mixed",
+      "question": "Hvilken bjergkæde buer sig gennem bl.a. Rumænien og Slovakiet?",
+      "correct": "Karpaterne",
+      "wrong": ["Pyrenæerne", "Apenninerne", "Kaukasus"],
+      "explanation": "Karpaterne danner en stor bue gennem Østeuropa. Sagnet om Dracula er knyttet til Transsylvanien i Rumænien.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.37",
+      "difficulty": "mixed",
+      "question": "Hvilket bjerg ved byen Zermatt er formet som en stejl pyramide?",
+      "correct": "Matterhorn",
+      "wrong": ["Eiger", "Jungfrau", "Mont Blanc"],
+      "explanation": "Matterhorn ligger på grænsen mellem Schweiz og Italien og er næsten 4.480 meter højt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.38",
+      "difficulty": "mixed",
+      "question": "Hvilket græsk bjerg var ifølge myterne gudernes bolig?",
+      "correct": "Olympen",
+      "wrong": ["Athos", "Parnassos", "Etna"],
+      "explanation": "Olympen er Grækenlands højeste bjerg, knap 2.920 meter højt. Zeus og de andre guder boede ifølge myterne på toppen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.39",
+      "difficulty": "mixed",
+      "question": "Hvilken bjergkæde adskiller Norge og Sverige?",
+      "correct": "Skanderne",
+      "wrong": ["Karpaterne", "Pyrenæerne", "Ural"],
+      "explanation": "Skanderne løber langs store dele af grænsen mellem Norge og Sverige og er omkring 1.700 km lange.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.mixed.40",
+      "difficulty": "mixed",
+      "question": "I hvilket land ligger Angel Falls, verdens højeste vandfald?",
+      "correct": "Venezuela",
+      "wrong": ["Brasilien", "Colombia", "Peru"],
+      "explanation": "Angel Falls styrter næsten en kilometer ned fra et bjergplateau i regnskoven.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.01",
+      "difficulty": "expert",
+      "question": "Hvilken ørken i det nordlige Chile er et af Jordens tørreste steder?",
+      "correct": "Atacama",
+      "wrong": ["Namib", "Mojave", "Thar"],
+      "explanation": "I dele af Atacama har det ikke regnet i årevis. Nogle af verdens bedste observatorier ligger her, fordi himlen er så klar.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.02",
+      "difficulty": "expert",
+      "question": "I hvilket land ender Okavangofloden i et stort delta i stedet for at nå havet?",
+      "correct": "Botswana",
+      "wrong": ["Namibia", "Angola", "Zambia"],
+      "explanation": "Okavangofloden forsvinder ud i Kalahari i et net af kanaler og øer. Her lever elefanter, flodheste og mange andre dyr.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.03",
+      "difficulty": "expert",
+      "question": "I hvilket land løber Mekong ud i Det Sydkinesiske Hav gennem et bredt delta?",
+      "correct": "Vietnam",
+      "wrong": ["Thailand", "Myanmar", "Cambodja"],
+      "explanation": "Mekongdeltaet i det sydlige Vietnam er en vigtig risregion med et net af floder og kanaler.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.04",
+      "difficulty": "expert",
+      "question": "Hvad hedder Sydamerikas højeste bjerg?",
+      "correct": "Aconcagua",
+      "wrong": ["Chimborazo", "Huascarán", "Illimani"],
+      "explanation": "Aconcagua i Andesbjergene er omkring 6.960 meter højt og den højeste top uden for Asien.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.05",
+      "difficulty": "expert",
+      "question": "Hvilken flod danner en stor del af grænsen mellem Norge og Finland?",
+      "correct": "Tana",
+      "wrong": ["Torne älv", "Glomma", "Dalälven"],
+      "explanation": "Tana løber ud i Tanafjorden og er kendt for sit laksefiskeri.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.06",
+      "difficulty": "expert",
+      "question": "Hvad hedder Norges længste flod?",
+      "correct": "Glomma",
+      "wrong": ["Tana", "Numedalslågen", "Drammenselva"],
+      "explanation": "Glomma er omkring 600 km lang og løber ud i havet ved Fredrikstad.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.07",
+      "difficulty": "expert",
+      "question": "Hvad hedder det højeste bjerg i Grønland?",
+      "correct": "Gunnbjørn Fjeld",
+      "wrong": ["Mont Forel", "Petermann Bjerg", "Kebnekaise"],
+      "explanation": "Gunnbjørn Fjeld i Østgrønland er omkring 3.700 meter højt og det højeste bjerg nord for polarcirklen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.08",
+      "difficulty": "expert",
+      "question": "Hvad hedder Færøernes højeste bjerg?",
+      "correct": "Slættaratindur",
+      "wrong": ["Villingadalsfjall", "Árnafjall", "Malinsfjall"],
+      "explanation": "Slættaratindur ligger på Eysturoy og er omkring 880 meter højt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.09",
+      "difficulty": "expert",
+      "question": "Thingvellir på Island ligger i en kløft mellem to kontinentalplader. Hvilke?",
+      "correct": "Den nordamerikanske og den eurasiske",
+      "wrong": [
+        "Den afrikanske og den eurasiske",
+        "Den nordamerikanske og den afrikanske",
+        "Den sydamerikanske og den afrikanske"
+      ],
+      "explanation": "Pladerne driver langsomt fra hinanden på Island. Ved Thingvellir blev Altinget holdt fra omkring år 930.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.10",
+      "difficulty": "expert",
+      "question": "Hvilken dansk å fører mest vand?",
+      "correct": "Skjern Å",
+      "wrong": ["Gudenåen", "Storå", "Karup Å"],
+      "explanation": "Skjern Å løber ud i Ringkøbing Fjord. Åens nedre løb blev genskabt med slyngninger omkring 2002.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.11",
+      "difficulty": "expert",
+      "question": "Hvilket af disse steder er blandt Danmarks tre højeste punkter?",
+      "correct": "Ejer Bavnehøj",
+      "wrong": ["Himmelbjerget", "Skamlingsbanken", "Rebild Bakker"],
+      "explanation": "Møllehøj, Yding Skovhøj og Ejer Bavnehøj ligger tæt ved hinanden i Østjylland og er alle lidt over 170 meter. Hvilken der er højest, afhænger af, om gravhøjen på Yding Skovhøj tæller med.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.12",
+      "difficulty": "expert",
+      "question": "Hvilken norsk gletsjer er den største på det europæiske fastland?",
+      "correct": "Jostedalsbreen",
+      "wrong": ["Folgefonna", "Hardangerjøkulen", "Svartisen"],
+      "explanation": "Jostedalsbreen ligger nord for Sognefjorden. Flere af dens gletsjertunger, bl.a. Nigardsbreen, går helt ned i dalene.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.13",
+      "difficulty": "expert",
+      "question": "Hvilken kæmpe sandørken dækker store dele af den sydlige Arabiske Halvø?",
+      "correct": "Rub al-Khali",
+      "wrong": ["Taklamakan", "Thar", "Karakum"],
+      "explanation": "Rub al-Khali betyder 'den tomme fjerdedel' og er en af verdens største sandørkener.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.14",
+      "difficulty": "expert",
+      "question": "Hvilken ørken strækker sig langs Atlanterhavskysten i det sydvestlige Afrika og er en af verdens ældste?",
+      "correct": "Namib",
+      "wrong": ["Gobi", "Thar", "Atacama"],
+      "explanation": "I Namib kommer meget af fugten fra tåge fra havet. Her står nogle af verdens højeste sanddyner.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.15",
+      "difficulty": "expert",
+      "question": "Hvad kaldes det tørre bælte syd for Sahara, mellem ørkenen og savannen?",
+      "correct": "Sahel",
+      "wrong": ["Maghreb", "Serengeti", "Karoo"],
+      "explanation": "Sahel kommer af det arabiske ord for kyst, altså ørkenens kant. Bæltet går tværs over Afrika og rammes ofte af tørke.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.16",
+      "difficulty": "expert",
+      "question": "Hvilke to lande deler de enorme Iguazufald?",
+      "correct": "Argentina og Brasilien",
+      "wrong": ["Brasilien og Paraguay", "Argentina og Paraguay", "Chile og Argentina"],
+      "explanation": "Iguazufaldene består af omkring 275 fald i en halvcirkel. Det største hedder Djævlens Svælg.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.17",
+      "difficulty": "expert",
+      "question": "Hvilken flod danner sammen med Neisse grænsen mellem Tyskland og Polen?",
+      "correct": "Oder",
+      "wrong": ["Elben", "Weichsel", "Spree"],
+      "explanation": "Oder løber fra Tjekkiet gennem Polen og ud i Østersøen. Neisse løber ud i Oder, og grænsen følger de to floder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.18",
+      "difficulty": "expert",
+      "question": "Hvilken flod munder ud i Atlanterhavet ved Lissabon?",
+      "correct": "Tejo",
+      "wrong": ["Douro", "Ebro", "Guadalquivir"],
+      "explanation": "Tejo er Den Iberiske Halvøs længste flod. Den udspringer i Spanien og når havet i Portugal.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.19",
+      "difficulty": "expert",
+      "question": "Hvilken flod løber gennem Firenze?",
+      "correct": "Arno",
+      "wrong": ["Tiberen", "Po", "Adige"],
+      "explanation": "Arno løber også gennem Pisa. Ponte Vecchio, den gamle bro med butikker, krydser floden i Firenze.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.20",
+      "difficulty": "expert",
+      "question": "Hvilket bjerg er verdens højeste, når man måler fra havbunden og op?",
+      "correct": "Mauna Kea",
+      "wrong": ["Mount Everest", "K2", "Kilimanjaro"],
+      "explanation": "Mauna Kea på Hawaii når over 10.000 meter fra havbunden, men kun omkring 4.200 meter over havet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.21",
+      "difficulty": "expert",
+      "question": "Hvilket bjerg i Ecuador har en top, der ligger længst fra Jordens centrum?",
+      "correct": "Chimborazo",
+      "wrong": ["Cotopaxi", "Aconcagua", "Mount Everest"],
+      "explanation": "Jorden buler ved ækvator, så Chimborazos top ligger længere fra centrum end Everests, selv om Everest er højere over havet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.22",
+      "difficulty": "expert",
+      "question": "Hvad hedder det højeste bjerg på det australske fastland?",
+      "correct": "Mount Kosciuszko",
+      "wrong": ["Uluru", "Mount Cook", "Mount Wilhelm"],
+      "explanation": "Mount Kosciuszko ligger i Snowy Mountains og er godt 2.200 meter højt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.23",
+      "difficulty": "expert",
+      "question": "Hvilken afrikansk sø er verdens næstdybeste?",
+      "correct": "Tanganyikasøen",
+      "wrong": ["Victoriasøen", "Malawisøen", "Tchadsøen"],
+      "explanation": "Tanganyikasøen er omkring 1.470 meter dyb og strækker sig over mere end 600 km.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.24",
+      "difficulty": "expert",
+      "question": "Hvilken sø nær Sankt Petersborg er Europas største, hvis Det Kaspiske Hav holdes udenfor?",
+      "correct": "Ladogasøen",
+      "wrong": ["Onegasøen", "Vänern", "Peipussøen"],
+      "explanation": "Ladogasøen i Rusland er over 17.000 km². Neva løber fra søen gennem Sankt Petersborg.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.25",
+      "difficulty": "expert",
+      "question": "Hvad kalder man den store, skålformede fordybning, der opstår, når en vulkans top styrter sammen?",
+      "correct": "Kaldera",
+      "wrong": ["Kar", "Doline", "Moræne"],
+      "explanation": "Kalderaer kan være mange kilometer brede. Yellowstone i USA ligger i en meget stor kaldera.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.26",
+      "difficulty": "expert",
+      "question": "Hvilken flod løber sammen med Donau ved Beograd?",
+      "correct": "Sava",
+      "wrong": ["Drava", "Inn", "Morava"],
+      "explanation": "Beograd ligger ved sammenløbet af Sava og Donau, og den gamle fæstning ligger lige ved mødestedet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.27",
+      "difficulty": "expert",
+      "question": "Hvilken flod løber gennem Bangkok?",
+      "correct": "Chao Phraya",
+      "wrong": ["Mekong", "Irrawaddy", "Salween"],
+      "explanation": "Chao Phraya løber gennem Thailands hovedstad og ud i Thailandbugten. Bangkok har mange kanaler, der løber ud fra floden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.28",
+      "difficulty": "expert",
+      "question": "Hvilken flod løber gennem Dublin?",
+      "correct": "Liffey",
+      "wrong": ["Shannon", "Boyne", "Lee"],
+      "explanation": "Liffey deler Dublin i en nordlig og en sydlig del. Shannon er Irlands længste flod.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.29",
+      "difficulty": "expert",
+      "question": "Hvilken flod buer sig op mod Sahara og løber forbi Timbuktu i Mali?",
+      "correct": "Niger",
+      "wrong": ["Kongofloden", "Zambezi", "Nilen"],
+      "explanation": "Niger udspringer i Guinea ikke langt fra Atlanterhavet, men løber først væk fra kysten og når havet i Nigeria.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.30",
+      "difficulty": "expert",
+      "question": "Hvilken vulkan på en lille ø nord for Sicilien har næsten uafbrudt små udbrud?",
+      "correct": "Stromboli",
+      "wrong": ["Vesuv", "Etna", "Hekla"],
+      "explanation": "Stromboli kaldes Middelhavets fyrtårn, fordi lavaglødet kan ses langt væk om natten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.31",
+      "difficulty": "expert",
+      "question": "Hvad hedder Spaniens højeste bjerg?",
+      "correct": "Teide",
+      "wrong": ["Mulhacén", "Aneto", "Mont Blanc"],
+      "explanation": "Teide på Tenerife er en vulkan på omkring 3.700 meter. Mulhacén er det højeste bjerg på selve fastlandet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.32",
+      "difficulty": "expert",
+      "question": "I hvilket land ligger Salar de Uyuni, verdens største saltslette?",
+      "correct": "Bolivia",
+      "wrong": ["Chile", "Peru", "Argentina"],
+      "explanation": "Salar de Uyuni ligger højt i Andesbjergene. I regntiden dækker et tyndt lag vand saltet og spejler himlen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.33",
+      "difficulty": "expert",
+      "question": "Hvilken afrikansk flod fører mest vand?",
+      "correct": "Kongofloden",
+      "wrong": ["Nilen", "Niger", "Zambezi"],
+      "explanation": "Kongofloden løber gennem regnskoven og overgås kun af Amazonfloden i vandmængde. Den er også en af verdens dybeste floder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.34",
+      "difficulty": "expert",
+      "question": "Hvilken flod løber gennem Bordeaux?",
+      "correct": "Garonne",
+      "wrong": ["Loire", "Seinen", "Dordogne"],
+      "explanation": "Garonne udspringer i Pyrenæerne og løber gennem Toulouse og Bordeaux. Lidt efter Bordeaux møder den Dordogne, og sammen danner de flodmundingen Gironde.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.35",
+      "difficulty": "expert",
+      "question": "Hvilken flod løber gennem Sevilla?",
+      "correct": "Guadalquivir",
+      "wrong": ["Ebro", "Douro", "Tejo"],
+      "explanation": "Guadalquivir løber gennem Córdoba og Sevilla og ud i Atlanterhavet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.36",
+      "difficulty": "expert",
+      "question": "Hvilken flod løber gennem Hanoi?",
+      "correct": "Den Røde Flod",
+      "wrong": ["Mekong", "Chao Phraya", "Irrawaddy"],
+      "explanation": "Den Røde Flod har fået sit navn efter det rødlige mudder, den fører med sig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.37",
+      "difficulty": "expert",
+      "question": "I hvilket land ligger Ngorongorokrateret, et enormt sammenstyrtet vulkankrater fuldt af vilde dyr?",
+      "correct": "Tanzania",
+      "wrong": ["Kenya", "Uganda", "Etiopien"],
+      "explanation": "Kraterets bund er en stor græsslette omgivet af stejle vægge. Her lever bl.a. løver, elefanter og næsehorn.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.38",
+      "difficulty": "expert",
+      "question": "Hvad hedder Jyllands største sø?",
+      "correct": "Mossø",
+      "wrong": ["Julsø", "Skanderborg Sø", "Vandet Sø"],
+      "explanation": "Mossø ligger ved Skanderborg og Ry, og Gudenåen løber gennem den.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.39",
+      "difficulty": "expert",
+      "question": "Hvad kaldes de lange, smalle dale, som smeltevand under isen skar ud i istiden?",
+      "correct": "Tunneldale",
+      "wrong": ["Dødishuller", "Randmoræner", "Hedesletter"],
+      "explanation": "Mange af Danmarks lange søer, fx Furesø og Silkeborgsøerne, ligger i tunneldale.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.geography.mountains-rivers.expert.40",
+      "difficulty": "expert",
+      "question": "Hvad hedder den største sø i Norge?",
+      "correct": "Mjøsa",
+      "wrong": ["Femunden", "Tyrifjorden", "Røssvatnet"],
+      "explanation": "Mjøsa ligger nord for Oslo. Den er over 100 km lang og omkring 450 meter dyb.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    }
+  ]
+}

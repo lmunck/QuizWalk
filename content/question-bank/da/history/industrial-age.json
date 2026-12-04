@@ -1,0 +1,1251 @@
+{
+  "category": "history",
+  "subcategory": "industrial-age",
+  "lang": "da",
+  "questions": [
+    {
+      "id": "da.history.industrial-age.kids.01",
+      "difficulty": "kids",
+      "question": "Hvem fik i 1876 patent på telefonen?",
+      "correct": "Alexander Graham Bell",
+      "wrong": ["Thomas Edison", "Samuel Morse", "Guglielmo Marconi"],
+      "explanation": "Bell var født i Skotland og boede i USA. Hans første telefon kunne sende stemmer gennem en ledning.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.02",
+      "difficulty": "kids",
+      "question": "Hvilke to brødre fløj i 1903 for første gang i en flyvemaskine med motor?",
+      "correct": "Brødrene Wright",
+      "wrong": ["Brødrene Grimm", "Brødrene Nobel", "Brødrene Mortensen"],
+      "explanation": "Orville og Wilbur Wright fløj i USA. Den første flyvetur varede kun 12 sekunder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.03",
+      "difficulty": "kids",
+      "question": "Hvad ramte det store passagerskib Titanic, så det sank på sin første rejse?",
+      "correct": "Et isbjerg",
+      "wrong": ["En klippe", "Et andet skib", "En sandbanke"],
+      "explanation": "Titanic sank i april i Atlanterhavet på vej fra England til New York. Skibet var fyldt med passagerer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.04",
+      "difficulty": "kids",
+      "question": "Hvilken amerikansk opfinder lavede i 1879 en elpære, der kunne lyse i mange timer?",
+      "correct": "Thomas Edison",
+      "wrong": ["Henry Ford", "Alexander Bell", "Isaac Newton"],
+      "explanation": "Edison prøvede mange materialer til glødetråden. Hans pære gjorde elektrisk lys til noget, almindelige familier kunne få.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.05",
+      "difficulty": "kids",
+      "question": "Hvad fik hjulene på de første lokomotiver til at køre rundt?",
+      "correct": "Damp fra kogende vand",
+      "wrong": ["Elektricitet fra batterier", "Vind i store sejl", "Heste, der trådte på et hjul"],
+      "explanation": "Man fyrede under en kedel, så vandet kogte. Dampen skubbede til stempler, som drejede hjulene.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.06",
+      "difficulty": "kids",
+      "question": "Hvem forbedrede dampmaskinen så meget, at den kunne drive fabrikker?",
+      "correct": "James Watt",
+      "wrong": ["Isaac Newton", "Benjamin Franklin", "Charles Darwin"],
+      "explanation": "Watt fik maskinen til at bruge meget mindre kul. Derfor kunne fabrikker få dampmaskiner overalt, ikke kun ved minerne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.07",
+      "difficulty": "kids",
+      "question": "Hvad blev lavet i de første store fabrikker i England med spinde- og vævemaskiner?",
+      "correct": "Stof til tøj",
+      "wrong": ["Papir til bøger", "Mursten til huse", "Sko af læder"],
+      "explanation": "Maskinerne spandt bomuld til tråd og vævede den til stof. Det gik langt hurtigere end med håndkraft.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.08",
+      "difficulty": "kids",
+      "question": "Hvem lod sin formue gå til priser for forskere, forfattere og fredsarbejdere?",
+      "correct": "Alfred Nobel",
+      "wrong": ["Thomas Edison", "Louis Pasteur", "Carl von Linné"],
+      "explanation": "Nobel var svensk og tjente penge på sine opfindelser. Da han døde i 1896, bestemte hans testamente, at pengene skulle gå til priserne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.09",
+      "difficulty": "kids",
+      "question": "Hvad var særligt ved de store højhjulede cykler fra 1870'erne?",
+      "correct": "Forhjulet var kæmpestort",
+      "wrong": ["De havde tre hjul", "De havde ingen sadel", "De havde en lille motor"],
+      "explanation": "Man trådte pedalerne direkte på det store forhjul. Det var svært at komme op på, og det var farligt at falde af.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.10",
+      "difficulty": "kids",
+      "question": "Hvad hed de store, cigarformede luftskibe opkaldt efter en tysk greve?",
+      "correct": "Zeppelinere",
+      "wrong": ["Varmluftballoner", "Helikoptere", "Rumfærger"],
+      "explanation": "Greve Zeppelins luftskibe var fyldt med gas, der var lettere end luft. De fløj med passagerer, længe før almindelige fly blev store.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.11",
+      "difficulty": "kids",
+      "question": "Hvilken italiener sendte i 1890'erne radiosignaler gennem luften uden ledning?",
+      "correct": "Guglielmo Marconi",
+      "wrong": ["Galileo Galilei", "Leonardo da Vinci", "Enrico Fermi"],
+      "explanation": "Marconi begyndte med korte afstande og nåede til sidst over Atlanterhavet. Radio blev vigtig for skibe, der kunne kalde på hjælp.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.12",
+      "difficulty": "kids",
+      "question": "Hvilket materiale er Eiffeltårnet i Paris bygget af?",
+      "correct": "Jern",
+      "wrong": ["Sten", "Træ", "Beton"],
+      "explanation": "Tårnet er sat sammen af tusindvis af jernstykker, som blev nittet fast til hinanden. Det blev bygget på lidt over to år.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.13",
+      "difficulty": "kids",
+      "question": "I hvilket land begyndte maskinerne og fabrikkerne at tage over i 1700-tallet?",
+      "correct": "Storbritannien",
+      "wrong": ["Frankrig", "Tyskland", "Spanien"],
+      "explanation": "Storbritannien havde masser af kul og jern, mange opfindere og havne til handel. Derfor kom den industrielle revolution først der.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.14",
+      "difficulty": "kids",
+      "question": "Hvad brændte man i dampmaskiner og lokomotiver for at lave damp?",
+      "correct": "Kul",
+      "wrong": ["Sand", "Salt", "Glas"],
+      "explanation": "Kul var det vigtigste brændsel i 1800-tallet. Derfor blev kulminer meget vigtige for industrien.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.15",
+      "difficulty": "kids",
+      "question": "Hvad kaldes de store hjul i siden på de første dampskibe, der skubbede skibet frem?",
+      "correct": "Skovlhjul",
+      "wrong": ["Tandhjul", "Rorhjul", "Møllehjul"],
+      "explanation": "Skovlhjulene slog mod vandet og drev skibet fremad. Senere kom skibsskruer, som sidder under vandet bag på skibet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.16",
+      "difficulty": "kids",
+      "question": "Hvorfor måtte mange børn arbejde på fabrikker i 1800-tallet?",
+      "correct": "Familierne havde brug for pengene",
+      "wrong": [
+        "Loven krævede, at børn arbejdede",
+        "Børn var stærkere end voksne",
+        "Fabrikkerne havde ikke brug for voksne"
+      ],
+      "explanation": "Børn fik mindre i løn end voksne. Senere kom love, der begrænsede børnearbejde og indførte skolegang for alle.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.17",
+      "difficulty": "kids",
+      "question": "Hvorfor flyttede mange fra landet til byerne, da fabrikkerne kom?",
+      "correct": "For at få arbejde på fabrikkerne",
+      "wrong": [
+        "For at få mere jord at dyrke",
+        "For at komme tættere på skoven",
+        "Fordi byerne havde flest heste"
+      ],
+      "explanation": "Maskinerne gjorde landbruget mindre afhængigt af mange hænder. I byerne fandt man arbejde, men boligerne var ofte trange.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.18",
+      "difficulty": "kids",
+      "question": "Hvad gør arbejdere, når de strejker?",
+      "correct": "De lægger arbejdet ned for bedre vilkår",
+      "wrong": [
+        "De arbejder dobbelt så hurtigt",
+        "De bygger en ny fabrik",
+        "De bytter job med chefen"
+      ],
+      "explanation": "Ved en strejke lægger arbejderne værktøjet fra sig, til de får deres krav opfyldt. Det kan for eksempel være højere løn eller kortere arbejdstid.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.19",
+      "difficulty": "kids",
+      "question": "Hvorfor dannede arbejderne fagforeninger i 1800-tallet?",
+      "correct": "For at stå sammen og kræve bedre løn",
+      "wrong": [
+        "For at lære at bruge nye maskiner",
+        "For at finde nye byer at bo i",
+        "For at åbne egne fabrikker i udlandet"
+      ],
+      "explanation": "Alene havde en arbejder ikke meget at skulle have sagt. Sammen kunne de forhandle med fabriksejerne om løn og arbejdstid.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.20",
+      "difficulty": "kids",
+      "question": "Hvad opdagede Louis Pasteur, at man kunne gøre ved mælk for at dræbe bakterier?",
+      "correct": "Varme den op",
+      "wrong": ["Fryse den ned", "Ryste den kraftigt", "Blande den med sand"],
+      "explanation": "Metoden hedder pasteurisering efter ham. Mælken bliver varmet op i en kort tid, så den holder sig frisk længere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.21",
+      "difficulty": "kids",
+      "question": "Hvilke farver havde de første fotografier fra 1800-tallet?",
+      "correct": "Sort og hvid",
+      "wrong": ["Kun rød og grøn", "Alle regnbuens farver", "Kun blå"],
+      "explanation": "Farvefotos kom først meget senere. De tidlige billeder var gråtonede eller brunlige, og man skulle stå helt stille, mens de blev taget.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.22",
+      "difficulty": "kids",
+      "question": "Hvad opfandt brødrene Montgolfier i Frankrig i 1783?",
+      "correct": "Varmluftballonen",
+      "wrong": ["Faldskærmen", "Flyvemaskinen", "Raketten"],
+      "explanation": "Ballonen steg til vejrs, fordi luften indeni var varm. Senere samme år fløj de første mennesker med en ballon.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.23",
+      "difficulty": "kids",
+      "question": "Hvilken dansk videnskabsmand opdagede i 1820, at elektricitet og magnetisme hænger sammen?",
+      "correct": "H.C. Ørsted",
+      "wrong": ["Niels Bohr", "Tycho Brahe", "Ole Rømer"],
+      "explanation": "Ørsted var professor i København. Opdagelsen fik navnet elektromagnetisme og førte til elmotorer og meget andet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.24",
+      "difficulty": "kids",
+      "question": "Hvilken by var endestation for Danmarks første jernbane, der åbnede fra København i 1847?",
+      "correct": "Roskilde",
+      "wrong": ["Hillerød", "Køge", "Helsingør"],
+      "explanation": "Toget var trukket af et damplokomotiv. Banen blev senere forlænget vestpå til Korsør.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.25",
+      "difficulty": "kids",
+      "question": "Hvilken berømt forlystelsespark åbnede Georg Carstensen i København i 1843?",
+      "correct": "Tivoli",
+      "wrong": ["Bakken", "Legoland", "Bonbonland"],
+      "explanation": "Tivoli lå lige uden for de gamle volde. Carstensen ville give københavnerne et sted at more sig med musik, haver og lys.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.26",
+      "difficulty": "kids",
+      "question": "Hvad lavede man på de nye andelsmejerier, som danske bønder ejede sammen?",
+      "correct": "Smør og ost af mælk",
+      "wrong": ["Brød af korn", "Tøj af uld", "Mursten af ler"],
+      "explanation": "Bønderne delte overskuddet mellem sig. Smørret blev bedre, og det gav flere penge til hver gård.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.27",
+      "difficulty": "kids",
+      "question": "Hvad trak de første sporvogne i København fra 1863?",
+      "correct": "Heste",
+      "wrong": ["Elmotorer", "Dampmaskiner", "Hunde"],
+      "explanation": "Sporvognene kørte på skinner i gaden. Det var lettere for hestene at trække en tung vogn på skinner end på brosten.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.28",
+      "difficulty": "kids",
+      "question": "Hvilket land købte meget dansk smør og bacon i slutningen af 1800-tallet?",
+      "correct": "England",
+      "wrong": ["Rusland", "Frankrig", "Spanien"],
+      "explanation": "Dampskibe og jernbaner bragte varerne hurtigt over Nordsøen. Danske landmænd tjente gode penge på handlen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.29",
+      "difficulty": "kids",
+      "question": "Hvad er en brugsforening, som mange landsbyer fik i 1800-tallet?",
+      "correct": "En butik, som kunderne ejer sammen",
+      "wrong": ["En skole for bønder", "En bank for børn", "En sportsklub for byen"],
+      "explanation": "Medlemmerne købte varer ind i fællesskab, så priserne blev lavere. Overskuddet gik tilbage til medlemmerne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.30",
+      "difficulty": "kids",
+      "question": "Hvad blev lettere og hurtigere at lave, efter at symaskinen kom i 1800-tallet?",
+      "correct": "Tøj",
+      "wrong": ["Mursten", "Papir", "Mælk"],
+      "explanation": "Før symaskinen blev alt sys i hånden. Nu kunne fabrikker lave mange ens stykker tøj billigt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.31",
+      "difficulty": "kids",
+      "question": "Hvad lyste gadelygterne med i mange byer, før elektriciteten kom?",
+      "correct": "Gas",
+      "wrong": ["Solceller", "Batterier", "Vindkraft"],
+      "explanation": "Gassen blev lavet af kul på gasværker og sendt gennem rør under gaden. I København kom gaslys i 1850'erne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.32",
+      "difficulty": "kids",
+      "question": "Hvad lyste mange hjem med, før de fik elektricitet?",
+      "correct": "Petroleumslamper",
+      "wrong": ["LED-pærer", "Halogenlamper", "Neonrør"],
+      "explanation": "Petroleumslamper gav et lysere skær end stearinlys. De blev brugt i stuerne langt op i 1900-tallet, især på landet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.33",
+      "difficulty": "kids",
+      "question": "Hvad fik cyklerne på hjulene i slutningen af 1880'erne, så det blev blødere at køre?",
+      "correct": "Luftfyldte dæk",
+      "wrong": ["Fjedre af træ", "Sandfyldte hjul", "Kæder af jern"],
+      "explanation": "Dækkene blev opfundet af skotten John Dunlop, som ville gøre sin søns cykel mere behagelig.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.34",
+      "difficulty": "kids",
+      "question": "Hvad var en verdensudstilling i 1800-tallet?",
+      "correct": "En udstilling af nye opfindelser",
+      "wrong": [
+        "En stor sportskamp mellem lande",
+        "Et marked kun for dyr",
+        "En skole for opfindere"
+      ],
+      "explanation": "Lande viste deres nyeste maskiner og varer frem. Millioner af mennesker kom for at se dem.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.35",
+      "difficulty": "kids",
+      "question": "Hvad hed maskinen med tragten, der spillede musik fra plader?",
+      "correct": "Grammofon",
+      "wrong": ["Radio", "Telefon", "Fjernsyn"],
+      "explanation": "Man lagde en plade på og trak grammofonen op med et håndsving. Så kunne musik spilles hjemme i stuen, uden at musikerne var der.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.36",
+      "difficulty": "kids",
+      "question": "Hvad kunne læger give patienter fra 1840'erne for at fjerne smerten under en operation?",
+      "correct": "Bedøvelse",
+      "wrong": ["Sterile handsker", "Røntgenbilleder", "Kunstige tænder"],
+      "explanation": "Før bedøvelsen skulle patienter holdes fast under operationer, og de blev derfor kun udført, hvis det var nødvendigt. Nu kunne lægerne tage sig bedre tid.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.37",
+      "difficulty": "kids",
+      "question": "Hvad kunne et dampskib gøre i stille vejr, når sejlskibe lå fast?",
+      "correct": "Sejle videre uden vind",
+      "wrong": ["Sejle på land", "Flyve over bølgerne", "Dykke under vandet"],
+      "explanation": "Dampskibe holdt køreplanen, selv når det var vindstille. Derfor tog de over fra sejlskibene på mange ruter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.38",
+      "difficulty": "kids",
+      "question": "Hvorfor byggede man kloakker og vandværker i byerne i 1800-tallet?",
+      "correct": "For at stoppe smitsomme sygdomme",
+      "wrong": [
+        "For at lave flere fabrikker",
+        "For at kunne sejle ind til byen",
+        "For at få vand til at løbe op ad bakke"
+      ],
+      "explanation": "Beskidt vand spredte sygdomme som kolera. Rent vand og kloakker reddede mange menneskeliv.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.39",
+      "difficulty": "kids",
+      "question": "Hvor længe arbejdede mange fabriksarbejdere om dagen i 1800-tallet?",
+      "correct": "12 timer eller mere",
+      "wrong": ["Højst 2 timer", "Kun 4 timer", "Præcis 6 timer"],
+      "explanation": "Arbejdsdagene var lange og hårde, og man arbejdede seks dage om ugen. Det var en vigtig grund til, at arbejderne dannede fagforeninger.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.kids.40",
+      "difficulty": "kids",
+      "question": "Hvad var nyt ved telegrafen i 1800-tallet?",
+      "correct": "Sende beskeder hurtigt langt væk",
+      "wrong": [
+        "Tale med folk på månen",
+        "Sende pakker med posten",
+        "Se billeder af fjerne steder"
+      ],
+      "explanation": "Før telegrafen kunne en besked være flere uger undervejs. Nu kunne nyheder nå frem på få minutter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.01",
+      "difficulty": "mixed",
+      "question": "Hvem opfandt omkring 1764 spindemaskinen ”spinning jenny”, der kunne spinde flere tråde på én gang?",
+      "correct": "James Hargreaves",
+      "wrong": ["James Watt", "Samuel Crompton", "John Kay"],
+      "explanation": "Hargreaves var væver i Lancashire i England. Maskinen hjalp med at gøre tekstilindustrien til den første store maskinindustri.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.02",
+      "difficulty": "mixed",
+      "question": "Hvilken engelsk by blev centrum for bomuldsindustrien i 1800-tallet?",
+      "correct": "Manchester",
+      "wrong": ["Birmingham", "Newcastle", "Bristol"],
+      "explanation": "Byen havde hundredvis af spinderier og væverier. Råbomuld kom fra USA over havnen i Liverpool.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.03",
+      "difficulty": "mixed",
+      "question": "Hvilken engelsk ingeniør og hans søn Robert stod bag lokomotivet Rocket fra 1829?",
+      "correct": "George Stephenson",
+      "wrong": ["James Watt", "Isambard Brunel", "Richard Trevithick"],
+      "explanation": "Rocket vandt en konkurrence om det bedste lokomotiv. Den viste, at damptog kunne køre hurtigt nok til at trække passagerer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.04",
+      "difficulty": "mixed",
+      "question": "Hvem sejlede i 1807 med dampskibet Clermont på Hudsonfloden i USA?",
+      "correct": "Robert Fulton",
+      "wrong": ["Samuel Morse", "Cyrus McCormick", "Henry Ford"],
+      "explanation": "Skibet sejlede mellem New York og Albany. Det blev starten på regelmæssig dampskibsfart med passagerer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.05",
+      "difficulty": "mixed",
+      "question": "Hvad opfandt Alfred Nobel i 1867, som blev brugt til at sprænge tunneler og miner?",
+      "correct": "Dynamit",
+      "wrong": ["Krudt", "Fyrværkeri", "Tændstikker"],
+      "explanation": "Dynamit var langt sikrere at håndtere end ren nitroglycerin. Det blev brugt til at bygge jernbaner, kanaler og veje.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.06",
+      "difficulty": "mixed",
+      "question": "Hvilken franskmand udviklede i 1885 en vaccine mod hundegalskab?",
+      "correct": "Louis Pasteur",
+      "wrong": ["Robert Koch", "Edward Jenner", "Joseph Lister"],
+      "explanation": "Pasteur prøvede vaccinen på en dreng, der var blevet bidt af en gal hund. Drengen overlevede.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.07",
+      "difficulty": "mixed",
+      "question": "Hvilken sygdom beskyttede Edward Jenners vaccine fra 1796 mod?",
+      "correct": "Kopper",
+      "wrong": ["Pest", "Kolera", "Mæslinger"],
+      "explanation": "Jenner brugte smitte fra kokopper til at beskytte mod den langt farligere sygdom. Det blev den første vaccine.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.08",
+      "difficulty": "mixed",
+      "question": "Hvilken franskmand opfandt i 1839 en tidlig fotografimetode, der er opkaldt efter ham?",
+      "correct": "Louis Daguerre",
+      "wrong": ["Gustave Eiffel", "Louis Braille", "Jules Verne"],
+      "explanation": "Daguerreotypien gav et enkelt billede på en blank metalplade. Det tog nogle minutter at tage et billede.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.09",
+      "difficulty": "mixed",
+      "question": "Hvem gjorde med Kodak-kameraet i 1888 fotografering til noget for almindelige mennesker?",
+      "correct": "George Eastman",
+      "wrong": ["Thomas Edison", "Henry Ford", "Alexander Bell"],
+      "explanation": "Kunden sendte kameraet med den fyldte film tilbage til fabrikken. Så fik man det retur med billederne og en ny film.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.10",
+      "difficulty": "mixed",
+      "question": "Hvem byggede omkring 1885 en af de første biler med benzinmotor?",
+      "correct": "Karl Benz",
+      "wrong": ["Rudolf Diesel", "Henry Ford", "Ferdinand Porsche"],
+      "explanation": "Benz' bil havde tre hjul. Hans kone Bertha tog i 1888 på den første lange biltur uden at fortælle ham det.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.11",
+      "difficulty": "mixed",
+      "question": "Hvilken amerikaner indførte i 1913 samlebåndet i sin bilfabrik?",
+      "correct": "Henry Ford",
+      "wrong": ["Thomas Edison", "Andrew Carnegie", "John D. Rockefeller"],
+      "explanation": "Samlebåndet gjorde det hurtigere og billigere at bygge biler, så almindelige familier fik råd til en.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.12",
+      "difficulty": "mixed",
+      "question": "Hvilken franskmand fløj i 1909 som den første over Den Engelske Kanal i en flyvemaskine?",
+      "correct": "Louis Blériot",
+      "wrong": ["Orville Wright", "Charles Lindbergh", "Ferdinand von Zeppelin"],
+      "explanation": "Han fløj fra Calais til Dover på under 40 minutter. Efter turen bredte flyvning sig hurtigt i Europa.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.13",
+      "difficulty": "mixed",
+      "question": "Hvilken amerikaner startede i 1850'erne et firma, der solgte symaskiner over hele verden?",
+      "correct": "Isaac Singer",
+      "wrong": ["Levi Strauss", "Samuel Colt", "Cyrus McCormick"],
+      "explanation": "Singers maskiner kunne købes på afbetaling. Det gjorde dem til noget, almindelige familier kunne få.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.14",
+      "difficulty": "mixed",
+      "question": "Hvad opfandt Thomas Edison i 1877, der kunne optage og afspille lyd?",
+      "correct": "Fonografen",
+      "wrong": ["Telefonen", "Radioen", "Filmkameraet"],
+      "explanation": "Lyden blev ridset ind i en roterende cylinder af stanniol. Edison selv sagde et børnerim ind i den.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.15",
+      "difficulty": "mixed",
+      "question": "Hvilken tysker byggede i 1817 en løbemaskine uden pedaler, en forløber for cyklen?",
+      "correct": "Karl Drais",
+      "wrong": ["Karl Benz", "Gottlieb Daimler", "Wilhelm Röntgen"],
+      "explanation": "Man skubbede sig frem med fødderne mod jorden. Pedaler kom først mange år senere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.16",
+      "difficulty": "mixed",
+      "question": "Hvad hed den store bygning af glas og jern, som husede verdensudstillingen i London i 1851?",
+      "correct": "Crystal Palace",
+      "wrong": ["Tower Bridge", "Royal Albert Hall", "Big Ben"],
+      "explanation": "Bygningen var samlet af færdige dele og stod klar på under et år. Bagefter blev den flyttet til en park i det sydlige London.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.17",
+      "difficulty": "mixed",
+      "question": "Hvilken by åbnede i 1863 verdens første undergrundsbane?",
+      "correct": "London",
+      "wrong": ["Paris", "New York", "Berlin"],
+      "explanation": "I begyndelsen kørte damplokomotiver i tunnelerne, så der var meget røg. Elektriske tog kom først mange år senere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.18",
+      "difficulty": "mixed",
+      "question": "Hvilke to tyskere skrev i 1848 Det Kommunistiske Manifest?",
+      "correct": "Karl Marx og Friedrich Engels",
+      "wrong": [
+        "Karl Marx og Vladimir Lenin",
+        "Engels og Otto von Bismarck",
+        "Hegel og Friedrich Nietzsche"
+      ],
+      "explanation": "Engels arbejdede selv på sin fars bomuldsfabrik i Manchester. Skriftet beskrev, hvordan de to så arbejdernes kår i industrisamfundet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.19",
+      "difficulty": "mixed",
+      "question": "I hvilket år sank skibet Titanic på sin første rejse?",
+      "correct": "1912",
+      "wrong": ["1898", "1905", "1921"],
+      "explanation": "Skibet var på vej fra Southampton i England til New York. Over 1.500 mennesker omkom, bl.a. fordi der var for få redningsbåde.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.20",
+      "difficulty": "mixed",
+      "question": "Til hvilken stor udstilling blev Eiffeltårnet bygget i Paris i 1889?",
+      "correct": "Verdensudstillingen",
+      "wrong": ["De Olympiske Lege", "Dronningens kroning", "En stor kunstauktion"],
+      "explanation": "Året var 100-året for den franske revolution. Tårnet skulle kun stå i 20 år, men det blev for populært til at blive revet ned.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.21",
+      "difficulty": "mixed",
+      "question": "Hvilken tysk ingeniør fik i 1893 patent på en motor, som blev meget brugt i skibe og lastbiler?",
+      "correct": "Rudolf Diesel",
+      "wrong": ["Nikolaus Otto", "Karl Benz", "Gottlieb Daimler"],
+      "explanation": "Den bruger mindre brændsel end andre motorer fra hans tid og blev især vigtig i skibe og lastbiler.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.22",
+      "difficulty": "mixed",
+      "question": "Hvilke to franske brødre holdt i 1895 en berømt filmforevisning for betalende publikum i Paris?",
+      "correct": "Brødrene Lumière",
+      "wrong": ["Brødrene Grimm", "Brødrene Montgolfier", "Brødrene Marx"],
+      "explanation": "De viste korte film om hverdagsscener, for eksempel arbejdere, der gik ud af en fabrik. Det regnes som biografens fødsel.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.23",
+      "difficulty": "mixed",
+      "question": "Hvem opdagede i 1895 røntgenstrålerne, som gjorde det muligt at se knogler i kroppen?",
+      "correct": "Wilhelm Röntgen",
+      "wrong": ["Marie Curie", "Albert Einstein", "Max Planck"],
+      "explanation": "Röntgen tog et billede af sin kones hånd med ring på. Læger begyndte at bruge strålerne næsten med det samme.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.24",
+      "difficulty": "mixed",
+      "question": "Hvilket københavnsk værft byggede i 1912 motorskibet Selandia?",
+      "correct": "Burmeister & Wain",
+      "wrong": ["Helsingør Værft", "Odense Staalskibsværft", "Nakskov Skibsværft"],
+      "explanation": "Virksomheden byggede både skibe og motorer. Selandia gjorde navnet kendt over hele verden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.25",
+      "difficulty": "mixed",
+      "question": "Hvad kaldte Valdemar Poulsen sin opfindelse fra 1898, der kunne optage lyd magnetisk?",
+      "correct": "Telegrafonen",
+      "wrong": ["Fonografen", "Grammofonen", "Telefonen"],
+      "explanation": "Lyden blev optaget på en ståltråd. Princippet blev senere brugt i båndoptagere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.26",
+      "difficulty": "mixed",
+      "question": "Hvilken dansk forretningsmand grundlagde bl.a. Privatbanken, DFDS og Store Nordiske Telegrafselskab?",
+      "correct": "C.F. Tietgen",
+      "wrong": ["H.N. Andersen", "A.P. Møller", "Jacob Holm"],
+      "explanation": "Tietgen var Danmarks mest magtfulde forretningsmand i 1800-tallet. Han hjalp med at bygge skibe, jernbaner og fabrikker.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.27",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes aftalen fra 1899, der sluttede en stor konflikt mellem arbejdere og arbejdsgivere?",
+      "correct": "Septemberforliget",
+      "wrong": ["Kanslergadeforliget", "Hovedaftalen", "Systemskiftet"],
+      "explanation": "Fagforeningerne blev anerkendt som forhandlingspart, og arbejdsgiverne fik ret til at lede arbejdet. Den danske model har sin rod her.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.28",
+      "difficulty": "mixed",
+      "question": "Hvilken dag er arbejderbevægelsens internationale kampdag, som også blev holdt i Danmark i 1890?",
+      "correct": "1. maj",
+      "wrong": ["5. juni", "1. januar", "24. december"],
+      "explanation": "Dagen blev valgt i 1889 af en international kongres. I Danmark blev den fejret med optog og møder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.29",
+      "difficulty": "mixed",
+      "question": "Hvad opfandt den danske præst Rasmus Malling-Hansen i 1860'erne?",
+      "correct": "Skrivekuglen",
+      "wrong": ["Regnemaskinen", "Telefonen", "Kuglepennen"],
+      "explanation": "Skrivekuglen var en af de første skrivemaskiner, som blev solgt. Den tyske filosof Nietzsche brugte en.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.30",
+      "difficulty": "mixed",
+      "question": "Hvad kaldes den danske bevægelse, hvor bønder gik sammen om at eje mejerier og slagterier?",
+      "correct": "Andelsbevægelsen",
+      "wrong": ["Højskolebevægelsen", "Fagbevægelsen", "Missionsbevægelsen"],
+      "explanation": "Hver bonde havde en andel i virksomheden og én stemme, uanset hvor stor hans gård var. Bevægelsen gjorde dansk landbrug stærkt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.31",
+      "difficulty": "mixed",
+      "question": "Hvad besluttede man i 1850'erne om de gamle volde omkring København?",
+      "correct": "De skulle sløjfes, så byen kunne vokse",
+      "wrong": [
+        "De blev udvidet og gjort højere",
+        "De blev til et museum",
+        "De blev flyttet til Amager"
+      ],
+      "explanation": "Byen var blevet trang. På vold og grave kom der nye kvarterer og parker, for eksempel Ørstedsparken og Botanisk Have.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.32",
+      "difficulty": "mixed",
+      "question": "Hvilket område i Tyskland blev centrum for kul- og stålindustri i 1800-tallet?",
+      "correct": "Ruhr-området",
+      "wrong": ["Schwarzwald", "Bayern", "Slesvig-Holsten"],
+      "explanation": "Kul og jern lå tæt på hinanden. Byer som Essen og Dortmund voksede hurtigt, og Krupp byggede sin store fabrik i Essen.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.33",
+      "difficulty": "mixed",
+      "question": "Hvilken skotskfødt amerikansk stålmagnat gav senere en stor del af sin formue til biblioteker?",
+      "correct": "Andrew Carnegie",
+      "wrong": ["John D. Rockefeller", "Henry Ford", "J.P. Morgan"],
+      "explanation": "Carnegie startede som fattig arbejderdreng og blev rig på stål. Han mente, at rige mennesker skulle give penge væk.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.34",
+      "difficulty": "mixed",
+      "question": "Hvilket stof brugte læger i 1846 i Boston til at bedøve en patient under en operation?",
+      "correct": "Æter",
+      "wrong": ["Klorgas", "Ammoniak", "Svovl"],
+      "explanation": "Operationen blev vist offentligt, og patienten mærkede ingen smerter. Nyheden spredte sig hurtigt til hele verden.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.35",
+      "difficulty": "mixed",
+      "question": "Hvilken sygdom ramte København hårdt i sommeren 1853 og dræbte flere tusinde?",
+      "correct": "Kolera",
+      "wrong": ["Pest", "Kopper", "Tyfus"],
+      "explanation": "Epidemien førte til krav om rent vand og bedre afløb. Det var starten på, at byens sundhed blev et fælles ansvar.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.36",
+      "difficulty": "mixed",
+      "question": "Hvilken serbisk-amerikansk opfinder var kendt for sit arbejde med vekselstrøm?",
+      "correct": "Nikola Tesla",
+      "wrong": ["Thomas Edison", "Alexander Bell", "Guglielmo Marconi"],
+      "explanation": "Vekselstrøm kunne sendes over lange afstande. Derfor blev det den måde, strømmen kom ud til hjemmene på.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.37",
+      "difficulty": "mixed",
+      "question": "Hvilken amerikansk by blev centrum for bilindustrien i begyndelsen af 1900-tallet?",
+      "correct": "Detroit",
+      "wrong": ["Boston", "Philadelphia", "Chicago"],
+      "explanation": "Ford åbnede sine fabrikker i og omkring byen. Tusinder af arbejdere flyttede dertil for at få job.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.38",
+      "difficulty": "mixed",
+      "question": "Hvem opfandt i 1850'erne en sikker elevator, som gjorde høje bygninger mere brugbare?",
+      "correct": "Elisha Otis",
+      "wrong": ["Gustave Eiffel", "Isaac Singer", "Henry Bessemer"],
+      "explanation": "Otis viste i 1854, at hans elevator ikke faldt, selv om rebet blev skåret over. Det gjorde skyskrabere mulige.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.39",
+      "difficulty": "mixed",
+      "question": "Hvilket land blev kendt for sikkerhedstændstikker, opfundet i 1840'erne?",
+      "correct": "Sverige",
+      "wrong": ["Norge", "Danmark", "Finland"],
+      "explanation": "Svenskerne lavede tændstikker, der kun kunne tændes mod æsken. De var meget mindre farlige end de ældre typer.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.mixed.40",
+      "difficulty": "mixed",
+      "question": "Hvilken britisk dronning gav navn til tiden fra 1837 til 1901?",
+      "correct": "Victoria",
+      "wrong": ["Elizabeth 1.", "Anne", "Mary 2."],
+      "explanation": "Under hendes regeringstid voksede Storbritannien til verdens største industrination. Tiden kaldes den victorianske tid.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.01",
+      "difficulty": "expert",
+      "question": "Hvem byggede omkring 1712 en dampmaskine, der pumpede vand ud af engelske kulminer?",
+      "correct": "Thomas Newcomen",
+      "wrong": ["James Watt", "Thomas Savery", "Richard Trevithick"],
+      "explanation": "Maskinen brugte meget kul, men var nyttig netop ved kulminerne. Watt forbedrede den over 50 år senere.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.02",
+      "difficulty": "expert",
+      "question": "Hvilken forretningsmand i Birmingham blev James Watts partner og solgte hans dampmaskiner?",
+      "correct": "Matthew Boulton",
+      "wrong": ["Josiah Wedgwood", "Richard Arkwright", "John Wilkinson"],
+      "explanation": "Boulton skaffede pengene og kunderne, og Watt udviklede maskinerne. Deres firma byggede dampmaskiner til hele Europa.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.03",
+      "difficulty": "expert",
+      "question": "Hvilken engelsk fabrikant åbnede i 1771 en vanddrevet spindefabrik ved Cromford?",
+      "correct": "Richard Arkwright",
+      "wrong": ["James Hargreaves", "Samuel Crompton", "Edmund Cartwright"],
+      "explanation": "Fabrikken kørte dag og nat med mange arbejdere, deriblandt børn. Arkwright regnes for fabrikssystemets far.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.04",
+      "difficulty": "expert",
+      "question": "Hvilken franskmand byggede omkring 1804 en væv, der blev styret af hulkort?",
+      "correct": "Joseph-Marie Jacquard",
+      "wrong": ["Louis Daguerre", "Nicolas Appert", "Blaise Pascal"],
+      "explanation": "Hullerne i kortene bestemte mønstret i stoffet. Princippet blev senere brugt i tidlige regnemaskiner.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.05",
+      "difficulty": "expert",
+      "question": "Hvad kaldte man de engelske arbejdere, der i 1811-12 ødelagde væve i protest mod maskinerne?",
+      "correct": "Ludditter",
+      "wrong": ["Chartister", "Suffragetter", "Whigs"],
+      "explanation": "De frygtede at miste deres arbejde til maskinerne. Regeringen sendte soldater imod dem, og ødelæggelse af maskiner blev strafbart.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.06",
+      "difficulty": "expert",
+      "question": "Hvilken fabriksejer indrettede mønsterbyen New Lanark i Skotland med skole og bedre forhold for arbejderne?",
+      "correct": "Robert Owen",
+      "wrong": ["Josiah Wedgwood", "Titus Salt", "Richard Arkwright"],
+      "explanation": "Owen nægtede at lade små børn arbejde og oprettede en skole for dem. Han blev en tidlig fortaler for kooperative samfund.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.07",
+      "difficulty": "expert",
+      "question": "Hvilke to engelske byer forbandt jernbanen, der åbnede i 1830 og kun brugte damplokomotiver?",
+      "correct": "Liverpool og Manchester",
+      "wrong": ["London og Brighton", "London og Birmingham", "Leeds og Bradford"],
+      "explanation": "Banen skulle fragte bomuld fra havnen til fabrikkerne i Manchester. Lokomotivet Rocket kørte på den.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.08",
+      "difficulty": "expert",
+      "question": "Hvilken engelsk ingeniør tegnede både Great Western Railway og dampskibet Great Britain?",
+      "correct": "Isambard Kingdom Brunel",
+      "wrong": ["George Stephenson", "Robert Stephenson", "Thomas Telford"],
+      "explanation": "Great Britain fra 1843 var af jern og drevet af skrue i stedet for skovlhjul. Det var enormt for sin tid.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.09",
+      "difficulty": "expert",
+      "question": "Hvilket kæmpestort jernskib lagde i 1866 det første varige telegrafkabel under Atlanterhavet?",
+      "correct": "Great Eastern",
+      "wrong": ["Great Britain", "Cutty Sark", "Clermont"],
+      "explanation": "Skibet var længe verdens største. Kablet gjorde, at en besked kunne sendes mellem Europa og Amerika på få minutter.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.10",
+      "difficulty": "expert",
+      "question": "Hvilken engelsk kemiker viste omkring 1879 en elpære med glødetråd, næsten samtidig med Edison?",
+      "correct": "Joseph Swan",
+      "wrong": ["Humphry Davy", "Michael Faraday", "William Siemens"],
+      "explanation": "Swan og Edison endte med at danne et fælles firma i England. Derfor blev elpæren hurtigt almindelig der.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.11",
+      "difficulty": "expert",
+      "question": "Hvilken amerikansk industrimand støttede Teslas vekselstrøm mod Edisons jævnstrøm i 1880'erne?",
+      "correct": "George Westinghouse",
+      "wrong": ["Henry Ford", "Andrew Carnegie", "Cornelius Vanderbilt"],
+      "explanation": "Konkurrencen kaldes ”strømmenes krig”. Westinghouse vandt retten til at lyse op under verdensudstillingen i Chicago i 1893.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.12",
+      "difficulty": "expert",
+      "question": "Hvilken tysk ingeniør viste i 1879 et elektrisk lokomotiv på en udstilling i Berlin?",
+      "correct": "Werner von Siemens",
+      "wrong": ["Thomas Edison", "Rudolf Diesel", "Gottlieb Daimler"],
+      "explanation": "Det lille tog trak besøgende rundt på udstillingsområdet. Siemens' firma blev senere en af Europas største elvirksomheder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.13",
+      "difficulty": "expert",
+      "question": "Hvilken canadisk ø modtog i 1901 det første radiosignal, Marconi sendte tværs over Atlanten?",
+      "correct": "Newfoundland",
+      "wrong": ["Prince Edward Island", "Cape Breton", "Vancouver Island"],
+      "explanation": "Signalet var bogstavet S i morsekode, sendt fra Cornwall i England. Marconi brugte en drage til at holde antennen oppe.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.14",
+      "difficulty": "expert",
+      "question": "Hvem tegnede Crystal Palace til verdensudstillingen i London i 1851?",
+      "correct": "Joseph Paxton",
+      "wrong": ["Isambard Brunel", "Charles Barry", "Augustus Pugin"],
+      "explanation": "Paxton var oprindeligt gartner og havde bygget store drivhuse. Samme princip gjorde det muligt at rejse bygningen hurtigt.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.15",
+      "difficulty": "expert",
+      "question": "Hvilken franskmand stod i 1850'erne og 1860'erne for at lave Paris om med brede boulevarder?",
+      "correct": "Georges-Eugène Haussmann",
+      "wrong": ["Gustave Eiffel", "Charles Garnier", "Victor Hugo"],
+      "explanation": "Han lod hele kvarterer rive ned og lagde nye, lige gader. Det gav mere lys og luft, men skubbede mange fattige ud.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.16",
+      "difficulty": "expert",
+      "question": "Hvilken franskmand ledede byggeriet af Suezkanalen?",
+      "correct": "Ferdinand de Lesseps",
+      "wrong": ["Georges-Eugène Haussmann", "Louis Blériot", "Jules Verne"],
+      "explanation": "Lesseps var diplomat og ikke ingeniør. Han forsøgte senere at bygge Panamakanalen, men projektet mislykkedes.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.17",
+      "difficulty": "expert",
+      "question": "Hvilken tysk læge fandt i 1882 bakterien, der giver tuberkulose?",
+      "correct": "Robert Koch",
+      "wrong": ["Louis Pasteur", "Joseph Lister", "Paul Ehrlich"],
+      "explanation": "Opdagelsen viste, at sygdommen smitter. Det gav nye måder at bekæmpe den på. Koch fik Nobelprisen i 1905.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.18",
+      "difficulty": "expert",
+      "question": "Hvilken ungarsk læge viste i 1840'erne, at håndvask kunne redde mange fødende fra børnefeber?",
+      "correct": "Ignaz Semmelweis",
+      "wrong": ["Joseph Lister", "Edward Jenner", "Robert Koch"],
+      "explanation": "Dødeligheden faldt på hans afdeling, da lægerne vaskede hænder i klorvand. Mange kolleger ville dog ikke tro på det.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.19",
+      "difficulty": "expert",
+      "question": "Hvad opfandt amerikaneren Eli Whitney i 1793, som gjorde bomuld lettere at forarbejde?",
+      "correct": "En maskine, der skiller frø fra bomuld",
+      "wrong": [
+        "En maskine, der sår bomuld",
+        "En maskine, der plukker bomuld",
+        "En maskine, der væver bomuld"
+      ],
+      "explanation": "Opfindelsen gjorde bomuldsdyrkning mere indbringende i Sydstaterne. Den øgede desværre også behovet for slavearbejde.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.20",
+      "difficulty": "expert",
+      "question": "Hvilken engelsk ingeniør opfandt i 1850'erne en metode til at lave billigt stål i store mængder?",
+      "correct": "Henry Bessemer",
+      "wrong": ["Henry Cort", "Abraham Darby", "Alfred Krupp"],
+      "explanation": "Billigt stål blev brugt til skinner, skibe og broer. Metoden gjorde stål til industrisamfundets vigtigste materiale.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.21",
+      "difficulty": "expert",
+      "question": "Hvilken brasilianer fløj i 1906 offentligt i Paris i flyvemaskinen 14-bis?",
+      "correct": "Alberto Santos-Dumont",
+      "wrong": ["Louis Blériot", "Henri Farman", "Gabriel Voisin"],
+      "explanation": "Santos-Dumont var også kendt for sine små luftskibe. Flyvningen var en af de første officielle motorflyvninger i Europa.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.22",
+      "difficulty": "expert",
+      "question": "Hvem var den assistent, Alexander Graham Bell kaldte på i sin første telefonsamtale i 1876?",
+      "correct": "Thomas Watson",
+      "wrong": ["Thomas Edison", "Elisha Gray", "Samuel Morse"],
+      "explanation": "Watson sad i et andet rum og hørte Bells stemme i apparatet. Bell bad ham komme ind.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.23",
+      "difficulty": "expert",
+      "question": "Hvad hed den cykeltype fra 1880'erne, hvor to lige store hjul og kædetræk afløste højhjulet?",
+      "correct": "Sikkerhedscyklen",
+      "wrong": ["Løbehjulet", "Velocipeden", "Trehjulscyklen"],
+      "explanation": "Cyklen var lavere og mere stabil end højhjulet. Den gjorde cykling til et almindeligt transportmiddel, også for kvinder.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.24",
+      "difficulty": "expert",
+      "question": "Hvilken franskmand tog omkring 1826 verdens ældste bevarede fotografi, set ud af hans vindue?",
+      "correct": "Nicéphore Niépce",
+      "wrong": ["Louis Daguerre", "William Fox Talbot", "Hippolyte Bayard"],
+      "explanation": "Billedet krævede mange timers belysning. Daguerre arbejdede senere videre med Niépces metode.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.25",
+      "difficulty": "expert",
+      "question": "Hvad hed det skib, der i april 1912 samlede Titanics overlevende op?",
+      "correct": "Carpathia",
+      "wrong": ["Californian", "Olympic", "Lusitania"],
+      "explanation": "Skibet sejlede for fuld fart gennem isfyldt farvand for at nå frem. Det reddede omkring 700 mennesker i redningsbådene.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.26",
+      "difficulty": "expert",
+      "question": "Hvilket dansk rederi lod bygge Selandia, verdens første store havgående motorskib?",
+      "correct": "Østasiatisk Kompagni",
+      "wrong": ["DFDS", "J. Lauritzen", "A.P. Møller"],
+      "explanation": "Rederiet blev grundlagt af H.N. Andersen. Selandia sejlede til Østasien og viste, at motorskibe kunne klare lange rejser.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.27",
+      "difficulty": "expert",
+      "question": "Hvilket sted i Vestjylland åbnede i 1882 Danmarks første andelsmejeri?",
+      "correct": "Hjedding",
+      "wrong": ["Skjern", "Varde", "Holstebro"],
+      "explanation": "Bønderne i sognet gik sammen om at lave smør af alles mælk. Idéen spredtes hurtigt over hele landet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.28",
+      "difficulty": "expert",
+      "question": "Hvilken præst startede i 1866 den første danske brugsforening i Thisted?",
+      "correct": "Hans Christian Sonne",
+      "wrong": ["N.F.S. Grundtvig", "Christen Kold", "Vilhelm Beck"],
+      "explanation": "Sonne ville hjælpe almindelige mennesker med at købe varer billigt. Brugsforeningerne bredte sig til hele landet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.29",
+      "difficulty": "expert",
+      "question": "I hvilken jysk by åbnede det første andelssvineslagteri i 1887?",
+      "correct": "Horsens",
+      "wrong": ["Randers", "Viborg", "Silkeborg"],
+      "explanation": "Bønderne ejede slagteriet sammen. Bacon fra andelsslagterierne blev en vigtig eksportvare til England.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.30",
+      "difficulty": "expert",
+      "question": "Hvilken lille dansk ø brugte Jacob Ellehammer i 1906 til sine første flyveforsøg?",
+      "correct": "Lindholm",
+      "wrong": ["Nyord", "Femø", "Fejø"],
+      "explanation": "Flyet var bundet til en pæl og fløj i en cirkel. Ellehammer havde også bygget en af de første danske motorcykler.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.31",
+      "difficulty": "expert",
+      "question": "Hvilken københavnsk kirke blev i 1894 færdig, efter at C.F. Tietgen havde skaffet pengene?",
+      "correct": "Marmorkirken",
+      "wrong": ["Sankt Petri Kirke", "Holmens Kirke", "Trinitatis Kirke"],
+      "explanation": "Byggeriet havde stået stille i over hundrede år. Kirken hedder egentlig Frederiks Kirke.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.32",
+      "difficulty": "expert",
+      "question": "Hvem byggede i 1891 på Askov en vindmølle, der kunne lave elektricitet?",
+      "correct": "Poul la Cour",
+      "wrong": ["Valdemar Poulsen", "Jacob Ellehammer", "H.C. Ørsted"],
+      "explanation": "La Cour var lærer på Askov Højskole og forsøgte at lave strøm til landsbyerne. Han regnes for pioner inden for vindenergi.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.33",
+      "difficulty": "expert",
+      "question": "I hvilket år blev De Danske Statsbaner, DSB, samlet som statens eget jernbaneselskab?",
+      "correct": "1885",
+      "wrong": ["1862", "1899", "1912"],
+      "explanation": "Statsbanerne i Jylland-Fyn og på Sjælland blev samlet i ét selskab. Før da havde private selskaber ejet mange af banerne.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.34",
+      "difficulty": "expert",
+      "question": "Hvilken jysk jernbanestrækning blev i 1862 Jyllands første?",
+      "correct": "Aarhus–Randers",
+      "wrong": ["Fredericia–Vejle", "Aalborg–Hjørring", "Esbjerg–Varde"],
+      "explanation": "Banen blev bygget af en engelsk entreprenør. Den var med til at gøre Aarhus til et knudepunkt for jernbanerne i Jylland.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.35",
+      "difficulty": "expert",
+      "question": "Hvilken aldersgrænse satte Danmarks første fabriklov fra 1873 for børn i fabrikkerne?",
+      "correct": "Under 10 år måtte ikke arbejde",
+      "wrong": [
+        "Under 7 år måtte ikke arbejde",
+        "Under 12 år måtte ikke arbejde",
+        "Under 14 år måtte ikke arbejde"
+      ],
+      "explanation": "Børn mellem 10 og 14 år fik en kortere arbejdsdag. Loven oprettede også et fabrikstilsyn.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.36",
+      "difficulty": "expert",
+      "question": "Hvilken dansk læge fik i 1903 Nobelprisen for sin lysbehandling af hudsygdommen lupus?",
+      "correct": "Niels Finsen",
+      "wrong": ["Niels Bohr", "August Krogh", "Johannes Fibiger"],
+      "explanation": "Finsen var født på Færøerne. Hans Lysinstitut i København behandlede patienter fra mange lande.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.37",
+      "difficulty": "expert",
+      "question": "Hvilken skole for ingeniører åbnede i København i 1829 med H.C. Ørsted som første leder?",
+      "correct": "Polyteknisk Læreanstalt",
+      "wrong": ["Landbohøjskolen", "Kunstakademiet", "Søkadetakademiet"],
+      "explanation": "Ørsted ville uddanne dygtige folk til den nye tids industri. Skolen er forløber for Danmarks Tekniske Universitet.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.38",
+      "difficulty": "expert",
+      "question": "Hvem grundlagde i 1871 Den Internationale Arbejderforening, en forløber for Socialdemokratiet?",
+      "correct": "Louis Pio",
+      "wrong": ["Thorvald Stauning", "Vilhelm Beck", "Viggo Hørup"],
+      "explanation": "Pio blev arbejdernes første store leder i Danmark. Han endte i fængsel og rejste senere til USA.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.39",
+      "difficulty": "expert",
+      "question": "Hvor i København forbød politiet i maj 1872 et stort arbejdermøde, så det endte i sammenstød?",
+      "correct": "På Nørre Fælled",
+      "wrong": ["På Kongens Nytorv", "På Gammeltorv", "På Christianshavns Torv"],
+      "explanation": "Lederne blev senere dømt til fængsel. Begivenheden kaldes Slaget på Fælleden og ses som arbejderbevægelsens dåb.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    },
+    {
+      "id": "da.history.industrial-age.expert.40",
+      "difficulty": "expert",
+      "question": "Hvilken tysker fløj i 1890'erne i svævefly, han selv havde bygget?",
+      "correct": "Otto Lilienthal",
+      "wrong": ["Ferdinand von Zeppelin", "Nikolaus Otto", "Hugo Junkers"],
+      "explanation": "Lilienthal fløj hundredvis af gange og blev et forbillede for bl.a. brødrene Wright. Han omkom ved et styrt i 1896.",
+      "writtenBy": "claude-sonnet-5-5",
+      "checkedBy": "claude-opus-5-5"
+    }
+  ]
+}

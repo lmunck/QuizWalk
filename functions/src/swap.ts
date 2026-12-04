@@ -9,7 +9,9 @@ import {
   distanceM,
   TOP_UP_BELOW_UNUSED,
   normaliseCategories,
+  langHasCategory,
   placeKeyFor,
+  quizLangOf,
   shuffled,
   subcategoriesFor,
   type BankQuestionDoc,
@@ -17,6 +19,7 @@ import {
   type Difficulty,
   type LatLng,
   type PoolRef,
+  type QuizLang,
   type SwapQuestionResponse,
   type TriviaCategoryId,
 } from '@qualk/shared';
@@ -39,6 +42,7 @@ import { preparePlaces, queueWriter } from './places/local';
 import { PLACE_MAX_DISTANCE_M } from './places/naming';
 import type { OsmFeature } from './places/overpass';
 import { WIKI_DEADLINE_MS } from './places/surroundings';
+import { localisePlaces } from './places/surroundings';
 import { surroundingsFromWikipedia } from './places/wiki';
 import type { Services } from './services';
 
@@ -65,17 +69,23 @@ export function parseSwap(data: unknown) {
 }
 
 /**
- * The nearest documented place to a point, from Wikipedia's GeoSearch. Only documented places
- * get Local questions, so OpenStreetMap, slow as it often is, isn't asked.
+ * The nearest documented place to a point, from Wikipedia's GeoSearch, named in the quiz
+ * language. Only documented places get Local questions, so OpenStreetMap, slow as it often is,
+ * isn't asked.
  */
-async function placeNear(svc: Services, p: LatLng): Promise<OsmFeature | undefined> {
+async function placeNear(
+  svc: Services,
+  p: LatLng,
+  lang: QuizLang,
+): Promise<OsmFeature | undefined> {
   try {
     const env = await within(surroundingsFromWikipedia(svc.wiki, [p]), WIKI_DEADLINE_MS);
-    return (env?.features ?? [])
+    const nearest = (env?.features ?? [])
       .filter((f) => f.wikidata && f.notable)
       .map((f) => ({ f, d: distanceM(f.location, p) }))
       .filter(({ d }) => d <= PLACE_MAX_DISTANCE_M)
       .sort((a, b) => b.f.score - a.f.score || a.d - b.d)[0]?.f;
+    return nearest ? (await localisePlaces(svc.wiki, [nearest], lang))[0] : undefined;
   } catch (err) {
     logger.warn('Wikipedia GeoSearch failed', { err: String(err) });
     return undefined;
@@ -91,10 +101,11 @@ async function placeProposal(
   feature: OsmFeature,
   difficulty: Difficulty,
   exclude: Set<string>,
+  lang: QuizLang,
 ): Promise<BankQuestion | undefined> {
-  const infos = await preparePlaces(svc, [feature]);
-  await queueWriter(svc, [feature], infos);
-  const key = placeKeyFor(feature.wikidata as string);
+  const infos = await preparePlaces(svc, [feature], lang);
+  await queueWriter(svc, [feature], infos, lang);
+  const key = placeKeyFor(feature.wikidata as string, lang);
   return (await placeQuestionsFor(svc.db, key, difficulty, exclude, svc.rng))[0];
 }
 
@@ -136,30 +147,41 @@ export async function swapQuestion(
   const difficulty: Difficulty = DIFFICULTIES.includes(walk.difficulty)
     ? walk.difficulty
     : (current?.difficulty ?? 'mixed');
+  // Proposals are in the walk's quiz language; a current question in another one only says
+  // which category to look in.
+  const lang = quizLangOf(walk);
+  const sameLang = quizLangOf(current) === lang;
 
   // A Local stop: another question about the same place.
-  if (current?.kind === 'place' && current.placeKey) {
+  if (current?.kind === 'place' && current.placeKey && sameLang) {
     const q = (await placeQuestionsFor(db, current.placeKey, difficulty, exclude, svc.rng))[0];
     if (q) return { proposal: toProposal(q, svc.rng, stop?.get('placeName') as string) };
   }
 
   // G2: a new stop next to a documented place gets a Local question.
   if (!stop && req.location) {
-    const feature = await placeNear(svc, req.location);
+    const feature = await placeNear(svc, req.location, lang);
     if (feature) {
-      const q = await placeProposal(svc, feature, difficulty, exclude);
+      const q = await placeProposal(svc, feature, difficulty, exclude, lang);
       if (q) return { proposal: toProposal(q, svc.rng, feature.name) };
     }
   }
 
   // Trivia: another subcategory of the current question's category first, then the walk's.
   const pools: PoolRef[] = [];
-  if (current?.kind === 'trivia') {
+  if (current?.kind === 'trivia' && langHasCategory(lang, current.category)) {
     const cat = current.category as TriviaCategoryId;
     const subs = shuffled(subcategoriesFor(cat, difficulty), svc.rng).sort(
       (a, b) => Number(a.id === current.subcategory) - Number(b.id === current.subcategory),
     );
-    for (const s of subs) pools.push({ category: cat, subcategory: s.id, difficulty });
+    for (const s of subs) {
+      pools.push({
+        category: cat,
+        subcategory: s.id,
+        difficulty,
+        ...(lang === 'en' ? {} : { lang }),
+      });
+    }
   }
   for (const pool of pools.slice(0, 3)) {
     const res = await pickFromPool(db, pool, 1, exclude, svc.rng, avoid);
@@ -170,7 +192,7 @@ export async function swapQuestion(
     }
   }
   const categories: CategoryId[] = normaliseCategories(walk.categories);
-  const trivia = await pickTrivia(svc, categories, difficulty, 1, exclude, avoid);
+  const trivia = await pickTrivia(svc, categories, difficulty, 1, exclude, avoid, lang);
   await requestTopUps(svc, trivia.low);
   const q = trivia.picked[0];
   return { proposal: q ? toProposal(q, svc.rng) : null };
