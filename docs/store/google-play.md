@@ -422,7 +422,13 @@ key's SHA-256. Which certificate a phone reports isn't settled, so all of them a
   checked on Google's side.
 - **`assetlinks.json`** (2026-12-05): the three new SHA-256s, beside the upload key's, deployed
   to `qualk.dk` and `qualk-a173e.web.app`.
-- **Still to do:** the Google Maps key's Android restriction needs the new SHA-1s (Google Cloud
-  console → APIs & Services → Credentials → the Android Maps key), or maps are blank in the copy
-  installed from Play. App Check's Play Integrity provider, when it is turned on, uses the
-  SHA-256s already in Firebase.
+- **The Android API key** (2026-12-05): the three new SHA-1s were added to its Android
+  restriction for `com.lmunck.qualk`, beside the upload key's. It is "Android key (auto created by
+  Firebase)" in Google Cloud → APIs & Services → Credentials, and it serves both the maps (*Maps
+  SDK for Android* is among its 26 APIs) and the app's Firebase calls. Without the new SHA-1s,
+  the copy installed from Play would have been refused on both. Saving showed a "Potential
+  breakage due to active usage" warning for Geocoding, Places, Static Maps, Pub/Sub and IAM.
+  None of them is in the key's API list, before or after, so it was confirmed with `UPDATE` and
+  the API list left as it was.
+- App Check's Play Integrity provider, when it is turned on, uses the SHA-256s already in
+  Firebase.
