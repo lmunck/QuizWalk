@@ -22,6 +22,30 @@
           }
         },
         {
+          "client_id": "367806254489-c3nnp8l48keikv42ven3jte2a3e8df15.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.lmunck.qualk",
+            "certificate_hash": "bfad4a16525f6c9112e960a4f5c452f8e3c402a5"
+          }
+        },
+        {
+          "client_id": "367806254489-jqg5cdriloa7u5936t73br6347kg7ebv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.lmunck.qualk",
+            "certificate_hash": "d2d5a8fd923cf9bfca446409aef66d167d9c5801"
+          }
+        },
+        {
+          "client_id": "367806254489-qcl70nicrfo4bv40s7qrviedcd8ffdfl.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.lmunck.qualk",
+            "certificate_hash": "7e7744c18c6046afdef72a9fa1175d5a5dd19d4c"
+          }
+        },
+        {
           "client_id": "367806254489-kg9m5ngcsk0joij9deblg1rjpjc02kgl.apps.googleusercontent.com",
           "client_type": 3
         }
