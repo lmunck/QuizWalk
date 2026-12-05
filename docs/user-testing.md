@@ -92,7 +92,8 @@ from here once you say yes; **You** marks steps that need your consoles.
 problems in C4: a pin wouldn't drag right after *Generate for me*, and the finger hid the pin while
 dragging. It also asked for Danish questions. All three came in the 1 December builds. On
 2 December you reported the Android build "works perfectly", including pin dragging and a Danish
-walk.
+walk. On 5 December the copy installed from Play's internal test (1.0.0, versionCode 2) loaded
+its maps and signed in with Google (`store/google-play.md` §6).
 
 Anonymous, Apple and Google sign-in were already enabled in the project's Authentication
 settings. A smoke test against the live project passed: anonymous sign-in, join-code lookup,
