@@ -95,10 +95,10 @@ GOOD TO KNOW
 • Something wrong with a question? Report it from the answer screen.
 • No ads, no analytics, no tracking.
 • Delete your data, or your account, in Settings at any time.
-• QuizWalk is in English.
+• The app is in English. Walks can have English or Danish questions.
 ```
 
-Length: 2,242 characters.
+Length: 2,285 characters.
 
 ### Keywords (100 max)
 

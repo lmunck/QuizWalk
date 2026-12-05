@@ -9,7 +9,7 @@ Where this plan and the spec disagree, the spec wins and this plan should be fix
 ## Where things stand
 
 Updated 2026-11-28, after the M2 wrap-up, M3, the M4 backend, the M4 screens, M5's privacy
-work and the M4/M5 final pass. Delivery notes: [`m1-delivery.md`](m1-delivery.md), [`m2-m3-delivery.md`](m2-m3-delivery.md),
+work and the M4/M5 final pass. The last four rows, and the Maps key, were updated on 2026-12-05. Delivery notes: [`m1-delivery.md`](m1-delivery.md), [`m2-m3-delivery.md`](m2-m3-delivery.md),
 [`m4-backend-delivery.md`](m4-backend-delivery.md), [`m4-app-delivery.md`](m4-app-delivery.md),
 [`m5-privacy-delivery.md`](m5-privacy-delivery.md), [`m5-release-delivery.md`](m5-release-delivery.md); how to test: [`user-testing.md`](user-testing.md).
 
@@ -22,7 +22,7 @@ work and the M4/M5 final pass. Delivery notes: [`m1-delivery.md`](m1-delivery.md
 | Privacy (M5·1, 2026-11-28) | `qualk.dk/privacy` live; S1 *Delete my data* (players) and *Delete account and all data* (creators); 30-day retention with join-code release. App Check on Firestore stays in monitor mode until Play Integrity exists; the steps to enforce are in [`m5-privacy-delivery.md`](m5-privacy-delivery.md) |
 | App | Every M1 screen (G1, C1–C6, C9, S1, P0–P6, G2, G6), all of M2 (C7, C8, share cards, duplicate and delete, push tokens and notification taps) and M3's pocket mode and *Directions*. Verified end to end on the iOS simulator against the emulators, including a simulated walk with the app in the background |
 | Native build | All native modules in one build, including M2/M3 needs (task manager, notifications, background-location config). New app icon and splash; an Android notification icon from M3. `preview` builds with pocket mode started 2026-11-27 (links in `m2-m3-delivery.md`) |
-| Firebase app registrations, Maps key, App Check, EAS builds with the real config | Done on 2026-11-26, except the Google Maps key for Android (yours, `user-testing.md` part 2) |
+| Firebase app registrations, Maps key, App Check, EAS builds with the real config | Done on 2026-11-26. The Google Maps key for Android is in EAS for every build profile (checked 2026-12-04) |
 | Pocket mode (A7, M3·1–3) | Built on "When In Use" for both platforms, one switch per platform for the alternative (`app/src/location/tuning.ts`). Settled from expo-location 58's code and the iOS simulator; the walk with a phone in a pocket is yours |
 | Battery (M3·4) | Knobs in place with defaults from spec §9; measuring on phones is yours |
 | M2 account steps | FCM V1 key for Android pushes, the Play closed test, the three-phone check: yours, in `m2-m3-delivery.md` |
@@ -30,7 +30,10 @@ work and the M4/M5 final pass. Delivery notes: [`m1-delivery.md`](m1-delivery.md
 | M4 app (2026-11-28) | C2's choice and map screen (Refresh, the spacing check, zoom, turn and north-up buttons, the default number of questions), C3 with leaving, failure and *Play it myself*, Home's "Generating…", C4's *New route* and routed distance, C5's *Swap*, G2's *Suggest a question*, P4's *Report question*. Run end to end on the iOS simulator against the emulators with real ORS and Gemini: [`m4-app-delivery.md`](m4-app-delivery.md). Left: the map screen on real phones, Android (reroute on save came with the final pass) |
 | Store paperwork (M5·4, 2026-11-28) | App Store and Play listings, privacy label and Data safety answers, review notes, screenshot plan and the release checklist in [`store/`](store/checklist.md). Nothing submitted; of the six places where code and spec differed, four were fixed in the final pass and two (the store name, P1's pocket line) are yours |
 | M4/M5 final pass (2026-11-28) | OSM attribution in C2, C4 and Settings; C4 reroutes once the pins settle, with *Off path* / *on water*; `review-bank.ts list-reports`, `close-reports`, `remove-walk` and a logged line for every report; the editor's location in the privacy page; store docs without **[M4]** markers; accessibility pass (M5·3) with P3, P4, C2 and S1 fixed at the largest text size; eight captioned iPhone screenshots. `reroute`, `onQuestionReported` and the privacy page deployed; no EAS build needed: [`m5-release-delivery.md`](m5-release-delivery.md). Left: the report email alert, the C2 and Android screenshots, reroute on a real phone |
-| Google Play Console account and app | Still open (spec §18) |
+| Phones (2026-11-29 to 2026-12-05) | A walk on the iPhone and one on the Android phone worked as expected (your report). The first iPhone round found two pin problems and asked for Danish questions, all fixed in the 1 December builds: [`user-testing.md`](user-testing.md) part 2 |
+| Danish questions (2026-12-01) | Live: 2,831 Danish questions next to 10,531 English, a *Questions in* choice on C2, screens stay English. Four Danish subcategories have no questions yet: [`languages-design.md`](languages-design.md) |
+| Google Play Console account and app | App created on 2026-12-04 and 10 of 11 set-up tasks done. The 1.0.0 Android bundle (versionCode 2) is built, not uploaded. Left: Internal testing, the listing's images and screenshots, then the 14-day closed test: [`store/checklist.md`](store/checklist.md) |
+| Store paperwork, since 2026-11-28 | Each checklist step now says where it stands. One new code issue: Apple Maps' "Legal" link is covered by the sheets (checklist row 7). The iPhone release build and App Store Connect are not started |
 
 ## How the work is ordered
 

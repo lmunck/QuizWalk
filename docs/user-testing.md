@@ -76,16 +76,23 @@ The app switches from the emulators to the real project as soon as both Firebase
 are in `app/` (see `app/app.config.ts`). The steps, in order. **I** marks steps I can run for you
 from here once you say yes; **You** marks steps that need your consoles.
 
-**Status on 2026-11-26**
+**Status, updated 2026-12-05**
 
 | Step | Status |
 |---|---|
 | A. Register the apps | Done. Both config files are committed. |
 | B. Android SHA-1 | Done on 2026-11-27: the EAS keystore's SHA-1 is on the Firebase Android app, which created the Android sign-in client; both config files refreshed. No new build needed for Google sign-in |
-| C. Maps key for Android | Waiting for you |
+| C. Maps key for Android | Done: the key is in EAS for `development`, `preview` and `production` builds (checked 2026-12-04). The app installed from Play also needs Play's signing SHA-1 added to the key's Android restriction, or its maps are blank (`store/google-play.md` §6) |
 | D. Deploy | Done: rules, indexes and all nine functions, plus a cleanup policy for old function images |
 | E. App Check | Decided: enforcement off for the test period, deployed |
 | F. Builds | Latest: `preview` builds with Danish questions (*Questions in* on C2) and pins that drag without a tap first, made 2026-12-01 from `f4c3ba7`: [iPhone](https://expo.dev/accounts/lmunck/projects/qualk/builds/212f4905-8045-4cec-b112-3c9dd7c5b143) and [Android](https://expo.dev/accounts/lmunck/projects/qualk/builds/0e6b88e0-3fa9-4c6b-873c-70aa36c99d79). Before them, `preview` builds with phone-side naming, Wikidata fact questions and the warm-up call, made 2026-11-30: [iPhone](https://expo.dev/accounts/lmunck/projects/qualk/builds/28ef629f-9ce0-4895-9b26-8551f5eea44e) and [Android](https://expo.dev/accounts/lmunck/projects/qualk/builds/93e8f1bd-f6f9-4af0-a17c-ab5ea96ef8eb). Before them, `preview` builds with pocket mode and *Directions* (M3), started 2026-11-27: [Android](https://expo.dev/accounts/lmunck/projects/qualk/builds/b1c74371-eb31-4e72-b422-63e51c3ab631) and [iPhone](https://expo.dev/accounts/lmunck/projects/qualk/builds/d51266f8-56f9-4033-94a1-9e490a459ae0). Before them, both with the share cards: [Android](https://expo.dev/accounts/lmunck/projects/qualk/builds/882f7185-a4cf-4d74-aa69-b55f54b50fd3) (2026-11-27, with the fix for the launch crash below) and [iPhone](https://expo.dev/accounts/lmunck/projects/qualk/builds/622c962b-b8db-4f0b-a37d-03f47e77ec39) (commit `e96705c`). The Android build from 26 Nov closed at launch: AGP 9's R8 removed the constructor of WorkManager's database, which Room creates by reflection; the keep rules are in `app/app.config.ts`. Android needed Kotlin 2.4.0 for Firebase Auth 25; the iPhone needed your one interactive build, which also set up the Apple push key. The `development` builds from M0 predate Firebase and need building again |
+
+**Your phone tests.** A walk on the iPhone and one on the Android phone both worked as expected
+(your report, 2026-12-05). The first round, on the iPhone around 29 November, found two pin
+problems in C4: a pin wouldn't drag right after *Generate for me*, and the finger hid the pin while
+dragging. It also asked for Danish questions. All three came in the 1 December builds. On
+2 December you reported the Android build "works perfectly", including pin dragging and a Danish
+walk.
 
 Anonymous, Apple and Google sign-in were already enabled in the project's Authentication
 settings. A smoke test against the live project passed: anonymous sign-in, join-code lookup,
@@ -254,7 +261,7 @@ wrongly, battery use over the walk, and anything the tester asked about.
 | Limit | Why | When |
 |---|---|---|
 | Builds from before 27 Nov keep the screen on while walking; no buzz in a pocket | Pocket mode came in M3 (spec §9) | Builds from 27 Nov |
-| Pocket mode is checked on the simulator only | Needs a walk with real phones in pockets: `m2-m3-delivery.md`, "What you need to do" | Your field test |
+| Pocket mode was first checked on the simulator only | Since then you have walked with both phones, and everything worked as expected (your report, 2026-12-05) | Done |
 | Pocket mode needs notifications allowed; without them the screen stays on and P3 says "Keep QuizWalk open" | A phone in a pocket can only buzz through a notification | — |
 | Routes are straight lines between pins, "as the crow flies" | Walking routes need the OpenRouteService key | M4 |
 | No AI-generated walks | M4 | M4 |

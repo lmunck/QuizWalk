@@ -27,10 +27,12 @@ Play Console → **Home** → **Create app**.
 | Field | Value | Why |
 |---|---|---|
 | App name | **QuizWalk** | Spec §1. Play names need not be unique, so the fallback is unlikely to be needed. Use the same name as the App Store in the end |
+| Package name | `com.lmunck.qualk` | The Android package in `app/app.config.ts`. The form asks for it since 2026; *Check availability* said "Package name available" on 2026-12-04 |
 | Default language | English (United Kingdom) – en-GB | See "Spelling" |
 | App or game | **Game** | It is a quiz game; matches the App Store's Games category |
 | Free or paid | **Free** | No purchases in v1. Free cannot later become paid |
-| Declarations | Tick the Developer Programme Policies and US export laws boxes | Required to create the app |
+| Automatic protection | Leave on | Shown under *Free*. Play adds an installer check to the copies it delivers; EAS preview APKs are not touched |
+| Declarations | Tick all three: Developer Programme Policies, Play app signing Terms of Service, US export laws | Required to create the app. Play app signing is what makes the SHA-1 and SHA-256 in §6 |
 
 ## 2. Main store listing
 
@@ -85,19 +87,24 @@ GOOD TO KNOW
 • Something wrong with a question? Report it from the answer screen.
 • No ads, no analytics, no tracking.
 • Delete your data, or your account, in Settings at any time.
-• QuizWalk is in English.
+• The app is in English. Walks can have English or Danish questions.
 ```
 
 It differs from the App Store text in two places: Google sign-in only (Android shows no Apple
 button, `sign-in.tsx`), and one line about the foreground-service notification, which Android
-users see and iPhone users do not. Length: 2,353 characters.
+users see and iPhone users do not. Length: 2,396 characters.
+
+**Saved as a draft 2026-12-04** in the default listing, English (United Kingdom): the name and
+both descriptions exactly as above. The last line used to read "QuizWalk is in English." It
+changed when walks got Danish questions (`languages-design.md`). The icon, feature graphic and
+phone screenshots are still to be uploaded by hand. The built-in browser can't upload files.
 
 ### Graphics
 
 | Asset | Requirement | Source |
 |---|---|---|
-| App icon | 512 × 512 PNG, 32-bit, up to 1 MB | `cd design/icon && rsvg-convert -w 512 -h 512 icon.svg -o play-icon.png` (as `render.sh` does at 1024). Play adds the rounded mask itself |
-| Feature graphic | 1024 × 500 JPEG or 24-bit PNG (no transparency). Required | To make: the icon and "Turn any walk into a quiz" on the background colour `#F4F6F1`, accent `#1F6F4A`. No device frames, no "free" or ranking claims |
+| App icon | 512 × 512 PNG, 32-bit, up to 1 MB | [`play/play-icon.png`](play/play-icon.png), made with `rsvg-convert -w 512 -h 512 design/icon/icon.svg -o docs/store/play/play-icon.png`. Play adds the rounded mask itself |
+| Feature graphic | 1024 × 500 JPEG or 24-bit PNG (no transparency). Required | [`play/feature-graphic.png`](play/feature-graphic.png): the icon, "QuizWalk" and "Turn any walk into a quiz" on `#F4F6F1`, accent `#1F6F4A`. No device frames, no "free" or ranking claims. Made with `scripts/feature-graphic.swift` (see its header) |
 | Phone screenshots | 2 to 8, see [`screenshots.md`](screenshots.md) | Taken on the Android phone |
 | Tablet screenshots | None | Optional; QuizWalk is a phone app |
 | Video | None for 1.0 | |
@@ -129,11 +136,16 @@ there.
 
 **No, my app does not contain ads.** Spec §13.
 
-### App access
+### Sign-in details (was App access)
 
-**All or some functionality is restricted.** Players need nothing, but making a walk needs a
+**Yes, part of the app is restricted.** Players need nothing, but making a walk needs a
 Google sign-in. Paste the text from [`review-notes.md`](review-notes.md) §2.1 and the review
 Google account's details (checklist step 6).
+
+**Saved 2026-12-04** as "Creating walks", with the full-access box ticked. The owner typed the
+review account's email and password; they are not in the repo. The instructions are the
+closed-test version in [`review-notes.md`](review-notes.md) §2.1, with no demo code yet. Put
+the demo code in before the production review.
 
 ### Content rating (IARC questionnaire)
 
@@ -154,9 +166,19 @@ worded "Games" or ask about "All other app types"; QuizWalk is a game). Then:
 | Users can buy digital goods | No | |
 | Web browser or search engine | No | |
 | Mainly news or education | No | It is a game |
+| (after "users interact") Users can block users or user-generated content | No | Players cannot block anyone. Blocking a question is ours (`review-bank.ts`) |
+| (after "users interact") Users can report users or user-generated content | **Yes** | *Report question* on the answer screen, for bank and creator-written questions |
+| (after "users interact") Chat moderation | No | There is no chat |
+| (after "users interact") Interactions can be limited to invited friends only | **Yes** | A walk is joined only with the creator's code or link |
+| Alcohol: how often | **Rarely** | |
+| Nazi symbols, Korea national identity, terrorism, realistic crime | No | |
 
 Expect Play to show "Users interact" and "Shares location" on the listing. Those are accurate.
 Accept the ratings it computes for each region; the alcohol references may lift them a step.
+
+**Submitted 2026-12-04** with the answers above. Ratings: PEGI 3, USK all ages, ESRB Everyone
+(alcohol reference), ACB General, ClassInd all ages, IARC 3+; higher where alcohol counts more:
+GRAC 15+, DGSC PG 15, IGRS 13+, Gmedia 18.
 
 ### Target audience and content
 
@@ -165,6 +187,10 @@ Accept the ratings it computes for each region; the alcohol references may lift 
 | Target age groups | **16–17** and **18 and over** | Spec §13: not aimed at children. The adult who makes a walk or holds the team's phone is the user it is designed for; children play as part of a team on an adult's phone. 16 is the highest age at which GDPR lets a young person consent alone in any EU country, so no one in the target groups needs a parent's consent. Ticking anything under 13 would bring in Play's Families policy |
 | Could the store listing unintentionally appeal to children? | **No** | The screenshots show adults' walks in a city, with no cartoon characters. *Kids* is a question difficulty that an adult picks for a walk they run for children |
 | Appeals to children (if Play asks again) | Explain: "QuizWalk is used by adults to run quiz walks for friends, families and classes. Children may join a team on an adult's phone but do not hold accounts." | Same reason |
+
+**Saved 2026-12-04.** With no age group under 13, Play asked only for the age groups. It skipped
+its App details, Ads and Store presence steps, so the two questions about appealing to children
+were never shown.
 
 ### News apps, government apps, financial features, health
 
@@ -264,6 +290,10 @@ ephemerally?" are **Not shared** and **No**.
 The preview Play shows at the end should read: "No data shared with third parties", "Data is
 encrypted in transit", "You can request that data be deleted", and the types above.
 
+**Saved 2026-12-04** with the answers above. The preview matched: no data shared, data encrypted
+in transit, *Delete app account* and *Manage app data* both linking to `https://qualk.dk/privacy`,
+and the seven types.
+
 ## 5. Location permissions and the foreground service
 
 ### What the app declares
@@ -277,6 +307,15 @@ From `app/app.config.ts` and expo-location 58.0.22's config plugin:
 | `FOREGROUND_SERVICE`, `FOREGROUND_SERVICE_LOCATION` | Yes | Pocket mode's foreground service (`isAndroidForegroundServiceEnabled: true`) |
 | `POST_NOTIFICATIONS` | Yes | The arrival buzz, pushes, and the service's notification |
 | `CAMERA`, `RECORD_AUDIO` | Blocked | `blockedPermissions`; no in-app scanner (spec §16) |
+
+**Checked 2026-12-05** in the first production bundle (1.0.0, versionCode 2, target SDK 36),
+read from its manifest before upload. There is no `ACCESS_BACKGROUND_LOCATION` and no `AD_ID`,
+and both location services have `foregroundServiceType` `location`. The libraries also add
+ordinary permissions that need no declaration: network and Wi-Fi state, vibrate, wake lock,
+receive boot completed, biometric, Firebase messaging, the install referrer, and launcher badges.
+Expo's template adds three permissions the app doesn't use: `SYSTEM_ALERT_WINDOW` and read and
+write external storage (up to Android 12). They need no declaration either, but they can go into
+`blockedPermissions` before a later build.
 
 ### Background location declaration: not needed
 

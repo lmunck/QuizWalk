@@ -4,7 +4,11 @@
 
 Your steps, in order. The texts to paste are in [`app-store.md`](app-store.md),
 [`google-play.md`](google-play.md), [`review-notes.md`](review-notes.md) and
-[`screenshots.md`](screenshots.md). Nothing has been uploaded or submitted.
+[`screenshots.md`](screenshots.md).
+
+**Status on 2026-12-05.** Each step below ends with where it stands. Done: 2, 4, 5, 6 and 9, and
+the Android half of 8. Under way: 1, 3, 12 and 15. Nothing has been uploaded to either store or
+sent for review. "Not confirmed" means no session has recorded it either way.
 
 ## The steps
 
@@ -12,38 +16,61 @@ Your steps, in order. The texts to paste are in [`app-store.md`](app-store.md),
    personal account can apply for production, and the clock runs only once they have opted in.
    Create the app as a **Game** ([`google-play.md`](google-play.md) §1), then follow
    `m2-m3-delivery.md` "What you need to do" step 7.
+   *Under way.* The app was created on 2026-12-04 (`com.lmunck.qualk`), and 10 of the Play
+   Console's 11 set-up tasks are done. The order from here: the bundle goes to **Internal
+   testing** first, you install it from Play, the Android screenshots come from that copy, and
+   the closed test opens once the store listing has its images (§2 of
+   [`google-play.md`](google-play.md)). The 14 days have not started.
 2. **Merge `final-pass` into `m2-m5`** (and `m2-m5` into `main` when you are ready). It holds
    the last app pieces the texts describe: the OpenStreetMap attribution, reroute on save in C4,
    the report tools and the accessibility fixes. The M4 screens, *Report question* included,
    were already on `m2-m5`. v1.0 ships with all of them (decision 14 below), so every text is
    pasted whole.
    Then **set up the report email** ([`review-notes.md`](review-notes.md) §5, 5 minutes).
+   *Merges done:* `final-pass` and `m2-m5` are on `main` (#13, #14), and so are the Danish
+   questions and the pin fixes (#15, 2026-12-02). The report email: not confirmed.
 3. **Finish the M5 account steps** in `m5-privacy-delivery.md` "What you need to do": the
    `privacy@qualk.dk` forward (the stores show it publicly), the nulkommafire.com line, and the
    Apple key for token revocation. Also the Google Maps Android key (spec §18), or Android shows
    a placeholder instead of maps.
+   *Partly done:* `privacy@qualk.dk` receives mail (2026-12-04), and the Maps key is in EAS for
+   every build profile. The nulkommafire.com line and the Apple key: not confirmed.
 4. **Deploy the backend from `m2-m5`** (functions, rules, indexes) and import the seed bank
    (`m4-backend-delivery.md` "What's left"). Store builds talk to the live project.
+   *Done:* everything is deployed to `qualk-a173e`, last on 2026-12-01, with 10,531 English and
+   2,831 Danish questions in the bank.
 5. **Do the pocket-mode walk on both phones** (`m2-m3-delivery.md` step 3). The store texts
    promise "When In Use" only. If a phone forces one of spec §9's fallbacks, the Play
    declarations and review notes change, so know before submitting.
+   *Done:* a walk on each phone worked as expected (your report, 2026-12-05;
+   [`user-testing.md`](../user-testing.md) part 2).
 6. **Create a Google account for reviewers**, used only for this. Turn off 2-step verification,
    add a recovery address you read, and sign in to it once in a browser. Its details go into the
    two sign-in forms ([`review-notes.md`](review-notes.md) §1, §2.1), never into the repo.
+   *Done for Play:* you typed the account into Play's Sign-in details on 2026-12-04. Apple's form
+   comes with step 14.
 7. **Reserve the name.** App Store Connect → the app → **App Information** → Name "QuizWalk".
    If it is taken, choose as in [`app-store.md`](app-store.md) §1 (decision below).
+   *Not confirmed.* Play already shows "QuizWalk"; Play names need not be unique.
 8. **Production builds** (EAS `production` profile) for both platforms. Send the iPhone one to
    TestFlight and the Android `.aab` to the closed test.
+   *Android done:* 1.0.0 (versionCode 2), built and downloaded on 2026-12-05 to
+   `docs/store/play/` (ignored by git), not uploaded yet. *iPhone:* not started.
 9. **Check the Android bundle's permissions.** Play Console → **Test and release → App bundle
    explorer** → the build → **Permissions**. Expect fine and coarse location, the location
    foreground service, notifications, internet and a few ordinary ones (network state, vibrate,
    wake lock). If `ACCESS_BACKGROUND_LOCATION` or `AD_ID` appears, add it to
    `blockedPermissions` and build again ([`google-play.md`](google-play.md) §5).
+   *Done before upload:* read from the bundle's manifest on 2026-12-05, with no
+   `ACCESS_BACKGROUND_LOCATION` and no `AD_ID` ([`google-play.md`](google-play.md) §5).
 10. **Add the Play signing key** where it is needed: SHA-1 into Firebase (Google sign-in), SHA-256
     into App Check and `hosting/.well-known/assetlinks.json` ([`google-play.md`](google-play.md) §6).
 11. **Record the pocket-mode video** on the Android phone, and the same on the iPhone if you like
     ([`google-play.md`](google-play.md) §5).
 12. **Take the screenshots** and make the feature graphic ([`screenshots.md`](screenshots.md)).
+    *Under way:* the eight iPhone screenshots are done, and the Play icon and feature graphic are
+    in `docs/store/play/`, made by `scripts/feature-graphic.swift`. They still need dragging into
+    Play by hand. The Android screenshots come from the copy installed from Play.
 13. **App Check:** callables first, then Firestore after a week (`m5-privacy-delivery.md`). Not
     required by either store, but planned before release (plan M5 row 2).
 14. **Fill in App Store Connect:** App Information, pricing, the version page, age rating,
@@ -51,6 +78,10 @@ Your steps, in order. The texts to paste are in [`app-store.md`](app-store.md),
     Services Act trader status** (App Store Connect → **Business**), see "Your decisions".
 15. **Fill in the Play Console:** store listing, store settings and every App content card,
     including Data safety and the foreground service declaration ([`google-play.md`](google-play.md)).
+    *Mostly done on 2026-12-04:* privacy policy, ads, app access (Sign-in details), content
+    rating, target audience, Data safety, government, financial and health, the advertising ID,
+    category and contact details, and the listing's texts. Left: the listing's images and
+    screenshots, and the foreground service declaration.
 16. **Make the demo walk** on the day you submit, and put its code and end date into the review
     texts ([`review-notes.md`](review-notes.md) §3).
 17. **Submit.** App Store: attach the build, paste the review notes, **Manually release**, then
@@ -62,7 +93,8 @@ Your steps, in order. The texts to paste are in [`app-store.md`](app-store.md),
 ## Code and spec mismatches
 
 Found while writing these docs, against `m2-m5` at `7a3f61d`. Rows 1 to 4 were fixed on
-`final-pass` (2026-11-28, `m5-release-delivery.md`); 5 and 6 are still open.
+`final-pass` (2026-11-28, `m5-release-delivery.md`); 5 and 6 are still open. Row 7 was found on
+2026-12-04 and is open.
 
 | # | What | Spec | Code | Effect on the stores |
 |---|---|---|---|---|
@@ -72,6 +104,7 @@ Found while writing these docs, against `m2-m5` at `7a3f61d`. Rows 1 to 4 were f
 | 4 | **Fixed.** One line on the privacy page and in §13. Was: **the creator's location is used for pins** | §13: "Location is only collected during an active walk" | `app/src/location/places.ts`: the Start pin and *Add stop here* use the phone's location | Declared in both privacy forms. The privacy page and §13 could say so in one line: "When you build a walk, the app can place the Start pin and stops at your location." |
 | 5 | **The store name may not match the app's name** | §1: "QuizWalk" preferred, "Qualk" fallback | `app.config.ts` `name: 'QuizWalk'`, and "QuizWalk" all through the copy | If the store name becomes "Qualk", the home screen and screens still say QuizWalk (Apple 2.3.8) |
 | 6 | **P1's location card does not mention the pocket** | §9 pocket mode | P1: "Each question opens when you reach its stop…" | Not wrong, but adding "…also with the phone in your pocket, after Start walk" would make the background use plain to both reviewers before the system prompt |
+| 7 | **Apple Maps' "Legal" link is covered** by the sheets in C2, C4, C7 and P3 | Not in the spec; Apple's map terms | No `mapPadding` anywhere in `app/src` | App Review can reject an app that hides the map's legal link. Fix with each map's `mapPadding`, then a new iPhone build |
 
 ## Decisions made for you, and why
 

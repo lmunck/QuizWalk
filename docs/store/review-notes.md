@@ -86,7 +86,14 @@ Add one set of instructions:
 Players need no account: tap Join a walk, enter {DEMO CODE} (open until {END DATE}, then it shows results). Its stops are in Copenhagen; use Can't reach it to skip. To play where you are: Create a walk, Continue with Google (account above), Build it myself, title, Start building, Add stop here, tap the stop, write a question, Save stop, Publish & share, Open walk, Today. Then Join with code, Join, Start walk: the question opens at once. Report question is on the answer screen.
 ```
 
-Kept under 500 characters in case the field is limited.
+Kept under 500 characters, Play's limit for this field.
+
+**Closed-test version**, saved 2026-12-04 before a demo walk exists (382 characters). Swap it
+for the text above once the demo walk is made (§3):
+
+```text
+Players need no account: tap Join a walk and enter a walk's code. To play where you are: Create a walk, Continue with Google (account above), Build it myself, title, Start building, Add stop here, tap the stop, write a question, Save stop, Publish & share, Open walk, Today. Then Join with code, Join, Start walk: the question opens at once. Report question is on the answer screen.
+```
 
 ### 2.2 Foreground service permissions → Location
 
