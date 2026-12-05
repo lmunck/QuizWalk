@@ -396,3 +396,33 @@ The same recording, made on the iPhone, can go into the App Review notes (see
 - Play App Signing is on by default. After the first upload, copy its SHA-1 and SHA-256: they go
   into Firebase (Google sign-in), App Check (Play Integrity) and `hosting/.well-known/assetlinks.json`
   (spec §12, §18).
+
+**First internal testing release, 2026-12-05.** Release `2 (1.0.0)`, published to Internal
+testing at 22:23 with the note "First test release of QuizWalk 1.0.0: turn any walk into a quiz."
+Its tester list is "Owner", with the owner's own address. The opt-in link is
+`https://play.google.com/apps/internaltest/4700775593905743093`. Until Play reviews the app,
+testers see it as "com.lmunck.qualk (unreviewed)". The uploaded bundle went into the library but
+not into the draft release, so it was added again with *Add from library*.
+
+**Play's signing keys, read on 2026-12-05** (Test and release → App integrity → App signing).
+Play lists a current, "quantum-ready" key with a classical and a post-quantum certificate, and a
+previous key first used on 2026-12-04. Play's own Digital Asset Links snippet names the previous
+key's SHA-256. Which certificate a phone reports isn't settled, so all of them are registered:
+
+| Certificate | SHA-1 | SHA-256 |
+|---|---|---|
+| Current, classical | `7E:77:44:C1:8C:60:46:AF:DE:F7:2A:9F:A1:17:5D:5A:5D:D1:9D:4C` | `FA:3D:EF:0B:F2:C6:69:A6:2C:40:EB:4C:BF:31:FA:B7:EB:E9:08:23:96:87:E0:B5:13:F8:6A:64:40:F8:8C:31` |
+| Current, post-quantum | `BF:AD:4A:16:52:5F:6C:91:12:E9:60:A4:F5:C4:52:F8:E3:C4:02:A5` | `76:AA:45:FF:0D:6E:33:AD:D3:0A:A2:85:0B:E4:2A:E4:DB:04:95:9C:B9:DD:0D:46:93:DA:EF:05:C5:1D:39:A9` |
+| Previous (2026-12-04) | `D2:D5:A8:FD:92:3C:F9:BF:CA:44:64:09:AE:F6:6D:16:7D:9C:58:01` | `54:14:AE:50:9E:3F:5E:78:53:1F:F0:BB:F1:CB:78:73:71:6F:85:B4:46:13:FD:A7:6F:0A:66:34:25:E9:2D:1B` |
+| Upload key (the EAS keystore) | `03:22:3F:9D:E7:91:28:C7:66:96:A6:BC:42:11:B0:F8:51:C3:01:43` | `03:26:18:46:32:F7:0C:69:7B:F1:F2:8C:47:9A:65:9E:69:04:D7:86:39:37:BC:ED:BE:41:8C:7A:88:09:9A:06` |
+
+- **Firebase** (2026-12-05): all six new fingerprints are on the Android app, beside the upload
+  key's SHA-1. Firebase made an Android sign-in client for each SHA-1, and
+  `app/google-services.json` was downloaded again. Sign-in needs no new build: the clients are
+  checked on Google's side.
+- **`assetlinks.json`** (2026-12-05): the three new SHA-256s, beside the upload key's, deployed
+  to `qualk.dk` and `qualk-a173e.web.app`.
+- **Still to do:** the Google Maps key's Android restriction needs the new SHA-1s (Google Cloud
+  console → APIs & Services → Credentials → the Android Maps key), or maps are blank in the copy
+  installed from Play. App Check's Play Integrity provider, when it is turned on, uses the
+  SHA-256s already in Firebase.

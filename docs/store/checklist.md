@@ -7,7 +7,7 @@ Your steps, in order. The texts to paste are in [`app-store.md`](app-store.md),
 [`screenshots.md`](screenshots.md).
 
 **Status on 2026-12-05.** Each step below ends with where it stands. Done: 2, 4, 5, 6 and 9, and
-the Android half of 8. Under way: 1, 3, 12 and 15. Nothing has been uploaded to either store or
+the Android half of 8. Under way: 1, 3, 10, 12 and 15. Nothing has been uploaded to either store or
 sent for review. "Not confirmed" means no session has recorded it either way.
 
 ## The steps
@@ -65,6 +65,9 @@ sent for review. "Not confirmed" means no session has recorded it either way.
    `ACCESS_BACKGROUND_LOCATION` and no `AD_ID` ([`google-play.md`](google-play.md) §5).
 10. **Add the Play signing key** where it is needed: SHA-1 into Firebase (Google sign-in), SHA-256
     into App Check and `hosting/.well-known/assetlinks.json` ([`google-play.md`](google-play.md) §6).
+    *Mostly done 2026-12-05:* Play's fingerprints are in Firebase and in the live
+    `assetlinks.json`. The Maps key's Android restriction still needs the new SHA-1s
+    ([`google-play.md`](google-play.md) §6).
 11. **Record the pocket-mode video** on the Android phone, and the same on the iPhone if you like
     ([`google-play.md`](google-play.md) §5).
 12. **Take the screenshots** and make the feature graphic ([`screenshots.md`](screenshots.md)).
