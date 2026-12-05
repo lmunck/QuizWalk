@@ -28,3 +28,7 @@ dist-app/
 
 # Fill-bank run logs (token use and cost per batch)
 scripts/logs/
+
+# Store builds: downloaded from EAS, uploaded to Play by hand
+*.aab
+*.apk
