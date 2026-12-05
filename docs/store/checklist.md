@@ -21,6 +21,8 @@ sent for review. "Not confirmed" means no session has recorded it either way.
    testing** first, you install it from Play, the Android screenshots come from that copy, and
    the closed test opens once the store listing has its images (§2 of
    [`google-play.md`](google-play.md)). The 14 days have not started.
+   *Internal testing done 2026-12-05:* release `2 (1.0.0)` installed from Play on your phone, and
+   its maps and Google sign-in work. Next: the Android screenshots from that copy.
 2. **Merge `final-pass` into `m2-m5`** (and `m2-m5` into `main` when you are ready). It holds
    the last app pieces the texts describe: the OpenStreetMap attribution, reroute on save in C4,
    the report tools and the accessibility fixes. The M4 screens, *Report question* included,

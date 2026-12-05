@@ -404,6 +404,12 @@ Its tester list is "Owner", with the owner's own address. The opt-in link is
 testers see it as "com.lmunck.qualk (unreviewed)". The uploaded bundle went into the library but
 not into the draft release, so it was added again with *Add from library*.
 
+**Installed and working, 2026-12-05.** For the first hour the opt-in page's download link gave
+"Item not found" on the phone. Switching the Play Store account and clearing its cache didn't
+help. After about an hour it installed. In that copy the maps load and Google sign-in works,
+which confirms the signing fingerprints below. Expect the same wait after a new app's first
+release.
+
 **Play's signing keys, read on 2026-12-05** (Test and release → App integrity → App signing).
 Play lists a current, "quantum-ready" key with a classical and a post-quantum certificate, and a
 previous key first used on 2026-12-04. Play's own Digital Asset Links snippet names the previous
