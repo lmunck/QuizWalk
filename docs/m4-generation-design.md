@@ -24,7 +24,8 @@ C2's *Generate for me* becomes a map screen.
 - After a Refresh, the sheet shows the walk's length and time, worked out as in spec §4: 4.5 km/h plus 2 minutes per stop.
 - **There is no distance limit.** A 40 km walk is the creator's choice.
 - **Tilt is off** on this screen. A tilted map shows more ground at the top than at the bottom, which would distort the shape.
-- **Zoom and turn buttons and a compass button** sit beside the map, so the view can be set without pinching and twisting (spec §14). The compass button turns the map back to north-up.
+- **Search, My location and a compass button** sit beside the map. Search and My location move the map so the place sits under the Start pin, keeping the zoom and turn; the compass button turns the map back to north-up. Zooming and turning are by pinch and twist (the zoom and turn buttons were taken out on 2026-12-07).
+- **The sheet's handle hides the quiz options**, leaving the summary, Refresh and Next, so a small screen sees more map. The usable area grows with it, and the map moves so the place under the Start pin stays put.
 - **Generated walks are loops.** There is no shape choice. Hand-built walks can still end anywhere.
 
 ## 3. How Refresh makes a route
@@ -197,7 +198,7 @@ Agreed on 2026-11-27, following the recommendations:
 2. **No free-text topic in v1.** If it's wanted later, one cheap LLM call can sort free text into a category so the bank can still be used.
 3. **The bank is filled ahead of time and topped up**, not only filled on demand.
 4. **Generated walks are loops.** Hand-built walks can still end anywhere.
-5. **Zoom and turn buttons and a compass button sit beside the map** (spec §14).
+5. **Search, My location and a compass button sit beside the map**; zoom and turn are by pinch and twist (spec §14).
 6. **The default number of questions follows the length**: about one per 350 m, within 4–12, until the creator changes it.
 7. **A generated walk's title** is "{Category} walk from {start}", or "Quiz walk from {start}" for Auto or several categories. It can be changed in C4.
 8. **The category list** starts as the one in §4.

@@ -53,6 +53,14 @@ export interface SmoothedHeading {
 export const HEADING_SMOOTHING_MS = 300;
 
 /**
+ * Android's smoothing. Its fused rotation vector is already steady, and a phone lying flat
+ * needs the arrow to keep up: there every twist of the hand turns the phone, and the arrow must
+ * turn back as fast to keep pointing at the stop. With the iPhone's 300 ms it lagged the hand
+ * and swung. (Held upright, a twist of the hand changes no heading, which is why that was fine.)
+ */
+export const ANDROID_HEADING_SMOOTHING_MS = 60;
+
+/**
  * Folds a new reading into the smoothed heading. Readings come at uneven intervals, so the
  * weight depends on the time since the last one. After a gap of more than two seconds the new
  * reading is taken as it is.

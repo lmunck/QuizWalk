@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 
 import { distanceM } from './geo';
 import {
+  centreUnderPin,
   clampQuestionCount,
   decodePolyline,
   defaultQuestionCount,
@@ -50,6 +51,42 @@ describe('question count', () => {
   it('needs 150 m per question', () => {
     expect(minLoopLengthM(8)).toBe(1200);
     expect(minLoopLengthM(12)).toBe(1800);
+  });
+});
+
+describe('centreUnderPin', () => {
+  const centre = { latitude: 55.68, longitude: 12.59 };
+  const underPin = { latitude: 55.67, longitude: 12.585 };
+
+  it('moves the centre with the place when it is close by', () => {
+    const place = { latitude: 55.7, longitude: 12.6 };
+    const r = centreUnderPin(centre, underPin, place);
+    expect(r.centre.latitude).toBeCloseTo(55.71, 6);
+    expect(r.centre.longitude).toBeCloseTo(12.605, 3);
+    expect(Math.abs(r.zoomBy)).toBeLessThan(0.01);
+  });
+
+  it('keeps the pin where it was when the place is the one under it', () => {
+    const r = centreUnderPin(centre, underPin, underPin);
+    expect(r.centre.latitude).toBeCloseTo(centre.latitude, 9);
+    expect(r.centre.longitude).toBeCloseTo(centre.longitude, 9);
+    expect(r.zoomBy).toBeCloseTo(0, 9);
+  });
+
+  it('keeps the offset in metres far away, and zooms Google Maps in nearer the equator', () => {
+    const rome = { latitude: 41.9, longitude: 12.48 };
+    const r = centreUnderPin(centre, underPin, rome);
+    expect(distanceM(rome, r.centre)).toBeCloseTo(distanceM(underPin, centre), -1);
+    expect(r.zoomBy).toBeGreaterThan(0.3);
+  });
+
+  it('wraps the longitude across the date line', () => {
+    const r = centreUnderPin(
+      { latitude: 0, longitude: 179.9 },
+      { latitude: 0, longitude: 179.8 },
+      { latitude: 0, longitude: 179.95 },
+    );
+    expect(r.centre.longitude).toBeCloseTo(-179.95, 6);
   });
 });
 
