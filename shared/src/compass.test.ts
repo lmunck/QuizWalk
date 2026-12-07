@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 
 import {
+  ANDROID_HEADING_SMOOTHING_MS,
   androidCompassGood,
   headingDelta,
   headingFromRotationMatrix,
@@ -130,6 +131,15 @@ describe('smoothHeading', () => {
     s = smoothHeading(s, 0, 60);
     s = smoothHeading(s, 40, 120);
     expect(headingDelta(smoothedDeg(s), 0)).toBeLessThan(10);
+  });
+
+  it("keeps up with a hand's twist on Android, where the phone may lie flat", () => {
+    // Turning at 90° a second, read at 30 Hz: the arrow trails by a few degrees, not a dozen.
+    let s = smoothHeading(undefined, 0, 0, ANDROID_HEADING_SMOOTHING_MS);
+    for (let t = 33; t <= 330; t += 33) {
+      s = smoothHeading(s, (90 * t) / 1000, t, ANDROID_HEADING_SMOOTHING_MS);
+    }
+    expect(headingDelta(smoothedDeg(s), 29.7)).toBeLessThan(7);
   });
 
   it('starts over after a gap', () => {

@@ -96,6 +96,38 @@ export function viewScreenPoints(frame: MapFrame, shrink = VIEW_SHRINK): ViewScr
   };
 }
 
+/**
+ * Where to centre C2's map so that `place` sits under the Start pin, keeping the map's scale
+ * and rotation: the centre keeps its offset from the pin in metres. `centre` is the map's
+ * centre now and `underPin` the point under the pin now. Search, *My location* and a change of
+ * the sheet's height use it.
+ *
+ * Apple Maps keeps the scale in metres when only the centre changes. Google Maps keeps its zoom
+ * level, which is in map units that cover more metres nearer the equator, so it changes the zoom
+ * by `zoomBy`.
+ */
+export function centreUnderPin(
+  centre: LatLng,
+  underPin: LatLng,
+  place: LatLng,
+): { centre: LatLng; zoomBy: number } {
+  const rad = (deg: number) => (deg * Math.PI) / 180;
+  const cosNow = Math.cos(rad(underPin.latitude));
+  const cosThere = Math.max(0.01, Math.cos(rad(place.latitude)));
+  // A degree of latitude is about the same length everywhere; one of longitude shrinks with
+  // the cosine of the latitude.
+  const north = centre.latitude - underPin.latitude;
+  const east = (centre.longitude - underPin.longitude) * cosNow;
+  const longitude = place.longitude + east / cosThere;
+  return {
+    centre: {
+      latitude: Math.max(-85, Math.min(85, place.latitude + north)),
+      longitude: ((((longitude + 180) % 360) + 360) % 360) - 180,
+    },
+    zoomBy: Math.log2(cosThere / cosNow),
+  };
+}
+
 /** Straight-line length of the loop start → left → top → right → start, in metres. */
 export function straightLineLoopM(d: ViewDiamond<LatLng>): number {
   return (

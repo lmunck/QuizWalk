@@ -28,30 +28,37 @@ export async function labelFor(p: LatLng): Promise<string> {
   }
 }
 
+/** Where the creator is, or undefined when location is off or refused. Asks if needed. */
+export async function currentLocation(): Promise<LatLng | undefined> {
+  try {
+    let access = await getLocationAccess();
+    if (access.status === 'undetermined') access = await requestLocationAccess();
+    if (access.status !== 'granted') return undefined;
+    const pos =
+      (await Location.getLastKnownPositionAsync({ maxAge: 60_000, requiredAccuracy: 100 })) ??
+      (await Location.getCurrentPositionAsync({ accuracy: Location.Accuracy.High }));
+    return { latitude: pos.coords.latitude, longitude: pos.coords.longitude };
+  } catch {
+    return undefined;
+  }
+}
+
 /** The creator's location for the Start pin and "Add stop here". Asks for permission if needed. */
 export async function currentPlace(): Promise<{
   location: LatLng;
   label: string;
   located: boolean;
 }> {
-  try {
-    let access = await getLocationAccess();
-    if (access.status === 'undetermined') access = await requestLocationAccess();
-    if (access.status !== 'granted')
-      return { location: FALLBACK_LOCATION, label: '', located: false };
-    const pos =
-      (await Location.getLastKnownPositionAsync({ maxAge: 60_000, requiredAccuracy: 100 })) ??
-      (await Location.getCurrentPositionAsync({ accuracy: Location.Accuracy.High }));
-    const location = { latitude: pos.coords.latitude, longitude: pos.coords.longitude };
-    return { location, label: await labelFor(location), located: true };
-  } catch {
-    return { location: FALLBACK_LOCATION, label: '', located: false };
-  }
+  const location = await currentLocation();
+  if (!location) return { location: FALLBACK_LOCATION, label: '', located: false };
+  return { location, label: await labelFor(location), located: true };
 }
 
 export interface PlaceResult {
   location: LatLng;
   label: string;
+  /** Town and country ("Aarhus, Denmark"), to tell places with the same name apart. */
+  detail: string;
 }
 
 /** Up to five places for a search, labelled from the reverse geocoder. */
@@ -63,7 +70,12 @@ export async function searchPlaces(query: string): Promise<PlaceResult[]> {
     return Promise.all(
       hits.map(async (h) => {
         const location = { latitude: h.latitude, longitude: h.longitude };
-        return { location, label: (await labelFor(location)) || q };
+        const [a] = await Location.reverseGeocodeAsync(location).catch(() => []);
+        const label = labelFrom(a) || q;
+        const detail = [a?.city ?? a?.subregion, a?.country]
+          .filter((x): x is string => !!x && x !== label)
+          .join(', ');
+        return { location, label, detail };
       }),
     );
   } catch {

@@ -76,7 +76,9 @@ class QualkHeadingModule : Module(), SensorEventListener {
     val manager = sensorManager ?: return
     val sensor = manager.getDefaultSensor(Sensor.TYPE_ROTATION_VECTOR) ?: return
     status = -1
-    registered = manager.registerListener(this, sensor, SensorManager.SENSOR_DELAY_UI)
+    // About 50 readings a second, sent on at most 30: a phone lying flat turns with every twist
+    // of the hand, and the arrow has to keep up (shared/src/compass.ts).
+    registered = manager.registerListener(this, sensor, SensorManager.SENSOR_DELAY_GAME)
   }
 
   private fun unregister() {
@@ -117,6 +119,6 @@ class QualkHeadingModule : Module(), SensorEventListener {
 
   companion object {
     private const val EVENT = "onRotation"
-    private const val MIN_INTERVAL_MS = 50L
+    private const val MIN_INTERVAL_MS = 33L
   }
 }

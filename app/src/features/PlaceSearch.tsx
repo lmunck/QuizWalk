@@ -1,4 +1,7 @@
-/** G2 search a place: the platform geocoder, no extra API (spec §3 G2). */
+/**
+ * G2 search a place: the platform geocoder, no extra API (spec §3 G2). C4 adds a stop at the
+ * place; C2 moves its map there.
+ */
 import { useState } from 'react';
 import {
   ActivityIndicator,
@@ -21,10 +24,17 @@ export function PlaceSearch({
   visible,
   onDismiss,
   onPick,
+  action = 'Add',
+  placeholder = 'Address or place, e.g. Nyhavn 17, Copenhagen',
+  notFound = 'Nothing found. Try adding the town, or long-press the map instead.',
 }: {
   visible: boolean;
   onDismiss: () => void;
   onPick: (place: PlaceResult) => void;
+  /** What picking a result does, shown on each row. */
+  action?: string;
+  placeholder?: string;
+  notFound?: string;
 }) {
   const insets = useSafeAreaInsets();
   const [query, setQuery] = useState('');
@@ -56,7 +66,7 @@ export function PlaceSearch({
           <TextInput
             value={query}
             onChangeText={setQuery}
-            placeholder="Address or place, e.g. Nyhavn 17, Copenhagen"
+            placeholder={placeholder}
             placeholderTextColor={colors.muted}
             style={styles.input}
             autoFocus
@@ -69,7 +79,7 @@ export function PlaceSearch({
           {busy ? <ActivityIndicator color={colors.accent} /> : null}
           {!busy && results?.length === 0 ? (
             <Txt variant="callout" color={colors.secondary}>
-              Nothing found. Try adding the town, or long-press the map instead.
+              {notFound}
             </Txt>
           ) : null}
           {results?.map((r, i) => (
@@ -87,11 +97,12 @@ export function PlaceSearch({
               <View style={styles.flex}>
                 <Txt variant="bodyStrong">{r.label}</Txt>
                 <Txt variant="caption" color={colors.muted}>
-                  {r.location.latitude.toFixed(5)}, {r.location.longitude.toFixed(5)}
+                  {r.detail ||
+                    `${r.location.latitude.toFixed(5)}, ${r.location.longitude.toFixed(5)}`}
                 </Txt>
               </View>
               <Txt variant="calloutStrong" color={colors.accent}>
-                Add
+                {action}
               </Txt>
             </Pressable>
           ))}

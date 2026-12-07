@@ -8,13 +8,16 @@
  *   were the compass's. On an Android phone without the fused sensor the screen shows the text
  *   direction ("to the north-east") instead of an arrow.
  *
- * Readings are smoothed, and trust has a short hold, in one shared store, so the screen and
- * the arrow see the same values from a single sensor subscription. The arrow re-renders on its
- * own; the screen only when trust changes.
+ * Readings are smoothed (less on Android, see ANDROID_HEADING_SMOOTHING_MS), and trust has a
+ * short hold, in one shared store, so the screen and the arrow see the same values from a
+ * single sensor subscription. The arrow re-renders on its own; the screen only when trust
+ * changes.
  */
 import {
+  ANDROID_HEADING_SMOOTHING_MS,
   androidCompassGood,
   bearingDeg,
+  HEADING_SMOOTHING_MS,
   headingFromRotationMatrix,
   nextCompassTrust,
   smoothedDeg,
@@ -52,9 +55,13 @@ function emit() {
   for (const listener of listeners) listener(current);
 }
 
+/** Android's fused sensor is steadier, and a phone lying flat needs the arrow to keep up. */
+const SMOOTHING_MS =
+  Platform.OS === 'android' ? ANDROID_HEADING_SMOOTHING_MS : HEADING_SMOOTHING_MS;
+
 function publish(headingDeg: number, good: boolean) {
   const now = Date.now();
-  smoothed = smoothHeading(smoothed, headingDeg, now);
+  smoothed = smoothHeading(smoothed, headingDeg, now, SMOOTHING_MS);
   trust = nextCompassTrust(trust, good, now);
   current = { headingDeg: smoothedDeg(smoothed), trusted: trust.good };
   emit();

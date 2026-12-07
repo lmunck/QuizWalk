@@ -1,15 +1,18 @@
 /**
  * C2 Generate for me: the map screen (spec §3 C2, m4-generation-design §2–§3 and §11). The map
  * fills the screen above a sheet. The Start pin is fixed at the bottom centre of the usable map
- * area and the map moves under it; zooming sets the walk's size and turning sets its direction.
- * Refresh routes a loop through the four points of the shrunk view; nothing is drawn before the
- * first Refresh, and moving the map changes nothing until the next one. Next writes the draft
- * (or, for C4's New route, the walk) and goes to C3.
+ * area and the map moves under it; pinching sets the walk's size and twisting sets its
+ * direction. Search and My location move the map so the place sits under the pin; the compass
+ * turns it back to north-up. The sheet's handle hides the quiz options, which gives the map more
+ * room, and the place under the pin stays put. Refresh routes a loop through the four points of
+ * the shrunk view; nothing is drawn before the first Refresh, and moving the map changes nothing
+ * until the next one. Next writes the draft (or, for C4's New route, the walk) and goes to C3.
  *
  * With `walkId` this is C4's New route: it opens on the walk's area with its quiz choices.
  */
 import {
   CATEGORIES,
+  centreUnderPin,
   DIFFICULTIES,
   DIFFICULTY_LABELS,
   langHasCategory,
@@ -41,6 +44,7 @@ import { Redirect, router, useLocalSearchParams } from 'expo-router';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   ActivityIndicator,
+  PanResponder,
   Platform,
   Pressable,
   ScrollView,
@@ -55,15 +59,17 @@ import { useAuth } from '@/auth/AuthProvider';
 import { Button, IconButton } from '@/components/Button';
 import { Icon } from '@/components/Icon';
 import { MapAttribution, QMap, type QMapRef } from '@/components/MapPieces';
+import { useToast } from '@/components/Toast';
 import { Txt } from '@/components/Txt';
 import { Segmented, Stepper } from '@/components/ui';
 import { errorDetails, routeForView, warmUp } from '@/data/callables';
 import { errorMessage } from '@/data/errors';
 import { createGeneratedDraft, setNewRoute } from '@/data/generation';
 import { useStops, useWalk, type Walk } from '@/data/walks';
+import { PlaceSearch } from '@/features/PlaceSearch';
 import { phoneQuizLang } from '@/lib/quizLang';
 import { prefetchNearby } from '@/location/nearby';
-import { currentPlace, FALLBACK_LOCATION, labelFor } from '@/location/places';
+import { currentPlace, currentLocation, FALLBACK_LOCATION, labelFor } from '@/location/places';
 import { colors, fonts, radius, spacing } from '@/theme/tokens';
 
 /** Height of the row with the close button and the hint, under the status bar. */
@@ -108,8 +114,13 @@ function MapScreen({ walk, stopCount }: { walk?: Walk; stopCount: number }) {
   // At the largest text sizes the sheet scrolls more and its buttons stack, so the map stays.
   const bigText = fontScale > 1.6;
   const mapRef = useRef<QMapRef>(null);
+  const toast = useToast();
 
   const [sheetH, setSheetH] = useState(0);
+  // The handle hides the quiz options, so a small screen can see more of the map.
+  const [optionsOpen, setOptionsOpen] = useState(true);
+  const [searching, setSearching] = useState(false);
+  const [locating, setLocating] = useState(false);
   // Where the top bar ends: the map credit goes just under it, clear of the Start pin.
   const [topBarBottom, setTopBarBottom] = useState(0);
   const [mapReady, setMapReady] = useState(false);
@@ -160,6 +171,42 @@ function MapScreen({ walk, stopCount }: { walk?: Walk; stopCount: number }) {
     }
   };
 
+  // Read the view again after moving the camera from code: Apple Maps reports no region change
+  // for those moves. A ref, so the timer reads the view with what is current then.
+  const readViewRef = useRef(readView);
+  useEffect(() => {
+    readViewRef.current = readView;
+  });
+
+  /** Moves the map, keeping its scale and rotation, so that `place` sits under the Start pin. */
+  const putUnderPin = async (place: LatLng, duration = 400) => {
+    const map = mapRef.current;
+    if (!map) return;
+    try {
+      const [camera, underPin] = await Promise.all([
+        map.getCamera(),
+        map.coordinateForPoint({ x: screen.start.x, y: screen.start.y }),
+      ]);
+      const next = centreUnderPin(camera.center, underPin, place);
+      const zoom =
+        Platform.OS === 'android' && camera.zoom !== undefined && Math.abs(next.zoomBy) > 0.01
+          ? { zoom: camera.zoom + next.zoomBy }
+          : {};
+      map.animateCamera({ center: next.centre, ...zoom }, { duration });
+      setTimeout(() => void readViewRef.current(), duration + 100);
+    } catch {
+      // The map is not laid out yet.
+    }
+  };
+
+  const goToMyLocation = async () => {
+    setLocating(true);
+    const here = await currentLocation();
+    setLocating(false);
+    if (here) void putUnderPin(here);
+    else toast('Your location is not available. Search for a place instead.', 'error');
+  };
+
   useEffect(() => warmUp(), []);
 
   // Place the map once the sheet's height is known: the creator's location under the Start
@@ -198,10 +245,18 @@ function MapScreen({ walk, stopCount }: { walk?: Walk; stopCount: number }) {
     })();
   }, [sheetH, mapReady, walk, frame.insets, screen.start.y, height, width]);
 
-  // The sheet's height sets the usable area, so the points move when it changes.
+  // The sheet's height sets the usable area, so the points move when it changes. When the pin
+  // moves (the options were hidden or shown), the map follows, so the start stays where it was.
+  const pinY = useRef<number | undefined>(undefined);
   useEffect(() => {
+    const before = pinY.current;
+    if (sheetH > 0) pinY.current = screen.start.y;
+    if (view && before !== undefined && Math.abs(before - screen.start.y) > 1) {
+      void putUnderPin(view.diamond.start, 0);
+      return;
+    }
     void readView();
-    // readView is rebuilt every render; the screen points say when it matters.
+    // readView and putUnderPin are rebuilt every render; the screen points say when it matters.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [screen]);
 
@@ -288,24 +343,24 @@ function MapScreen({ walk, stopCount }: { walk?: Walk; stopCount: number }) {
     }
   };
 
-  // ---------------------------------------------------------------- camera buttons (§14)
-  const zoom = async (by: 1 | -1) => {
-    const map = mapRef.current;
-    if (!map) return;
-    const camera = await map.getCamera();
-    if (Platform.OS === 'ios' && camera.altitude !== undefined) {
-      map.animateCamera({ altitude: camera.altitude * (by > 0 ? 0.5 : 2) }, { duration: 250 });
-    } else {
-      map.animateCamera({ zoom: (camera.zoom ?? 15) + by }, { duration: 250 });
-    }
+  const northUp = () => {
+    mapRef.current?.animateCamera({ heading: 0 }, { duration: 250 });
+    setTimeout(() => void readViewRef.current(), 350);
   };
-  const turn = async (by: number) => {
-    const map = mapRef.current;
-    if (!map) return;
-    const camera = await map.getCamera();
-    map.animateCamera({ heading: ((camera.heading ?? 0) + by + 360) % 360 }, { duration: 250 });
-  };
-  const northUp = () => mapRef.current?.animateCamera({ heading: 0 }, { duration: 250 });
+
+  // Swipe the handle down to hide the options and up to show them; a tap does either.
+  const handlePan = useMemo(
+    () =>
+      PanResponder.create({
+        onMoveShouldSetPanResponder: (_, g) =>
+          Math.abs(g.dy) > 6 && Math.abs(g.dy) > Math.abs(g.dx),
+        onPanResponderRelease: (_, g) => {
+          if (g.dy > 20) setOptionsOpen(false);
+          else if (g.dy < -20) setOptionsOpen(true);
+        },
+      }),
+    [],
+  );
 
   const toggle = (id: CategoryId) =>
     setCategories((c) =>
@@ -414,31 +469,35 @@ function MapScreen({ walk, stopCount }: { walk?: Walk; stopCount: number }) {
         />
         <View style={styles.hintPill}>
           <Txt variant="caption" color={colors.secondary} maxFontSizeMultiplier={1.6}>
-            Move the map to choose the start. Zoom and turn it to shape the walk.
+            Move the map to choose the start. Pinch and twist it to shape the walk.
           </Txt>
         </View>
       </View>
 
       <View style={[styles.side, { top: insets.top + HEADER_H + spacing.sm }]}>
-        <IconButton icon="plus" label="Zoom in" tone="surface" onPress={() => void zoom(1)} />
-        <IconButton icon="minus" label="Zoom out" tone="surface" onPress={() => void zoom(-1)} />
         <IconButton
-          icon="rotateLeft"
-          label="Turn the map left"
+          icon="search"
+          label="Find a town or place"
           tone="surface"
-          onPress={() => void turn(-30)}
+          onPress={() => setSearching(true)}
         />
-        <IconButton
-          icon="rotateRight"
-          label="Turn the map right"
-          tone="surface"
-          onPress={() => void turn(30)}
-        />
+        {locating ? (
+          <View style={styles.round} accessible accessibilityLabel="Finding your location">
+            <ActivityIndicator color={colors.ink} />
+          </View>
+        ) : (
+          <IconButton
+            icon="gps"
+            label="Go to my location"
+            tone="surface"
+            onPress={() => void goToMyLocation()}
+          />
+        )}
         <Pressable
           onPress={northUp}
           accessibilityRole="button"
           accessibilityLabel="North up"
-          style={({ pressed }) => [styles.compass, pressed && { backgroundColor: colors.tint }]}
+          style={({ pressed }) => [styles.round, pressed && { backgroundColor: colors.tint }]}
         >
           <Icon name="compass" size={24} rotate={-heading} color={colors.error} />
         </Pressable>
@@ -452,59 +511,73 @@ function MapScreen({ walk, stopCount }: { walk?: Walk; stopCount: number }) {
         style={[styles.sheet, { paddingBottom: Math.max(insets.bottom, spacing.md) }]}
         onLayout={(e) => setSheetH(Math.round(e.nativeEvent.layout.height))}
       >
-        <ScrollView
-          style={{ maxHeight: height * (bigText ? 0.3 : 0.45) }}
-          contentContainerStyle={styles.sheetBody}
-          bounces={false}
-        >
-          <Txt variant="calloutStrong">Questions in</Txt>
-          <Segmented
-            label="Questions in"
-            value={lang}
-            onChange={chooseLang}
-            options={QUIZ_LANGS.map((l) => ({ value: l, label: QUIZ_LANG_LABELS[l] }))}
-          />
-          <Txt variant="calloutStrong">Questions about</Txt>
-          <ScrollView
-            horizontal
-            showsHorizontalScrollIndicator={false}
-            contentContainerStyle={styles.chips}
+        <View {...handlePan.panHandlers}>
+          <Pressable
+            onPress={() => setOptionsOpen((o) => !o)}
+            accessibilityRole="button"
+            accessibilityLabel={optionsOpen ? 'Hide the quiz options' : 'Show the quiz options'}
+            accessibilityHint="Gives the map more room. Refresh and Next stay."
+            style={styles.handleArea}
+            hitSlop={8}
           >
-            <Chip
-              label="Auto"
-              selected={categories.length === 0}
-              onPress={() => setCategories([])}
+            <View style={styles.handle} />
+          </Pressable>
+        </View>
+        {optionsOpen ? (
+          <ScrollView
+            style={{ maxHeight: height * (bigText ? 0.3 : 0.45) }}
+            contentContainerStyle={styles.sheetBody}
+            bounces={false}
+          >
+            <Txt variant="calloutStrong">Questions in</Txt>
+            <Segmented
+              label="Questions in"
+              value={lang}
+              onChange={chooseLang}
+              options={QUIZ_LANGS.map((l) => ({ value: l, label: QUIZ_LANG_LABELS[l] }))}
             />
-            {CATEGORIES.filter((c) => langHasCategory(lang, c.id)).map((c) => (
+            <Txt variant="calloutStrong">Questions about</Txt>
+            <ScrollView
+              horizontal
+              showsHorizontalScrollIndicator={false}
+              contentContainerStyle={styles.chips}
+            >
               <Chip
-                key={c.id}
-                label={c.label}
-                selected={categories.includes(c.id)}
-                onPress={() => toggle(c.id)}
+                label="Auto"
+                selected={categories.length === 0}
+                onPress={() => setCategories([])}
               />
-            ))}
+              {CATEGORIES.filter((c) => langHasCategory(lang, c.id)).map((c) => (
+                <Chip
+                  key={c.id}
+                  label={c.label}
+                  selected={categories.includes(c.id)}
+                  onPress={() => toggle(c.id)}
+                />
+              ))}
+            </ScrollView>
+            <Segmented
+              label="Difficulty"
+              value={difficulty}
+              onChange={setDifficulty}
+              options={DIFFICULTIES.map((d) => ({ value: d, label: DIFFICULTY_LABELS[d] }))}
+            />
+            <Stepper
+              label="Questions"
+              value={count}
+              min={QUESTION_COUNT_MIN}
+              max={QUESTION_COUNT_MAX}
+              onChange={(v) => {
+                setCount(v);
+                setCountTouched(true);
+                setResult((r) => (r ? { ...r, count: v } : r));
+                setServerMessage(undefined);
+              }}
+            />
+            {bigText ? summary : null}
           </ScrollView>
-          <Segmented
-            label="Difficulty"
-            value={difficulty}
-            onChange={setDifficulty}
-            options={DIFFICULTIES.map((d) => ({ value: d, label: DIFFICULTY_LABELS[d] }))}
-          />
-          <Stepper
-            label="Questions"
-            value={count}
-            min={QUESTION_COUNT_MIN}
-            max={QUESTION_COUNT_MAX}
-            onChange={(v) => {
-              setCount(v);
-              setCountTouched(true);
-              setResult((r) => (r ? { ...r, count: v } : r));
-              setServerMessage(undefined);
-            }}
-          />
-          {bigText ? summary : null}
-        </ScrollView>
-        {bigText ? null : summary}
+        ) : null}
+        {bigText && optionsOpen ? null : summary}
         <View style={[styles.actions, bigText ? styles.actionsStacked : null]}>
           <Button
             label="Refresh"
@@ -526,6 +599,18 @@ function MapScreen({ walk, stopCount }: { walk?: Walk; stopCount: number }) {
           />
         </View>
       </View>
+
+      <PlaceSearch
+        visible={searching}
+        onDismiss={() => setSearching(false)}
+        onPick={(p) => {
+          setSearching(false);
+          void putUnderPin(p.location);
+        }}
+        action="Go"
+        placeholder="Town, address or place"
+        notFound="Nothing found. Try adding the country."
+      />
     </View>
   );
 }
@@ -579,9 +664,9 @@ const styles = StyleSheet.create({
     paddingVertical: spacing.sm,
   },
   side: { position: 'absolute', right: spacing.md, gap: spacing.sm },
-  // Left of the zoom and turn buttons, under the top bar.
+  // Left of the search, location and compass buttons, under the top bar.
   attribution: { position: 'absolute', left: spacing.sm, maxWidth: '70%' },
-  compass: {
+  round: {
     width: 48,
     height: 48,
     borderRadius: 24,
@@ -622,13 +707,14 @@ const styles = StyleSheet.create({
     backgroundColor: colors.background,
     borderTopLeftRadius: radius.xl,
     borderTopRightRadius: radius.xl,
-    paddingTop: spacing.md,
     shadowColor: '#000',
     shadowOpacity: 0.1,
     shadowRadius: 12,
     shadowOffset: { width: 0, height: -2 },
     elevation: 8,
   },
+  handleArea: { alignItems: 'center', paddingTop: 10, paddingBottom: 10, minHeight: 28 },
+  handle: { width: 44, height: 5, borderRadius: 3, backgroundColor: colors.controlBorder },
   sheetBody: { paddingHorizontal: spacing.lg, gap: spacing.sm + 2 },
   chips: { gap: spacing.sm, paddingRight: spacing.lg },
   chip: {
