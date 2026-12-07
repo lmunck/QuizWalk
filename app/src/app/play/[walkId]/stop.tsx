@@ -223,7 +223,8 @@ export default function WalkToStop() {
         showsMyLocationButton={false}
         onMapReady={fit}
       >
-        <RadiusCircle center={stop.location} radiusM={stop.radiusM} />
+        {/* Keyed by stop: on Android the circle kept the last stop's place when the next one came. */}
+        <RadiusCircle key={stop.id} center={stop.location} radiusM={stop.radiusM} />
         <StopMarker coordinate={stop.location} number={stopNumber} tone="selected" />
       </QMap>
 
