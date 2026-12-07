@@ -52,8 +52,10 @@ NSGraphicsContext.current = NSGraphicsContext(cgContext: cg, flipped: false)
 color(0xF4F6F1).setFill()
 NSRect(x: 0, y: 0, width: W, height: H).fill()
 
-// The screenshot: 80 % of the width, at the bottom, rounded.
-let shotW = W * 0.8
+// The screenshot: 80 % of the width, at the bottom, rounded. A capture taller than the canvas
+// allows (a 20:9 Android one on Play's 1080 × 1920) is narrowed so the caption keeps its space.
+let captionSpace = 440 * scale
+let shotW = min(W * 0.8, (H - 70 * scale - captionSpace) * shot.size.width / shot.size.height)
 let shotH = shotW * shot.size.height / shot.size.width
 let shotRect = NSRect(x: (W - shotW) / 2, y: 70 * scale, width: shotW, height: shotH)
 let corner = 64 * scale

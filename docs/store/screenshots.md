@@ -1,11 +1,12 @@
 # Screenshot plan
 
-2026-11-28 · for version 1.0.0
+2026-11-28, Android set 2026-12-07 · for version 1.0.0
 
 Which screens to capture, in what order, with which caption, and at what size. The iPhone set
 was captured and framed on 2026-11-28: eight of the nine shots are in
-[`screenshots/ios/`](screenshots/ios/) (§6). Android ones are yours, on your Android phone: this
-Mac has no Android SDK and the Android build has no Maps key yet (`m2-m3-delivery.md`).
+[`screenshots/ios/`](screenshots/ios/) (§6). The Android player set was taken on 2026-12-07 on
+an Android emulator on this Mac: five shots in [`screenshots/android/`](screenshots/android/)
+(§7).
 
 ## 1. Sizes
 
@@ -105,8 +106,9 @@ question) or build the walk by hand.
 
 ## 5. Android: how to take them
 
-On your Android phone, with a production or preview build against the real project. The map
-needs the Google Maps Android key first (spec §18), or it shows a placeholder.
+The set in §7 was taken on an emulator on this Mac instead, which needs no file moved off a
+phone; §7 says how. The steps below are for taking them on your own Android phone, with a
+production or preview build against the real project.
 
 1. As yourself, build a walk of 4–5 stops near home with good questions, publish it and open it
    (*Today*). For the monitor and podium, add pretend teams with the seed script against the real
@@ -154,6 +156,43 @@ swiftc -O scripts/frame-screenshot.swift -o /tmp/frame
 /tmp/frame docs/store/screenshots/ios/raw/01-walk.png docs/store/screenshots/ios/01-walk.png 1320 2868 "Walk to each stop" "The map shows the way"
 ```
 
-The same script makes Play's 1080 × 1920 images from your Android captures: give it `1080 1920`.
+The same script makes Play's 1080 × 1920 images from Android captures: give it `1080 1920`. A
+20:9 capture is too tall for 80 % of that width, so the script narrows it until the caption has
+its space; iPhone output is unchanged.
 
 **Upload order** (App Store): 01, 02, 03, 04, then 06, 07, 08, 09, and C2 as fifth once taken.
+
+## 7. The Android set, as taken on 2026-12-07
+
+In [`screenshots/android/`](screenshots/android/): the framed images to upload (1080 × 1920,
+PNG, no alpha channel), and in `raw/` the plain captures (1080 × 2400). Same captions as the
+iPhone set.
+
+| File | Screen | Caption (second line) | Note |
+|---|---|---|---|
+| `01-walk.png` | P3 | Walk to each stop (The map shows the way) | Walk 5U4GC from Mindeankeret: "Stop 2 of 4 · 10 pts", 220 m, a ✓ on stop 1, and the compass arrow |
+| `02-question.png` | P4 | Answer when you get there (Fast answers earn a bonus) | Walk V3JZR, stop 4 at Sankt Annæ Plads: which American president has a memorial bust there. "Speed bonus +5" |
+| `03-feedback.png` | P4 feedback | See if you got it right (With the points and the story behind it) | "Right! +13 points (10 + 3 speed bonus)" for Franklin D. Roosevelt, with the 1953 bust explanation |
+| `04-results.png` | P6 | See who comes out on top | Final results of V3JZR: Harbour Hawks 75, Fjord Kids 40, Canal Crew 30 |
+| `09-join.png` | P1 | Join with a code. No account needed. | "Quiz walk from Nyhavn", 5 stops · 2.5 km, team Harbour Hawks |
+
+**Upload order** (Play): 01, 02, 03, 04, 09. Five is enough: Play asks for 2 to 8, and four or
+more at 1080 px wide make the app eligible to be featured. The creator screens (C2, C4, C6, C7)
+are not in this set: they need a Google sign-in, which the emulator does not have. Add them from
+your phone (§5) if you want all eight.
+
+**How they were taken.** The walks were real ones you made on your phone against the live
+project (5U4GC and V3JZR); delete them when the listing is done. The players ran the EAS
+preview build (EAS build `0e6b88e0`, the same app code as Play's release 2; release 3 changed
+only the creator's map screen and how the arrow is smoothed, not how these screens look) on an
+**Android 16 Pixel 7 emulator** (AVD `qualk-shots`, Google Play system image, from Homebrew's
+`android-commandlinetools`). Each team was a fresh anonymous player (`adb shell pm clear
+com.lmunck.qualk`, then the location and notification permissions granted with `pm grant`),
+joined with the code and walked by moving the emulator's GPS in 12 m steps with
+`adb emu geo fix <lng> <lat>`. The status bar is SystemUI demo mode (9:41, full battery, Wi-Fi).
+No real person's data is on any shot: the team names are made up and the players anonymous.
+
+**Map circle.** On Android the stop's circle stays on the previous stop after you move on
+(the arrow and pin are right). For `01-walk.png` the walk was reopened to redraw it. Fixed on
+2026-12-07 with `key={stop.id}` on `RadiusCircle` in `app/src/app/play/[walkId]/stop.tsx`; it
+reaches phones with the next build.

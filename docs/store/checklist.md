@@ -22,7 +22,10 @@ sent for review. "Not confirmed" means no session has recorded it either way.
    the closed test opens once the store listing has its images (§2 of
    [`google-play.md`](google-play.md)). The 14 days have not started.
    *Internal testing done 2026-12-05:* release `2 (1.0.0)` installed from Play on your phone, and
-   its maps and Google sign-in work. Next: the Android screenshots from that copy.
+   its maps and Google sign-in work.
+   *Android screenshots done 2026-12-07:* five player shots from the Play preview build on an
+   emulator ([`screenshots.md`](screenshots.md) §7). Next: upload the icon, feature graphic and
+   screenshots to the listing, then open the closed test.
 2. **Merge `final-pass` into `m2-m5`** (and `m2-m5` into `main` when you are ready). It holds
    the last app pieces the texts describe: the OpenStreetMap attribution, reroute on save in C4,
    the report tools and the accessibility fixes. The M4 screens, *Report question* included,
@@ -74,7 +77,8 @@ sent for review. "Not confirmed" means no session has recorded it either way.
 12. **Take the screenshots** and make the feature graphic ([`screenshots.md`](screenshots.md)).
     *Under way:* the eight iPhone screenshots are done, and the Play icon and feature graphic are
     in `docs/store/play/`, made by `scripts/feature-graphic.swift`. They still need dragging into
-    Play by hand. The Android screenshots come from the copy installed from Play.
+    Play by hand. The five Android screenshots are done too, in `docs/store/screenshots/android/`
+    ([`screenshots.md`](screenshots.md) §7).
 13. **App Check:** callables first, then Firestore after a week (`m5-privacy-delivery.md`). Not
     required by either store, but planned before release (plan M5 row 2).
 14. **Fill in App Store Connect:** App Information, pricing, the version page, age rating,
