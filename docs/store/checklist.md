@@ -1,6 +1,6 @@
 # Release checklist: from now to "submitted"
 
-2026-11-28 · plan M5 row 4 (store listings, screenshots, privacy labels, review notes)
+2026-11-28, updated 2026-12-07 · plan M5 row 4 (store listings, screenshots, privacy labels, review notes)
 
 Your steps, in order. The texts to paste are in [`app-store.md`](app-store.md),
 [`google-play.md`](google-play.md), [`review-notes.md`](review-notes.md) and
@@ -24,8 +24,10 @@ sent for review. "Not confirmed" means no session has recorded it either way.
    *Internal testing done 2026-12-05:* release `2 (1.0.0)` installed from Play on your phone, and
    its maps and Google sign-in work.
    *Android screenshots done 2026-12-07:* five player shots from the Play preview build on an
-   emulator ([`screenshots.md`](screenshots.md) §7). Next: upload the icon, feature graphic and
-   screenshots to the listing, then open the closed test.
+   emulator ([`screenshots.md`](screenshots.md) §7).
+   *Listing images done 2026-12-07:* the icon, feature graphic, eight screenshots and a video,
+   saved as a draft. Left: the AI asset declaration and **Save** ([`google-play.md`](google-play.md)
+   §2). Then open the closed test.
 2. **Merge `final-pass` into `m2-m5`** (and `m2-m5` into `main` when you are ready). It holds
    the last app pieces the texts describe: the OpenStreetMap attribution, reroute on save in C4,
    the report tools and the accessibility fixes. The M4 screens, *Report question* included,
@@ -75,10 +77,10 @@ sent for review. "Not confirmed" means no session has recorded it either way.
 11. **Record the pocket-mode video** on the Android phone, and the same on the iPhone if you like
     ([`google-play.md`](google-play.md) §5).
 12. **Take the screenshots** and make the feature graphic ([`screenshots.md`](screenshots.md)).
-    *Under way:* the eight iPhone screenshots are done, and the Play icon and feature graphic are
-    in `docs/store/play/`, made by `scripts/feature-graphic.swift`. They still need dragging into
-    Play by hand. The five Android screenshots are done too, in `docs/store/screenshots/android/`
-    ([`screenshots.md`](screenshots.md) §7).
+    *Done 2026-12-07:* all nine iPhone screenshots and all eight Android ones, retaken against
+    the live project, plus an App Preview and a Play promo video ([`videos.md`](videos.md)). The
+    iPhone set and the preview are on App Store Connect version 3.0.0. The Android set, icon,
+    feature graphic and video are in the Play listing draft.
 13. **App Check:** callables first, then Firestore after a week (`m5-privacy-delivery.md`). Not
     required by either store, but planned before release (plan M5 row 2).
 14. **Fill in App Store Connect:** App Information, pricing, the version page, age rating,

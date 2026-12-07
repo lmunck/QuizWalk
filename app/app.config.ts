@@ -71,7 +71,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
   slug: 'qualk',
   owner: 'lmunck',
   scheme: 'qualk',
-  version: '1.0.0',
+  version: '3.0.0',
   orientation: 'portrait',
   icon: './assets/icon.png',
   // Light mode only in v1 (§16).

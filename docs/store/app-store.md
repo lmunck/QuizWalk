@@ -1,9 +1,11 @@
 # App Store Connect: QuizWalk listing
 
-2026-11-28 · for version 1.0.0 · app record `com.lmunck.Qualk` (Team `3JMZLMZVTS`)
+2026-11-28, media 2026-12-07 · for version 3.0.0 · app record `com.lmunck.Qualk` (Team `3JMZLMZVTS`)
 
 Everything here is pasted into [App Store Connect](https://appstoreconnect.apple.com) by hand.
-Nothing has been uploaded. Release order: [`checklist.md`](checklist.md). Review notes:
+The texts have not been pasted yet. The screenshots and the App Preview were uploaded on
+2026-12-07, through the App Store Connect API, to version **3.0.0**. That version was created
+for this and has not been submitted. Version 2.0, the one on sale, still has its old media. Release order: [`checklist.md`](checklist.md). Review notes:
 [`review-notes.md`](review-notes.md). Screenshots: [`screenshots.md`](screenshots.md).
 
 **Spelling.** The store copy uses British spelling, like the app and the spec. The first market
@@ -49,7 +51,7 @@ as **QuizWalk: Walking Quiz**, before "Qualk"; or, if it must be "Qualk", change
 | Availability | All countries and regions **except China mainland** | Games on the China mainland storefront need a government game licence number. Everything else is open, since the app is English only and works anywhere |
 | Pre-orders | Off | |
 
-## 3. Version page (1.0.0)
+## 3. Version page (3.0.0)
 
 ### Promotional text (170 max)
 
@@ -122,9 +124,9 @@ out, because Apple indexes the name and subtitle anyway. No competitor or tradem
 
 | Field | Value |
 |---|---|
-| Version | 1.0.0 (matches `app.config.ts`; EAS sets the build number) |
-| Screenshots | iPhone 6.9-inch only, see [`screenshots.md`](screenshots.md). No iPad set: `supportsTablet` is `false` |
-| App Preview video | None for 1.0 |
+| Version | 3.0.0 (matches `app.config.ts`; EAS sets the build number). The store already has 2.0, so the new app needs a higher number |
+| Screenshots | iPhone 6.9-inch only, nine, uploaded ([`screenshots.md`](screenshots.md) §6). The old 5.5- and 6.5-inch sets were removed from 3.0.0, so Apple scales the 6.9-inch set down. No iPad set: `supportsTablet` is `false` |
+| App Preview video | One, iPhone 6.9-inch, uploaded, poster frame at 5 s ([`videos.md`](videos.md)). The old 6.5-inch preview was removed from 3.0.0 |
 | Routing app coverage file | None. QuizWalk is not a routing app; *Directions* hands over to Apple Maps |
 | App Review information | Paste from [`review-notes.md`](review-notes.md) §1 |
 | Version release | **Manually release this version**, so you choose the day after approval |

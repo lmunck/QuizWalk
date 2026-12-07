@@ -1,12 +1,11 @@
 # Screenshot plan
 
-2026-11-28, Android set 2026-12-07 · for version 1.0.0
+2026-11-28, retaken 2026-12-07 · for version 3.0.0
 
-Which screens to capture, in what order, with which caption, and at what size. The iPhone set
-was captured and framed on 2026-11-28: eight of the nine shots are in
-[`screenshots/ios/`](screenshots/ios/) (§6). The Android player set was taken on 2026-12-07 on
-an Android emulator on this Mac: five shots in [`screenshots/android/`](screenshots/android/)
-(§7).
+Which screens to capture, in what order, with which caption, and at what size. Both sets were
+retaken on 2026-12-07 against the live project, all nine on iPhone and all eight on Android:
+[`screenshots/ios/`](screenshots/ios/) (§6) and [`screenshots/android/`](screenshots/android/)
+(§7). Both are uploaded. The store videos are in [`videos.md`](videos.md).
 
 ## 1. Sizes
 
@@ -123,30 +122,30 @@ production or preview build against the real project.
    **Drive**, or open [photos.google.com](https://photos.google.com) on the Mac and download them.
 6. Frame them onto 1080 × 1920 canvases as in §2.
 
-## 6. The iPhone set, as taken on 2026-11-28
+## 6. The iPhone set, as taken on 2026-12-07
 
 In [`screenshots/ios/`](screenshots/ios/): the framed images to upload (1320 × 2868, PNG, no
-alpha channel), and in `raw/` the plain captures (1206 × 2622). Taken against the local
-emulators with seeded walks around Nyhavn and Kastellet and pretend teams ("Harbour Hawks",
-"Fjord Kids", "Canal Crew"); the creator is "Anders". No real person's data is on any of them.
+alpha channel), and in `raw/` the plain captures (1320 × 2868, from the **iPhone 17 Pro Max**
+simulator). **Uploaded** to App Store Connect version 3.0.0, en-US, iPhone 6.9-inch, in the
+order 01 to 09.
+
+They were taken with a Release build against the live project (`qualk-a173e`), so *Generate
+for me* works. Three player simulators made up the teams, and the creator was signed in as you.
+The walks were test walks made for the purpose and deleted afterwards: 99TTF "Nyhavn to
+Amalienborg", 5 stops, and P5QEH "Quiz walk from Nyhavn 41". No real person's name is on any
+shot except "Anders" on 09.
 
 | File | Screen | Caption (second line) | Note |
 |---|---|---|---|
-| `01-walk.png` | P3 | Walk to each stop (The map shows the way) | "Stop 2 of 5 · 14 pts", 250 m, a ✓ on stop 1. The text bearing shows, since the simulator has no compass |
-| `02-question.png` | P4 | Answer when you get there (Fast answers earn a bonus) | Stop 4, the H.C. Andersen question, "Speed bonus +4" |
-| `03-feedback.png` | P4 feedback | See if you got it right (With the points and the story behind it) | "Right! +14 points (10 + 4 speed bonus)" on stop 1, with its explanation |
-| `04-results.png` | P6 | See who comes out on top | The podium and all teams |
-| — | C2 Generate for me | Zoom the map, get a walk | **Not taken.** Refresh needs openrouteservice, and the emulator here had no ORS key. Take it on a build with the real config, or put `ORS_API_KEY=…` in `functions/.secret.local` and run the emulators (`user-testing.md` part 1) |
-| `06-route-builder.png` | C4 | Or build it yourself (Drop the pins, write the questions) | Five stops in Kastellet. The list is scrolled one notch: without ORS the emulator's `reroute` fails and C4 shows its quiet "Couldn't find a walking route" note, which a real build does not |
-| `07-share.png` | C6 | Share a five-letter code (Or the QR code, or a link) | Code, QR and link; the joined teams are below the fold |
-| `08-live-monitor.png` | C7 | Follow the teams live | Three teams on the map, the "way is blocked" alert, the leaderboard |
-| `09-join.png` | P1 | Join with a code. No account needed. | The walk summary, Team / Solo, the team name, the location card |
-
-**Device.** Taken on the **iPhone 18 Pro** simulator, not the 17 Pro Max that §1 names: the
-simulator tool needs your approval for each device, and only the 18 Pro had it while you were
-away. The framing scales each capture to 80 % of a 1320 × 2868 canvas, which is the 6.9-inch size
-App Store Connect asks for, so nothing is lost. The raw 1206 × 2622 captures also fit App Store
-Connect's optional 6.3-inch slot. A Release build was used, so no development buttons show.
+| `01-walk.png` | P3 | Walk to each stop (The map shows the way) | "Stop 2 of 5 · 14 pts", 200 m to the east, a ✓ on stop 1 |
+| `02-question.png` | P4 | Answer when you get there (Fast answers earn a bonus) | Stop 2 at Nyhavn: which writer lived at three addresses on the street. "Speed bonus +4" |
+| `03-feedback.png` | P4 feedback | See if you got it right (With the points and the story behind it) | "Right! +13 points (10 + 3 speed bonus)", with the explanation |
+| `04-results.png` | P6 | See who comes out on top | "Harbour Hawks won": Harbour Hawks 69, Fjord Kids 27, Canal Crew 13 |
+| `05-generate.png` | C2 | Zoom the map, get a walk (QuizWalk makes the route and the questions) | A loop from Nyhavn, "5 stops · 3.1 km · about 52 min", the language, topic and level choices |
+| `06-route-builder.png` | C4 | Or build it yourself (Drop the pins, write the questions) | P5QEH with its stops listed under the map |
+| `07-share.png` | C6 | Share a five-letter code (Or the QR code, or a link) | Code P5QEH, the QR and the link |
+| `08-live-monitor.png` | C7 | Follow the teams live | 99TTF live: three teams on the map, Canal Crew's "way to stop 2 is blocked" alert, the leaderboard |
+| `09-join.png` | P1 | Join with a code. No account needed. | **Kept from 2026-11-28** (raw 1206 × 2622, from the emulators): "Anders invited you", Harbour history. A new one would show your full Google name, or need your display name changed |
 
 **Captions** are drawn by [`scripts/frame-screenshot.swift`](../../scripts/frame-screenshot.swift)
 (Space Grotesk and Inter from the app's own font packages, §2's layout). To make one again:
@@ -160,13 +159,20 @@ The same script makes Play's 1080 × 1920 images from Android captures: give it 
 20:9 capture is too tall for 80 % of that width, so the script narrows it until the caption has
 its space; iPhone output is unchanged.
 
-**Upload order** (App Store): 01, 02, 03, 04, then 06, 07, 08, 09, and C2 as fifth once taken.
+**Things to fix in the app**, seen while taking them:
+- Both the join screen and the interim results screen show the creator's full Google name.
+- On a 402-pt iPhone (the iPhone 17) some buttons wrap to two lines.
+- The C4 mini-map sometimes zooms out to the whole Øresund region.
+- Apple's geocoder doesn't find "Marmorkirken".
+- "Check this answer" stays on a question after it has been rewritten or swapped, and every
+  swap proposal shows it.
 
 ## 7. The Android set, as taken on 2026-12-07
 
 In [`screenshots/android/`](screenshots/android/): the framed images to upload (1080 × 1920,
 PNG, no alpha channel), and in `raw/` the plain captures (1080 × 2400). Same captions as the
-iPhone set.
+iPhone set. **Uploaded** to the Play listing in the order 01 to 08 (09 is not used: Play takes
+eight).
 
 | File | Screen | Caption (second line) | Note |
 |---|---|---|---|
@@ -174,15 +180,17 @@ iPhone set.
 | `02-question.png` | P4 | Answer when you get there (Fast answers earn a bonus) | Walk V3JZR, stop 4 at Sankt Annæ Plads: which American president has a memorial bust there. "Speed bonus +5" |
 | `03-feedback.png` | P4 feedback | See if you got it right (With the points and the story behind it) | "Right! +13 points (10 + 3 speed bonus)" for Franklin D. Roosevelt, with the 1953 bust explanation |
 | `04-results.png` | P6 | See who comes out on top | Final results of V3JZR: Harbour Hawks 75, Fjord Kids 40, Canal Crew 30 |
-| `09-join.png` | P1 | Join with a code. No account needed. | "Quiz walk from Nyhavn", 5 stops · 2.5 km, team Harbour Hawks |
+| `05-generate.png` | C2 | Zoom the map, get a walk (QuizWalk makes the route and the questions) | A loop from Nyhavn, "5 stops · 3.5 km · about 57 min". Added 2026-12-07 |
+| `06-route-builder.png` | C4 | Or build it yourself (Drop the pins, write the questions) | 99TTF "Nyhavn to Amalienborg" with its stops. Added 2026-12-07 |
+| `07-share.png` | C6 | Share a five-letter code (Or the QR code, or a link) | Code 99TTF, the QR and the link. Added 2026-12-07 |
+| `08-live-monitor.png` | C7 | Follow the teams live | 99TTF live, the blocked-way alert and the leaderboard. Added 2026-12-07 |
+| `09-join.png` | P1 | Join with a code. No account needed. | "Quiz walk from Nyhavn", 5 stops · 2.5 km, team Harbour Hawks. Not uploaded |
 
-**Upload order** (Play): 01, 02, 03, 04, 09. Five is enough: Play asks for 2 to 8, and four or
-more at 1080 px wide make the app eligible to be featured. The creator screens (C2, C4, C6, C7)
-are not in this set: they need a Google sign-in, which the emulator does not have. Add them from
-your phone (§5) if you want all eight.
+05–08 were taken on the emulator, signed in with your Google account, on the same test walks
+as the iPhone set (deleted afterwards).
 
-**How they were taken.** The walks were real ones you made on your phone against the live
-project (5U4GC and V3JZR); delete them when the listing is done. The players ran the EAS
+**How 01–04 and 09 were taken.** The walks were real ones you made on your phone against the
+live project (5U4GC and V3JZR); delete them when you like. The players ran the EAS
 preview build (EAS build `0e6b88e0`, the same app code as Play's release 2; release 3 changed
 only the creator's map screen and how the arrow is smoothed, not how these screens look) on an
 **Android 16 Pixel 7 emulator** (AVD `qualk-shots`, Google Play system image, from Homebrew's
