@@ -4,7 +4,14 @@
  */
 import { teamInitials, type LatLng } from '@qualk/shared';
 import { forwardRef, useEffect, useState, type ReactNode } from 'react';
-import { Platform, StyleSheet, View, type StyleProp, type ViewStyle } from 'react-native';
+import {
+  Platform,
+  StyleSheet,
+  useWindowDimensions,
+  View,
+  type StyleProp,
+  type ViewStyle,
+} from 'react-native';
 import MapView, {
   Circle,
   Marker,
@@ -23,10 +30,17 @@ import { Txt } from './Txt';
 export type { Region };
 export type QMapRef = MapView;
 
+/**
+ * `bottomCover` is how much of the map's bottom edge a sheet or card hides. On iPhone the map's
+ * margin is raised by that much, so Apple Maps draws its logo and "Legal" link above the sheet,
+ * where people (and App Review) can see them. It is capped, since at full height there is no map
+ * left to show them on.
+ */
 export const QMap = forwardRef<
   MapView,
-  MapViewProps & { style?: StyleProp<ViewStyle>; children?: ReactNode }
->(function QMap({ style, children, ...props }, ref) {
+  MapViewProps & { style?: StyleProp<ViewStyle>; children?: ReactNode; bottomCover?: number }
+>(function QMap({ style, children, bottomCover, ...props }, ref) {
+  const { height: windowH } = useWindowDimensions();
   if (!mapsAvailable) {
     return (
       <View
@@ -50,6 +64,11 @@ export const QMap = forwardRef<
       toolbarEnabled={false}
       pitchEnabled={false}
       rotateEnabled={false}
+      mapPadding={
+        Platform.OS === 'ios' && bottomCover
+          ? { top: 0, right: 0, left: 0, bottom: Math.min(bottomCover, windowH * 0.6) }
+          : undefined
+      }
       {...props}
     >
       {children}

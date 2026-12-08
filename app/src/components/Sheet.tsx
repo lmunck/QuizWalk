@@ -29,6 +29,7 @@ export function Sheet({
   peek = 150,
   initial = 1,
   onLevelChange,
+  onHeightChange,
 }: {
   header?: ReactNode;
   children: ReactNode;
@@ -39,6 +40,8 @@ export function Sheet({
   peek?: number;
   initial?: SheetLevel;
   onLevelChange?: (level: SheetLevel) => void;
+  /** The height the sheet settles at, for the map's `bottomCover`. */
+  onHeightChange?: (height: number) => void;
 }) {
   const { height: screenH } = useWindowDimensions();
   const insets = useSafeAreaInsets();
@@ -77,6 +80,12 @@ export function Sheet({
     height.setValue(heights[level]);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [heights]);
+
+  // Tell the screen where the sheet settles, once per level or size change (not per frame).
+  useEffect(() => {
+    onHeightChange?.(heights[level]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [heights, level]);
 
   const pan = useMemo(
     () =>
