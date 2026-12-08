@@ -415,6 +415,7 @@ function MapScreen({ walk, stopCount }: { walk?: Walk; stopCount: number }) {
         rotateEnabled
         pitchEnabled={false}
         showsUserLocation
+        bottomCover={sheetH}
         onMapReady={() => setMapReady(true)}
         onRegionChangeComplete={() => void readView()}
       >

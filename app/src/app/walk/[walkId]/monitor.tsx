@@ -77,6 +77,7 @@ export default function Monitor() {
   const { standings, all } = useStandings(walkId);
   const invite = useInvite(walk.data);
   const mapRef = useRef<QMapRef>(null);
+  const [sheetH, setSheetH] = useState(0);
   const [ending, setEnding] = useState(false);
   const [busy, setBusy] = useState(false);
   const [skipAsk, setSkipAsk] = useState<{ alertId: string; stopId: string; number: number }>();
@@ -152,6 +153,7 @@ export default function Monitor() {
       <QMap
         ref={mapRef}
         style={StyleSheet.absoluteFill}
+        bottomCover={sheetH}
         onMapReady={() =>
           mapRef.current?.fitToCoordinates(points, {
             edgePadding: { top: insets.top + 80, bottom: 380, left: 50, right: 50 },
@@ -201,6 +203,7 @@ export default function Monitor() {
       <Sheet
         peek={230}
         initial={1}
+        onHeightChange={setSheetH}
         header={
           <View style={styles.sheetHeader}>
             <View style={styles.titleRow}>

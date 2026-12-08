@@ -241,8 +241,9 @@ export default function JoinWalk() {
         <View style={styles.flex}>
           <Txt variant="calloutStrong">Your location unlocks the questions</Txt>
           <Txt variant="caption" color={colors.secondary}>
-            Each question opens when you reach its stop. Nothing about where you are is shared until
-            you tap Start walk, and only with {w.ownerName || 'the creator'}.
+            Each question opens when you reach its stop, also with the phone in your pocket. Nothing
+            about where you are is shared until you tap Start walk, and only with{' '}
+            {w.ownerName || 'the creator'}.
           </Txt>
         </View>
       </View>

@@ -221,6 +221,7 @@ export default function WalkToStop() {
         )}
         showsUserLocation
         showsMyLocationButton={false}
+        bottomCover={Math.max(insets.bottom, spacing.md) + spacing.sm + cardH}
         onMapReady={fit}
       >
         {/* Keyed by stop: on Android the circle kept the last stop's place when the next one came. */}

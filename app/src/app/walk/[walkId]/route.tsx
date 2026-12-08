@@ -80,6 +80,7 @@ export default function RouteBuilder() {
   const walk = useWalk(walkId);
   const stops = useStops(walkId);
   const mapRef = useRef<QMapRef>(null);
+  const [sheetH, setSheetH] = useState(0);
   const [selected, setSelected] = useState<string>();
   const [searching, setSearching] = useState(false);
   const [adding, setAdding] = useState(false);
@@ -207,6 +208,7 @@ export default function RouteBuilder() {
         style={StyleSheet.absoluteFill}
         initialRegion={regionFor(points, 0.008)}
         showsUserLocation
+        bottomCover={sheetH}
         {...pinDrag.mapProps}
         onLongPress={(e) => void add(e.nativeEvent.coordinate)}
         onMapReady={() => {
@@ -288,6 +290,7 @@ export default function RouteBuilder() {
       <Sheet
         peek={210}
         initial={1}
+        onHeightChange={setSheetH}
         above={<MapAttribution style={styles.attribution} />}
         header={
           <View style={styles.sheetHeader}>
