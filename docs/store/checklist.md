@@ -20,9 +20,10 @@ publish on your account. Store submission itself is yours too.
 the repo and chat.
 
 **Android (start first: the closed test takes 14 days).**
-1. Download the 3.0.0 `.aab` (versionCode 4) from EAS when the build finishes, into
-   `docs/store/play/`.
-2. Play Console → Closed testing → *Closed testing - Alpha* → **Create new release** → upload it.
+1. The 3.0.0 `.aab` (versionCode 4) is built and downloaded:
+   `docs/store/play/qualk-3.0.0-4.aab` (ignored by git).
+2. Play Console → Closed testing → *Closed testing - Alpha* → **Create new release** → drag
+   that file in.
    Release notes: "QuizWalk 3.0.0: turn any walk into a quiz."
 3. Testers tab → add at least 11 more addresses to the "Owner" list (or a new list) → **Save**.
 4. Advanced settings → Form factors → Google Play Games on PC → **Opt out** → **Opt out**.
@@ -31,22 +32,21 @@ the repo and chat.
 6. After 14 days: Dashboard → **Apply for production**, then the production release with
    managed publishing on.
 
-**iPhone.**
-1. Build and send to App Store Connect (asks for your Apple ID once, for the signing
-   credentials):
+**iPhone.** Age rating (13+) and App Privacy were done on 2026-12-08, and App Compliance asks
+nothing of QuizWalk ([`app-store.md`](app-store.md) §9).
+1. Build from `main` and send to App Store Connect (asks for your Apple ID once, for the
+   signing credentials):
    `cd app && npx eas-cli@latest build --platform ios --profile production --auto-submit`
 2. App Information → Content rights → **Yes**, it has third-party content and you have the
-   rights ([`app-store.md`](app-store.md) §6).
-3. Age rating → the questionnaire, answers in [`app-store.md`](app-store.md) §5, including the
-   new *Shared location* (Yes) and *Dating* (No).
-4. App Privacy → replace the 2020 data types with [`app-store.md`](app-store.md) §8.
-5. App Compliance → medical device → **No** ([`app-store.md`](app-store.md) §9).
-6. Version 3.0.0 → App Review Information → replace the old sign-in with the reviewer Google
+   rights ([`app-store.md`](app-store.md) §6). It still says No.
+3. Pricing and Availability → Availability → untick **China mainland** → **Save**. All 175
+   countries are ticked today; this also clears App Compliance's two China items
+   ([`app-store.md`](app-store.md) §2).
+4. Version 3.0.0 → App Review Information → replace the old sign-in with the reviewer Google
    account (step 6), and attach the build when it has processed.
-7. On submission day: make the demo walk ([`review-notes.md`](review-notes.md) §3), put its
-   code and end date into the notes, set availability (all but China mainland), then
-   **Add for Review**. If availability still says "Cannot Sell", contact Apple Developer
-   Support ([`app-store.md`](app-store.md) §2).
+5. On submission day: make the demo walk ([`review-notes.md`](review-notes.md) §3), put its
+   code and end date into the notes, then **Add for Review**. The countries show "Cannot Sell"
+   until 3.0.0 is approved; approval puts the app back on sale.
 
 **Afterwards.** Delete the test walk 4C5A3 "Pocket mode demo" (made for the video; it ends by
 itself 12 hours after it opened).
@@ -59,12 +59,24 @@ itself 12 hours after it opened).
 - **Play: Google Play Games on PC** is on by default for games. Opt out (above).
 - **Apple: two new age-rating questions** (*Shared location*, *Dating*), required at the next
   rating change and for every app by January 2027.
-- **Apple: App Compliance** (medical device declaration), due early 2027.
+- **Apple: App Compliance** is a new page. Its medical device declaration is only for apps in
+  Medical or Health & Fitness, or with "frequent" medical information, so not for QuizWalk. Its
+  China items go away with China mainland (above).
 - **Apple: the name "QuizWalk" is taken.** Saved as "QuizWalk: Walking Quiz".
-- **Apple: availability is "Cannot Sell"** with 0 countries, left from the 2025 removal of 2.0.
-- **Apple: App Privacy** still had the 2020 answers and the old policy URL. The URL is fixed;
-  the data types are yours to replace.
-- **Apple: the EU trader status** is already Active (since March 2024).
+- **Apple: the app shows "Cannot Sell"** in all 175 countries. Apple removed 2.0 in July 2025
+  under its App Store Improvement process (no update in three years, too few downloads), and
+  said an approved update restores it. 3.0.0 is that update.
+- **Apple: App Privacy** still had the 2020 answers and the old policy URL. Both replaced and
+  published on 2026-12-08 ([`app-store.md`](app-store.md) §8).
+- **Apple: the EU Digital Services Act status** is set: App Compliance says the developer
+  declared itself a **non-trader** for this app ("Your decisions").
+- **Apple: Apple Maps' logo and Legal link** sat under the sheets. PR #24 fixed that with a map
+  margin, but on the simulator the margin also moved the map's centre: *Generate for me* opened
+  with the Start below where the creator stands, and the monitor fitted its route too high. Now
+  only the logo and the link are lifted, checked on the iOS 27 simulator (mismatch 7).
+- **Play: three unused permissions** from Expo's template (`SYSTEM_ALERT_WINDOW`, read and
+  write external storage) are blocked from the next Android build on. versionCode 4 still has
+  them; they need no declaration ([`google-play.md`](google-play.md) §5).
 - **Apple: builds need Xcode 26 and the iOS 26 SDK** (since 28 April 2026). EAS's current
   image has them.
 
@@ -156,10 +168,10 @@ itself 12 hours after it opened).
 14. **Fill in App Store Connect:** App Information, pricing, the version page, age rating,
     content rights and App Privacy ([`app-store.md`](app-store.md)). Also the **EU Digital
     Services Act trader status** (App Store Connect → **Business**), see "Your decisions".
-    *Mostly done 2026-12-08:* App Information, the version page and the privacy policy URL
-    ([`app-store.md`](app-store.md), top). The trader status was already Active. Left: content
-    rights, age rating, App Privacy's data types, App Compliance, availability, the build and
-    the reviewer sign-in ("What is left").
+    *Mostly done 2026-12-08:* App Information, the version page, the privacy policy URL, the age
+    rating (13+) and App Privacy's data types ([`app-store.md`](app-store.md), top). The DSA
+    status was already set (non-trader). Left: content rights, unticking China mainland, the
+    build and the reviewer sign-in ("What is left").
 15. **Fill in the Play Console:** store listing, store settings and every App content card,
     including Data safety and the foreground service declaration ([`google-play.md`](google-play.md)).
     *Mostly done on 2026-12-04:* privacy policy, ads, app access (Sign-in details), content
@@ -190,16 +202,18 @@ Found while writing these docs, against `m2-m5` at `7a3f61d`. Rows 1 to 4 were f
 | 4 | **Fixed.** One line on the privacy page and in §13. Was: **the creator's location is used for pins** | §13: "Location is only collected during an active walk" | `app/src/location/places.ts`: the Start pin and *Add stop here* use the phone's location | Declared in both privacy forms. The privacy page and §13 could say so in one line: "When you build a walk, the app can place the Start pin and stops at your location." |
 | 5 | **Settled.** The App Store name is "QuizWalk: Walking Quiz", which keeps the app's name. Was: **the store name may not match the app's name** | §1: "QuizWalk" preferred, "Qualk" fallback | `app.config.ts` `name: 'QuizWalk'`, and "QuizWalk" all through the copy | If the store name becomes "Qualk", the home screen and screens still say QuizWalk (Apple 2.3.8) |
 | 6 | **Fixed** in PR #24: "…also with the phone in your pocket". Was: **P1's location card does not mention the pocket** | §9 pocket mode | P1: "Each question opens when you reach its stop…" | Not wrong, but adding "…also with the phone in your pocket, after Start walk" would make the background use plain to both reviewers before the system prompt |
-| 7 | **Fixed** in PR #24: each map's `mapPadding` follows its sheet on iOS; needs the 3.0.0 iPhone build. Was: **Apple Maps' "Legal" link is covered** by the sheets in C2, C4, C7 and P3 | Not in the spec; Apple's map terms | No `mapPadding` anywhere in `app/src` | App Review can reject an app that hides the map's legal link. Fix with each map's `mapPadding`, then a new iPhone build |
+| 7 | **Fixed** in PR #24, corrected on 2026-12-08: on iOS each map lifts Apple Maps' logo and Legal link above its sheet (`appleLogoInsets`, `legalLabelInsets` in `QMap`), checked on the iOS 27 simulator in C2 and C7. PR #24's `mapPadding` also moved the map's centre, which put C2's Start away from the creator. Needs the 3.0.0 iPhone build. Was: **Apple Maps' "Legal" link is covered** by the sheets in C2, C4, C7 and P3 | Not in the spec; Apple's map terms | No `mapPadding` anywhere in `app/src` | App Review can reject an app that hides the map's legal link. Fix with each map's `mapPadding`, then a new iPhone build |
 
 ## Decisions made for you, and why
 
-1. **British spelling in all store copy, en-GB as the primary language.** The app and spec are
-   British, and the first market is Denmark and Europe.
+1. **British spelling in all store copy.** The app and spec are British, and the first market is
+   Denmark and Europe. The App Store record's primary language stays English (U.S.), as it was
+   from 2020: one localisation serves every country either way ([`app-store.md`](app-store.md)).
 2. **Games → Trivia** on both stores (App Store subcategories Trivia and Family, secondary
    Travel). It is a quiz game; Family fits walks for families and classes and is not the Kids
    category.
-3. **All App Store countries except China mainland**, where games need a licence number.
+3. **All App Store countries except China mainland**, which needs an ICP filing, a security
+   assessment and an AI-content filing ([`app-store.md`](app-store.md) §9).
 4. **Free**, and **Manually release** on the App Store, so you pick the day.
 5. **Name fallback order:** "QuizWalk", then "QuizWalk: Walking Quiz", then "Qualk" with the
    app renamed to match. Keeps the store and home-screen names alike.
@@ -230,7 +244,9 @@ Found while writing these docs, against `m2-m5` at `7a3f61d`. Rows 1 to 4 were f
 
 ## Your decisions
 
-- **EU trader status (App Store Connect → Business → Digital Services Act).** *Settled: Active
-  since March 2024.* Apple will not show the app in EU storefronts without it. If NulKommaFire is a trader (a business), Apple
-  publishes its address, phone and email on the EU listing. Only you can answer this.
+- **EU trader status (App Store Connect → Business → Digital Services Act).** *Settled:* the
+  app's App Compliance page says you declared yourself a **non-trader** for this app (2026-12-08).
+  That fits a free app with no ads or purchases, run outside a business. Apple will not show the
+  app in EU storefronts without a status. If NulKommaFire ever runs QuizWalk as a business,
+  change it there: Apple then publishes its address, phone and email on the EU listing.
 - **The demo walk's questions**: yours to write (in the app), or the seed script's.

@@ -30,17 +30,28 @@ import { Txt } from './Txt';
 export type { Region };
 export type QMapRef = MapView;
 
+/** The air between the sheet's top edge and the bottom of Apple Maps' logo. */
+const MARK_GAP = 8;
+/** The logo's frame has room under the word "Maps"; Legal goes this much higher to sit level. */
+const LEGAL_RAISE = 11;
+
 /**
- * `bottomCover` is how much of the map's bottom edge a sheet or card hides. On iPhone the map's
- * margin is raised by that much, so Apple Maps draws its logo and "Legal" link above the sheet,
- * where people (and App Review) can see them. It is capped, since at full height there is no map
- * left to show them on.
+ * `bottomCover` is how much of the map's bottom edge a sheet or card hides. On iPhone Apple Maps'
+ * logo and "Legal" link are lifted by that much, so they show above the sheet, where people (and
+ * App Review) can see them. It is capped, since at full height there is no map left to show them
+ * on. Only the two marks move: a map margin (`mapPadding`) would also move the map's centre, which
+ * the screens use to place the Start pin and to fit routes.
  */
 export const QMap = forwardRef<
   MapView,
   MapViewProps & { style?: StyleProp<ViewStyle>; children?: ReactNode; bottomCover?: number }
 >(function QMap({ style, children, bottomCover, ...props }, ref) {
   const { height: windowH } = useWindowDimensions();
+  // Zero leaves that edge where Apple puts it.
+  const lift = (raise: number) =>
+    Platform.OS === 'ios' && bottomCover
+      ? { top: 0, right: 0, left: 0, bottom: Math.min(bottomCover, windowH * 0.6) + raise }
+      : undefined;
   if (!mapsAvailable) {
     return (
       <View
@@ -64,11 +75,8 @@ export const QMap = forwardRef<
       toolbarEnabled={false}
       pitchEnabled={false}
       rotateEnabled={false}
-      mapPadding={
-        Platform.OS === 'ios' && bottomCover
-          ? { top: 0, right: 0, left: 0, bottom: Math.min(bottomCover, windowH * 0.6) }
-          : undefined
-      }
+      appleLogoInsets={lift(MARK_GAP)}
+      legalLabelInsets={lift(MARK_GAP + LEGAL_RAISE)}
       {...props}
     >
       {children}
