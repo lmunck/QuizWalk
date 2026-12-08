@@ -3,7 +3,12 @@
 2026-11-28, media 2026-12-07 · for version 3.0.0 · app record `com.lmunck.Qualk` (Team `3JMZLMZVTS`)
 
 Everything here is pasted into [App Store Connect](https://appstoreconnect.apple.com) by hand.
-The texts have not been pasted yet. The screenshots and the App Preview were uploaded on
+**Pasted 2026-12-08:** App Information (name, subtitle, categories), the 3.0.0 version page
+(promotional text, description, What's New, keywords, support and marketing URLs, copyright,
+the review notes with `{DEMO CODE}` and `{END DATE}` still in them, *Manually release*), and
+the privacy policy URL. **Not done:** content rights (§6), age rating (§5), App Privacy's data
+types (§8), App Compliance (§9), availability (§2), the build and the reviewer sign-in.
+The screenshots and the App Preview were uploaded on
 2026-12-07, through the App Store Connect API, to version **3.0.0**. That version was created
 for this and has not been submitted. Version 2.0, the one on sale, still has its old media. Release order: [`checklist.md`](checklist.md). Review notes:
 [`review-notes.md`](review-notes.md). Screenshots: [`screenshots.md`](screenshots.md).
@@ -24,8 +29,8 @@ question*. Apple rejects listings that describe features the app does not have (
 
 | Field | Value | Why |
 |---|---|---|
-| Name (30 max) | **QuizWalk** | Spec §1: "QuizWalk" preferred. The app's home-screen name and all its copy already say QuizWalk (`app.config.ts` `name`) |
-| Name, fallback | **Qualk** | Spec §1 fallback, if App Store Connect says "QuizWalk" is taken. Read the note below first |
+| Name (30 max) | **QuizWalk: Walking Quiz** (22) | Saved 2026-12-08. App Store Connect refused "QuizWalk" as already used by another app, so this is the second choice in the fallback order. It keeps the word the home screen and every screen show (`app.config.ts` `name`), so no rename is needed |
+| Name, first choice | QuizWalk | Spec §1. Taken on the App Store |
 | Subtitle (30 max) | **Turn any walk into a quiz** (25) | The Welcome screen's headline, word for word |
 | Primary language | English (U.K.) | See "Spelling" above |
 | Bundle ID | `com.lmunck.Qualk` | Reuses the retired record (spec §1). Already set; cannot change |
@@ -37,11 +42,9 @@ question*. Apple rejects listings that describe features the app does not have (
 | Age rating | See §5 | |
 | Copyright | `2026 NulKommaFire` | The privacy page names NulKommaFire as the maker |
 
-**If you have to fall back to "Qualk".** The phone's home screen would still say "QuizWalk",
-and so would every screen ("Keep QuizWalk open"). Apple can query a store name that differs
-from the app's name (guideline 2.3.8). Two ways out: try a longer name that keeps the word, such
-as **QuizWalk: Walking Quiz**, before "Qualk"; or, if it must be "Qualk", change `name` in
-`app/app.config.ts` and the in-app copy to match. The checklist has this as a decision.
+**Why not "Qualk".** The phone's home screen and every screen say "QuizWalk" ("Keep QuizWalk
+open"), and Apple can query a store name that differs from the app's name (guideline 2.3.8).
+"QuizWalk: Walking Quiz" keeps the word, so the app needs no rename. Settled 2026-12-08.
 
 ## 2. Pricing and Availability
 
@@ -50,6 +53,13 @@ as **QuizWalk: Walking Quiz**, before "Qualk"; or, if it must be "Qualk", change
 | Price | Free | No purchases in v1 |
 | Availability | All countries and regions **except China mainland** | Games on the China mainland storefront need a government game licence number. Everything else is open, since the app is English only and works anywhere |
 | Pre-orders | Off | |
+
+**Availability on 2026-12-08: 0 countries, "Cannot Sell".** Version 2.0 was removed from sale in
+July 2025 under guideline 4.0 (the App Review message from then), and the record has had no
+countries since. Countries were left alone, so that 2.0 does not go back on sale before 3.0.0
+is approved. Set them (all but China mainland) right before **Add for Review**. If the status
+still says "Cannot Sell" after that, its details say to contact Apple Developer Support: do
+that through *Contact Us* in the developer account, naming the app record and 3.0.0.
 
 ## 3. Version page (3.0.0)
 
@@ -139,7 +149,10 @@ Nothing to fill in here, but App Review checks both:
   iPhone (`app/src/app/sign-in.tsx`).
 - Account deletion is in the app (guideline 5.1.1(v)): Settings → *Delete account and all
   data*. On iPhone it asks Apple once more and revokes the Apple token, once the Apple key is in
-  Firebase (spec §18, M5).
+  Firebase (spec §18, M5). **Checked 2026-12-08: the key is not in Firebase** (Authentication →
+  Sign-in method → Apple → *OAuth code flow configuration* is empty). Deletion still works, but
+  the token is not revoked, which guideline 5.1.1(v) asks for. Steps: `m5-privacy-delivery.md`
+  "What you need to do" step 4.
 
 ## 5. Age rating
 
@@ -171,6 +184,8 @@ wording from time to time, so match the answers by topic.
 | Contests | No | Points and a leaderboard, but no prizes |
 | Loot boxes | No | No purchases |
 | Made for Kids | No | Spec §13: not submitted to the Kids category |
+| Shared location (new, 2026) | **Yes** | During a walk the creator sees each team's position on a live map (C7), after the team taps *Start walk*. Other players never see it. Apple added this question in November 2026; it is required when the age rating is next changed, and by January 2027 for every app |
+| Dating (new, 2026) | No | |
 
 **Expected result: probably 13+**, mainly because of the alcohol references. Accept what App
 Store Connect computes. If you want a lower rating later, block the bank's alcohol questions with
@@ -250,3 +265,12 @@ walked, and shows the creator where teams are (spec §13). Nothing else.
   common, cautious choice.
 - *Other Usage Data* is the rate-limit record: the times of a creator's *Refresh*, *Next*,
   *Swap* and *Suggest a question* requests, and of the route checks C4 makes after edits.
+
+## 9. App Compliance
+
+A new declaration in App Store Connect, due for every app in early 2027. App Store Connect shows
+it as a task when it is open.
+
+| Question | Answer | Why |
+|---|---|---|
+| Is the app a regulated medical device (EU, UK, US)? | **No** | QuizWalk is a quiz game. It measures nothing about health and gives no medical advice |

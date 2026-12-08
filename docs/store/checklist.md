@@ -1,14 +1,75 @@
 # Release checklist: from now to "submitted"
 
-2026-11-28, updated 2026-12-07 · plan M5 row 4 (store listings, screenshots, privacy labels, review notes)
+2026-11-28, updated 2026-12-08 · plan M5 row 4 (store listings, screenshots, privacy labels, review notes)
 
 Your steps, in order. The texts to paste are in [`app-store.md`](app-store.md),
 [`google-play.md`](google-play.md), [`review-notes.md`](review-notes.md) and
 [`screenshots.md`](screenshots.md).
 
-**Status on 2026-12-05.** Each step below ends with where it stands. Done: 2, 4, 5, 6, 9 and 10, and
-the Android half of 8. Under way: 1, 3, 12 and 15. Nothing has been uploaded to either store or
-sent for review. "Not confirmed" means no session has recorded it either way.
+**Status on 2026-12-08.** Each step below ends with where it stands. Done: 2, 4, 5, 6, 7, 9, 10,
+11 and 12. Under way: 1, 3, 8, 13, 14 and 15. Nothing has been sent for review. "Not confirmed"
+means no session has recorded it either way. **What is left is listed just below, in order.**
+
+## What is left (2026-12-08)
+
+Each of these needs you: a secret, a legal answer, a file too big for the browser tools, or a
+publish on your account. Store submission itself is yours too.
+
+**Firebase.** Put the Apple key into Firebase for Sign in with Apple token revocation
+(`m5-privacy-delivery.md` "What you need to do" step 4). The `.p8` is a secret: keep it out of
+the repo and chat.
+
+**Android (start first: the closed test takes 14 days).**
+1. Download the 3.0.0 `.aab` (versionCode 4) from EAS when the build finishes, into
+   `docs/store/play/`.
+2. Play Console → Closed testing → *Closed testing - Alpha* → **Create new release** → upload it.
+   Release notes: "QuizWalk 3.0.0: turn any walk into a quiz."
+3. Testers tab → add at least 11 more addresses to the "Owner" list (or a new list) → **Save**.
+4. Upload [`videos/fgs-declaration.mp4`](videos/fgs-declaration.mp4) to YouTube as *Unlisted*,
+   *Not made for kids*. App content → Foreground service permissions → tick **Navigation** →
+   paste the link → **Save**.
+5. Advanced settings → Form factors → Google Play Games on PC → **Opt out** → **Opt out**.
+6. Publishing overview → **Send changes for review**. Send the testers the opt-in link the
+   Testers tab then shows. The 14 days start once 12 have opted in.
+7. After 14 days: Dashboard → **Apply for production**, then the production release with
+   managed publishing on.
+
+**iPhone.**
+1. Build and send to App Store Connect (asks for your Apple ID once, for the signing
+   credentials):
+   `cd app && npx eas-cli@latest build --platform ios --profile production --auto-submit`
+2. App Information → Content rights → **Yes**, it has third-party content and you have the
+   rights ([`app-store.md`](app-store.md) §6).
+3. Age rating → the questionnaire, answers in [`app-store.md`](app-store.md) §5, including the
+   new *Shared location* (Yes) and *Dating* (No).
+4. App Privacy → replace the 2020 data types with [`app-store.md`](app-store.md) §8.
+5. App Compliance → medical device → **No** ([`app-store.md`](app-store.md) §9).
+6. Version 3.0.0 → App Review Information → replace the old sign-in with the reviewer Google
+   account (step 6), and attach the build when it has processed.
+7. On submission day: make the demo walk ([`review-notes.md`](review-notes.md) §3), put its
+   code and end date into the notes, set availability (all but China mainland), then
+   **Add for Review**. If availability still says "Cannot Sell", contact Apple Developer
+   Support ([`app-store.md`](app-store.md) §2).
+
+**Afterwards.** Delete the test walk 4C5A3 "Pocket mode demo" (made for the video; it ends by
+itself 12 hours after it opened).
+
+## Found on 2026-12-08, checking against what the stores ask today
+
+- **Play: Location permissions declaration**, new in 2026 for `ACCESS_FINE_LOCATION`. Filled in
+  and saved ([`google-play.md`](google-play.md) §5).
+- **Play: the foreground service form** now asks only for the use case and a video link.
+- **Play: Google Play Games on PC** is on by default for games. Opt out (above).
+- **Apple: two new age-rating questions** (*Shared location*, *Dating*), required at the next
+  rating change and for every app by January 2027.
+- **Apple: App Compliance** (medical device declaration), due early 2027.
+- **Apple: the name "QuizWalk" is taken.** Saved as "QuizWalk: Walking Quiz".
+- **Apple: availability is "Cannot Sell"** with 0 countries, left from the 2025 removal of 2.0.
+- **Apple: App Privacy** still had the 2020 answers and the old policy URL. The URL is fixed;
+  the data types are yours to replace.
+- **Apple: the EU trader status** is already Active (since March 2024).
+- **Apple: builds need Xcode 26 and the iOS 26 SDK** (since 28 April 2026). EAS's current
+  image has them.
 
 ## The steps
 
@@ -28,6 +89,9 @@ sent for review. "Not confirmed" means no session has recorded it either way.
    *Listing images done 2026-12-07:* the icon, feature graphic, eight screenshots and a video,
    saved as a draft. Left: the AI asset declaration and **Save** ([`google-play.md`](google-play.md)
    §2). Then open the closed test.
+   *2026-12-08:* the listing is saved, and the closed track has its countries (all), the
+   "Owner" tester list and the feedback address. Left: more testers, the 3.0.0 release, and
+   **Send for review** ("What is left" above).
 2. **Merge `final-pass` into `m2-m5`** (and `m2-m5` into `main` when you are ready). It holds
    the last app pieces the texts describe: the OpenStreetMap attribution, reroute on save in C4,
    the report tools and the accessibility fixes. The M4 screens, *Report question* included,
@@ -35,13 +99,15 @@ sent for review. "Not confirmed" means no session has recorded it either way.
    pasted whole.
    Then **set up the report email** ([`review-notes.md`](review-notes.md) §5, 5 minutes).
    *Merges done:* `final-pass` and `m2-m5` are on `main` (#13, #14), and so are the Danish
-   questions and the pin fixes (#15, 2026-12-02). The report email: not confirmed.
+   questions and the pin fixes (#15, 2026-12-02). *Report email set up 2026-12-08*
+   ([`review-notes.md`](review-notes.md) §5).
 3. **Finish the M5 account steps** in `m5-privacy-delivery.md` "What you need to do": the
    `privacy@qualk.dk` forward (the stores show it publicly), the nulkommafire.com line, and the
    Apple key for token revocation. Also the Google Maps Android key (spec §18), or Android shows
    a placeholder instead of maps.
    *Partly done:* `privacy@qualk.dk` receives mail (2026-12-04), and the Maps key is in EAS for
-   every build profile. The nulkommafire.com line and the Apple key: not confirmed.
+   every build profile. The nulkommafire.com line: not confirmed. *The Apple key is not in
+   Firebase* (checked 2026-12-08).
 4. **Deploy the backend from `m2-m5`** (functions, rules, indexes) and import the seed bank
    (`m4-backend-delivery.md` "What's left"). Store builds talk to the live project.
    *Done:* everything is deployed to `qualk-a173e`, last on 2026-12-01, with 10,531 English and
@@ -58,11 +124,15 @@ sent for review. "Not confirmed" means no session has recorded it either way.
    comes with step 14.
 7. **Reserve the name.** App Store Connect → the app → **App Information** → Name "QuizWalk".
    If it is taken, choose as in [`app-store.md`](app-store.md) §1 (decision below).
-   *Not confirmed.* Play already shows "QuizWalk"; Play names need not be unique.
+   *Done 2026-12-08:* "QuizWalk" was taken, so the App Store name is **QuizWalk: Walking Quiz**.
+   Play shows "QuizWalk"; Play names need not be unique.
 8. **Production builds** (EAS `production` profile) for both platforms. Send the iPhone one to
    TestFlight and the Android `.aab` to the closed test.
    *Android done:* 1.0.0 (versionCode 2), built and downloaded on 2026-12-05 to
    `docs/store/play/` (ignored by git), not uploaded yet. *iPhone:* not started.
+   *2026-12-08:* the 3.0.0 Android build (versionCode 4) was started on EAS from
+   `store-ready-3.0.0` (PR #24), with the Legal-link fix. The iPhone build needs your Apple ID
+   for its signing credentials, so it is yours to start ("What is left").
 9. **Check the Android bundle's permissions.** Play Console → **Test and release → App bundle
    explorer** → the build → **Permissions**. Expect fine and coarse location, the location
    foreground service, notifications, internet and a few ordinary ones (network state, vibrate,
@@ -76,6 +146,8 @@ sent for review. "Not confirmed" means no session has recorded it either way.
     the Android API key's restriction, which the maps also use ([`google-play.md`](google-play.md) §6).
 11. **Record the pocket-mode video** on the Android phone, and the same on the iPhone if you like
     ([`google-play.md`](google-play.md) §5).
+    *Done 2026-12-08* on the Android emulator: [`videos/fgs-declaration.mp4`](videos/fgs-declaration.mp4).
+    Not uploaded to YouTube yet.
 12. **Take the screenshots** and make the feature graphic ([`screenshots.md`](screenshots.md)).
     *Done 2026-12-07:* all nine iPhone screenshots and all eight Android ones, retaken against
     the live project, plus an App Preview and a Play promo video ([`videos.md`](videos.md)). The
@@ -83,15 +155,22 @@ sent for review. "Not confirmed" means no session has recorded it either way.
     feature graphic and video are in the Play listing draft.
 13. **App Check:** callables first, then Firestore after a week (`m5-privacy-delivery.md`). Not
     required by either store, but planned before release (plan M5 row 2).
+    *In monitor mode* (`ENFORCE_APP_CHECK=false` in `functions/.env`), not enforced.
 14. **Fill in App Store Connect:** App Information, pricing, the version page, age rating,
     content rights and App Privacy ([`app-store.md`](app-store.md)). Also the **EU Digital
     Services Act trader status** (App Store Connect → **Business**), see "Your decisions".
+    *Mostly done 2026-12-08:* App Information, the version page and the privacy policy URL
+    ([`app-store.md`](app-store.md), top). The trader status was already Active. Left: content
+    rights, age rating, App Privacy's data types, App Compliance, availability, the build and
+    the reviewer sign-in ("What is left").
 15. **Fill in the Play Console:** store listing, store settings and every App content card,
     including Data safety and the foreground service declaration ([`google-play.md`](google-play.md)).
     *Mostly done on 2026-12-04:* privacy policy, ads, app access (Sign-in details), content
     rating, target audience, Data safety, government, financial and health, the advertising ID,
     category and contact details, and the listing's texts. Left: the listing's images and
     screenshots, and the foreground service declaration.
+    *2026-12-08:* the listing is saved and the new Location permissions declaration is filled
+    in. Left: the foreground service declaration's video link.
 16. **Make the demo walk** on the day you submit, and put its code and end date into the review
     texts ([`review-notes.md`](review-notes.md) §3).
 17. **Submit.** App Store: attach the build, paste the review notes, **Manually release**, then
@@ -103,8 +182,8 @@ sent for review. "Not confirmed" means no session has recorded it either way.
 ## Code and spec mismatches
 
 Found while writing these docs, against `m2-m5` at `7a3f61d`. Rows 1 to 4 were fixed on
-`final-pass` (2026-11-28, `m5-release-delivery.md`); 5 and 6 are still open. Row 7 was found on
-2026-12-04 and is open.
+`final-pass` (2026-11-28, `m5-release-delivery.md`). Rows 5 to 7 were settled on 2026-12-08:
+5 by the App Store name, 6 and 7 in PR #24.
 
 | # | What | Spec | Code | Effect on the stores |
 |---|---|---|---|---|
@@ -112,9 +191,9 @@ Found while writing these docs, against `m2-m5` at `7a3f61d`. Rows 1 to 4 were f
 | 2 | **Fixed.** Shown over the map in C2 and C4, and in Settings → About → *Map data*. Was: **no OpenStreetMap / openrouteservice attribution** in the app | §10: "shown in C4 and in Settings" | Settings' About has none; nothing in `app/src` | Needed by the ODbL as soon as routes or place names from OSM are shown (M4). The content-rights answer assumes it |
 | 3 | **Fixed.** `review-bank.ts list-reports`, `close-reports` and `remove-walk`; every report is logged for an email alert (`review-notes.md` §5). Was: **reports on creator-written questions are only logged** | §8: review is "a script or the Firestore console" | `functions/src/reports.ts`: "Creator-written ones are only logged"; the report is kept in `questionReports` | The review notes say we review reports. Nothing tells you when one arrives: check `questionReports` in the Firestore console regularly, or set a Cloud Logging alert on "Report on a creator-written question" |
 | 4 | **Fixed.** One line on the privacy page and in §13. Was: **the creator's location is used for pins** | §13: "Location is only collected during an active walk" | `app/src/location/places.ts`: the Start pin and *Add stop here* use the phone's location | Declared in both privacy forms. The privacy page and §13 could say so in one line: "When you build a walk, the app can place the Start pin and stops at your location." |
-| 5 | **The store name may not match the app's name** | §1: "QuizWalk" preferred, "Qualk" fallback | `app.config.ts` `name: 'QuizWalk'`, and "QuizWalk" all through the copy | If the store name becomes "Qualk", the home screen and screens still say QuizWalk (Apple 2.3.8) |
-| 6 | **P1's location card does not mention the pocket** | §9 pocket mode | P1: "Each question opens when you reach its stop…" | Not wrong, but adding "…also with the phone in your pocket, after Start walk" would make the background use plain to both reviewers before the system prompt |
-| 7 | **Apple Maps' "Legal" link is covered** by the sheets in C2, C4, C7 and P3 | Not in the spec; Apple's map terms | No `mapPadding` anywhere in `app/src` | App Review can reject an app that hides the map's legal link. Fix with each map's `mapPadding`, then a new iPhone build |
+| 5 | **Settled.** The App Store name is "QuizWalk: Walking Quiz", which keeps the app's name. Was: **the store name may not match the app's name** | §1: "QuizWalk" preferred, "Qualk" fallback | `app.config.ts` `name: 'QuizWalk'`, and "QuizWalk" all through the copy | If the store name becomes "Qualk", the home screen and screens still say QuizWalk (Apple 2.3.8) |
+| 6 | **Fixed** in PR #24: "…also with the phone in your pocket". Was: **P1's location card does not mention the pocket** | §9 pocket mode | P1: "Each question opens when you reach its stop…" | Not wrong, but adding "…also with the phone in your pocket, after Start walk" would make the background use plain to both reviewers before the system prompt |
+| 7 | **Fixed** in PR #24: each map's `mapPadding` follows its sheet on iOS; needs the 3.0.0 iPhone build. Was: **Apple Maps' "Legal" link is covered** by the sheets in C2, C4, C7 and P3 | Not in the spec; Apple's map terms | No `mapPadding` anywhere in `app/src` | App Review can reject an app that hides the map's legal link. Fix with each map's `mapPadding`, then a new iPhone build |
 
 ## Decisions made for you, and why
 
@@ -154,7 +233,7 @@ Found while writing these docs, against `m2-m5` at `7a3f61d`. Rows 1 to 4 were f
 
 ## Your decisions
 
-- **EU trader status (App Store Connect → Business → Digital Services Act).** Apple will not
-  show the app in EU storefronts without it. If NulKommaFire is a trader (a business), Apple
+- **EU trader status (App Store Connect → Business → Digital Services Act).** *Settled: Active
+  since March 2024.* Apple will not show the app in EU storefronts without it. If NulKommaFire is a trader (a business), Apple
   publishes its address, phone and email on the EU listing. Only you can answer this.
 - **The demo walk's questions**: yours to write (in the app), or the seed script's.

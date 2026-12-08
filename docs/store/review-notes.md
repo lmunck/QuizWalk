@@ -208,6 +208,11 @@ reporter's *Delete my data* or account deletion, as spec §13 says.
 
 ### Get an email when a report arrives
 
+**Set up 2026-12-08.** Alert policy "QuizWalk question report" in Cloud Monitoring (project
+`qualk-a173e`), on the query in step 2, at most one email every 5 minutes, incidents closed
+after 1 day, sent to the email channel "QuizWalk privacy inbox" (`privacy@qualk.dk`). Not yet
+tested with a real report. The steps below are how it was made.
+
 Nothing emails you by itself. Set this up once, before you submit (about 5 minutes). It is a
 Cloud Logging log-based alert; Google's Cloud Monitoring pricing applies, which at a few reports a
 month is pennies or nothing.
