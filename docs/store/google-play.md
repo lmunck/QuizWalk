@@ -1,10 +1,11 @@
 # Google Play Console: QuizWalk listing
 
-2026-11-28 · for version 1.0.0 · package `com.lmunck.qualk` · personal developer account
+2026-11-28, updated 2026-12-08 · for version 3.0.0 · package `com.lmunck.qualk` · personal developer account
 
 Everything here is pasted into the [Play Console](https://play.google.com/console) by hand.
-Nothing has been uploaded. The Play Console app itself does not exist yet (spec §18, M0).
-Release order: [`checklist.md`](checklist.md). Review texts: [`review-notes.md`](review-notes.md).
+The app was created on 2026-12-04. The listing, the App content cards and the location
+declaration are filled in, and 1.0.0 is on internal testing. Nothing has been sent for review.
+What is done and what is left: [`checklist.md`](checklist.md). Review texts: [`review-notes.md`](review-notes.md).
 Screenshots: [`screenshots.md`](screenshots.md).
 
 **Spelling.** British, as in the app and the spec. Set the default language to **English
@@ -105,6 +106,9 @@ assets*, or *Label assets as created or edited using AI*. That is your call, so 
 open. The screenshots and videos are real captures of the app; the questions on them were
 written by the app's question generator. Choose one, then press **Save**. Saving puts the
 change in Publishing overview; nothing goes to review until you send it.
+
+**Saved 2026-12-08.** The default listing shows "Ready to send for review" and waits in
+Publishing overview with the other changes.
 
 ### Graphics
 
@@ -220,6 +224,11 @@ again.
 
 See §4 below.
 
+### Location permissions
+
+New in 2026: Play asks why an app needs precise location (`ACCESS_FINE_LOCATION`). See §5
+below. Saved as a draft on 2026-12-08.
+
 ### Foreground service permissions
 
 See §5 below.
@@ -334,9 +343,27 @@ how pocket mode works: it starts on *Start walk*, with the app on screen, and st
 finishes or leaves, when the walk ends, or when QuizWalk is swiped away
 (`app/src/location/pocket.ts`, `killServiceOnDestroy: true`).
 
-If the Play Console still shows a **Location permissions** card after the upload, check the
+If the Play Console still shows a **Background location** card after the upload, check the
 bundle's permissions (checklist step 9). If `ACCESS_BACKGROUND_LOCATION` is there, a library added
 it and it must be blocked, not declared.
+
+### Location permissions declaration: precise location
+
+Play added this card in 2026 for every app that asks for `ACCESS_FINE_LOCATION`. It is not the
+background location declaration. **Saved as a draft 2026-12-08**, with four use cases ticked:
+*Geofencing*, *Navigation*, *Live tracking* and *Location tagging by user*. The reason:
+
+```text
+QuizWalk is an outdoor quiz game played on foot. A walk's creator places stops on a map, and each question opens only when the team is within the stop's radius, 40 metres by default. Approximate location only places the phone within a few square kilometres, so it cannot tell whether a team has reached a stop: the question would never open, or would open from far away.
+
+Precise location is used for:
+- Geofencing: opening a question when the team reaches its stop, and buzzing the phone at the stop in pocket mode.
+- Navigation: the distance and the arrow that guide the team to the next stop.
+- Live tracking: the walk's creator follows the teams on a live map during the walk, only after a team taps Start walk. Other teams never see it.
+- Location tagging by user: while building a walk, the creator can put the Start pin or a stop where they stand ("Add stop here").
+
+Location is only used while the app is in use or during an active walk, which shows an ongoing notification. The app does not request background location. A location button would not work, because the game needs location updates all the way while the team walks between stops, not a single fix.
+```
 
 ### Foreground service declaration: needed
 
@@ -351,7 +378,20 @@ Play Console → **App content → Foreground service permissions → Start**.
 | Impact if deferred or interrupted | Paste [`review-notes.md`](review-notes.md) §2.2 "Impact" |
 | Video link | An unlisted YouTube link to the recording described below |
 
+**As of 2026-12-08 the form only asks for the use case and the video link.** Ticking
+*Navigation* opens one field, *Video link*, and **Save** stays greyed out until it is filled.
+The description and impact texts are kept in `review-notes.md` in case Play asks for them again.
+
 ### The video
+
+**Recorded 2026-12-08 on the Android emulator:**
+[`videos/fgs-declaration.mp4`](videos/fgs-declaration.mp4) (1080 × 2400, 3:00, silent). It
+shows steps 1 to 5 below on demo walk 4C5A3 "Pocket mode demo" (one stop at Sankt Annæ Plads,
+the GPS moved with `adb emu geo fix`). It ends on the question with the bonus clock running,
+before step 6; the arrival and the question are what the service is for. The creator's name on
+the join screen and the emulator account's address in the notification shade are blurred.
+**Not uploaded yet.** Upload it to YouTube as *Unlisted*, *Not made for kids*, then paste the
+link into the declaration.
 
 Google asks the video to show the steps a user takes to start the feature. For navigation, that
 is starting the guidance. It sets no length; keep it to about a minute by cutting the walking.
@@ -400,6 +440,16 @@ The same recording, made on the iPhone, can go into the App Review notes (see
   access** opens once that is done, and asks a few questions about the test.
 - Upload `.aab` files from the EAS `production` profile. Preview builds are APKs, which Play
   does not take (`m2-m3-delivery.md`).
+
+**Closed test track set up 2026-12-08** (Test and release → Testing → Closed testing →
+*Closed testing - Alpha*). Countries: all 178. Testers: the email list "Owner". Feedback
+address: `privacy@qualk.dk`. Both are saved as changes in Publishing overview. Left: add at
+least 11 more testers to a list (or a new list), *Create new release* with the 3.0.0 `.aab`, then
+**Send for review** in Publishing overview. The 14 days start when 12 testers have opted in.
+
+**Google Play Games on PC** is switched on for the app (Advanced settings → Form factors, "Active").
+Play does this by default for games. QuizWalk needs GPS and walking, so opt out there
+(**Opt out** → **Opt out**). It takes effect at once and can be switched back on.
 - Play App Signing is on by default. After the first upload, copy its SHA-1 and SHA-256: they go
   into Firebase (Google sign-in), App Check (Play Integrity) and `hosting/.well-known/assetlinks.json`
   (spec §12, §18).
