@@ -103,7 +103,15 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
     },
     predictiveBackGestureEnabled: false,
     // Only the permissions the app uses. Camera is never asked for (no in-app scanner, §16).
-    blockedPermissions: ['android.permission.RECORD_AUDIO', 'android.permission.CAMERA'],
+    // Expo's template adds the last three; nothing uses them. Share cards are written to the
+    // app's cache and handed over by expo-sharing's FileProvider, which needs no storage access.
+    blockedPermissions: [
+      'android.permission.RECORD_AUDIO',
+      'android.permission.CAMERA',
+      'android.permission.SYSTEM_ALERT_WINDOW',
+      'android.permission.READ_EXTERNAL_STORAGE',
+      'android.permission.WRITE_EXTERNAL_STORAGE',
+    ],
     intentFilters: [
       {
         action: 'VIEW',

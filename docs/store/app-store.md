@@ -5,18 +5,21 @@
 Everything here is pasted into [App Store Connect](https://appstoreconnect.apple.com) by hand.
 **Pasted 2026-12-08:** App Information (name, subtitle, categories), the 3.0.0 version page
 (promotional text, description, What's New, keywords, support and marketing URLs, copyright,
-the review notes with `{DEMO CODE}` and `{END DATE}` still in them, *Manually release*), and
-the privacy policy URL. **Not done:** content rights (§6), age rating (§5), App Privacy's data
-types (§8), App Compliance (§9), availability (§2), the build and the reviewer sign-in.
+the review notes with `{DEMO CODE}` and `{END DATE}` still in them, *Manually release*), the
+privacy policy URL, the age rating (§5) and App Privacy's data types (§8). App Compliance (§9)
+needs nothing. **Not done:** content rights (§6), unticking China mainland (§2), the build and
+the reviewer sign-in.
 The screenshots and the App Preview were uploaded on
 2026-12-07, through the App Store Connect API, to version **3.0.0**. That version was created
-for this and has not been submitted. Version 2.0, the one on sale, still has its old media. Release order: [`checklist.md`](checklist.md). Review notes:
+for this and has not been submitted. Version 2.0, removed from sale in July 2025 (§2), still has its old media. Release order: [`checklist.md`](checklist.md). Review notes:
 [`review-notes.md`](review-notes.md). Screenshots: [`screenshots.md`](screenshots.md).
 
 **Spelling.** The store copy uses British spelling, like the app and the spec. The first market
 is Denmark and the rest of Europe, and the app itself is in British English (spec §1: English
-only). Set the primary language to **English (U.K.)**. Storefronts without their own
-localisation show the primary language, so one localisation covers every country.
+only). The record's primary language is **English (U.S.)**, from 2020, and the texts are
+pasted there in British spelling. Storefronts without their own localisation show the primary
+language, so this one localisation covers every country, the UK included. Switching it to
+English (U.K.) would change nothing a customer sees.
 
 **Every feature described here is in the app** (M1 to M5, checked against the code on
 `final-pass`, 2026-11-28), including *Generate for me*, *Local* questions, *Swap* and *Report
@@ -32,7 +35,7 @@ question*. Apple rejects listings that describe features the app does not have (
 | Name (30 max) | **QuizWalk: Walking Quiz** (22) | Saved 2026-12-08. App Store Connect refused "QuizWalk" as already used by another app, so this is the second choice in the fallback order. It keeps the word the home screen and every screen show (`app.config.ts` `name`), so no rename is needed |
 | Name, first choice | QuizWalk | Spec §1. Taken on the App Store |
 | Subtitle (30 max) | **Turn any walk into a quiz** (25) | The Welcome screen's headline, word for word |
-| Primary language | English (U.K.) | See "Spelling" above |
+| Primary language | English (U.S.), as the record has it | See "Spelling" above |
 | Bundle ID | `com.lmunck.Qualk` | Reuses the retired record (spec §1). Already set; cannot change |
 | SKU | Keep the one the old record has | Not shown to anyone |
 | Primary category | **Games** | It is a quiz game. Trivia is how people search for it |
@@ -51,15 +54,14 @@ open"), and Apple can query a store name that differs from the app's name (guide
 | Field | Value | Why |
 |---|---|---|
 | Price | Free | No purchases in v1 |
-| Availability | All countries and regions **except China mainland** | Games on the China mainland storefront need a government game licence number. Everything else is open, since the app is English only and works anywhere |
+| Availability | All countries and regions **except China mainland** | China mainland needs an ICP filing number, a security assessment and a filing for AI-generated content (App Compliance lists the last two as missing while China is ticked). Not worth it for an English-only app. Everything else is open, since the app works anywhere |
 | Pre-orders | Off | |
 
-**Availability on 2026-12-08: 0 countries, "Cannot Sell".** Version 2.0 was removed from sale in
-July 2025 under guideline 4.0 (the App Review message from then), and the record has had no
-countries since. Countries were left alone, so that 2.0 does not go back on sale before 3.0.0
-is approved. Set them (all but China mainland) right before **Add for Review**. If the status
-still says "Cannot Sell" after that, its details say to contact Apple Developer Support: do
-that through *Contact Us* in the developer account, naming the app record and 3.0.0.
+**Availability on 2026-12-08: all 175 countries ticked, China mainland included, each "Cannot
+Sell".** Apple removed version 2.0 in July 2025 under its App Store Improvement process: no
+update in three years and too few downloads. Its notice said an update approved by App Review
+restores the app, so the countries go on sale when 3.0.0 is approved. Before **Add for
+Review**, untick **China mainland** (Pricing and Availability → Availability → **Save**).
 
 ## 3. Version page (3.0.0)
 
@@ -191,6 +193,8 @@ wording from time to time, so match the answers by topic.
 Store Connect computes. If you want a lower rating later, block the bank's alcohol questions with
 `scripts/review-bank.ts` and change that answer to None.
 
+**Saved 2026-12-08** with the answers above: **13+**.
+
 ## 6. Content rights
 
 **"Does your app contain, show, or access third-party content?" Yes**, and you have the rights
@@ -216,6 +220,9 @@ to "available in France".
 ## 8. App Privacy (the "nutrition label")
 
 App Store Connect → the app → **App Privacy** → **Get Started**.
+
+**Published 2026-12-08:** the eight types below, each *App Functionality*, linked to the user,
+not used for tracking, with `https://qualk.dk/privacy` as the policy. The 2020 answers are gone.
 
 **"Do you or your third-party partners collect data from this app?" Yes.**
 
@@ -268,9 +275,11 @@ walked, and shows the creator where teams are (spec §13). Nothing else.
 
 ## 9. App Compliance
 
-A new declaration in App Store Connect, due for every app in early 2027. App Store Connect shows
-it as a task when it is open.
+A new page in App Store Connect (General → App Compliance). Checked 2026-12-08:
 
-| Question | Answer | Why |
+| Item | What QuizWalk needs | Why |
 |---|---|---|
-| Is the app a regulated medical device (EU, UK, US)? | **No** | QuizWalk is a quiz game. It measures nothing about health and gives no medical advice |
+| Regulated medical device | **Nothing** | Asked only of apps in Medical or Health & Fitness, or with "frequent" medical information in the age rating. QuizWalk is a game with none |
+| Digital Services Act | **Nothing** | Already declared: non-trader for this app ([`checklist.md`](checklist.md), "Your decisions") |
+| China mainland: security assessment, AI-generated content, ICP filing, game approval | **Nothing**, once China mainland is unticked (§2) | Shown as missing only because China is ticked |
+| Vietnam game licence | **Nothing now** | The page says a game in Vietnam *can* add one. If Apple asks for it, untick Vietnam rather than apply |

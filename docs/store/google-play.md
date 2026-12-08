@@ -323,6 +323,7 @@ From `app/app.config.ts` and expo-location 58.0.22's config plugin:
 | `FOREGROUND_SERVICE`, `FOREGROUND_SERVICE_LOCATION` | Yes | Pocket mode's foreground service (`isAndroidForegroundServiceEnabled: true`) |
 | `POST_NOTIFICATIONS` | Yes | The arrival buzz, pushes, and the service's notification |
 | `CAMERA`, `RECORD_AUDIO` | Blocked | `blockedPermissions`; no in-app scanner (spec §16) |
+| `SYSTEM_ALERT_WINDOW`, `READ_EXTERNAL_STORAGE`, `WRITE_EXTERNAL_STORAGE` | Blocked from versionCode 5 | `blockedPermissions`; Expo's template adds them and nothing uses them. Share cards go through the app's cache and expo-sharing |
 
 **Checked 2026-12-05** in the first production bundle (1.0.0, versionCode 2, target SDK 36),
 read from its manifest before upload. There is no `ACCESS_BACKGROUND_LOCATION` and no `AD_ID`,
@@ -330,8 +331,9 @@ and both location services have `foregroundServiceType` `location`. The librarie
 ordinary permissions that need no declaration: network and Wi-Fi state, vibrate, wake lock,
 receive boot completed, biometric, Firebase messaging, the install referrer, and launcher badges.
 Expo's template adds three permissions the app doesn't use: `SYSTEM_ALERT_WINDOW` and read and
-write external storage (up to Android 12). They need no declaration either, but they can go into
-`blockedPermissions` before a later build.
+write external storage (up to Android 12). They need no declaration. Since 2026-12-08 they are in
+`blockedPermissions` (the generated manifest removes all five), so builds after versionCode 4
+leave them out. versionCode 4, the 3.0.0 bundle for the closed test, still lists them.
 
 ### Background location declaration: not needed
 
