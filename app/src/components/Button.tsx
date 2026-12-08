@@ -118,6 +118,18 @@ export function Button({
   );
 }
 
+/**
+ * For buttons side by side in a row. Each starts at its label's width and they share what is
+ * left, with 16 pt sides instead of 24, so the labels stay on one line on a 402-pt iPhone.
+ * `flex: 1` split the row evenly, which wrapped a long label beside a short one.
+ */
+export const sideBySide: ViewStyle = {
+  flexGrow: 1,
+  flexShrink: 1,
+  flexBasis: 'auto',
+  paddingHorizontal: spacing.md,
+};
+
 /** A round 48 pt icon button (back, close, menu). Always labelled for screen readers. */
 export function IconButton({
   icon,

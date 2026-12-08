@@ -38,6 +38,15 @@ export interface SignInResult {
   suggestedName?: string;
 }
 
+/**
+ * The first name only: players see this name on the invite and while they wait, and a
+ * creator who just taps Continue should not show strangers their full name.
+ */
+function firstName(given: string | null | undefined, full: string | null | undefined) {
+  const name = given?.trim() || full?.trim().split(/\s+/)[0];
+  return name || undefined;
+}
+
 let googleConfigured = false;
 function configureGoogle() {
   if (googleConfigured) return;
@@ -100,14 +109,12 @@ export async function signInWithApple(): Promise<SignInResult> {
   }
   if (!apple.identityToken) throw new Error('Apple did not return an identity token.');
   // Apple hands over the name only on the very first sign-in, and sometimes not at all.
-  const name = [apple.fullName?.givenName, apple.fullName?.familyName]
-    .filter((p): p is string => !!p && p.trim().length > 0)
-    .join(' ');
+  const name = firstName(apple.fullName?.givenName, apple.fullName?.nickname);
   const credential = AppleAuthProvider.credential(apple.identityToken, rawNonce, {
     givenName: apple.fullName?.givenName ?? null,
     familyName: apple.fullName?.familyName ?? null,
   });
-  return finish(credential, name || undefined);
+  return finish(credential, name);
 }
 
 export async function signInWithGoogle(): Promise<SignInResult> {
@@ -124,7 +131,7 @@ export async function signInWithGoogle(): Promise<SignInResult> {
   if (!isSuccessResponse(response)) throw new SignInCancelled();
   const { idToken, user } = response.data;
   const credential = GoogleAuthProvider.credential(idToken);
-  return finish(credential, user.name ?? user.givenName ?? undefined);
+  return finish(credential, firstName(user.givenName, user.name));
 }
 
 /**

@@ -15,7 +15,7 @@ import { useState } from 'react';
 import { ActivityIndicator, StyleSheet, View } from 'react-native';
 
 import { useAuth } from '@/auth/AuthProvider';
-import { Button } from '@/components/Button';
+import { Button, sideBySide } from '@/components/Button';
 import { Leaderboard } from '@/components/Leaderboard';
 import { Podium } from '@/components/Podium';
 import { Screen } from '@/components/Screen';
@@ -96,13 +96,13 @@ export default function Results() {
             icon="copy"
             kind="secondary"
             loading={copying}
-            style={styles.flex}
+            style={sideBySide}
             onPress={() => void reuse()}
           />
           <Button
             label="Share results"
             icon="share"
-            style={styles.flex}
+            style={sideBySide}
             loading={card.sharing}
             onPress={() => void card.share()}
             disabled={standings.length === 0}
@@ -153,7 +153,6 @@ function Stat({ label, value }: { label: string; value: string }) {
 }
 
 const styles = StyleSheet.create({
-  flex: { flex: 1 },
   footer: { flexDirection: 'row', gap: spacing.sm + 2 },
   stats: { flexDirection: 'row', gap: spacing.sm + 2 },
   stat: { flex: 1, alignItems: 'center', gap: 2 },

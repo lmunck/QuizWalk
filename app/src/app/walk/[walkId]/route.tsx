@@ -37,7 +37,7 @@ import {
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { useAuth } from '@/auth/AuthProvider';
-import { Button, IconButton } from '@/components/Button';
+import { Button, IconButton, sideBySide } from '@/components/Button';
 import { Dialog } from '@/components/Dialog';
 import { Icon } from '@/components/Icon';
 import {
@@ -329,14 +329,14 @@ export default function RouteBuilder() {
                 icon="gps"
                 kind="secondary"
                 loading={adding}
-                style={styles.flex}
+                style={sideBySide}
                 onPress={() => void addHere()}
               />
               <Button
                 label="Search"
                 icon="search"
                 kind="secondary"
-                style={styles.flex}
+                style={sideBySide}
                 onPress={() => setSearching(true)}
               />
             </View>
@@ -349,14 +349,14 @@ export default function RouteBuilder() {
               icon="eye"
               kind="secondary"
               disabled={list.length === 0}
-              style={styles.flex}
+              style={sideBySide}
               onPress={() => router.push(`/walk/${w.id}/preview`)}
             />
             <Button
               label={w.status === 'ready' ? 'Save & share' : 'Publish & share'}
               icon="share"
               loading={publishing}
-              style={styles.flexWide}
+              style={[sideBySide, styles.wide]}
               onPress={() => void publish()}
             />
           </View>
@@ -548,7 +548,7 @@ const styles = StyleSheet.create({
   root: { flex: 1, backgroundColor: colors.mapBase },
   center: { alignItems: 'center', justifyContent: 'center' },
   flex: { flex: 1 },
-  flexWide: { flex: 1.6 },
+  wide: { flexGrow: 1.6 },
   flexShrink: { flexShrink: 1 },
   summaryRow: { flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: spacing.sm },
   routing: { flexDirection: 'row', alignItems: 'center', gap: spacing.xs },

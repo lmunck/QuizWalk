@@ -30,7 +30,7 @@ import {
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { useAuth } from '@/auth/AuthProvider';
-import { Button, IconButton } from '@/components/Button';
+import { Button, IconButton, sideBySide } from '@/components/Button';
 import { CantReach } from '@/features/CantReach';
 import { ProgressSegments } from '@/components/game';
 import { Icon } from '@/components/Icon';
@@ -357,7 +357,7 @@ export default function WalkToStop() {
           <Button
             label="Can't reach it"
             kind="onDarkOutline"
-            style={styles.flex}
+            style={sideBySide}
             onPress={() => setCantReach(true)}
           />
           {pocket.on ? (
@@ -365,7 +365,7 @@ export default function WalkToStop() {
               label="Directions"
               kind="onDarkOutline"
               icon="navigate"
-              style={styles.flex}
+              style={sideBySide}
               onPress={directions}
               hint={`Opens stop ${stopNumber} in ${Platform.OS === 'ios' ? 'Apple Maps' : 'Google Maps'}. Your phone still buzzes when you get there.`}
             />

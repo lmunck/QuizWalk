@@ -96,8 +96,15 @@ users see and iPhone users do not. Length: 2,396 characters.
 
 **Saved as a draft 2026-12-04** in the default listing, English (United Kingdom): the name and
 both descriptions exactly as above. The last line used to read "QuizWalk is in English." It
-changed when walks got Danish questions (`languages-design.md`). The icon, feature graphic and
-phone screenshots are still to be uploaded by hand. The built-in browser can't upload files.
+changed when walks got Danish questions (`languages-design.md`).
+
+**Images and video added 2026-12-07** in Chrome: the icon, the feature graphic, the eight phone
+screenshots (01 to 08) and the YouTube video. They are saved as a **draft**. Before the full
+**Save**, the listing's Review step asks for an **AI asset declaration**: *Don't label
+assets*, or *Label assets as created or edited using AI*. That is your call, so it was left
+open. The screenshots and videos are real captures of the app; the questions on them were
+written by the app's question generator. Choose one, then press **Save**. Saving puts the
+change in Publishing overview; nothing goes to review until you send it.
 
 ### Graphics
 
@@ -105,9 +112,9 @@ phone screenshots are still to be uploaded by hand. The built-in browser can't u
 |---|---|---|
 | App icon | 512 × 512 PNG, 32-bit, up to 1 MB | [`play/play-icon.png`](play/play-icon.png), made with `rsvg-convert -w 512 -h 512 design/icon/icon.svg -o docs/store/play/play-icon.png`. Play adds the rounded mask itself |
 | Feature graphic | 1024 × 500 JPEG or 24-bit PNG (no transparency). Required | [`play/feature-graphic.png`](play/feature-graphic.png): the icon, "QuizWalk" and "Turn any walk into a quiz" on `#F4F6F1`, accent `#1F6F4A`. No device frames, no "free" or ranking claims. Made with `scripts/feature-graphic.swift` (see its header) |
-| Phone screenshots | 2 to 8, see [`screenshots.md`](screenshots.md) | Five in [`screenshots/android/`](screenshots/android/), upload in the order 01, 02, 03, 04, 09 (`screenshots.md` §7) |
+| Phone screenshots | 2 to 8, see [`screenshots.md`](screenshots.md) | Eight in [`screenshots/android/`](screenshots/android/), in the order 01 to 08 (`screenshots.md` §7) |
 | Tablet screenshots | None | Optional; QuizWalk is a phone app |
-| Video | None for 1.0 | |
+| Video | A YouTube URL; public or unlisted, no ads, not age-restricted | `https://www.youtube.com/watch?v=PfOfA3YsR5I` (unlisted). The file is [`videos/play-promo.mp4`](videos/play-promo.mp4), see [`videos.md`](videos.md) |
 
 ### Category and contact details
 
