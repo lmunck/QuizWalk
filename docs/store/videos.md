@@ -10,7 +10,7 @@ foreground service declaration:
 |---|---|---|---|
 | App Store | [`videos/app-preview.mp4`](videos/app-preview.mp4) | 886 × 1920, 28.4 s, 30 fps | Uploaded to version 3.0.0, en-US, iPhone 6.9-inch, as a 10 Mbit/s copy (below). Poster frame 00:00:05:00 |
 | Google Play | [`videos/play-promo.mp4`](videos/play-promo.mp4) | 1920 × 1080, 30.5 s, 30 fps | Unlisted on YouTube: <https://youtu.be/PfOfA3YsR5I>, "Not made for kids". In the Play listing's *Video* field |
-| Google Play, foreground service declaration | [`videos/fgs-declaration.mp4`](videos/fgs-declaration.mp4) | 1080 × 2400, 3:00, 30 fps | Not uploaded yet. For the declaration's *Video link*, not the listing ([`google-play.md`](google-play.md) §5) |
+| Google Play, foreground service declaration | [`videos/fgs-declaration.mp4`](videos/fgs-declaration.mp4) | 1080 × 2400, 3:00, 30 fps | Unlisted on YouTube: <https://youtu.be/LAAg8yppfPA>, "Not made for kids". In the foreground service declaration's *Video link*, not the listing ([`google-play.md`](google-play.md) §5) |
 
 ## What they show
 
