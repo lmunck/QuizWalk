@@ -25,13 +25,10 @@ the repo and chat.
 2. Play Console → Closed testing → *Closed testing - Alpha* → **Create new release** → upload it.
    Release notes: "QuizWalk 3.0.0: turn any walk into a quiz."
 3. Testers tab → add at least 11 more addresses to the "Owner" list (or a new list) → **Save**.
-4. Upload [`videos/fgs-declaration.mp4`](videos/fgs-declaration.mp4) to YouTube as *Unlisted*,
-   *Not made for kids*. App content → Foreground service permissions → tick **Navigation** →
-   paste the link → **Save**.
-5. Advanced settings → Form factors → Google Play Games on PC → **Opt out** → **Opt out**.
-6. Publishing overview → **Send changes for review**. Send the testers the opt-in link the
+4. Advanced settings → Form factors → Google Play Games on PC → **Opt out** → **Opt out**.
+5. Publishing overview → **Send changes for review**. Send the testers the opt-in link the
    Testers tab then shows. The 14 days start once 12 have opted in.
-7. After 14 days: Dashboard → **Apply for production**, then the production release with
+6. After 14 days: Dashboard → **Apply for production**, then the production release with
    managed publishing on.
 
 **iPhone.**
@@ -146,8 +143,8 @@ itself 12 hours after it opened).
     the Android API key's restriction, which the maps also use ([`google-play.md`](google-play.md) §6).
 11. **Record the pocket-mode video** on the Android phone, and the same on the iPhone if you like
     ([`google-play.md`](google-play.md) §5).
-    *Done 2026-12-08* on the Android emulator: [`videos/fgs-declaration.mp4`](videos/fgs-declaration.mp4).
-    Not uploaded to YouTube yet.
+    *Done 2026-12-08* on the Android emulator: [`videos/fgs-declaration.mp4`](videos/fgs-declaration.mp4),
+    unlisted on YouTube at <https://youtu.be/LAAg8yppfPA>.
 12. **Take the screenshots** and make the feature graphic ([`screenshots.md`](screenshots.md)).
     *Done 2026-12-07:* all nine iPhone screenshots and all eight Android ones, retaken against
     the live project, plus an App Preview and a Play promo video ([`videos.md`](videos.md)). The
@@ -169,8 +166,8 @@ itself 12 hours after it opened).
     rating, target audience, Data safety, government, financial and health, the advertising ID,
     category and contact details, and the listing's texts. Left: the listing's images and
     screenshots, and the foreground service declaration.
-    *2026-12-08:* the listing is saved and the new Location permissions declaration is filled
-    in. Left: the foreground service declaration's video link.
+    *Done 2026-12-08:* the listing, the new Location permissions declaration and the foreground
+    service declaration (with the video link) are saved, waiting in Publishing overview.
 16. **Make the demo walk** on the day you submit, and put its code and end date into the review
     texts ([`review-notes.md`](review-notes.md) §3).
 17. **Submit.** App Store: attach the build, paste the review notes, **Manually release**, then

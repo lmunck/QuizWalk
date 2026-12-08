@@ -378,6 +378,9 @@ Play Console → **App content → Foreground service permissions → Start**.
 | Impact if deferred or interrupted | Paste [`review-notes.md`](review-notes.md) §2.2 "Impact" |
 | Video link | An unlisted YouTube link to the recording described below |
 
+**Saved 2026-12-08** with *Navigation* and the video link <https://youtu.be/LAAg8yppfPA>. It
+waits in Publishing overview with the other changes.
+
 **As of 2026-12-08 the form only asks for the use case and the video link.** Ticking
 *Navigation* opens one field, *Video link*, and **Save** stays greyed out until it is filled.
 The description and impact texts are kept in `review-notes.md` in case Play asks for them again.
@@ -390,8 +393,8 @@ shows steps 1 to 5 below on demo walk 4C5A3 "Pocket mode demo" (one stop at Sank
 the GPS moved with `adb emu geo fix`). It ends on the question with the bonus clock running,
 before step 6; the arrival and the question are what the service is for. The creator's name on
 the join screen and the emulator account's address in the notification shade are blurred.
-**Not uploaded yet.** Upload it to YouTube as *Unlisted*, *Not made for kids*, then paste the
-link into the declaration.
+**Unlisted on YouTube, 2026-12-08:** <https://youtu.be/LAAg8yppfPA>, "QuizWalk: pocket mode
+(Android foreground service)", *Not made for kids*.
 
 Google asks the video to show the steps a user takes to start the feature. For navigation, that
 is starting the guidance. It sets no length; keep it to about a minute by cutting the walking.
