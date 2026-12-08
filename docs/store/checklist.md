@@ -20,9 +20,10 @@ publish on your account. Store submission itself is yours too.
 the repo and chat.
 
 **Android (start first: the closed test takes 14 days).**
-1. Download the 3.0.0 `.aab` (versionCode 4) from EAS when the build finishes, into
-   `docs/store/play/`.
-2. Play Console → Closed testing → *Closed testing - Alpha* → **Create new release** → upload it.
+1. The 3.0.0 `.aab` (versionCode 4) is built and downloaded:
+   `docs/store/play/qualk-3.0.0-4.aab` (ignored by git).
+2. Play Console → Closed testing → *Closed testing - Alpha* → **Create new release** → drag
+   that file in.
    Release notes: "QuizWalk 3.0.0: turn any walk into a quiz."
 3. Testers tab → add at least 11 more addresses to the "Owner" list (or a new list) → **Save**.
 4. Advanced settings → Form factors → Google Play Games on PC → **Opt out** → **Opt out**.
