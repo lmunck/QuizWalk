@@ -201,7 +201,7 @@ the team would throw a player out of a walk mid-way.
 Apple on iOS, Google on both. Apple returns the name and email **only on the first sign-in**,
 so `users/{uid}.displayName` is written at that moment or it is lost forever. Apple can also
 withhold it, so the first sign-in always ends on one field, *Your name, as players see it*,
-prefilled when a name came through. `walks.ownerName` is copied from it when a walk is created.
+prefilled when a name came through (the first name only, since 2026-12-08). `walks.ownerName` is copied from it when a walk is created.
 
 `AuthProvider` in `src/auth/` owns the state: `{ user, isCreator, loading }`. `isCreator` means
 the user has a non-anonymous provider — not a role in the database.

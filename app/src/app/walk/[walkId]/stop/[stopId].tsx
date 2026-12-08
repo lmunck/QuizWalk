@@ -16,14 +16,14 @@ import {
   type StopWarning,
 } from '@qualk/shared';
 import { Redirect, router, useLocalSearchParams } from 'expo-router';
-import { useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import { ActivityIndicator, Pressable, StyleSheet, TextInput, View } from 'react-native';
 
 import { Button, IconButton } from '@/components/Button';
 import { useToast } from '@/components/Toast';
 import { Dialog } from '@/components/Dialog';
 import { Icon } from '@/components/Icon';
-import { QMap, RadiusCircle, StopMarker } from '@/components/MapPieces';
+import { QMap, RadiusCircle, StopMarker, type QMapRef } from '@/components/MapPieces';
 import { Screen } from '@/components/Screen';
 import { Txt } from '@/components/Txt';
 import { Banner, Field, Segmented } from '@/components/ui';
@@ -118,6 +118,12 @@ function Editor({
   const dirty = JSON.stringify(original) !== JSON.stringify(draft);
   const problems = stopProblems({ id: stop.id, order: stop.order, ...draft }, number).blocking;
 
+  const miniMap = useRef<QMapRef>(null);
+  const miniRegion = useMemo(
+    () => ({ ...draft.location, latitudeDelta: 0.0025, longitudeDelta: 0.0025 }),
+    [draft.location],
+  );
+
   const set = <K extends keyof Draft>(k: K, v: Draft[K]) => setDraft((d) => ({ ...d, [k]: v }));
   const setOption = (i: number, text: string) =>
     setDraft((d) => ({ ...d, options: d.options.map((o, j) => (j === i ? text : o)) }));
@@ -170,20 +176,32 @@ function Editor({
     setProposal(undefined);
   };
 
-  /** What the stop's bank fields become on save (m4-generation-design §11). */
+  /**
+   * What the stop's bank fields become on save (m4-generation-design §11). Saving also marks a
+   * Local question checked: the editor has just shown it with "Check the answer", so C4 stops
+   * asking. Off path and on water stay, as they are about the pin.
+   */
   const bankFields = (q: Pick<Draft, 'question' | 'options' | 'correctIndex'>) => {
+    const checked: StopWarning[] = stop.warnings.filter((w) => w !== 'unverified');
     if (accepted) {
-      const kept: StopWarning[] = stop.warnings.filter((w) => w !== 'unverified');
       return {
         origin: 'ai' as const,
         source: accepted.source ?? null,
         bankQuestionId: changedQuestion(q, accepted) ? null : accepted.bankQuestionId,
-        warnings: [...kept, ...accepted.warnings.filter((w) => !kept.includes(w))],
+        warnings: checked,
       };
     }
-    if (stop.bankQuestionId && changedQuestion(q, stop)) return { bankQuestionId: null };
-    return {};
+    return {
+      ...(stop.bankQuestionId && changedQuestion(q, stop) ? { bankQuestionId: null } : {}),
+      ...(checked.length !== stop.warnings.length ? { warnings: checked } : {}),
+    };
   };
+  // A Local question, written from Wikipedia or Wikidata, until it is saved here or rewritten.
+  const shown = accepted ?? stop;
+  const toCheck =
+    shown.warnings.includes('unverified') && !changedQuestion(draft, shown)
+      ? (shown.source?.title ?? 'Wikipedia')
+      : undefined;
 
   const save = () => {
     if (!walk) return;
@@ -244,8 +262,12 @@ function Editor({
       >
         <View pointerEvents="none" style={styles.flex}>
           <QMap
+            ref={miniMap}
             style={styles.miniMap}
-            region={{ ...draft.location, latitudeDelta: 0.0025, longitudeDelta: 0.0025 }}
+            region={miniRegion}
+            // A region set before the map has its size can come out as the whole country, so
+            // it is set again once the map is ready.
+            onMapReady={() => miniMap.current?.animateToRegion(miniRegion, 0)}
             scrollEnabled={false}
             zoomEnabled={false}
           >
@@ -289,6 +311,11 @@ function Editor({
         maxLength={300}
         autoFocus={isNew}
       />
+      {toCheck ? (
+        <Txt variant="caption" color={colors.warningText}>
+          Written from {toCheck}. Check the answer, then save the stop.
+        </Txt>
+      ) : null}
 
       <View style={styles.answers}>
         <Txt variant="calloutStrong">Answers</Txt>

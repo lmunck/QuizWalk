@@ -159,13 +159,18 @@ The same script makes Play's 1080 × 1920 images from Android captures: give it 
 20:9 capture is too tall for 80 % of that width, so the script narrows it until the caption has
 its space; iPhone output is unchanged.
 
-**Things to fix in the app**, seen while taking them:
+**Things to fix in the app**, seen while taking them, and what was done on 2026-12-08:
 - Both the join screen and the interim results screen show the creator's full Google name.
-- On a 402-pt iPhone (the iPhone 17) some buttons wrap to two lines.
-- The C4 mini-map sometimes zooms out to the whole Øresund region.
-- Apple's geocoder doesn't find "Marmorkirken".
-- "Check this answer" stays on a question after it has been rewritten or swapped, and every
-  swap proposal shows it.
+  *Fixed at the source:* sign-in now suggests the first name only. Names already saved stay
+  until the creator changes them in Settings.
+- On a 402-pt iPhone (the iPhone 17) some buttons wrap to two lines. *Fixed:* buttons side
+  by side now start at their label's width (`sideBySide` in `Button.tsx`).
+- The stop editor's mini-map sometimes zooms out to the whole Øresund region. *Fixed:* the
+  region is set again once the map is ready.
+- "Check this answer" stays on a question after it has been rewritten or swapped. *Fixed:*
+  saving the stop clears it, and the editor says so under the question. Every swap proposal
+  at a *Local* stop still shows it, as designed.
+- Apple's geocoder doesn't find "Marmorkirken". Not fixed: that's Apple's data.
 
 ## 7. The Android set, as taken on 2026-12-07
 
