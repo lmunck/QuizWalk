@@ -28,17 +28,17 @@ not this file, when a release step moves. Nothing has been sent for review.
 
 ## Layout
 
-| Folder | What |
-|---|---|
-| `app/` | The Expo app. Routes in `app/src/app/` (Expo Router); features, location, auth and theme beside it. Read `app/AGENTS.md` before touching Expo APIs. |
-| `shared/` | Pure TypeScript used by app and functions: rules, scoring, geo, compass, pocket mode, join codes, types. Unit-tested. |
-| `functions/` | Cloud Functions: walk generation, routing, places, LLM, bank, privacy, push, reports, rate limits. |
-| `rules-tests/` | `firestore.rules` tests against the emulator. |
-| `hosting/` | The public site: landing, play link, privacy, `.well-known` link files. |
-| `content/question-bank/` | Seed questions. |
-| `design/` | The design reference (`*.dc.html` screens, `canvas.json`). |
-| `scripts/` | Bank fill/review/import, screenshot framing, store graphics, seeding. |
-| `docs/` | Spec, milestone designs and delivery notes, `docs/store/` for release. |
+| Folder                   | What                                                                                                                                                |
+| ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `app/`                   | The Expo app. Routes in `app/src/app/` (Expo Router); features, location, auth and theme beside it. Read `app/AGENTS.md` before touching Expo APIs. |
+| `shared/`                | Pure TypeScript used by app and functions: rules, scoring, geo, compass, pocket mode, join codes, types. Unit-tested.                               |
+| `functions/`             | Cloud Functions: walk generation, routing, places, LLM, bank, privacy, push, reports, rate limits.                                                  |
+| `rules-tests/`           | `firestore.rules` tests against the emulator.                                                                                                       |
+| `hosting/`               | The public site: landing, play link, privacy, `.well-known` link files.                                                                             |
+| `content/question-bank/` | Seed questions.                                                                                                                                     |
+| `design/`                | The design reference (`*.dc.html` screens, `canvas.json`).                                                                                          |
+| `scripts/`               | Bank fill/review/import, screenshot framing, store graphics, seeding.                                                                               |
+| `docs/`                  | Spec, milestone designs and delivery notes, `docs/store/` for release.                                                                              |
 
 ## Commands
 
