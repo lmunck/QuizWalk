@@ -46,10 +46,10 @@ sent: Publishing overview lists 15, with release 3.0.0-4.
 
 **iPhone (submit by about 14 December, while the demo walk is open).**
 6. App Store Connect → version 3.0.0 → App Review Information → **Password**: the new one →
-   **Save**. The user name and notes are already in. **Build 6 must be replaced by build 7**:
-   in builds up to 6, an Apple account that already exists cannot sign in again (it fails with
-   "Sign-in did not work", found 2026-12-09, fixed in PR #31). Once build 7 is in App Store
-   Connect: Build → remove 6 → **+** → 7, and try Sign in with Apple on it from TestFlight first.
+   **Save**. The user name, notes and **build 7** are already in. Build 7 replaced 6 on
+   2026-12-09: in builds up to 6, an Apple account that already exists could not sign in again
+   ("Sign-in did not work", fixed in PR #31). The fix was tried on your iPhone with an ad hoc
+   build of the same commit: sign in, sign out, sign in again all worked.
 7. **Add for Review** → **Submit for Review**. Every country says "Cannot Sell" until 3.0.0 is
    approved.
 8. After approval: **Release This Version** (it is set to manual release). That puts the app back
@@ -87,6 +87,13 @@ walk 4C5A3 "Pocket mode demo".
 - **Apple: the app shows "Cannot Sell"** in all 175 countries. Apple removed 2.0 in July 2025
   under its App Store Improvement process (no update in three years, too few downloads), and
   said an approved update restores it. 3.0.0 is that update.
+- **Apple: TestFlight will not install 3.0.0** (2026-12-09). Build 7 is valid, in internal
+  testing, and you are an accepted tester, yet TestFlight shows the old name "Qualk" and says
+  "The requested app is not available or doesn't exist". Agreements are all active. Probably
+  linked to the app being off sale, but not confirmed. Apple's forums have the same error from
+  2026 with no named cause, fixed only through Developer Support or by waiting. App Review does
+  not use TestFlight. Test on the iPhone with an ad hoc build instead
+  (`npx eas-cli build --profile preview --platform ios`, install from the build's EAS page).
 - **Apple: App Privacy** still had the 2020 answers and the old policy URL. Both replaced and
   published on 2026-12-08 ([`app-store.md`](app-store.md) §8).
 - **Apple: the EU Digital Services Act status** is set: App Compliance says the developer
@@ -203,7 +210,8 @@ walk 4C5A3 "Pocket mode demo".
     status was already set (non-trader).
     *2026-12-09:* content rights (*Yes*), China mainland unticked and the build attached, through
     the App Store Connect API. Later that day the review notes and user name changed to the email
-    review account and build 6 replaced 5. Left: the password ("What is left").
+    review account and build 6 replaced 5, then build 7 replaced 6 (the Apple sign-in fix).
+    Left: the password ("What is left").
 15. **Fill in the Play Console:** store listing, store settings and every App content card,
     including Data safety and the foreground service declaration ([`google-play.md`](google-play.md)).
     *Mostly done on 2026-12-04:* privacy policy, ads, app access (Sign-in details), content
