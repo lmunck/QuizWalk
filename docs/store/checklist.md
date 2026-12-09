@@ -125,9 +125,11 @@ walk 4C5A3 "Pocket mode demo".
    declarations and review notes change, so know before submitting.
    *Done:* a walk on each phone worked as expected (your report, 2026-12-05;
    [`user-testing.md`](../user-testing.md) part 2).
-6. **Create a Google account for reviewers**, used only for this. Turn off 2-step verification,
-   add a recovery address you read, and sign in to it once in a browser. Its details go into the
-   two sign-in forms ([`review-notes.md`](review-notes.md) §1, §2.1), never into the repo.
+6. **Create a review account.** *Changed 2026-12-09:* an email-and-password account made in
+   Firebase (Authentication → Users → Add user), which the app opens with *Sign in with email*.
+   A Google account did not work: Google's 2-step checks stop a reviewer signing in to it. Its
+   details go into the two sign-in forms ([`review-notes.md`](review-notes.md) §1, §2.1), never
+   into the repo.
    *Done for Play:* you typed the account into Play's Sign-in details on 2026-12-04. Apple's form
    comes with step 14.
 7. **Reserve the name.** App Store Connect → the app → **App Information** → Name "QuizWalk".
@@ -235,8 +237,9 @@ Found while writing these docs, against `m2-m5` at `7a3f61d`. Rows 1 to 4 were f
    policy, and above every EU country's GDPR age of consent.
 10. **Foreground service use case "Navigation"**; no background location declaration, because the
     bundle has no `ACCESS_BACKGROUND_LOCATION`.
-11. **A dedicated Google account for reviewers**, because Play's reviewers can only sign in with
-    Google on Android, and it spares Apple's reviewer their own Apple ID.
+11. **An email review account, not a Google one** (2026-12-09). Google's 2-step checks block a
+    shared Google account, and both stores want a login that works every time. *Sign in with
+    email* opens only accounts made in the Firebase console: no sign-up, no reset, no email check.
 12. **The demo walk is opened *This week* on submission day, in the app.** It lasts 7 days, and
     afterwards the code still shows results, so a slow review never meets a dead code. The seed
     script is the alternative.

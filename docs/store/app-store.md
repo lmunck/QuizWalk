@@ -150,6 +150,9 @@ Nothing to fill in here, but App Review checks both:
 
 - Google sign-in is offered, so Sign in with Apple must be too (guideline 4.8). It is, first, on
   iPhone (`app/src/app/sign-in.tsx`).
+- *Sign in with email* (since 2026-12-09) only opens accounts made in the Firebase console, such
+  as the review account ([`review-notes.md`](review-notes.md) §1). No one can make an account
+  with it, so it changes nothing in App Privacy: its one address is ours.
 - Account deletion is in the app (guideline 5.1.1(v)): Settings → *Delete account and all
   data*. On iPhone it asks Apple once more and revokes the Apple token, once the Apple key is in
   Firebase (spec §18, M5). **Checked 2026-12-08: the key is not in Firebase** (Authentication →

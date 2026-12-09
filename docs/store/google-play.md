@@ -150,13 +150,15 @@ there.
 ### Sign-in details (was App access)
 
 **Yes, part of the app is restricted.** Players need nothing, but making a walk needs a
-Google sign-in. Paste the text from [`review-notes.md`](review-notes.md) §2.1 and the review
-Google account's details (checklist step 6).
+sign-in. Paste the text from [`review-notes.md`](review-notes.md) §2.1 and the review account's
+email and password ([`review-notes.md`](review-notes.md) §1). Since 2026-12-09 that is an
+email-and-password account made in Firebase, not a Google account: Google's 2-step checks stop
+a reviewer signing in to a shared Google account, and Play asks for a login that works anywhere.
 
 **Saved 2026-12-04** as "Creating walks", with the full-access box ticked. The owner typed the
-review account's email and password; they are not in the repo. The instructions are the
-closed-test version in [`review-notes.md`](review-notes.md) §2.1, with no demo code yet. Put
-the demo code in before the production review.
+review account's email and password; they are not in the repo. The instructions got the demo
+code on 2026-12-09, and then *Sign in with email* in place of *Continue with Google*; the user
+name and password still have to change to the email review account (checklist, "What is left").
 
 ### Content rating (IARC questionnaire)
 
@@ -244,7 +246,7 @@ and §13, the privacy page, and Google's own list of what Firebase collects.
 |---|---|---|
 | Does your app collect or share any of the required user data types? | **Yes** | |
 | Is all of the user data collected by your app encrypted in transit? | **Yes** | Firebase and Expo Push are reached over HTTPS only |
-| Which methods of account creation does your app support? | **OAuth** (Sign in with Google) | Creators sign in with Google on Android. Players get an anonymous ID with no sign-up, which is not an account they create |
+| Which methods of account creation does your app support? | **OAuth** (Sign in with Google) | Creators sign in with Google on Android. Players get an anonymous ID with no sign-up, which is not an account they create. *Sign in with email* only opens accounts we make in the Firebase console (the review account), so it is not a way to create one |
 | Delete account URL | `https://qualk.dk/privacy` | Its "Deleting your data in the app" section has the in-app steps, what goes and what stays, and an address to write to (`privacy@qualk.dk`) for anyone who no longer has the app |
 | Can users request that some or all of their data be deleted, without deleting their account? | **Yes** | Players use Settings → *Delete my data*; anyone can write to `privacy@qualk.dk` |
 
