@@ -11,10 +11,9 @@ Your steps, in order. The texts to paste are in [`app-store.md`](app-store.md),
 confirmed" means no session has recorded it either way. **What is left is listed just below, in
 order.**
 
-## What is left (2026-12-09, evening)
+## What is left (2026-12-09, night)
 
-Only what needs you: a password, a file too big for the browser tools, or sending something for
-review.
+Only what needs you: sending something for review, and telling people about the test.
 
 **Done on 2026-12-09:** content rights set to *Yes*; China mainland unticked; Google Play Games
 on PC opted out; the demo walk **6R42N** made (open until Wed 16 Dec, 09:07) and put into both
@@ -37,32 +36,43 @@ updated. Then, later that day:
   your iPhone: Sign in with Apple works, *Delete account and all data* removed the account from
   Firebase, and QuizWalk left Settings → your name → Sign in with Apple. So the review notes'
   promise that deleting an account revokes the Apple sign-in holds.
-- **Play's sign-in details** had the old Google address as the user name. It is changed to the
-  review account's address in the form; the page still needs **Save**, with the review
-  account's password (step 2).
+- **Play's sign-in details** now have the review account's address and password (you saved
+  them).
+- **Play's closed test** has a new release, **5 (3.0.0)**, with versionCode 5; release 3.0.0-4
+  is superseded and versionCode 4 deactivated. Android needs no new build for PR #31: Google
+  sign-in could already sign in again. The new release had no release notes; the old one's
+  ("QuizWalk 3.0.0: turn any walk into a quiz.", en-GB) were added. Publishing overview ran
+  its quick checks: "Your changes can now be sent for review", 15 changes.
+- **App Store header**: the iOS 27 product page has a new, optional *Header* image. One is
+  uploaded to version 3.0.0 ([`app-store.md`](app-store.md) §3). Search results keep the
+  screenshots.
+- **Apple's removal reasons are dealt with** (*Found on 2026-12-08* below): its notice also
+  explains why TestFlight will not install the app.
+- **A page for testers**: [`hosting/index.html`](../../hosting/index.html) is now an intro to
+  the app with a *Help test QuizWalk on Android* section. It is on a Firebase preview channel
+  (https://qualk-a173e--intro-6vzhiiss.web.app, until 16 Dec) and not yet on qualk.dk.
 
-**Android (start first: the closed test takes 14 days).** Its changes are saved but not yet
-sent: Publishing overview lists them, with release 3.0.0-4.
+**Android (start first: the closed test takes 14 days).**
 
-1. Test and release → Testing → Closed testing → *Closed testing - Alpha* → the 3.0.0 release
-   → **Edit release** → under App bundles remove versionCode 4 and upload
-   `docs/store/play/qualk-3.0.0-5.aab` → **Next** → **Save**. Keep the release notes. Android
-   needs no new build for PR #31: Google sign-in could already sign in again.
-2. App content → **Sign-in details** → *Creating walks* → ✎ → **Password**: the review
-   account's → **Save**, then **Save** on the page. The user name and instructions are in.
-3. Publishing overview → **Send changes for review**.
-4. Once approved: send the testers the opt-in link from the Testers tab. The 14 days start once
-   12 have opted in. Then Dashboard → **Apply for production**, and the production release with
-   managed publishing on. Make a fresh demo walk for that review if 6R42N has ended, and check
-   the review account still exists.
+1. Publishing overview → **Submit 15 changes for review**.
+2. Put the tester page live on qualk.dk (`npx firebase deploy --only hosting`) and share
+   https://qualk.dk/#test. It asks testers to email the address of their phone's Google account
+   to privacy@qualk.dk; add each one to the "Owner" email list (Testing → Closed testing →
+   *Closed testing - Alpha* → Testers) and reply. The page links to the opt-in page,
+   https://play.google.com/apps/testing/com.lmunck.qualk. A Google Group as the tester list would
+   let testers add themselves instead.
+3. Once the closed test is approved and 12 have opted in, the 14 days start. Then Dashboard →
+   **Apply for production**, and the production release with managed publishing on. Make a
+   fresh demo walk for that review if 6R42N has ended, and check the review account still
+   exists.
 
 **iPhone (submit by about 14 December, while the demo walk is open).**
 
-5. App Store Connect → version 3.0.0 → **Add for Review** → **Submit for Review**. Everything
-   it needs is in: build 7, the notes with 6R42N, and the review account's user name and
-   password. Every country says "Cannot Sell" until 3.0.0 is approved.
-6. After approval: **Release This Version** (it is set to manual release). That puts the app back
-   on sale.
+4. App Store Connect → version 3.0.0 → **Add for Review** → **Submit for Review**. Everything
+   it needs is in: build 7, the notes with 6R42N, the review account's user name and password,
+   and the header. Every country says "Cannot Sell" until 3.0.0 is approved.
+5. After approval: **Release This Version** (it is set to manual release). That puts the app back
+   on sale, and TestFlight works again.
 
 **Before each later submission,** check the review account is still under Authentication →
 Users (a reviewer may delete it) and add it again with the same address and password if not.
@@ -84,13 +94,23 @@ walk 4C5A3 "Pocket mode demo".
 - **Apple: the name "QuizWalk" is taken.** Saved as "QuizWalk: Walking Quiz".
 - **Apple: the app shows "Cannot Sell"** in all 175 countries. Apple removed 2.0 in July 2025
   under its App Store Improvement process (no update in three years, too few downloads), and
-  said an approved update restores it. 3.0.0 is that update.
+  said an approved update restores it. 3.0.0 is that update. *Checked 2026-12-09* against the
+  notice itself (App Review → Messages, 26 Apr 2025, guideline 4.0 Design): it removes apps that
+  "no longer function as intended, don't follow current review guidelines, or are outdated",
+  and asks for an update built with the latest Xcode. Build 7 was built with Xcode 27.1 and the
+  iOS 27.1 SDK (its `Info.plist`); the app is new from the ground up and was tried end to end
+  on an iPhone, the reviewer path included; and the current guidelines App Review checks for
+  this app are covered: Sign in with Apple beside Google (4.8), account deletion with Apple
+  token revocation (5.1.1(v)), reporting questions (1.2), a working review account and notes
+  (2.1), App Privacy and the policy (5.1), and no personal data sent to an AI service (5.1.2(i);
+  Gemini gets categories and Wikipedia text only). The download threshold cannot be fixed by an
+  update, but the notice says approval restores the app.
 - **Apple: TestFlight will not install 3.0.0** (2026-12-09). Build 7 is valid, in internal
   testing, and you are an accepted tester, yet TestFlight shows the old name "Qualk" and says
-  "The requested app is not available or doesn't exist". Agreements are all active. Probably
-  linked to the app being off sale, but not confirmed. Apple's forums have the same error from
-  2026 with no named cause, fixed only through Developer Support or by waiting. App Review does
-  not use TestFlight. Test on the iPhone with an ad hoc build instead
+  "The requested app is not available or doesn't exist". **Cause confirmed:** Apple's removal
+  notice says that once an app is removed, "TestFlight versions of the app will be unavailable
+  for external and internal testing". It works again once 3.0.0 is approved. App Review does
+  not use TestFlight. Until then, test on the iPhone with an ad hoc build
   (`npx eas-cli build --profile preview --platform ios`, install from the build's EAS page).
 - **Apple: App Privacy** still had the 2020 answers and the old policy URL. Both replaced and
   published on 2026-12-08 ([`app-store.md`](app-store.md) §8).
