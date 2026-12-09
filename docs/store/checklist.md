@@ -6,57 +6,56 @@ Your steps, in order. The texts to paste are in [`app-store.md`](app-store.md),
 [`google-play.md`](google-play.md), [`review-notes.md`](review-notes.md) and
 [`screenshots.md`](screenshots.md).
 
-**Status on 2026-12-08.** Each step below ends with where it stands. Done: 2, 4, 5, 6, 7, 9, 10,
-11 and 12. Under way: 1, 3, 8, 13, 14 and 15. Nothing has been sent for review. "Not confirmed"
-means no session has recorded it either way. **What is left is listed just below, in order.**
+**Status on 2026-12-09.** Each step below ends with where it stands. Done: 2, 4, 5, 6, 7, 9, 10,
+11, 12 and 16. Under way: 1, 3, 8, 13, 14 and 15. Nothing has been sent for review. "Not
+confirmed" means no session has recorded it either way. **What is left is listed just below, in
+order.**
 
-## What is left (2026-12-08)
+## What is left (2026-12-09)
 
-Each of these needs you: a secret, a legal answer, a file too big for the browser tools, or a
-publish on your account. Store submission itself is yours too.
+Only what needs you: a secret, a password, a file too big for the browser tools, or sending
+something for review.
 
-**Firebase.** Put the Apple key into Firebase for Sign in with Apple token revocation
-(`m5-privacy-delivery.md` "What you need to do" step 4). The `.p8` is a secret: keep it out of
-the repo and chat.
+**Done for you on 2026-12-09:** the iPhone build 3.0.0 (5), from `main` at `00fa4d0`, sent to
+App Store Connect and attached to version 3.0.0; content rights set to *Yes*; China mainland
+unticked; Google Play Games on PC opted out; the demo walk **6R42N** made (open until Wed 16 Dec,
+09:07) and its code and date put into Apple's review notes and Play's *Sign-in details* text
+([`review-notes.md`](review-notes.md) §3).
 
 **Android (start first: the closed test takes 14 days).**
-1. The 3.0.0 `.aab` (versionCode 4) is built and downloaded:
-   `docs/store/play/qualk-3.0.0-4.aab` (ignored by git).
-2. Play Console → Closed testing → *Closed testing - Alpha* → **Create new release** → drag
-   that file in.
-   Release notes: "QuizWalk 3.0.0: turn any walk into a quiz."
-3. Testers tab → add at least 11 more addresses to the "Owner" list (or a new list) → **Save**.
-4. Advanced settings → Form factors → Google Play Games on PC → **Opt out** → **Opt out**.
-5. Publishing overview → **Send changes for review**. Send the testers the opt-in link the
-   Testers tab then shows. The 14 days start once 12 have opted in.
-6. After 14 days: Dashboard → **Apply for production**, then the production release with
-   managed publishing on.
+1. Play Console → Test and release → Testing → Closed testing → *Closed testing - Alpha* →
+   **Create new release** → upload `docs/store/play/qualk-3.0.0-4.aab` (ignored by git).
+   Release notes: "QuizWalk 3.0.0: turn any walk into a quiz." → **Next** → **Save**.
+2. The track's **Testers** tab → the "Owner" list → add at least 11 more Gmail addresses →
+   **Save changes**.
+3. Publishing overview → **Send changes for review**. It carries the release, the testers, the
+   listing, the declarations, the new *Sign-in details* text and the Games on PC opt-out.
+4. Once approved: send the testers the opt-in link from the Testers tab. The 14 days start once
+   12 have opted in. Then Dashboard → **Apply for production**, and the production release with
+   managed publishing on. Make a fresh demo walk for that review if 6R42N has ended.
 
-**iPhone.** Age rating (13+) and App Privacy were done on 2026-12-08, and App Compliance asks
-nothing of QuizWalk ([`app-store.md`](app-store.md) §9).
-1. Build from `main` and send to App Store Connect (asks for your Apple ID once, for the
-   signing credentials):
-   `cd app && npx eas-cli@latest build --platform ios --profile production --auto-submit`
-2. App Information → Content rights → **Yes**, it has third-party content and you have the
-   rights ([`app-store.md`](app-store.md) §6). It still says No.
-3. Pricing and Availability → Availability → untick **China mainland** → **Save**. All 175
-   countries are ticked today; this also clears App Compliance's two China items
-   ([`app-store.md`](app-store.md) §2).
-4. Version 3.0.0 → App Review Information → replace the old sign-in with the reviewer Google
-   account (step 6), and attach the build when it has processed.
-5. On submission day: make the demo walk ([`review-notes.md`](review-notes.md) §3), put its
-   code and end date into the notes, then **Add for Review**. The countries show "Cannot Sell"
-   until 3.0.0 is approved; approval puts the app back on sale.
+**iPhone (submit by about 14 December, while the demo walk is open).**
+1. App Store Connect → version 3.0.0 → App Review Information → **User name** and **Password**:
+   the reviewer Google account (step 6) → **Save**. Everything else on the page is filled in.
+2. **Add for Review** → **Submit for Review**. Every country says "Cannot Sell" until 3.0.0 is
+   approved.
+3. After approval: **Release This Version** (it is set to manual release). That puts the app back
+   on sale.
 
-**Afterwards.** Delete the test walk 4C5A3 "Pocket mode demo" (made for the video; it ends by
-itself 12 hours after it opened).
+**Firebase (any time; not needed for review).** Put an Apple key into Firebase for Sign in with
+Apple token revocation (`m5-privacy-delivery.md` "What you need to do" step 4). The `.p8` is a
+secret: keep it out of the repo and chat. Until then, account deletion works but the Apple
+sign-in is not revoked.
+
+**Afterwards.** Remove the demo walk 6R42N ([`review-notes.md`](review-notes.md) §3) and the test
+walk 4C5A3 "Pocket mode demo".
 
 ## Found on 2026-12-08, checking against what the stores ask today
 
 - **Play: Location permissions declaration**, new in 2026 for `ACCESS_FINE_LOCATION`. Filled in
   and saved ([`google-play.md`](google-play.md) §5).
 - **Play: the foreground service form** now asks only for the use case and a video link.
-- **Play: Google Play Games on PC** is on by default for games. Opt out (above).
+- **Play: Google Play Games on PC** is on by default for games. Opted out on 2026-12-09.
 - **Apple: two new age-rating questions** (*Shared location*, *Dating*), required at the next
   rating change and for every app by January 2027.
 - **Apple: App Compliance** is a new page. Its medical device declaration is only for apps in
@@ -142,6 +141,9 @@ itself 12 hours after it opened).
    *2026-12-08:* the 3.0.0 Android build (versionCode 4) was started on EAS from
    `store-ready-3.0.0` (PR #24), with the Legal-link fix. The iPhone build needs your Apple ID
    for its signing credentials, so it is yours to start ("What is left").
+   *2026-12-09:* the iPhone build 3.0.0 (5) was made on EAS from `main` at `00fa4d0`, signed
+   through the App Store Connect API key (EAS made the App Store provisioning profile), uploaded
+   with `xcrun altool` and attached to version 3.0.0. The Android `.aab` is not uploaded yet.
 9. **Check the Android bundle's permissions.** Play Console → **Test and release → App bundle
    explorer** → the build → **Permissions**. Expect fine and coarse location, the location
    foreground service, notifications, internet and a few ordinary ones (network state, vibrate,
@@ -170,8 +172,9 @@ itself 12 hours after it opened).
     Services Act trader status** (App Store Connect → **Business**), see "Your decisions".
     *Mostly done 2026-12-08:* App Information, the version page, the privacy policy URL, the age
     rating (13+) and App Privacy's data types ([`app-store.md`](app-store.md), top). The DSA
-    status was already set (non-trader). Left: content rights, unticking China mainland, the
-    build and the reviewer sign-in ("What is left").
+    status was already set (non-trader).
+    *2026-12-09:* content rights (*Yes*), China mainland unticked and the build attached, through
+    the App Store Connect API. Left: the reviewer sign-in ("What is left").
 15. **Fill in the Play Console:** store listing, store settings and every App content card,
     including Data safety and the foreground service declaration ([`google-play.md`](google-play.md)).
     *Mostly done on 2026-12-04:* privacy policy, ads, app access (Sign-in details), content
@@ -182,6 +185,7 @@ itself 12 hours after it opened).
     service declaration (with the video link) are saved, waiting in Publishing overview.
 16. **Make the demo walk** on the day you submit, and put its code and end date into the review
     texts ([`review-notes.md`](review-notes.md) §3).
+    *Done 2026-12-09:* `6R42N`, open until Wed 16 Dec 2026 at 09:07, in both review texts.
 17. **Submit.** App Store: attach the build, paste the review notes, **Manually release**, then
     **Add for Review**. Play: once the closed test has run 14 days, **Apply for production
     access**; when granted, create the production release and send it for review.

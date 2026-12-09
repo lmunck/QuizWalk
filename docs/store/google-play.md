@@ -452,9 +452,9 @@ address: `privacy@qualk.dk`. Both are saved as changes in Publishing overview. L
 least 11 more testers to a list (or a new list), *Create new release* with the 3.0.0 `.aab`, then
 **Send for review** in Publishing overview. The 14 days start when 12 testers have opted in.
 
-**Google Play Games on PC** is switched on for the app (Advanced settings → Form factors, "Active").
-Play does this by default for games. QuizWalk needs GPS and walking, so opt out there
-(**Opt out** → **Opt out**). It takes effect at once and can be switched back on.
+**Google Play Games on PC: opted out on 2026-12-09** (Test and release → Advanced settings →
+Form factors). Play switches it on by default for games; QuizWalk needs GPS and walking. The
+same place offers *Opt-in to Google Play Games on PC* if that ever changes.
 - Play App Signing is on by default. After the first upload, copy its SHA-1 and SHA-256: they go
   into Firebase (Google sign-in), App Check (Play Integrity) and `hosting/.well-known/assetlinks.json`
   (spec §12, §18).
