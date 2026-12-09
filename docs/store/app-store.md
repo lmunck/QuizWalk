@@ -5,10 +5,11 @@
 Everything here is pasted into [App Store Connect](https://appstoreconnect.apple.com) by hand.
 **Pasted 2026-12-08:** App Information (name, subtitle, categories), the 3.0.0 version page
 (promotional text, description, What's New, keywords, support and marketing URLs, copyright,
-the review notes with `{DEMO CODE}` and `{END DATE}` still in them, *Manually release*), the
-privacy policy URL, the age rating (§5) and App Privacy's data types (§8). App Compliance (§9)
-needs nothing. **Not done:** content rights (§6), unticking China mainland (§2), the build and
-the reviewer sign-in.
+the review notes, *Manually release*), the privacy policy URL, the age rating (§5) and App
+Privacy's data types (§8). App Compliance (§9) needs nothing. **2026-12-09, through the App
+Store Connect API:** content rights (§6), China mainland unticked (§2), the demo code and end
+date in the review notes, and build 3.0.0 (5) attached. **Not done:** the reviewer sign-in, then
+**Add for Review**.
 The screenshots and the App Preview were uploaded on
 2026-12-07, through the App Store Connect API, to version **3.0.0**. That version was created
 for this and has not been submitted. Version 2.0, removed from sale in July 2025 (§2), still has its old media. Release order: [`checklist.md`](checklist.md). Review notes:
@@ -57,11 +58,11 @@ open"), and Apple can query a store name that differs from the app's name (guide
 | Availability | All countries and regions **except China mainland** | China mainland needs an ICP filing number, a security assessment and a filing for AI-generated content (App Compliance lists the last two as missing while China is ticked). Not worth it for an English-only app. Everything else is open, since the app works anywhere |
 | Pre-orders | Off | |
 
-**Availability on 2026-12-08: all 175 countries ticked, China mainland included, each "Cannot
-Sell".** Apple removed version 2.0 in July 2025 under its App Store Improvement process: no
-update in three years and too few downloads. Its notice said an update approved by App Review
-restores the app, so the countries go on sale when 3.0.0 is approved. Before **Add for
-Review**, untick **China mainland** (Pricing and Availability → Availability → **Save**).
+**Availability on 2026-12-09: 174 of 175 countries ticked, China mainland unticked** (through
+the App Store Connect API). Every country shows "Cannot Sell": Apple removed version 2.0 in July
+2025 under its App Store Improvement process (no update in three years, too few downloads). Its
+notice said an update approved by App Review restores the app, so the countries go on sale when
+3.0.0 is approved and released.
 
 ## 3. Version page (3.0.0)
 
@@ -198,7 +199,8 @@ Store Connect computes. If you want a lower rating later, block the bank's alcoh
 ## 6. Content rights
 
 **"Does your app contain, show, or access third-party content?" Yes**, and you have the rights
-to use it:
+to use it. *Set on 2026-12-09* (`contentRightsDeclaration: USES_THIRD_PARTY_CONTENT`, through the
+App Store Connect API).
 
 | Content | Rights |
 |---|---|

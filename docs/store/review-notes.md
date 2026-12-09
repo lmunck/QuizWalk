@@ -1,10 +1,15 @@
 # Review notes: App Review and Play review
 
-2026-11-28 · for version 1.0.0
+2026-11-28, demo walk 2026-12-09 · for version 3.0.0
 
 The texts to paste into App Store Connect and the Play Console, and what a reviewer needs to try
 the app. Nothing has been submitted. Where a text says `{DEMO CODE}` or `{END DATE}`, fill it in
 from §3 first.
+
+**Filled in on 2026-12-09** with demo walk **6R42N**, open until 16 December 2026 (§3): App
+Store Connect's notes (3,903 characters, through the API) and Play's *Sign-in details* text
+(476 characters, saved and waiting in Publishing overview). The reviewer sign-in on App Store
+Connect is still yours to type (§1).
 
 Every claim below is taken from the code on `final-pass` (M1 to M5, 2026-11-28) and the spec,
 and every feature it names is in the app, *Generate for me* and *Report question* included.
@@ -88,8 +93,8 @@ Players need no account: tap Join a walk, enter {DEMO CODE} (open until {END DAT
 
 Kept under 500 characters, Play's limit for this field.
 
-**Closed-test version**, saved 2026-12-04 before a demo walk exists (382 characters). Swap it
-for the text above once the demo walk is made (§3):
+**Closed-test version**, saved 2026-12-04 before a demo walk existed (382 characters). Replaced
+on 2026-12-09 by the text above with `6R42N` and "16 Dec 2026":
 
 ```text
 Players need no account: tap Join a walk and enter a walk's code. To play where you are: Create a walk, Continue with Google (account above), Build it myself, title, Start building, Add stop here, tap the stop, write a question, Save stop, Publish & share, Open walk, Today. Then Join with code, Join, Start walk: the question opens at once. Report question is on the answer screen.
@@ -114,8 +119,16 @@ The player is not told when they reach the stop, so they walk past it or stand t
 
 ## 3. The demo walk code
 
-A reviewer needs a code that opens a walk. **None has been made in production.** Make one the day
-you submit, so it is still open while the reviewers look.
+A reviewer needs a code that opens a walk.
+
+**Made on 2026-12-09 with Option B:** "QuizWalk demo walk", code **`6R42N`** (walk
+`3Nx4PsdoSX5MIB0idiHR`, owner `seed-owner`), five stops around Nyhavn, opened at 09:07
+Copenhagen time for a week, so it ends by itself on **Wed 16 Dec 2026 at 09:07** and then shows
+its results. If App Review starts after about 14 December, make a fresh one and change both
+texts. The script took its credentials from the Firebase CLI's login, the way
+`review-bank.ts` does, instead of `gcloud auth application-default login`. To remove it after
+both reviews: `npx tsx scripts/review-bank.ts remove-walk 3Nx4PsdoSX5MIB0idiHR --project
+qualk-a173e`, then delete `users/seed-owner` in the Firestore console.
 
 **Which kind.** Open it with *This week*: it stays open for 7 days, then ends by itself, and its
 code goes on showing the final results for another 30 days, so a late reviewer never hits a dead
