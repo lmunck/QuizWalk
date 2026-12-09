@@ -11,63 +11,61 @@ Your steps, in order. The texts to paste are in [`app-store.md`](app-store.md),
 confirmed" means no session has recorded it either way. **What is left is listed just below, in
 order.**
 
-## What is left (2026-12-09)
+## What is left (2026-12-09, evening)
 
 Only what needs you: a password, a file too big for the browser tools, or sending something for
 review.
 
-**Done for you on 2026-12-09:** content rights set to *Yes*; China mainland unticked; Google
-Play Games on PC opted out; the demo walk **6R42N** made (open until Wed 16 Dec, 09:07) and put
-into both stores' review texts ([`review-notes.md`](review-notes.md) §3). Then, because Google's
-2-step checks stop a reviewer signing in to a shared Google account: *Sign in with email* in the
-app (PR #29), email sign-in switched on in Firebase Auth, the privacy page updated and deployed,
-the iPhone build **3.0.0 (6)** attached to version 3.0.0 in place of (5), the Android build
-**3.0.0 (versionCode 5)** downloaded to `docs/store/play/qualk-3.0.0-5.aab` (ignored by git), and
-both stores' review texts and **user name** changed to the email review account (the reviewer
-Gmail with `+review`; [`review-notes.md`](review-notes.md) §1). The passwords in both stores are
-still the old Google account's.
+**Done on 2026-12-09:** content rights set to *Yes*; China mainland unticked; Google Play Games
+on PC opted out; the demo walk **6R42N** made (open until Wed 16 Dec, 09:07) and put into both
+stores' review texts ([`review-notes.md`](review-notes.md) §3); *Sign in with email* in the app
+for the review account (PR #29), with email sign-in on in Firebase Auth and the privacy page
+updated. Then, later that day:
 
-**Firebase first (2 minutes).**
-1. Firebase console → **Authentication → Users → Add user**: the address now in both stores'
-   user name field, and a new password. That is the review account.
+- **The review account** is an email-and-password account in Firebase (Authentication →
+  Users). Its address and password are typed into App Store Connect; the address is not written
+  here. You signed in with it on your iPhone and played the reviewer path in
+  [`review-notes.md`](review-notes.md) §1: it worked against the live backend.
+- **iPhone build 3.0.0 (7)** is attached to version 3.0.0. It fixes Sign in with Apple for an
+  account that already exists (PR #31), which failed in every build up to 6. Tried on your
+  iPhone with an ad hoc build of the same commit, since TestFlight will not install the app
+  (below).
+- **The Apple key is in Firebase** (Authentication → Sign-in method → Apple): Services ID
+  `com.lmunck.Qualk` (the bundle ID; Firebase saves the key only with a Services ID, and the app
+  has no web sign-in), team ID `3JMZLMZVTS`, Key ID `JDWSSZK8GP` ("QuizWalk Sign in with Apple")
+  and the `.p8`'s contents. The `.p8` is a secret: it stays out of the repo and chat. Tried on
+  your iPhone: Sign in with Apple works, *Delete account and all data* removed the account from
+  Firebase, and QuizWalk left Settings → your name → Sign in with Apple. So the review notes'
+  promise that deleting an account revokes the Apple sign-in holds.
+- **Play's sign-in details** had the old Google address as the user name. It is changed to the
+  review account's address in the form; the page still needs **Save**, with the review
+  account's password (step 2).
 
 **Android (start first: the closed test takes 14 days).** Its changes are saved but not yet
-sent: Publishing overview lists 15, with release 3.0.0-4.
-2. Test and release → Testing → Closed testing → *Closed testing - Alpha* → the 3.0.0 release
+sent: Publishing overview lists them, with release 3.0.0-4.
+
+1. Test and release → Testing → Closed testing → *Closed testing - Alpha* → the 3.0.0 release
    → **Edit release** → under App bundles remove versionCode 4 and upload
-   `docs/store/play/qualk-3.0.0-5.aab` → **Next** → **Save**. Keep the release notes.
-3. App content → **Sign-in details** → *Creating walks* → ✎ → **Password**: the new one →
-   **Add** → **Save**. The user name and instructions are already changed.
-4. Publishing overview → **Send changes for review**.
-5. Once approved: send the testers the opt-in link from the Testers tab. The 14 days start once
+   `docs/store/play/qualk-3.0.0-5.aab` → **Next** → **Save**. Keep the release notes. Android
+   needs no new build for PR #31: Google sign-in could already sign in again.
+2. App content → **Sign-in details** → *Creating walks* → ✎ → **Password**: the review
+   account's → **Save**, then **Save** on the page. The user name and instructions are in.
+3. Publishing overview → **Send changes for review**.
+4. Once approved: send the testers the opt-in link from the Testers tab. The 14 days start once
    12 have opted in. Then Dashboard → **Apply for production**, and the production release with
    managed publishing on. Make a fresh demo walk for that review if 6R42N has ended, and check
    the review account still exists.
 
 **iPhone (submit by about 14 December, while the demo walk is open).**
-6. App Store Connect → version 3.0.0 → App Review Information → **Password**: the new one →
-   **Save**. The user name, notes and **build 7** are already in. Build 7 replaced 6 on
-   2026-12-09: in builds up to 6, an Apple account that already exists could not sign in again
-   ("Sign-in did not work", fixed in PR #31). The fix was tried on your iPhone with an ad hoc
-   build of the same commit: sign in, sign out, sign in again all worked.
-7. **Add for Review** → **Submit for Review**. Every country says "Cannot Sell" until 3.0.0 is
-   approved.
-8. After approval: **Release This Version** (it is set to manual release). That puts the app back
+
+5. App Store Connect → version 3.0.0 → **Add for Review** → **Submit for Review**. Everything
+   it needs is in: build 7, the notes with 6R42N, and the review account's user name and
+   password. Every country says "Cannot Sell" until 3.0.0 is approved.
+6. After approval: **Release This Version** (it is set to manual release). That puts the app back
    on sale.
 
-**Apple key for Firebase (any time; not needed for review).** For Sign in with Apple token
-revocation (`m5-privacy-delivery.md` "What you need to do" step 4). *2026-12-09:* the key
-"QuizWalk Sign in with Apple" (primary App ID `com.lmunck.Qualk`) is registered and its `.p8`
-downloaded. Firebase saves the key only with a **Services ID**. The bundle ID
-`com.lmunck.Qualk` was put there, then the Apple fields were emptied again while chasing a
-sign-in failure that turned out to be the app's bug (PR #31), so Firebase's Apple provider is
-back to how it was. Left: Firebase → Authentication → Sign-in method → Apple → a Services ID
-(the bundle ID, or one made in Apple Developer → Identifiers → Services IDs, grouped with
-`com.lmunck.Qualk`, domain `qualk-a173e.firebaseapp.com`, return URL
-`https://qualk-a173e.firebaseapp.com/__/auth/handler`), Team ID `3JMZLMZVTS`, the Key ID and
-the `.p8`'s contents → **Save**. Then check Sign in with Apple still works on build 7. The `.p8`
-is a secret: keep it out of the repo and chat. Until then, account deletion works but the Apple
-sign-in is not revoked.
+**Before each later submission,** check the review account is still under Authentication →
+Users (a reviewer may delete it) and add it again with the same address and password if not.
 
 **Afterwards.** Remove the demo walk 6R42N ([`review-notes.md`](review-notes.md) §3) and the test
 walk 4C5A3 "Pocket mode demo".
@@ -210,8 +208,8 @@ walk 4C5A3 "Pocket mode demo".
     status was already set (non-trader).
     *2026-12-09:* content rights (*Yes*), China mainland unticked and the build attached, through
     the App Store Connect API. Later that day the review notes and user name changed to the email
-    review account and build 6 replaced 5, then build 7 replaced 6 (the Apple sign-in fix).
-    Left: the password ("What is left").
+    review account and build 6 replaced 5, then build 7 replaced 6 (the Apple sign-in fix), and
+    the review account's password went in. Nothing left before **Submit for Review**.
 15. **Fill in the Play Console:** store listing, store settings and every App content card,
     including Data safety and the foreground service declaration ([`google-play.md`](google-play.md)).
     *Mostly done on 2026-12-04:* privacy policy, ads, app access (Sign-in details), content

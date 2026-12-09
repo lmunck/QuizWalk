@@ -8,8 +8,9 @@ from §3 first.
 
 **Filled in on 2026-12-09** with demo walk **6R42N**, open until 16 December 2026 (§3): App
 Store Connect's notes (3,903 characters, through the API) and Play's *Sign-in details* text
-(476 characters, saved and waiting in Publishing overview). The reviewer sign-in on App Store
-Connect is still yours to type (§1).
+(476 characters, saved and waiting in Publishing overview). The review account (§1) was made
+and tried on an iPhone on 2026-12-09; App Store Connect has its user name and password, and
+Play's sign-in details were being changed to it the same evening.
 
 **The review account changed on 2026-12-09.** Google's 2-step checks stop a reviewer signing in
 to a shared Google account, and Play asks for a login that works anywhere and every time. So the
