@@ -49,15 +49,14 @@ updated. Then, later that day:
 - **Apple's removal reasons are dealt with** (*Found on 2026-12-08* below): its notice also
   explains why TestFlight will not install the app.
 - **A page for testers**: [`hosting/index.html`](../../hosting/index.html) is now an intro to
-  the app with a *Help test QuizWalk on Android* section. It is on a Firebase preview channel
-  (https://qualk-a173e--intro-6vzhiiss.web.app, until 16 Dec) and not yet on qualk.dk.
+  the app with a *Help test QuizWalk on Android* section. Live on https://qualk.dk since
+  2026-12-09 (PR #35); the privacy page and the `.well-known` link files still answer.
 
 **Android (start first: the closed test takes 14 days).**
 
 1. Publishing overview → **Submit 15 changes for review**.
-2. Put the tester page live on qualk.dk (`npx firebase deploy --only hosting`) and share
-   https://qualk.dk/#test. It asks testers to email the address of their phone's Google account
-   to privacy@qualk.dk; add each one to the "Owner" email list (Testing → Closed testing →
+2. Share https://qualk.dk/#test with people who might test. It asks testers to email the
+   address of their phone's Google account to privacy@qualk.dk; add each one to the "Owner" email list (Testing → Closed testing →
    *Closed testing - Alpha* → Testers) and reply. The page links to the opt-in page,
    https://play.google.com/apps/testing/com.lmunck.qualk. A Google Group as the tester list would
    let testers add themselves instead.
