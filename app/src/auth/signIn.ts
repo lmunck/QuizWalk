@@ -71,8 +71,21 @@ export async function walkInProgress(uid: string): Promise<boolean> {
   return false;
 }
 
+/**
+ * The credential Firebase sends back when linking finds the account already exists. An Apple
+ * credential carries a one-time nonce, so Firebase refuses it a second time ("Duplicate
+ * credential received"); this one is what signs in to the existing account instead.
+ */
+function updatedCredential(err: unknown): AuthCredential | undefined {
+  return (
+    (err as { userInfo?: { authCredential?: AuthCredential | null } }).userInfo?.authCredential ??
+    undefined
+  );
+}
+
 async function finish(credential: AuthCredential, suggestedName?: string): Promise<SignInResult> {
   const current = auth.currentUser;
+  let signInCredential = credential;
   if (current?.isAnonymous) {
     try {
       const res = await linkWithCredential(current, credential);
@@ -87,9 +100,10 @@ async function finish(credential: AuthCredential, suggestedName?: string): Promi
       if (await walkInProgress(current.uid)) {
         throw new SignInRefused('Finish or leave your walk first, then sign in.');
       }
+      signInCredential = updatedCredential(err) ?? credential;
     }
   }
-  const res = await signInWithCredential(auth, credential);
+  const res = await signInWithCredential(auth, signInCredential);
   return { uid: res.user.uid, suggestedName };
 }
 

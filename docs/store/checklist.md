@@ -46,19 +46,28 @@ sent: Publishing overview lists 15, with release 3.0.0-4.
 
 **iPhone (submit by about 14 December, while the demo walk is open).**
 6. App Store Connect → version 3.0.0 → App Review Information → **Password**: the new one →
-   **Save**. The user name, notes and build 6 are already in.
+   **Save**. The user name and notes are already in. **Build 6 must be replaced by build 7**:
+   in builds up to 6, an Apple account that already exists cannot sign in again (it fails with
+   "Sign-in did not work", found 2026-12-09, fixed in PR #31). Once build 7 is in App Store
+   Connect: Build → remove 6 → **+** → 7, and try Sign in with Apple on it from TestFlight first.
 7. **Add for Review** → **Submit for Review**. Every country says "Cannot Sell" until 3.0.0 is
    approved.
 8. After approval: **Release This Version** (it is set to manual release). That puts the app back
    on sale.
 
 **Apple key for Firebase (any time; not needed for review).** For Sign in with Apple token
-revocation (`m5-privacy-delivery.md` "What you need to do" step 4). The key form is filled in up
-to **Register** in Chrome (name "QuizWalk Sign in with Apple", primary App ID
-`com.lmunck.Qualk`). Register → **Download** the `.p8` (only once) → note the Key ID → Firebase
-→ Authentication → Sign-in method → Apple → Team ID `3JMZLMZVTS`, the Key ID and the `.p8`'s
-contents → **Save**. The `.p8` is a secret: keep it out of the repo and chat. Until then,
-account deletion works but the Apple sign-in is not revoked.
+revocation (`m5-privacy-delivery.md` "What you need to do" step 4). *2026-12-09:* the key
+"QuizWalk Sign in with Apple" (primary App ID `com.lmunck.Qualk`) is registered and its `.p8`
+downloaded. Firebase saves the key only with a **Services ID**. The bundle ID
+`com.lmunck.Qualk` was put there, then the Apple fields were emptied again while chasing a
+sign-in failure that turned out to be the app's bug (PR #31), so Firebase's Apple provider is
+back to how it was. Left: Firebase → Authentication → Sign-in method → Apple → a Services ID
+(the bundle ID, or one made in Apple Developer → Identifiers → Services IDs, grouped with
+`com.lmunck.Qualk`, domain `qualk-a173e.firebaseapp.com`, return URL
+`https://qualk-a173e.firebaseapp.com/__/auth/handler`), Team ID `3JMZLMZVTS`, the Key ID and
+the `.p8`'s contents → **Save**. Then check Sign in with Apple still works on build 7. The `.p8`
+is a secret: keep it out of the repo and chat. Until then, account deletion works but the Apple
+sign-in is not revoked.
 
 **Afterwards.** Remove the demo walk 6R42N ([`review-notes.md`](review-notes.md) §3) and the test
 walk 4C5A3 "Pocket mode demo".
