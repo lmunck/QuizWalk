@@ -133,7 +133,7 @@ out, because Apple indexes the name and subtitle anyway. No competitor or tradem
 | Field | Value | Why |
 |---|---|---|
 | Support URL | `https://qualk.dk/privacy` | The only page with a contact address (`privacy@qualk.dk`), as `m5-privacy-delivery.md` says. A support page of its own can replace it later |
-| Marketing URL | `https://qualk.dk` | The landing page. It says "Coming soon"; add the store badges after release (spec §12) |
+| Marketing URL | `https://qualk.dk` | The landing page: an intro to the app and a call for Android testers (live since 2026-12-09). Add the store badges after release (spec §12) |
 | Privacy Policy URL | `https://qualk.dk/privacy` | Live since 2026-11-28. Set under **App Privacy**, not on the version page |
 
 ### Other version fields
