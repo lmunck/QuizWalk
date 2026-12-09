@@ -8,8 +8,10 @@ Everything here is pasted into [App Store Connect](https://appstoreconnect.apple
 the review notes, *Manually release*), the privacy policy URL, the age rating (§5) and App
 Privacy's data types (§8). App Compliance (§9) needs nothing. **2026-12-09, through the App
 Store Connect API:** content rights (§6), China mainland unticked (§2), the demo code and end
-date in the review notes, and build 3.0.0 (5) attached. **Not done:** the reviewer sign-in, then
-**Add for Review**.
+date in the review notes, and build 3.0.0 (5) attached. **Later on 2026-12-09:** build 3.0.0 (6)
+attached in place of (5) (it has *Sign in with email*), and the review notes and the sign-in
+user name changed to the email review account ([`review-notes.md`](review-notes.md) §1). **Not
+done:** the review account's password, then **Add for Review**.
 The screenshots and the App Preview were uploaded on
 2026-12-07, through the App Store Connect API, to version **3.0.0**. That version was created
 for this and has not been submitted. Version 2.0, removed from sale in July 2025 (§2), still has its old media. Release order: [`checklist.md`](checklist.md). Review notes:

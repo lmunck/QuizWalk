@@ -157,8 +157,9 @@ a reviewer signing in to a shared Google account, and Play asks for a login that
 
 **Saved 2026-12-04** as "Creating walks", with the full-access box ticked. The owner typed the
 review account's email and password; they are not in the repo. The instructions got the demo
-code on 2026-12-09, and then *Sign in with email* in place of *Continue with Google*; the user
-name and password still have to change to the email review account (checklist, "What is left").
+code on 2026-12-09, and then *Sign in with email* in place of *Continue with Google* and the
+email review account's address as the user name. The password is still the old Google
+account's until the owner types the new one (checklist, "What is left").
 
 ### Content rating (IARC questionnaire)
 
@@ -335,7 +336,8 @@ receive boot completed, biometric, Firebase messaging, the install referrer, and
 Expo's template adds three permissions the app doesn't use: `SYSTEM_ALERT_WINDOW` and read and
 write external storage (up to Android 12). They need no declaration. Since 2026-12-08 they are in
 `blockedPermissions` (the generated manifest removes all five), so builds after versionCode 4
-leave them out. versionCode 4, the 3.0.0 bundle for the closed test, still lists them.
+leave them out. versionCode 5, the 3.0.0 bundle for the closed test since 2026-12-09, is the first
+without them.
 
 ### Background location declaration: not needed
 
