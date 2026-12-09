@@ -477,6 +477,14 @@ help. After about an hour it installed. In that copy the maps load and Google si
 which confirms the signing fingerprints below. Expect the same wait after a new app's first
 release.
 
+**3.0.0 release, 2026-12-09.** Bundles cannot be swapped in a release, so the owner made a new
+release, **5 (3.0.0)**, with `qualk-3.0.0-5.aab`; release 3.0.0-4 shows "Superseded by another
+release" and versionCode 4 is deactivated. The new release came without release notes; the old
+ones went back in: `<en-GB>QuizWalk 3.0.0: turn any walk into a quiz.</en-GB>`. Publishing
+overview's quick checks passed. Testers are asked for on the site's landing page
+(https://qualk.dk/#test, `hosting/index.html`): they email the address of their phone's Google
+account, the owner adds it to the "Owner" list and replies, and they open the opt-in link.
+
 **Play's signing keys, read on 2026-12-05** (Test and release → App integrity → App signing).
 Play lists a current, "quantum-ready" key with a classical and a post-quantum certificate, and a
 previous key first used on 2026-12-04. Play's own Digital Asset Links snippet names the previous

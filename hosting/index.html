@@ -3,16 +3,137 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>QuizWalk</title>
-    <meta name="description" content="Turn any walk into a quiz." />
+    <title>QuizWalk: turn any walk into a quiz</title>
+    <meta
+      name="description"
+      content="Make a quiz walk and share a five-letter code. Teams walk to each stop, answer when they get there, and see who comes out on top."
+    />
+    <meta property="og:title" content="QuizWalk: turn any walk into a quiz" />
+    <meta
+      property="og:description"
+      content="Make a quiz walk and share a five-letter code. Teams walk to each stop, answer when they get there, and see who comes out on top."
+    />
+    <meta property="og:image" content="https://qualk.dk/img/header.jpg" />
+    <meta property="og:url" content="https://qualk.dk/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/img/icon.png" />
     <link rel="stylesheet" href="/style.css" />
   </head>
   <body>
-    <main>
-      <h1>QuizWalk</h1>
-      <p>Turn any walk into a quiz.</p>
-      <p class="muted">Coming soon to the App Store and Google Play.</p>
-      <footer><a href="/privacy">Privacy policy</a></footer>
+    <main class="intro">
+      <img
+        class="banner"
+        src="/img/header.jpg"
+        width="1600"
+        height="900"
+        alt="A dotted walk across a street map, with question pins at its stops"
+      />
+      <div class="body">
+        <h1>QuizWalk</h1>
+        <p class="lead">Turn any walk into a quiz.</p>
+        <p>
+          Someone makes a walk and shares a code. Teams walk from stop to stop, and each question
+          opens when they get there. Answer quickly for bonus points, then see how your team did
+          against the others.
+        </p>
+
+        <h2>How it works</h2>
+        <ol class="steps">
+          <li>
+            <strong>Make a walk.</strong> Zoom and turn the map to set its size and direction, and
+            QuizWalk makes a walking loop with stops and questions. Or drop the pins and write the
+            questions yourself.
+          </li>
+          <li>
+            <strong>Share the code.</strong> Five letters, a QR code or a link. Players need no
+            account.
+          </li>
+          <li>
+            <strong>Walk and answer.</strong> A map and an arrow show the way, and the question
+            opens at the stop. The live standings and the final results show who won.
+          </li>
+        </ol>
+
+        <div class="shots">
+          <figure>
+            <img
+              src="/img/05-generate.jpg"
+              width="480"
+              height="853"
+              alt="Generating a walk on the map"
+              loading="lazy"
+            />
+          </figure>
+          <figure>
+            <img
+              src="/img/01-walk.jpg"
+              width="480"
+              height="853"
+              alt="Walking to a stop with the map"
+              loading="lazy"
+            />
+          </figure>
+          <figure>
+            <img
+              src="/img/02-question.jpg"
+              width="480"
+              height="853"
+              alt="A question at a stop"
+              loading="lazy"
+            />
+          </figure>
+          <figure>
+            <img
+              src="/img/04-results.jpg"
+              width="480"
+              height="853"
+              alt="The final results"
+              loading="lazy"
+            />
+          </figure>
+        </div>
+
+        <p class="muted">
+          Questions come in categories from History and Science to Film &amp; TV, or about the
+          places you pass, for kids, mixed groups or experts. The app is in English; walks can have
+          English or Danish questions. No ads, no analytics, no tracking.
+        </p>
+
+        <section id="test" class="test">
+          <h2>Help test QuizWalk on Android</h2>
+          <p>
+            Before QuizWalk can go on Google Play for everyone, Google wants 12 people to test it
+            for 14 days. You need an Android phone and the Google account you use on it.
+          </p>
+          <ol>
+            <li>
+              Email the address of that Google account to
+              <a href="mailto:privacy@qualk.dk?subject=QuizWalk%20tester">privacy@qualk.dk</a>. We
+              add you to the test and reply.
+            </li>
+            <li>
+              Then, on your phone, open the
+              <a href="https://play.google.com/apps/testing/com.lmunck.qualk"
+                >QuizWalk test on Google Play</a
+              >, tap <em>Become a tester</em> and install it from Google Play. Until Google has
+              reviewed it, Play may call it "com.lmunck.qualk (unreviewed)".
+            </li>
+            <li>
+              Keep it installed for the 14 days. Make a walk near you with
+              <em>Generate for me</em>, share the code with a friend or two, and walk it.
+            </li>
+            <li>
+              Something odd or broken? Tell us by email, or report a question from its answer
+              screen.
+            </li>
+          </ol>
+          <p class="muted">
+            On iPhone, QuizWalk is waiting for Apple's review and will be on the App Store soon.
+          </p>
+        </section>
+
+        <footer><a href="/privacy">Privacy policy</a></footer>
+      </div>
     </main>
   </body>
 </html>

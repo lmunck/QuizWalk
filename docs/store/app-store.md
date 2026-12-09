@@ -64,7 +64,8 @@ open"), and Apple can query a store name that differs from the app's name (guide
 the App Store Connect API). Every country shows "Cannot Sell": Apple removed version 2.0 in July
 2025 under its App Store Improvement process (no update in three years, too few downloads). Its
 notice said an update approved by App Review restores the app, so the countries go on sale when
-3.0.0 is approved and released.
+3.0.0 is approved and released. What the notice asked for and how 3.0.0 meets it:
+[`checklist.md`](checklist.md), "Found on 2026-12-08".
 
 ## 3. Version page (3.0.0)
 
@@ -142,6 +143,8 @@ out, because Apple indexes the name and subtitle anyway. No competitor or tradem
 | Version | 3.0.0 (matches `app.config.ts`; EAS sets the build number). The store already has 2.0, so the new app needs a higher number |
 | Screenshots | iPhone 6.9-inch only, nine, uploaded ([`screenshots.md`](screenshots.md) §6). The old 5.5- and 6.5-inch sets were removed from 3.0.0, so Apple scales the 6.9-inch set down. No iPad set: `supportsTablet` is `false` |
 | App Preview video | One, iPhone 6.9-inch, uploaded, poster frame at 5 s ([`videos.md`](videos.md)). The old 6.5-inch preview was removed from 3.0.0 |
+| Header | [`app-store-header.png`](app-store-header.png), 5244 × 2950, uploaded 2026-12-09 under *Header and Search Results* → *Header*. New for iOS 27 and optional: the top of the product page. The page lays the app's icon, name and Get button over its lower part, and an upright iPhone shows only about its middle half, so it is the icon's street map with a dotted walk and question pins, no text and no logo. Made with `node scripts/app-store-header.mjs` (see its header). An earlier try with the icon and name was removed from the version; it stays in the Asset Library |
+| Search results asset | None, and *Use header asset in search results* off, so search results show the screenshots and video |
 | Routing app coverage file | None. QuizWalk is not a routing app; *Directions* hands over to Apple Maps |
 | App Review information | Paste from [`review-notes.md`](review-notes.md) §1 |
 | Version release | **Manually release this version**, so you choose the day after approval |
@@ -156,11 +159,11 @@ Nothing to fill in here, but App Review checks both:
   as the review account ([`review-notes.md`](review-notes.md) §1). No one can make an account
   with it, so it changes nothing in App Privacy: its one address is ours.
 - Account deletion is in the app (guideline 5.1.1(v)): Settings → *Delete account and all
-  data*. On iPhone it asks Apple once more and revokes the Apple token, once the Apple key is in
-  Firebase (spec §18, M5). **Checked 2026-12-08: the key is not in Firebase** (Authentication →
-  Sign-in method → Apple → *OAuth code flow configuration* is empty). Deletion still works, but
-  the token is not revoked, which guideline 5.1.1(v) asks for. Steps: `m5-privacy-delivery.md`
-  "What you need to do" step 4.
+  data*. On iPhone it asks Apple once more and revokes the Apple token, which needs the Apple
+  key in Firebase (spec §18, M5). **The key went in on 2026-12-09** (Authentication → Sign-in
+  method → Apple: Services ID `com.lmunck.Qualk`, Key ID `JDWSSZK8GP`), and on the iPhone a
+  deleted account left Settings → your name → Sign in with Apple
+  ([`checklist.md`](checklist.md), "What is left").
 
 ## 5. Age rating
 
