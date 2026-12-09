@@ -1,6 +1,6 @@
 # Release checklist: from now to "submitted"
 
-2026-11-28, updated 2026-12-08 · plan M5 row 4 (store listings, screenshots, privacy labels, review notes)
+2026-11-28, updated 2026-12-09 · plan M5 row 4 (store listings, screenshots, privacy labels, review notes)
 
 Your steps, in order. The texts to paste are in [`app-store.md`](app-store.md),
 [`google-play.md`](google-play.md), [`review-notes.md`](review-notes.md) and
@@ -13,39 +13,52 @@ order.**
 
 ## What is left (2026-12-09)
 
-Only what needs you: a secret, a password, a file too big for the browser tools, or sending
-something for review.
+Only what needs you: a password, a file too big for the browser tools, or sending something for
+review.
 
-**Done for you on 2026-12-09:** the iPhone build 3.0.0 (5), from `main` at `00fa4d0`, sent to
-App Store Connect and attached to version 3.0.0; content rights set to *Yes*; China mainland
-unticked; Google Play Games on PC opted out; the demo walk **6R42N** made (open until Wed 16 Dec,
-09:07) and its code and date put into Apple's review notes and Play's *Sign-in details* text
-([`review-notes.md`](review-notes.md) §3).
+**Done for you on 2026-12-09:** content rights set to *Yes*; China mainland unticked; Google
+Play Games on PC opted out; the demo walk **6R42N** made (open until Wed 16 Dec, 09:07) and put
+into both stores' review texts ([`review-notes.md`](review-notes.md) §3). Then, because Google's
+2-step checks stop a reviewer signing in to a shared Google account: *Sign in with email* in the
+app (PR #29), email sign-in switched on in Firebase Auth, the privacy page updated and deployed,
+the iPhone build **3.0.0 (6)** attached to version 3.0.0 in place of (5), the Android build
+**3.0.0 (versionCode 5)** downloaded to `docs/store/play/qualk-3.0.0-5.aab` (ignored by git), and
+both stores' review texts and **user name** changed to the email review account (the reviewer
+Gmail with `+review`; [`review-notes.md`](review-notes.md) §1). The passwords in both stores are
+still the old Google account's.
 
-**Android (start first: the closed test takes 14 days).**
-1. Play Console → Test and release → Testing → Closed testing → *Closed testing - Alpha* →
-   **Create new release** → upload `docs/store/play/qualk-3.0.0-4.aab` (ignored by git).
-   Release notes: "QuizWalk 3.0.0: turn any walk into a quiz." → **Next** → **Save**.
-2. The track's **Testers** tab → the "Owner" list → add at least 11 more Gmail addresses →
-   **Save changes**.
-3. Publishing overview → **Send changes for review**. It carries the release, the testers, the
-   listing, the declarations, the new *Sign-in details* text and the Games on PC opt-out.
-4. Once approved: send the testers the opt-in link from the Testers tab. The 14 days start once
+**Firebase first (2 minutes).**
+1. Firebase console → **Authentication → Users → Add user**: the address now in both stores'
+   user name field, and a new password. That is the review account.
+
+**Android (start first: the closed test takes 14 days).** Its changes are saved but not yet
+sent: Publishing overview lists 15, with release 3.0.0-4.
+2. Test and release → Testing → Closed testing → *Closed testing - Alpha* → the 3.0.0 release
+   → **Edit release** → under App bundles remove versionCode 4 and upload
+   `docs/store/play/qualk-3.0.0-5.aab` → **Next** → **Save**. Keep the release notes.
+3. App content → **Sign-in details** → *Creating walks* → ✎ → **Password**: the new one →
+   **Add** → **Save**. The user name and instructions are already changed.
+4. Publishing overview → **Send changes for review**.
+5. Once approved: send the testers the opt-in link from the Testers tab. The 14 days start once
    12 have opted in. Then Dashboard → **Apply for production**, and the production release with
-   managed publishing on. Make a fresh demo walk for that review if 6R42N has ended.
+   managed publishing on. Make a fresh demo walk for that review if 6R42N has ended, and check
+   the review account still exists.
 
 **iPhone (submit by about 14 December, while the demo walk is open).**
-1. App Store Connect → version 3.0.0 → App Review Information → **User name** and **Password**:
-   the reviewer Google account (step 6) → **Save**. Everything else on the page is filled in.
-2. **Add for Review** → **Submit for Review**. Every country says "Cannot Sell" until 3.0.0 is
+6. App Store Connect → version 3.0.0 → App Review Information → **Password**: the new one →
+   **Save**. The user name, notes and build 6 are already in.
+7. **Add for Review** → **Submit for Review**. Every country says "Cannot Sell" until 3.0.0 is
    approved.
-3. After approval: **Release This Version** (it is set to manual release). That puts the app back
+8. After approval: **Release This Version** (it is set to manual release). That puts the app back
    on sale.
 
-**Firebase (any time; not needed for review).** Put an Apple key into Firebase for Sign in with
-Apple token revocation (`m5-privacy-delivery.md` "What you need to do" step 4). The `.p8` is a
-secret: keep it out of the repo and chat. Until then, account deletion works but the Apple
-sign-in is not revoked.
+**Apple key for Firebase (any time; not needed for review).** For Sign in with Apple token
+revocation (`m5-privacy-delivery.md` "What you need to do" step 4). The key form is filled in up
+to **Register** in Chrome (name "QuizWalk Sign in with Apple", primary App ID
+`com.lmunck.Qualk`). Register → **Download** the `.p8` (only once) → note the Key ID → Firebase
+→ Authentication → Sign-in method → Apple → Team ID `3JMZLMZVTS`, the Key ID and the `.p8`'s
+contents → **Save**. The `.p8` is a secret: keep it out of the repo and chat. Until then,
+account deletion works but the Apple sign-in is not revoked.
 
 **Afterwards.** Remove the demo walk 6R42N ([`review-notes.md`](review-notes.md) §3) and the test
 walk 4C5A3 "Pocket mode demo".
@@ -74,8 +87,8 @@ walk 4C5A3 "Pocket mode demo".
   with the Start below where the creator stands, and the monitor fitted its route too high. Now
   only the logo and the link are lifted, checked on the iOS 27 simulator (mismatch 7).
 - **Play: three unused permissions** from Expo's template (`SYSTEM_ALERT_WINDOW`, read and
-  write external storage) are blocked from the next Android build on. versionCode 4 still has
-  them; they need no declaration ([`google-play.md`](google-play.md) §5).
+  write external storage) are blocked from versionCode 5 on (the store build since 2026-12-09).
+  versionCode 4 still had them; they need no declaration ([`google-play.md`](google-play.md) §5).
 - **Apple: builds need Xcode 26 and the iOS 26 SDK** (since 28 April 2026). EAS's current
   image has them.
 
@@ -146,6 +159,10 @@ walk 4C5A3 "Pocket mode demo".
    *2026-12-09:* the iPhone build 3.0.0 (5) was made on EAS from `main` at `00fa4d0`, signed
    through the App Store Connect API key (EAS made the App Store provisioning profile), uploaded
    with `xcrun altool` and attached to version 3.0.0. The Android `.aab` is not uploaded yet.
+   *Later on 2026-12-09:* with *Sign in with email* (PR #29), from `main` at `eafaa75`: iPhone
+   3.0.0 (6), uploaded the same way and attached in place of (5), and Android 3.0.0
+   (versionCode 5), downloaded to `docs/store/play/qualk-3.0.0-5.aab`. versionCode 5 is the first
+   without the three unused permissions.
 9. **Check the Android bundle's permissions.** Play Console → **Test and release → App bundle
    explorer** → the build → **Permissions**. Expect fine and coarse location, the location
    foreground service, notifications, internet and a few ordinary ones (network state, vibrate,
@@ -176,7 +193,8 @@ walk 4C5A3 "Pocket mode demo".
     rating (13+) and App Privacy's data types ([`app-store.md`](app-store.md), top). The DSA
     status was already set (non-trader).
     *2026-12-09:* content rights (*Yes*), China mainland unticked and the build attached, through
-    the App Store Connect API. Left: the reviewer sign-in ("What is left").
+    the App Store Connect API. Later that day the review notes and user name changed to the email
+    review account and build 6 replaced 5. Left: the password ("What is left").
 15. **Fill in the Play Console:** store listing, store settings and every App content card,
     including Data safety and the foreground service declaration ([`google-play.md`](google-play.md)).
     *Mostly done on 2026-12-04:* privacy policy, ads, app access (Sign-in details), content
