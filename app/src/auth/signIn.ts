@@ -1,6 +1,7 @@
 /**
- * Creator sign-in (spec §2, m1-design §6). Apple on iOS, Google on both. The anonymous user is
- * linked so anything joined on this phone survives; if the account already exists the phone
+ * Creator sign-in (spec §2, m1-design §6). Apple on iOS, Google on both, and email for accounts
+ * made in the Firebase console (the app review account). For Apple and Google the anonymous user
+ * is linked, so anything joined on this phone survives; if the account already exists the phone
  * switches to it, unless a walk is in progress here.
  */
 import {
@@ -10,6 +11,7 @@ import {
   revokeToken,
   signInAnonymously,
   signInWithCredential,
+  signInWithEmailAndPassword,
   signOut as firebaseSignOut,
   type AuthCredential,
 } from '@react-native-firebase/auth';
@@ -132,6 +134,38 @@ export async function signInWithGoogle(): Promise<SignInResult> {
   const { idToken, user } = response.data;
   const credential = GoogleAuthProvider.credential(idToken);
   return finish(credential, firstName(user.givenName, user.name));
+}
+
+/**
+ * Email and password, for accounts made in the Firebase console, such as the one for app
+ * review. Sign-in only: the app never creates an email account. The anonymous user is not
+ * linked, because linking it to an email credential would create one; the phone switches
+ * accounts instead, as it does for an existing Apple or Google account.
+ */
+export async function signInWithEmail(email: string, password: string): Promise<SignInResult> {
+  const current = auth.currentUser;
+  if (current?.isAnonymous && (await walkInProgress(current.uid))) {
+    throw new SignInRefused('Finish or leave your walk first, then sign in.');
+  }
+  try {
+    const res = await signInWithEmailAndPassword(auth, email.trim(), password);
+    return { uid: res.user.uid, suggestedName: firstName(undefined, res.user.displayName) };
+  } catch (err) {
+    switch ((err as { code?: string }).code) {
+      case 'auth/invalid-credential':
+      case 'auth/invalid-login-credentials':
+      case 'auth/wrong-password':
+      case 'auth/user-not-found':
+      case 'auth/invalid-email':
+        throw new SignInRefused('That email and password do not match an account.');
+      case 'auth/user-disabled':
+        throw new SignInRefused('This account is turned off.');
+      case 'auth/too-many-requests':
+        throw new SignInRefused('Too many tries. Wait a few minutes, then try again.');
+      default:
+        throw err;
+    }
+  }
 }
 
 /**

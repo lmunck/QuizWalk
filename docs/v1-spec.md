@@ -33,7 +33,7 @@ Anything outside that loop goes in [§16 Not in v1](#16-not-in-v1). A new idea e
 
 ## 2. Roles and accounts
 
-- **Creator**: signs in with Apple or Google (G1). On iOS both are shown, Apple first. On Android, Google is shown, plus Apple via the web flow if it proves cheap. Otherwise Google only.
+- **Creator**: signs in with Apple or Google (G1). On iOS both are shown, Apple first. On Android, Google is shown, plus Apple via the web flow if it proves cheap. Otherwise Google only. Since 2026-12-09 a small *Sign in with email* below them opens accounts made in the Firebase console only, for app review: the app never creates one and has no password reset.
 - **Participant**: no account. Uses Firebase **anonymous auth**, one per app install. If a participant later signs in as a creator on the same phone, the anonymous account is *linked*, so nothing is lost.
 - A creator can also play other people's walks. There are no separate app modes.
 - **The creator's name** is what players see ("Waiting for Anders"). Apple hands over a name only on the very first sign-in and sometimes not at all, so the first sign-in ends with one field, *Your name, as players see it*, prefilled when a name came through. The prefill is the first name only (since 2026-12-08), so a creator who just taps Continue doesn't show strangers their full name. It can be changed in Settings, and a walk picks up the new name when it is next published or opened.

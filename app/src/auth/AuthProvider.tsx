@@ -36,6 +36,7 @@ function providerName(user: User): string | undefined {
   const ids = user.providerData.map((p) => p.providerId);
   if (ids.includes('apple.com')) return 'Apple';
   if (ids.includes('google.com')) return 'Google';
+  if (ids.includes('password')) return 'email';
   return undefined;
 }
 

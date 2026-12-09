@@ -13,6 +13,7 @@ import {
   SignInRefused,
   signInForTesting,
   signInWithApple,
+  signInWithEmail,
   signInWithGoogle,
   type SignInResult,
 } from '@/auth/signIn';
@@ -29,11 +30,14 @@ export default function SignIn() {
   const { next } = useLocalSearchParams<{ next?: string }>();
   const { uid, isCreator, displayName, userLoaded } = useAuth();
   const [step, setStep] = useState<'choose' | 'name'>('choose');
-  const [busy, setBusy] = useState<'apple' | 'google' | 'test' | 'name'>();
+  const [busy, setBusy] = useState<'apple' | 'google' | 'email' | 'test' | 'name'>();
   const [error, setError] = useState<string>();
   const [name, setName] = useState('');
   const [signedUid, setSignedUid] = useState<string>();
   const [appleAvailable, setAppleAvailable] = useState(false);
+  const [emailOpen, setEmailOpen] = useState(false);
+  const [email, setEmail] = useState('');
+  const [password, setPassword] = useState('');
 
   useEffect(() => {
     if (Platform.OS === 'ios') void AppleAuthentication.isAvailableAsync().then(setAppleAvailable);
@@ -51,7 +55,10 @@ export default function SignIn() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [isCreator, userLoaded, displayName]);
 
-  const run = async (which: 'apple' | 'google' | 'test', fn: () => Promise<SignInResult>) => {
+  const run = async (
+    which: 'apple' | 'google' | 'email' | 'test',
+    fn: () => Promise<SignInResult>,
+  ) => {
     setBusy(which);
     setError(undefined);
     try {
@@ -73,6 +80,14 @@ export default function SignIn() {
     } finally {
       setBusy(undefined);
     }
+  };
+
+  const submitEmail = () => {
+    if (email.trim().length === 0 || password.length === 0) {
+      setError('Enter the email and the password.');
+      return;
+    }
+    void run('email', () => signInWithEmail(email, password));
   };
 
   // A creator who signed in before but never saved a name is asked for it, and only for it.
@@ -157,6 +172,53 @@ export default function SignIn() {
           loading={busy === 'google'}
           onPress={() => void run('google', signInWithGoogle)}
         />
+        {emailOpen ? (
+          <View style={styles.email}>
+            <Txt variant="caption" color={colors.muted}>
+              Only for accounts we have set up for you. To make an account, use{' '}
+              {appleAvailable ? 'Apple or Google' : 'Google'} above.
+            </Txt>
+            <Field
+              label="Email"
+              value={email}
+              onChangeText={(t) => {
+                setEmail(t);
+                setError(undefined);
+              }}
+              autoFocus
+              autoCapitalize="none"
+              autoCorrect={false}
+              autoComplete="email"
+              keyboardType="email-address"
+              textContentType="username"
+              returnKeyType="next"
+            />
+            <Field
+              label="Password"
+              value={password}
+              onChangeText={(t) => {
+                setPassword(t);
+                setError(undefined);
+              }}
+              secureTextEntry
+              autoCapitalize="none"
+              autoCorrect={false}
+              autoComplete="current-password"
+              textContentType="password"
+              returnKeyType="go"
+              onSubmitEditing={submitEmail}
+            />
+            <Button
+              label="Sign in"
+              kind="secondary"
+              large
+              loading={busy === 'email'}
+              onPress={submitEmail}
+            />
+          </View>
+        ) : (
+          <Button label="Sign in with email" kind="ghost" onPress={() => setEmailOpen(true)} />
+        )}
         {usingEmulators ? (
           <View style={styles.dev}>
             <Txt variant="caption" color={colors.muted}>
@@ -182,6 +244,7 @@ export default function SignIn() {
 const styles = StyleSheet.create({
   buttons: { gap: spacing.sm + 4, marginTop: spacing.sm },
   apple: { height: 56, width: '100%' },
+  email: { gap: spacing.sm + 4 },
   dev: {
     marginTop: spacing.sm,
     padding: spacing.md,

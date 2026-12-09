@@ -1,6 +1,6 @@
 # Review notes: App Review and Play review
 
-2026-11-28, demo walk 2026-12-09 · for version 3.0.0
+2026-11-28, demo walk and review account 2026-12-09 · for version 3.0.0
 
 The texts to paste into App Store Connect and the Play Console, and what a reviewer needs to try
 the app. Nothing has been submitted. Where a text says `{DEMO CODE}` or `{END DATE}`, fill it in
@@ -10,6 +10,11 @@ from §3 first.
 Store Connect's notes (3,903 characters, through the API) and Play's *Sign-in details* text
 (476 characters, saved and waiting in Publishing overview). The reviewer sign-in on App Store
 Connect is still yours to type (§1).
+
+**The review account changed on 2026-12-09.** Google's 2-step checks stop a reviewer signing in
+to a shared Google account, and Play asks for a login that works anywhere and every time. So the
+app now has *Sign in with email*, for accounts made in the Firebase console only, and reviewers
+get one of those (§1). Both stores' texts say so.
 
 Every claim below is taken from the code on `final-pass` (M1 to M5, 2026-11-28) and the spec,
 and every feature it names is in the app, *Generate for me* and *Report question* included.
@@ -21,10 +26,18 @@ and every feature it names is in the app, *Generate for me* and *Report question
 ### Sign-in information
 
 - **Sign-in required:** tick it. Players need no account, but making a walk needs one.
-- **User name / password:** the review Google account from checklist step 6. Type them into the
-  form yourself; they never go into the repo.
-- The notes also tell the reviewer that Sign in with Apple works with any Apple ID, in case
-  Google asks the reviewer's device for an extra check.
+- **User name / password:** the review account, an email-and-password account in Firebase, not
+  a Google account. Make it in the Firebase console → **Authentication → Users → Add user**, with
+  an address no one signs in to QuizWalk with Google (the reviewer Gmail with `+review` before
+  the @ works, and its mail still arrives). Type the password into the form yourself; it never
+  goes into the repo or a chat.
+- **Keep it alive.** Reviewers may try *Delete account*, which deletes it. Before each submission,
+  check it is still under Authentication → Users and add it again if not (same address and
+  password, so the stores' forms stay right).
+- The app has no password reset or email check for it: it only signs in to accounts made in the
+  console. Forgotten password: Users → the account → ⋮ → **Reset password** (sends a link to the
+  address), or delete and add it again.
+- The notes also tell the reviewer that Sign in with Apple works with any Apple ID.
 
 ### Contact information
 
@@ -36,10 +49,10 @@ Your name, phone and email. Apple uses them only if the reviewer is stuck.
 QuizWalk is a quiz walk game. A creator makes a walk and shares a five-letter code. Teams walk to each stop, and the stop's question opens when the phone is within the stop's radius (25 to 60 m).
 
 1) TRY IT AS A PLAYER, NO ACCOUNT
-Tap Join a walk, enter {DEMO CODE}, then Allow location & join (choose "Allow While Using App"). The demo walk is in Copenhagen, so its stops are far from you: the walk screen shows the distance, map and arrow. "Can't reach it" offers I'm here (only near the stop), Skip this stop and The way is blocked. The walk is open until {END DATE}; after that the same code shows its final results.
+Tap Join a walk, enter {DEMO CODE}, then Allow location & join (choose "Allow While Using App"). The demo walk is in Copenhagen, so its stops are far from you: the walk screen shows the distance, map and arrow. "Can't reach it" offers I'm here (only near the stop), Skip this stop and The way is blocked. It is open until {END DATE}; then the code shows its final results.
 
 2) PLAY A WHOLE WALK WHERE YOU ARE (about 3 minutes)
-a. On Home tap New quiz walk (on the very first screen it is Create a walk). Sign in with Apple (any Apple ID) or Continue with Google (account below). Enter a name.
+a. On Home tap New quiz walk (on the very first screen it is Create a walk). Tap Sign in with email and use the account below (or Sign in with Apple, any Apple ID). Enter a name.
 b. Tap Build it myself, give a title, tap Start building. (Generate for me instead makes a whole walk from the map.) In the route builder tap Add stop here, tap the new stop's row, write a question and two answers, mark the right one, Save stop.
 c. Tap Publish & share, then Open walk, choose Today, Open walk.
 d. Back on Home, tap Join with code and enter the code from the share screen. Join, then Start walk. The stop is where you stand, so its question opens within seconds. Indoors, if GPS is weak, use Can't reach it, then I'm here.
@@ -49,7 +62,7 @@ LOCATION
 Location is used during a walk, to open each question at its stop, and while building a walk, to put the Start pin and stops where the creator stands. We ask only for "When In Use"; "Always" is never requested. After the player taps Start walk with the app on screen, location updates continue while the phone is locked or in a pocket (location background mode, blue indicator), so the phone can buzz with a local notification at the stop. They stop when the team finishes or leaves, when the walk ends, or when the app is closed. If notifications are refused there is no background use: the screen stays on and the app says "Keep QuizWalk open". The only location uploaded is the team's last known position (one point, overwritten, at most every 30 s), visible only to the walk's creator and deleted 30 days after the walk ends. Nothing is uploaded before Start walk.
 
 SIGN-IN
-Players never need an account. Sign-in (Apple or Google) is asked for only when someone creates a walk.
+Players never need an account. Sign-in (Apple or Google) is asked for only when someone creates a walk. Sign in with email is only for accounts we set up (the review account below).
 
 AI-GENERATED QUESTIONS (Generate for me)
 Creators pick categories and a difficulty; there is no free-text prompt. Questions come from a question bank written ahead of time by language models (Google Gemini, and Claude for the seed bank). A second, stronger model fact-checks each one and failures are dropped. Local questions are written from Wikipedia text about places on the route and marked "Check this answer" for the creator. The creator sees and can edit or swap every question before publishing.
@@ -63,7 +76,7 @@ Settings, Delete account and all data (creators; on iPhone, Apple is asked to re
 No ads, no analytics, no tracking.
 ```
 
-Length: about 3,870 characters with the placeholders filled in. Check the count after filling
+Length: 3,972 characters with 6R42N and "16 Dec 2026, 09:00 Copenhagen time" filled in. Check the count after filling
 them; App Store Connect stops at 4,000.
 
 ### Attachment
@@ -84,21 +97,16 @@ Add one set of instructions:
 | Field | Value |
 |---|---|
 | Name | Creating walks |
-| User name, password | The review Google account (checklist step 6) |
+| User name, password | The review email account (§1) |
 | Any other information | The text below |
 
 ```text
-Players need no account: tap Join a walk, enter {DEMO CODE} (open until {END DATE}, then it shows results). Its stops are in Copenhagen; use Can't reach it to skip. To play where you are: Create a walk, Continue with Google (account above), Build it myself, title, Start building, Add stop here, tap the stop, write a question, Save stop, Publish & share, Open walk, Today. Then Join with code, Join, Start walk: the question opens at once. Report question is on the answer screen.
+Players need no account: tap Join a walk, enter {DEMO CODE} (open until {END DATE}, then it shows results). Its stops are in Copenhagen; use Can't reach it to skip. To play where you are: Create a walk, Sign in with email (account above), Build it myself, title, Start building, Add stop here, tap the stop, write a question, Save stop, Publish & share, Open walk, Today. Then Join with code, Join, Start walk: the question opens at once. Report question is on the answer screen.
 ```
 
 Kept under 500 characters, Play's limit for this field.
 
-**Closed-test version**, saved 2026-12-04 before a demo walk existed (382 characters). Replaced
-on 2026-12-09 by the text above with `6R42N` and "16 Dec 2026":
-
-```text
-Players need no account: tap Join a walk and enter a walk's code. To play where you are: Create a walk, Continue with Google (account above), Build it myself, title, Start building, Add stop here, tap the stop, write a question, Save stop, Publish & share, Open walk, Today. Then Join with code, Join, Start walk: the question opens at once. Report question is on the answer screen.
-```
+The 2026-12-04 version, before the demo walk and the review account, is in git history.
 
 ### 2.2 Foreground service permissions → Location
 
