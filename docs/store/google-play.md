@@ -158,8 +158,9 @@ a reviewer signing in to a shared Google account, and Play asks for a login that
 **Saved 2026-12-04** as "Creating walks", with the full-access box ticked. The owner typed the
 review account's email and password; they are not in the repo. The instructions got the demo
 code on 2026-12-09, and then *Sign in with email* in place of *Continue with Google* and the
-email review account's address as the user name. The password is still the old Google
-account's until the owner types the new one (checklist, "What is left").
+email review account's address as the user name. That address had to be put in again on
+2026-12-09, evening, because it still read the old Google one; the page's **Save** and the
+review account's password are the owner's (checklist, "What is left").
 
 ### Content rating (IARC questionnaire)
 
