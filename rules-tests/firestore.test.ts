@@ -24,7 +24,7 @@ import {
 import { afterAll, beforeAll, beforeEach, describe, it } from 'vitest';
 
 /**
- * docs/v1-spec.md §7. One describe per bullet, each with at least one allow and one deny case.
+ * docs/spec.md §7. One describe per bullet, each with at least one allow and one deny case.
  * Data is seeded with rules disabled, the way Cloud Functions write it.
  */
 
@@ -612,7 +612,7 @@ describe('generationJobs: read by owner, written by functions only', () => {
   });
 });
 
-describe('generationJobs (M4): the job id is the walk id; owner can wait for it and list', () => {
+describe('generationJobs: the job id is the walk id; owner can wait for it and list', () => {
   it('lets a signed-in user wait on a job that does not exist yet, and the owner list theirs', async () => {
     await assertSucceeds(getDoc(doc(creator(OWNER), 'generationJobs/not-yet')));
     await env.withSecurityRulesDisabled(async (ctx) => {
@@ -643,9 +643,9 @@ describe('generationJobs (M4): the job id is the walk id; owner can wait for it 
   });
 });
 
-// ------------------------------------------------------------------ M4: generated walks
+// ------------------------------------------------------------------ generated walks
 
-describe('walks (M4): categories replace topic, difficulty is one of three', () => {
+describe('walks: categories, and a difficulty of one of three', () => {
   it('lets the owner set categories and a difficulty', async () => {
     await assertSucceeds(
       setDoc(
@@ -681,7 +681,7 @@ describe('walks: a quiz language, English or Danish', () => {
   });
 });
 
-describe('stops (M4): a stop may keep the bank question it came from', () => {
+describe('stops: a stop may keep the bank question it came from', () => {
   it('lets the owner write a bankQuestionId and remove it again', async () => {
     await seed('draft');
     const ref = doc(creator(OWNER), `walks/${WALK}/stops/${STOP}`);

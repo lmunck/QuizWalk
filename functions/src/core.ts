@@ -164,7 +164,7 @@ export async function openWalk(
 }
 
 /**
- * Derives one team's totals from scratch (spec §8, m1-design §5 "Idempotent totals") and
+ * Derives one team's totals from scratch (spec §8; docs/architecture.md, Scoring) and
  * writes points onto each answer. Safe to run any number of times.
  */
 export async function recomputeTeam(db: Firestore, walkId: string, teamUid: string) {

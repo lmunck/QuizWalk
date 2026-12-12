@@ -36,9 +36,9 @@ if (usingEmulators) {
   connectFirestoreEmulator(db, host, 8080);
   connectFunctionsEmulator(functions, host, 5001);
 } else {
-  // Dev builds use a debug token registered in the Firebase console (spec §18); store builds
-  // use App Attest and Play Integrity. Test builds handed to testers before the Play Console
-  // app exists set EXPO_PUBLIC_APP_CHECK_PROVIDER=debug (see docs/user-testing.md).
+  // Dev builds use a debug token registered in the Firebase console (docs/development.md); store builds
+  // use App Attest and Play Integrity. Test builds handed to testers can set
+  // EXPO_PUBLIC_APP_CHECK_PROVIDER=debug (see docs/development.md).
   const debugToken = process.env.EXPO_PUBLIC_APP_CHECK_DEBUG_TOKEN || undefined;
   const useDebug = __DEV__ || process.env.EXPO_PUBLIC_APP_CHECK_PROVIDER === 'debug';
   const provider = new ReactNativeFirebaseAppCheckProvider();

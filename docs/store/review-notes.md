@@ -1,24 +1,21 @@
 # Review notes: App Review and Play review
 
-2026-11-28, demo walk and review account 2026-12-09 · for version 3.0.0
+For version 3.0.0
 
 The texts to paste into App Store Connect and the Play Console, and what a reviewer needs to try
 the app. Nothing has been submitted. Where a text says `{DEMO CODE}` or `{END DATE}`, fill it in
 from §3 first.
 
-**Filled in on 2026-12-09** with demo walk **6R42N**, open until 16 December 2026 (§3): App
-Store Connect's notes (3,903 characters, through the API) and Play's *Sign-in details* text
-(476 characters, saved and waiting in Publishing overview). The review account (§1) was made
-and tried on an iPhone on 2026-12-09; App Store Connect has its user name and password, and
-Play's sign-in details were being changed to it the same evening.
+The demo walk is **6R42N**, open until 16 December 2026 (§3). App Store Connect's notes (3,903
+characters) and Play's *Sign-in details* text (476 characters) carry that code and date; Play's
+text waits in Publishing overview. The review account (§1) is an email-and-password account made
+in Firebase, and App Store Connect has its user name and password. Google's 2-step checks stop a
+reviewer signing in to a shared Google account, and Play asks for a login that works anywhere and
+every time. So the app has *Sign in with email*, for accounts made in the Firebase console only,
+and reviewers get one of those. Both stores' texts say so.
 
-**The review account changed on 2026-12-09.** Google's 2-step checks stop a reviewer signing in
-to a shared Google account, and Play asks for a login that works anywhere and every time. So the
-app now has *Sign in with email*, for accounts made in the Firebase console only, and reviewers
-get one of those (§1). Both stores' texts say so.
-
-Every claim below is taken from the code on `final-pass` (M1 to M5, 2026-11-28) and the spec,
-and every feature it names is in the app, *Generate for me* and *Report question* included.
+Every claim below comes from the code and the spec, and every feature it names is in the app,
+*Generate for me* and *Report question* included.
 
 ---
 
@@ -77,8 +74,8 @@ Settings, Delete account and all data (creators; on iPhone, Apple is asked to re
 No ads, no analytics, no tracking.
 ```
 
-Length: 3,972 characters with 6R42N and "16 Dec 2026, 09:00 Copenhagen time" filled in. Check the count after filling
-them; App Store Connect stops at 4,000.
+Check the length after filling in the code and end date: App Store Connect stops at 4,000
+characters.
 
 ### Attachment
 
@@ -107,8 +104,6 @@ Players need no account: tap Join a walk, enter {DEMO CODE} (open until {END DAT
 
 Kept under 500 characters, Play's limit for this field.
 
-The 2026-12-04 version, before the demo walk and the review account, is in git history.
-
 ### 2.2 Foreground service permissions → Location
 
 Use case: **Background location updates: Navigation**. See
@@ -130,12 +125,12 @@ The player is not told when they reach the stop, so they walk past it or stand t
 
 A reviewer needs a code that opens a walk.
 
-**Made on 2026-12-09 with Option B:** "QuizWalk demo walk", code **`6R42N`** (walk
+**The current demo walk** is made with Option B: "QuizWalk demo walk", code **`6R42N`** (walk
 `3Nx4PsdoSX5MIB0idiHR`, owner `seed-owner`), five stops around Nyhavn, opened at 09:07
 Copenhagen time for a week, so it ends by itself on **Wed 16 Dec 2026 at 09:07** and then shows
 its results. If App Review starts after about 14 December, make a fresh one and change both
-texts. The script took its credentials from the Firebase CLI's login, the way
-`review-bank.ts` does, instead of `gcloud auth application-default login`. To remove it after
+texts. The script takes its credentials from the Firebase CLI's login, the way
+`review-bank.ts` does, so `gcloud auth application-default login` is not needed. To remove it after
 both reviews: `npx tsx scripts/review-bank.ts remove-walk 3Nx4PsdoSX5MIB0idiHR --project
 qualk-a173e`, then delete `users/seed-owner` in the Firestore console.
 
@@ -193,73 +188,18 @@ ended` and delete `walks/{id}` (with its subcollections), `joinCodes/{CODE}` and
 | *Generate for me*, *Swap*, *Report question* | Yes | Path 2, *Generate for me* instead of *Build it myself*; *Report question* under any answer's feedback |
 | Week-long walk | Only the open state | The demo walk |
 
-## 5. Reports: how you hear of them and what you can do
+## 5. Reports
 
-This is what the "REPORTING AND MODERATION" paragraph promises, and all of it exists. *Report
-question* writes one `questionReports` document per person and question (spec §7).
-`onQuestionReported` then:
+The "REPORTING AND MODERATION" paragraph in the App Review notes promises this, and all of it
+exists:
 
-- **Bank question** (it came from *Generate for me*, *Swap* or *Suggest a question*): updates its
-  counts at once. One *offensive* report hides it from new walks; 3 *wrong answer* or 5
-  *confusing* reports flag it (spec §8). Logged as `Report on a bank question`.
-- **Creator-written question:** changes nothing by itself and waits for you. Logged as `Report on
-  a creator-written question`.
+- *Report question* writes one `questionReports` document per person and question (spec §7).
+- A reported bank question (from *Generate for me*, *Swap* or *Suggest a question*) is hidden or
+  flagged automatically: one *offensive* report hides it from new walks, 3 *wrong answer* or 5
+  *confusing* reports flag it (spec §8).
+- A creator-written question changes nothing by itself and waits for the owner to review it.
+- An alert policy "QuizWalk question report" in Cloud Monitoring emails `privacy@qualk.dk` when a
+  report arrives.
 
-**See the open reports** (Mac, signed in with `npx firebase login`):
-
-```bash
-npx tsx scripts/review-bank.ts list-reports --project qualk-a173e          # open ones
-npx tsx scripts/review-bank.ts list-reports --all --project qualk-a173e    # closed ones too
-```
-
-It groups the reports by question, with each reason's count and the latest date. A bank question
-shows its text, answers, status and counts; a creator-written one shows the walk's title, creator,
-status and code, the stop, the question and its answers. Reporters are never shown.
-
-**Act on them:**
-
-| What | Command or place |
-|---|---|
-| Bank question is fine / is bad | `review-bank.ts keep <id>` / `block <id> --note "why"`. Both close its reports |
-| Creator-written question is fine | `review-bank.ts close-reports stop:<walkId>/<stopId> --note "why"` |
-| Remove a walk | `review-bank.ts remove-walk <walkId>`: the walk, its stops, teams, answers, positions, alerts, join code and generation job, also while open. Closes its reports |
-| Stop a creator signing in | Firebase console → **Authentication** → the user (the owner id `list-reports` prints) → ⋮ → **Disable account**. Their walks stay until you remove them |
-
-Closing a report only sets `reviewedAt` (and `reviewNote`) on it; the report itself goes with the
-reporter's *Delete my data* or account deletion, as spec §13 says.
-
-### Get an email when a report arrives
-
-**Set up 2026-12-08.** Alert policy "QuizWalk question report" in Cloud Monitoring (project
-`qualk-a173e`), on the query in step 2, at most one email every 5 minutes, incidents closed
-after 1 day, sent to the email channel "QuizWalk privacy inbox" (`privacy@qualk.dk`). Not yet
-tested with a real report. The steps below are how it was made.
-
-Nothing emails you by itself. Set this up once, before you submit (about 5 minutes). It is a
-Cloud Logging log-based alert; Google's Cloud Monitoring pricing applies, which at a few reports a
-month is pennies or nothing.
-
-1. Open <https://console.cloud.google.com/logs/query?project=qualk-a173e> (the Google account
-   that owns the Firebase project).
-2. Paste this into the query box and press **Run query**:
-
-   ```text
-   jsonPayload.message=~"^Report on a (creator-written|bank) question"
-   ```
-
-   No results is normal until someone reports. To see it work, report a question in a test walk
-   first; the entry shows within a minute.
-3. **Actions** (above the results) → **Create log alert**.
-4. **Alert details:** name "QuizWalk question report". In *Documentation* you can write: "Run
-   `npx tsx scripts/review-bank.ts list-reports --project qualk-a173e`".
-5. **Choose logs to include:** the query from step 2 is already there. **Next**.
-6. **Set notification frequency:** *Time between notifications* 5 minutes (the shortest);
-   *Incident autoclose duration* 1 day. **Next**.
-7. **Who should be notified:** *Notification channels* → **Manage notification channels** → *Email*
-   → **Add new** → your address (`privacy@qualk.dk` once its forward works) → **Save**. Back in the
-   alert, refresh the list, tick the new channel, **OK**.
-8. **Save**. The email says "QuizWalk question report" and links to the log entry, which names the
-   walk and stop (or the bank question) and the reason.
-
-If you would rather not have an alert, run `list-reports` once a week; the reports wait in
-Firestore either way.
+The commands to list reports, close them, block a question, remove a walk or disable a creator,
+and the alert's query, are in [`operations.md`](../operations.md), "Reports and moderation".

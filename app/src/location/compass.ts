@@ -1,5 +1,5 @@
 /**
- * The compass behind P3's arrow (m1-design §9).
+ * The compass behind P3's arrow (docs/architecture.md, Location).
  *
  * - iPhone: Core Location's heading, through expo-location.
  * - Android: the fused rotation-vector sensor, through modules/qualk-heading. expo-location's

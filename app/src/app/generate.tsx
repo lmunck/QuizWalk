@@ -1,5 +1,5 @@
 /**
- * C2 Generate for me: the map screen (spec §3 C2, m4-generation-design §2–§3 and §11). The map
+ * C2 Generate for me: the map screen (spec §3 C2, docs/generation.md, The map screen). The map
  * fills the screen above a sheet. The Start pin is fixed at the bottom centre of the usable map
  * area and the map moves under it; pinching sets the walk's size and twisting sets its
  * direction. Search and My location move the map so the place sits under the pin; the compass

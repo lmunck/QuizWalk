@@ -1,11 +1,11 @@
 /**
  * What is around a walk's stops, for naming them and finding Local places (spec §8 Next,
- * step 1; m4-generation-design §13).
+ * step 1; docs/generation.md, Naming stops).
  *
- * - **From the phone** (builds from 2026-11-29 on): Apple's landmarks on iPhone and the phone's
+ * - **From the phone**: Apple's landmarks on iPhone and the phone's
  *   street names, sent with generateWalk, plus Wikipedia's documented places for Local
  *   questions. OpenStreetMap isn't asked, so naming waits only for Wikipedia, about a second.
- * - **Without them** (older builds): OpenStreetMap's Overpass gives landmarks and street
+ * - **Without them** (older app builds): OpenStreetMap's Overpass gives landmarks and street
  *   names, and Wikipedia is asked at the same time. The public Overpass servers often take half
  *   a minute or don't answer at all, so a walk waits at most NAMING_DEADLINE_MS for them, then
  *   goes on with Wikipedia's answer.

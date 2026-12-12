@@ -1,6 +1,6 @@
 /**
  * Google's Gemini API (generateContent, REST), with one Google AI Studio key in the project's
- * Secret Manager as GEMINI_API_KEY. Checked against aistudio.google.com/docs on 2026-11-27.
+ * Secret Manager as GEMINI_API_KEY.
  */
 import { requestJson, ServiceError, type Fetch } from '../net';
 import type { Llm, LlmRequest, LlmResult } from './llm';

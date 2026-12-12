@@ -1,6 +1,6 @@
 #!/usr/bin/env -S npx tsx
 /**
- * Reviews the question bank (spec §8 "Reports and blocking": in v1, review is a script or the
+ * Reviews the question bank (spec §8 "Reports and blocking": review is this script or the
  * Firestore console). Against the emulator unless --project is given, with the Firebase CLI's
  * login, like fill-bank.ts.
  *

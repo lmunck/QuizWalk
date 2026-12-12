@@ -46,7 +46,7 @@ export default function RootLayout() {
 
 /**
  * Join codes can only be resolved by a signed-in user (rules), so nothing renders until the
- * anonymous sign-in has finished (m1-design §7).
+ * anonymous sign-in has finished (docs/architecture.md, Sign-in).
  */
 function Gate() {
   const { uid, loading, error } = useAuth();

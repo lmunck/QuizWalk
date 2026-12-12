@@ -39,7 +39,7 @@ export default function Home() {
   const playingWalks = useWalksById(playing);
   const mine = useMyWalks(uid, isCreator);
   const jobs = useRunningJobs(uid, isCreator);
-  // Read once per visit: a job that stopped updating long ago has failed (m4 design §11).
+  // Read once per visit: a job that stopped updating long ago has failed.
   const [openedAt] = useState(() => Date.now());
   const generating = useMemo(
     () => new Set(jobs.data.filter((j) => !isStale(j, openedAt)).map((j) => j.walkId)),

@@ -1,5 +1,5 @@
 /**
- * Local questions (spec §8 Next, step 2; m4-generation-design §14), stored per Wikidata place
+ * Local questions (spec §8 Next, step 2; docs/generation.md, Local questions), stored per Wikidata place
  * and reused by every later walk:
  *
  * - **From Wikidata's facts**, while a walk is generated: the year, architect, style or height,
@@ -13,7 +13,7 @@
  * A place is recorded once either has been at it, even when nothing good came out of the
  * writer, so it isn't tried again on every walk.
  *
- * Each quiz language is separate (docs/languages-design.md): a place has its own key, record,
+ * Each quiz language is separate (docs/generation.md, Quiz languages): a place has its own key, record,
  * questions and background write per language, and a Danish place's questions are written from
  * its Danish article where there is one.
  */
@@ -68,7 +68,7 @@ export type PlaceWriteStatus = 'queued' | 'running' | 'done' | 'failed';
 /** placeWrites/{placeKey} */
 export interface PlaceWriteDoc {
   place: { wikidata: string; wikipedia?: string; name: string; location: GeoPoint };
-  /** The language to write in. Missing in writes queued before languages: English. */
+  /** The language to write in. Missing in older queued writes: English. */
   lang?: QuizLang;
   status: PlaceWriteStatus;
   requestedAt: Timestamp;
@@ -105,7 +105,7 @@ export async function placeInfo(
       return;
     }
     const facts = s.get('facts');
-    // Places recorded before facts were all written by the writer.
+    // A record with no `facts` count was written by the writer alone.
     const written = s.get('writtenAt') != null || typeof facts !== 'number';
     out.set(key, {
       state: Number(s.get('questionCount') ?? 0) > 0 ? 'ready' : 'none',

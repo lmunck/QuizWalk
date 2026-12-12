@@ -6,8 +6,8 @@ module.exports = defineConfig([
   globalIgnores(['dist/*', '.expo/*', 'ios/*', 'android/*']),
   expoConfig,
   {
-    // docs/m1-design.md §3: routes and components never talk to Firebase. Data comes from
-    // src/data/ hooks; this is the boundary that decays first under time pressure.
+    // docs/architecture.md, App structure: routes and components never talk to Firebase. Data
+    // comes from src/data/ hooks; this is the boundary that decays first under time pressure.
     files: ['src/app/**', 'src/components/**'],
     rules: {
       'no-restricted-imports': [
@@ -16,7 +16,8 @@ module.exports = defineConfig([
           patterns: [
             {
               group: ['@react-native-firebase/*'],
-              message: 'Screens and components get data from src/data/ (m1-design §3).',
+              message:
+                'Screens and components get data from src/data/ (docs/architecture.md, App structure).',
             },
           ],
         },

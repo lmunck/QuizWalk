@@ -2,7 +2,7 @@ import ExpoModulesCore
 import MapKit
 
 /// Landmarks near a point from Apple Maps (MKLocalPointsOfInterestRequest), so the phone can
-/// name a generated walk's stops without OpenStreetMap (m4-generation-design §13). Free, no key;
+/// name a generated walk's stops without OpenStreetMap (docs/generation.md, Naming stops). Free, no key;
 /// names come in the phone's language.
 public class QualkPlacesModule: Module {
   /// The kinds of place worth naming a stop after. Shops, cafés and transport are left out; the

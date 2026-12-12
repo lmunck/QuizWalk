@@ -1,11 +1,11 @@
 #!/bin/sh
-# Registers the iOS and Android apps in the Firebase project (spec §18, M1) and downloads their
+# Registers the iOS and Android apps in the Firebase project (docs/development.md) and downloads their
 # config files into app/. Safe to run again: existing registrations are reused.
 #
 #   sh scripts/firebase-apps.sh
 #
 # Needs `npx firebase login` as an owner of the project. The config files hold no secrets and
-# are committed (spec §18). Once both are in app/, builds use the real project instead of the
+# are committed. Once both are in app/, builds use the real project instead of the
 # local emulators (app/app.config.ts).
 set -e
 PROJECT=qualk-a173e

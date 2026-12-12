@@ -59,7 +59,7 @@ describe('categories', () => {
   });
 
   it('has a pool for every subcategory at every difficulty, and none for Local', () => {
-    // The seed bank covers all three difficulties everywhere (decided 2026-11-28).
+    // The seed bank covers all three difficulties everywhere.
     expect(subcategoriesFor('music', 'kids').map((s) => s.id)).toContain('theory');
     expect(subcategoriesFor('history', 'kids').map((s) => s.id)).toContain('nordic');
     expect(subcategoriesFor('local', 'mixed')).toEqual([]);

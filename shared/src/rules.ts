@@ -1,4 +1,4 @@
-/** Game rules, from docs/v1-spec.md §4. Pure functions, used by the app and Cloud Functions. */
+/** Game rules, from docs/spec.md §4. Pure functions, used by the app and Cloud Functions. */
 import type { AnswerKind, WalkOpenFor } from './types';
 
 /** Fixes with accuracy worse than this are ignored for unlocking. */

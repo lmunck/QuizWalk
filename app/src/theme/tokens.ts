@@ -1,4 +1,4 @@
-/** Design tokens from docs/v1-spec.md §14. Light mode only in v1. */
+/** Design tokens from docs/spec.md §14. Light mode only. */
 
 export const colors = {
   accent: '#1F6F4A',

@@ -41,7 +41,7 @@ export function duplicateWalk(walkId: string) {
   return call<{ walkId: string }, { walkId: string }>('duplicateWalk', { walkId });
 }
 
-/** C2's Refresh (m4-generation-design §11). Writes nothing. */
+/** C2's Refresh (docs/generation.md, Callable contracts). Writes nothing. */
 export function routeForView(req: RouteForViewRequest) {
   return call<RouteForViewRequest, RouteForViewResponse>('routeForView', req);
 }
@@ -74,7 +74,7 @@ export function reroute(walkId: string) {
   return call<{ walkId: string }, RerouteResponse>('reroute', { walkId });
 }
 
-/** The `details` an M4 callable's error carries (`reason`, `retryAfterS`, …). */
+/** The `details` a generation callable's error carries (`reason`, `retryAfterS`, …). */
 export function errorDetails(err: unknown): CallableErrorDetails {
   const details = (err as { details?: unknown } | undefined)?.details;
   return details && typeof details === 'object' ? (details as CallableErrorDetails) : {};

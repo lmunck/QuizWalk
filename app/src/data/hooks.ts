@@ -1,6 +1,6 @@
 /**
  * Live Firestore reads as hooks. They return `{ data, loading, error }` and nothing else
- * (m1-design §4). The native SDK is the cache; there is no second one.
+ * (docs/architecture.md, Data access). The native SDK is the cache; there is no second one.
  */
 import {
   GeoPoint,
@@ -27,7 +27,7 @@ export interface Live<T> {
 const SNAPSHOT_OPTIONS = { serverTimestamps: 'estimate' } as const;
 
 /**
- * The converter (m1-design §4): GeoPoints become plain `{ latitude, longitude }` objects.
+ * The converter (docs/architecture.md, Data access): GeoPoints become plain `{ latitude, longitude }` objects.
  * GeoPoint keeps its coordinates in getters, which a spread or a native map view never sees.
  * Timestamps stay as they are; they already satisfy TimestampLike.
  */

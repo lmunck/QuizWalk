@@ -1,7 +1,7 @@
 /**
  * walks/{walkId}/teams, answers, positions and alerts (spec §6). Everything a player writes
  * must work offline, so nothing here is awaited by the screens: the SDK queues the write and
- * the UI treats it as done (m1-design §5, §8).
+ * the UI treats it as done (docs/architecture.md, Who writes what and Offline).
  */
 import type {
   AlertDoc,

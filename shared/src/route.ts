@@ -1,7 +1,8 @@
 /**
- * Route geometry for generated walks (spec §3 C2, §8 Refresh; m4-generation-design §2–§3).
- * The phone uses the view helpers and the Refresh check; Cloud Functions use the polyline and
- * spacing helpers. Pure, so both sides agree to the metre.
+ * Route geometry for generated walks (spec §3 C2, §8 Refresh; docs/generation.md, The map
+ * screen and How Refresh makes a route). The phone uses the view helpers and the Refresh
+ * check; Cloud Functions use the polyline and spacing helpers. Pure, so both sides agree to
+ * the metre.
  */
 import { distanceM } from './geo';
 import { formatDistance, formatMinutes } from './format';
@@ -52,7 +53,7 @@ export interface MapFrame {
   insets: { top: number; right: number; bottom: number; left: number };
 }
 
-/** The usable area is shrunk by this much before taking its edge midpoints (design §3, 15–20%). */
+/** The usable area is shrunk by this much before taking its edge midpoints (15–20%). */
 export const VIEW_SHRINK = 0.18;
 
 /** The four points Refresh routes through, as screen points or as coordinates. */

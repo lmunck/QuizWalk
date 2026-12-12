@@ -1,7 +1,6 @@
 /**
- * Location and battery knobs, in one place (spec §9 Battery). Every number here is a starting
- * point: the field tests on real phones set the final values. What each one costs and why it
- * has its value is in docs/m2-m3-delivery.md, "Battery knobs".
+ * Location and battery knobs, in one place (spec §9 Battery). What each one costs and why it
+ * has its value is in docs/architecture.md, Pocket mode.
  */
 import { POCKET_FAR_AGAIN_M, POCKET_NEAR_STOP_M } from '@qualk/shared';
 import * as Location from 'expo-location';
@@ -9,8 +8,7 @@ import * as Location from 'expo-location';
 // ------------------------------------------------------------------ which pocket mode ships
 
 /**
- * How a stop is found while the phone is in a pocket (spec §9). This is the one switch to
- * flip after the field test:
+ * How a stop is found while the phone is in a pocket (spec §9). This is the one switch:
  *
  * - `task`: background location updates through `expo-task-manager`
  *   (`startLocationUpdatesAsync`). On iOS this is a CLLocationManager with background updates
@@ -20,8 +18,7 @@ import * as Location from 'expo-location';
  * - `session`: Android only. expo-location's newer API: a foreground-service "background
  *   session" keeps an ordinary position watch running in the background, and the watch can
  *   change accuracy at any time. Same permission as `task`, less battery.
- * - `off`: no pocket mode. The screen stays on and P3 says "Keep QuizWalk open" (§9 fallback 4,
- *   which is how M1 and M2 played).
+ * - `off`: no pocket mode. The screen stays on and P3 says "Keep QuizWalk open".
  *
  * The app also falls back to `off` by itself, on a walk, when notifications are not allowed
  * (no way to buzz) or when the background updates fail to start.
@@ -38,7 +35,7 @@ export const POCKET_ENGINE: { ios: PocketEngine; android: PocketEngine } = {
 /**
  * The watch while QuizWalk is on screen (P2, P3, C4 *Add stop here*). High accuracy, because
  * Balanced is "within one hundred metres" and useless against a 25–60 m radius
- * (m1-design §9). It stops by itself when the app goes to the background.
+ * (docs/architecture.md, Location). It stops by itself when the app goes to the background.
  */
 export const FOREGROUND_WATCH = {
   accuracy: Location.Accuracy.High,

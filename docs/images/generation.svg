@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<title id="title">How Generate for me makes a walk</title>
+<desc id="desc">The map view becomes four points; OpenRouteService routes a walking loop through them; stops are spaced evenly along it and named after nearby landmarks; each stop gets a question from the bank or a local question about the place.</desc>
+<style>
+  .t { font-family: 'Space Grotesk', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-size: 20px; fill: #16211B; }
+  .h { font-family: 'Space Grotesk', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-size: 17px; fill: #16211B; }
+  .b { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 15px; fill: #4A5A50; }
+  .s { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 13px; fill: #4A5A50; }
+  .xs { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 12px; fill: #5F6E65; }
+  .cap { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 1.2px; fill: #5F6E65; }
+  .n { font-family: 'Space Grotesk', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-size: 15px; fill: #FFFFFF; }
+  .code { font-family: 'Space Grotesk', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-size: 26px; fill: #16211B; }
+</style>
+<rect width="1200" height="420" rx="20" fill="#F4F6F1"/>
+<rect x="28" y="22" width="264" height="376" rx="16" fill="#FFFFFF" stroke="#C9D2C4"/>
+<rect x="44" y="38" width="232" height="214" rx="12" fill="#E4EAE0"/>
+<clipPath id="c0"><rect x="44" y="38" width="232" height="214" rx="12"/></clipPath>
+<g clip-path="url(#c0)"><g stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" fill="none"><path d="M44 98 L276 78"/><path d="M44 188 L276 176"/><path d="M104 38 L96 252"/><path d="M216 38 L224 252"/><path d="M44 142 C 124 134 194 156 276 130"/></g><path d="M240 198 C 258 188 276 190 276 190 L276 240 Q 276 252 264 252 L250 252 C 234 234 230 210 240 198 Z" fill="#CFE0E8"/>
+<rect x="52" y="46" width="216" height="198" rx="8" fill="none" stroke="#5F6E65" stroke-width="1.5" stroke-dasharray="4 4"/>
+<rect x="74" y="58" width="172" height="174" rx="6" fill="none" stroke="#1F6F4A" stroke-width="2"/>
+<path d="M160.0 232 L74 145.0 L160.0 58 L246 145.0 Z" fill="#1F6F4A" fill-opacity="0.08" stroke="#1F6F4A" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="74" cy="145.0" r="7" fill="#FFFFFF" stroke="#1F6F4A" stroke-width="3"/>
+<circle cx="160.0" cy="58" r="7" fill="#FFFFFF" stroke="#1F6F4A" stroke-width="3"/>
+<circle cx="246" cy="145.0" r="7" fill="#FFFFFF" stroke="#1F6F4A" stroke-width="3"/>
+<circle cx="160.0" cy="232" r="9" fill="#1F6F4A" stroke="#FFFFFF" stroke-width="3"/>
+<text x="160.0" y="216" text-anchor="middle" class="cap" style="fill:#1F6F4A">START</text>
+</g>
+<circle cx="58" cy="280" r="14" fill="#1F6F4A"/><text x="58" y="285" text-anchor="middle" class="n">1</text>
+<text x="80" y="286" class="t">The view</text>
+<text x="46" y="322" class="b">Zoom sets the size, turning</text><text x="46" y="344" class="b">sets the direction. The view</text><text x="46" y="366" class="b">becomes four points.</text>
+<path d="M301.0 137 L311.0 146 L301.0 155" fill="none" stroke="#1F6F4A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="320" y="22" width="264" height="376" rx="16" fill="#FFFFFF" stroke="#C9D2C4"/>
+<rect x="336" y="38" width="232" height="214" rx="12" fill="#E4EAE0"/>
+<clipPath id="c1"><rect x="336" y="38" width="232" height="214" rx="12"/></clipPath>
+<g clip-path="url(#c1)"><g stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" fill="none"><path d="M336 98 L568 78"/><path d="M336 188 L568 176"/><path d="M396 38 L388 252"/><path d="M508 38 L516 252"/><path d="M336 142 C 416 134 486 156 568 130"/></g><path d="M532 198 C 550 188 568 190 568 190 L568 240 Q 568 252 556 252 L542 252 C 526 234 522 210 532 198 Z" fill="#CFE0E8"/>
+<path d="M452 232 C 432 228 406 214 396 188 C 384 160 400 150 392 130 C 386 110 414 98 428 82 C 440 68 464 62 478 74 C 496 88 486 108 506 124 C 524 138 520 168 510 188 C 500 210 478 234 452 232 Z" fill="none" stroke="#1F6F4A" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="396" cy="188" r="6" fill="#FFFFFF" stroke="#1F6F4A" stroke-width="3"/>
+<circle cx="478" cy="74" r="6" fill="#FFFFFF" stroke="#1F6F4A" stroke-width="3"/>
+<circle cx="510" cy="188" r="6" fill="#FFFFFF" stroke="#1F6F4A" stroke-width="3"/>
+<circle cx="452" cy="232" r="9" fill="#1F6F4A" stroke="#FFFFFF" stroke-width="3"/>
+</g>
+<circle cx="350" cy="280" r="14" fill="#1F6F4A"/><text x="350" y="285" text-anchor="middle" class="n">2</text>
+<text x="372" y="286" class="t">A walking loop</text>
+<text x="338" y="322" class="b">OpenRouteService routes a</text><text x="338" y="344" class="b">loop on footpaths through</text><text x="338" y="366" class="b">the four points.</text>
+<path d="M593.0 137 L603.0 146 L593.0 155" fill="none" stroke="#1F6F4A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="612" y="22" width="264" height="376" rx="16" fill="#FFFFFF" stroke="#C9D2C4"/>
+<rect x="628" y="38" width="232" height="214" rx="12" fill="#E4EAE0"/>
+<clipPath id="c2"><rect x="628" y="38" width="232" height="214" rx="12"/></clipPath>
+<g clip-path="url(#c2)"><g stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" fill="none"><path d="M628 98 L860 78"/><path d="M628 188 L860 176"/><path d="M688 38 L680 252"/><path d="M800 38 L808 252"/><path d="M628 142 C 708 134 778 156 860 130"/></g><path d="M824 198 C 842 188 860 190 860 190 L860 240 Q 860 252 848 252 L834 252 C 818 234 814 210 824 198 Z" fill="#CFE0E8"/>
+<path d="M744 232 C 724 228 698 214 688 188 C 676 160 692 150 684 130 C 678 110 706 98 720 82 C 732 68 756 62 770 74 C 788 88 778 108 798 124 C 816 138 812 168 802 188 C 792 210 770 234 744 232 Z" fill="none" stroke="#1F6F4A" stroke-width="5" stroke-linejoin="round" stroke-opacity="0.45"/>
+<g transform="translate(684,130) scale(1.0)"><path d="M0 0 C -4 -7 -11 -12 -11 -21 A 11 11 0 1 1 11 -21 C 11 -12 4 -7 0 0 Z" fill="#1F6F4A"/><circle cx="0" cy="-21" r="4.5" fill="#FFFFFF"/></g>
+<g transform="translate(770,74) scale(1.0)"><path d="M0 0 C -4 -7 -11 -12 -11 -21 A 11 11 0 1 1 11 -21 C 11 -12 4 -7 0 0 Z" fill="#1F6F4A"/><circle cx="0" cy="-21" r="4.5" fill="#FFFFFF"/></g>
+<g transform="translate(802,188) scale(1.0)"><path d="M0 0 C -4 -7 -11 -12 -11 -21 A 11 11 0 1 1 11 -21 C 11 -12 4 -7 0 0 Z" fill="#1F6F4A"/><circle cx="0" cy="-21" r="4.5" fill="#FFFFFF"/></g>
+<circle cx="744" cy="232" r="9" fill="#1F6F4A" stroke="#FFFFFF" stroke-width="3"/>
+</g>
+<rect x="698" y="99" width="73.4" height="20" rx="10" fill="#FFFFFF" stroke="#C9D2C4"/>
+<text x="734.7" y="113" text-anchor="middle" class="xs" style="fill:#16211B">Rundetårn</text>
+<rect x="662.8" y="43" width="93.19999999999999" height="20" rx="10" fill="#FFFFFF" stroke="#C9D2C4"/>
+<text x="709.4" y="57" text-anchor="middle" class="xs" style="fill:#16211B">The fountain</text>
+<rect x="701.4" y="157" width="86.6" height="20" rx="10" fill="#FFFFFF" stroke="#C9D2C4"/>
+<text x="744.6999999999999" y="171" text-anchor="middle" class="xs" style="fill:#16211B">Market hall</text>
+<circle cx="642" cy="280" r="14" fill="#1F6F4A"/><text x="642" y="285" text-anchor="middle" class="n">3</text>
+<text x="664" y="286" class="t">Stops</text>
+<text x="630" y="322" class="b">Spaced evenly along the loop,</text><text x="630" y="344" class="b">moved to nearby landmarks</text><text x="630" y="366" class="b">and named after them.</text>
+<path d="M885.0 137 L895.0 146 L885.0 155" fill="none" stroke="#1F6F4A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="904" y="22" width="264" height="376" rx="16" fill="#FFFFFF" stroke="#C9D2C4"/>
+<rect x="920" y="38" width="232" height="214" rx="12" fill="#E4EAE0"/>
+<clipPath id="c3"><rect x="920" y="38" width="232" height="214" rx="12"/></clipPath>
+<g clip-path="url(#c3)"><g stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" fill="none"><path d="M920 98 L1152 78"/><path d="M920 188 L1152 176"/><path d="M980 38 L972 252"/><path d="M1092 38 L1100 252"/><path d="M920 142 C 1000 134 1070 156 1152 130"/></g><path d="M1116 198 C 1134 188 1152 190 1152 190 L1152 240 Q 1152 252 1140 252 L1126 252 C 1110 234 1106 210 1116 198 Z" fill="#CFE0E8"/>
+<path d="M1036 232 C 1016 228 990 214 980 188 C 968 160 984 150 976 130 C 970 110 998 98 1012 82 C 1024 68 1048 62 1062 74 C 1080 88 1070 108 1090 124 C 1108 138 1104 168 1094 188 C 1084 210 1062 234 1036 232 Z" fill="none" stroke="#1F6F4A" stroke-width="5" stroke-linejoin="round" stroke-opacity="0.25"/>
+</g>
+<rect x="930" y="52" width="212" height="112" rx="10" fill="#FFFFFF" stroke="#C9D2C4"/>
+<text x="942" y="72" class="cap" style="fill:#1F6F4A">LOCAL · Rundetårn</text>
+<text x="942" y="92" class="s" style="fill:#16211B;font-weight:600">What year is Rundetårn</text>
+<text x="942" y="109" class="s" style="fill:#16211B;font-weight:600">from?</text>
+<rect x="942" y="122" width="86" height="28" rx="8" fill="#E9EFE6" stroke="#C9D2C4"/>
+<text x="985" y="141" text-anchor="middle" class="s" style="fill:#16211B">1642</text>
+<rect x="1038" y="122" width="86" height="28" rx="8" fill="#E9EFE6" stroke="#C9D2C4"/>
+<text x="1081" y="141" text-anchor="middle" class="s" style="fill:#16211B">1588</text>
+<rect x="930" y="174" width="212" height="70" rx="10" fill="#FFFFFF" stroke="#C9D2C4"/>
+<text x="942" y="194" class="cap" style="fill:#1F6F4A">HISTORY</text>
+<text x="942" y="214" class="s" style="fill:#16211B;font-weight:600">Which sea did the Vikings</text>
+<text x="942" y="231" class="s" style="fill:#16211B;font-weight:600">cross to reach England?</text>
+<circle cx="934" cy="280" r="14" fill="#1F6F4A"/><text x="934" y="285" text-anchor="middle" class="n">4</text>
+<text x="956" y="286" class="t">Questions</text>
+<text x="922" y="322" class="b">Trivia from the question bank,</text><text x="922" y="344" class="b">or Local questions from</text><text x="922" y="366" class="b">Wikidata and Wikipedia.</text>
+</svg>

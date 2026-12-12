@@ -1,6 +1,6 @@
 #!/usr/bin/env -S npx tsx
 /**
- * Fills the question bank ahead of time (spec §8 "Question bank", implementation plan M4·4).
+ * Fills the question bank ahead of time (spec §8 "Question bank").
  * Breadth first, resumable and idempotent: run it again and it carries on. Each batch is
  * written by GEMINI_WRITER_MODEL and checked by GEMINI_CHECKER_MODEL (functions/.env), and
  * its token use and estimated cost are logged and added to bankMeta/spend. It stops before
@@ -20,8 +20,8 @@
  *          --concurrency <default 6>  --rpm <model calls per minute, default 60>
  *          --only <category,…>  --batch <seedBatch, default gemini-YYYY-MM-DD>  --fake  --dry-run
  *
- * Decided 2026-11-28: the seed bank is written by Claude Code sessions and loaded with
- * import-question-bank.ts; Gemini isn't used at volume. This script stays for a deliberate refill.
+ * The seed bank is written by Claude Code sessions and loaded with import-question-bank.ts;
+ * Gemini isn't used at volume. This script is for a deliberate refill.
  */
 import { execFileSync } from 'node:child_process';
 import { appendFileSync, mkdirSync, readFileSync } from 'node:fs';

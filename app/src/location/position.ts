@@ -1,6 +1,6 @@
 /**
- * Location on screen (spec §9, m1-design §9). One watch is shared by every screen that needs a
- * position, so P3, the map and the position uploader never start two. In a pocket (M3) the
+ * Location on screen (spec §9, docs/architecture.md, Location). One watch is shared by every screen that needs a
+ * position, so P3, the map and the position uploader never start two. In a pocket the
  * pocket-mode updates feed the same listeners (`pocket.ts`), so no screen knows the difference.
  */
 import * as Location from 'expo-location';

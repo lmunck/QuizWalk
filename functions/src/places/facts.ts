@@ -1,11 +1,11 @@
 /**
- * Local questions from Wikidata's facts (m4-generation-design §14): the year a place dates from
+ * Local questions from Wikidata's facts (docs/generation.md, Local questions): the year a place dates from
  * or opened, who designed it, its architectural style and its height. They are built from
  * patterns, so no model writes or checks them: they cost nothing and are ready while the walk
  * is generated. The wrong answers come from the fact itself (years and heights either side of
  * it), from a fixed list of styles, or from the other new places' architects. A place with
  * FACTS_ENOUGH of them isn't sent to the writer, which saves its tokens. The patterns are in
- * each quiz language (docs/languages-design.md): English and Danish.
+ * each quiz language (docs/generation.md, Quiz languages): English and Danish.
  */
 import {
   cleanWrittenQuestion,
@@ -34,8 +34,7 @@ const METRE = 'http://www.wikidata.org/entity/Q11573';
 
 /**
  * Wrong answers for style questions: Gothic, Baroque, Renaissance, Neoclassical, Romanesque,
- * Art Nouveau, Rococo, modern, Brutalist, Gothic Revival and Art Deco. The ids were checked
- * against Wikidata's labels on 2026-11-29.
+ * Art Nouveau, Rococo, modern, Brutalist, Gothic Revival and Art Deco. The ids are Wikidata items.
  */
 export const STYLE_CHOICES = [
   'Q176483',

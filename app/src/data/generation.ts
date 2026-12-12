@@ -1,5 +1,5 @@
 /**
- * Generated walks (spec §3 C2–C4, m4-generation-design §11): the draft that C2's Next writes,
+ * Generated walks (spec §3 C2–C4, docs/generation.md, Callable contracts): the draft that C2's Next writes,
  * the generationJobs document that drives C3, and the one generateWalk call per walk.
  */
 import {

@@ -7,7 +7,7 @@ import { decodePolyline, type LatLng } from '@qualk/shared';
 import { requestJson, ServiceError, type Fetch } from '../net';
 import { RoutingError, SNAP_RADIUS_M, type RoutedLine, type WalkingRouter } from './router';
 
-/** api.openrouteservice.org was retired on 2026-11-24 in favour of api.heigit.org. */
+/** OpenRouteService's current API host. */
 const ORS_URL = 'https://api.heigit.org/openrouteservice/v2/directions/foot-walking/json';
 
 interface OrsResponse {
