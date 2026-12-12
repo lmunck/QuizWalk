@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Seeds a walk for testing (implementation plan B1). Against the emulator by default; against
+ * Seeds a walk for testing. Against the emulator by default; against
  * the real project only with --project and Application Default Credentials.
  *
  *   node scripts/seed-walk.mjs                          # 5 stops around Nyhavn, status ready

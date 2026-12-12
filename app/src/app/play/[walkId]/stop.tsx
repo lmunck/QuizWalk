@@ -1,7 +1,7 @@
 /**
  * P3 Walk to stop. Distance, a compass arrow (or a text bearing when the compass is unreliable)
  * and the map. The current stop is derived from the team's answers, so a restart loses
- * nothing. In pocket mode (M3) the phone buzzes at the stop and *Directions* can hand over to
+ * nothing. In pocket mode the phone buzzes at the stop and *Directions* can hand over to
  * the maps app. When pocket mode cannot buzz (no notifications, or switched off in
  * `location/tuning.ts`) the screen stays awake and says "Keep QuizWalk open" instead, so it
  * never promises a buzz it cannot deliver (spec §3 P3, §9).
@@ -156,7 +156,7 @@ export default function WalkToStop() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [stop?.id, walkId]);
 
-  // A stop removed for everyone while walking (M2 skip for everyone): say so and move on.
+  // A stop removed for everyone while walking (skip for everyone): say so and move on.
   const previous = useRef<{ id: string; number: number }>(undefined);
   useEffect(() => {
     if (!stop) return;

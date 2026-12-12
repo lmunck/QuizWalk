@@ -1,15 +1,17 @@
 # Danish question bank (`da`)
 
 Multiple-choice trivia in Danish, for walks whose quiz language is Danish
-([`docs/languages-design.md`](../../../docs/languages-design.md)). The app's screens stay in
-English; only the questions, answers and explanations are Danish. Decided 2026-11-30: the Danish
-bank is **written fresh in Danish by Claude**, not translated from the English one, so it can
-suit Danish players (more Danish history, places and language).
+([`docs/generation.md`](../../../docs/generation.md), Quiz languages). The app's screens stay in
+English; only the questions, answers and explanations are Danish. The Danish bank is **written
+fresh in Danish by Claude**, not translated from the English one, so it suits Danish players
+(more Danish history, places and language).
 
 The format, the categories and the way it is made follow the English bank
 ([`../README.md`](../README.md)). This file says only what is different.
 
-**Status:** being written (from 2026-11-30), one category per Claude Code session.
+**What is here:** 2,831 questions in four categories, written and reviewed: History, Geography,
+Nature & animals, and Words & language, six subcategories each. These are the categories a Danish
+walk offers (`LANG_CATEGORIES` in `shared/src/categories.ts`).
 
 ## Files
 

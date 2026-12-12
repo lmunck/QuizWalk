@@ -1,8 +1,8 @@
 /**
  * Gemini API prices, Standard (paid) tier, USD per million tokens. Thinking tokens are billed
- * as output. From aistudio.google.com/docs/pricing (ai.google.dev redirects there), read on
- * 2026-11-27. Two changes were already announced and are in the table: Gemini 4 doubles on
- * 2026-12-01, and 3.6/3.8 Flash double on 2027-01-01. Check again before a large run.
+ * as output. From aistudio.google.com/docs/pricing (ai.google.dev redirects there). Dated price
+ * changes are in the table: Gemini 4 doubles on 2026-12-01, and 3.6/3.8 Flash double on
+ * 2027-01-01. Check the page again before a large run.
  */
 import type { LlmUsage } from './llm';
 

@@ -1,5 +1,5 @@
 /**
- * What the phone finds around a generated walk's stops (m4-generation-design §13): street names
+ * What the phone finds around a generated walk's stops (docs/generation.md, Naming stops): street names
  * from the phone's geocoder (Apple's on iPhone, Google's on Android) and, on iPhone, landmarks
  * from Apple Maps (modules/qualk-places). generateWalk names the stops from them and Wikipedia
  * instead of waiting for OpenStreetMap, whose public servers are often slow or down.

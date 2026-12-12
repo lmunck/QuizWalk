@@ -1,6 +1,6 @@
 /**
  * The question bank (spec §6, §8 "Question bank" and "Reports and blocking";
- * m4-generation-design §5–§6). Types and the pure rules the functions and the fill script share.
+ * docs/generation.md, The question bank and Reports and blocking). Types and the pure rules the functions and the fill script share.
  */
 import {
   autoCategories,
@@ -14,7 +14,7 @@ import { DEFAULT_QUIZ_LANG, type QuizLang } from './langs';
 import type { Difficulty, TimestampLike, LatLng } from './types';
 
 export type BankQuestionKind = 'trivia' | 'place';
-/** The Wikidata fact a place question was built from (m4-generation-design §14). */
+/** The Wikidata fact a place question was built from (docs/generation.md, Local questions). */
 export type PlaceFact = 'year' | 'height' | 'style' | 'architect';
 /** `flagged` waits for review and is not picked; `blocked` is never picked again. */
 export type BankQuestionStatus = 'active' | 'flagged' | 'blocked';
@@ -57,8 +57,8 @@ export const EMPTY_STATS: BankStats = {
 export interface BankQuestionDoc {
   kind: BankQuestionKind;
   /**
-   * The language the question is in. English questions from before languages got 'en' in one
-   * backfill (scripts/backfill-bank-lang.ts), so every pool query can ask for a language.
+   * The language the question is in ('en' for English), so every pool query can ask for a
+   * language.
    */
   lang: QuizLang;
   category: CategoryId;
@@ -105,7 +105,7 @@ export interface PlaceDoc {
   questionCount: number;
   /** How many of them were built from Wikidata facts. */
   facts?: number;
-  /** When the writer wrote from its Wikipedia article. Places from before facts have none. */
+  /** When the writer wrote from its Wikipedia article. Missing until it has. */
   writtenAt?: TimestampLike;
   source?: { title: string; url: string };
 }

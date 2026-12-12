@@ -1,5 +1,5 @@
 /**
- * Quiz languages (docs/languages-design.md, decided 2026-11-30). A walk's questions, answers and
+ * Quiz languages (docs/generation.md, Quiz languages). A walk's questions, answers and
  * explanations are in its quiz language; the app's screens stay in English. Each language has
  * its own question bank and its own questions about places. A third language is a new entry
  * here, its categories in LANG_CATEGORIES (categories.ts) and its bank.
@@ -17,7 +17,7 @@ export function isQuizLang(x: unknown): x is QuizLang {
   return typeof x === 'string' && (QUIZ_LANGS as readonly string[]).includes(x);
 }
 
-/** A walk's quiz language. Walks from before languages have none and are English. */
+/** A walk's quiz language. A walk with none is English. */
 export function quizLangOf(walk: { lang?: unknown } | undefined): QuizLang {
   return isQuizLang(walk?.lang) ? walk.lang : DEFAULT_QUIZ_LANG;
 }

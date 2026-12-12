@@ -1,6 +1,6 @@
-// Validates the link-verification files in hosting/.well-known (docs/v1-spec.md §12).
+// Validates the link-verification files in hosting/.well-known (docs/spec.md §12).
 // Fails on invalid JSON or wrong app identifiers. An empty assetlinks.json only warns:
-// its SHA-256 fingerprints are added once the Android signing keys exist.
+// its SHA-256 fingerprints are those of the Android signing keys.
 import { readFileSync } from 'node:fs';
 
 const IOS_APP_ID = '3JMZLMZVTS.com.lmunck.Qualk';

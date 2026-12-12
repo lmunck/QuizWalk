@@ -1,8 +1,7 @@
 #!/usr/bin/env -S npx tsx
 /**
- * Gives every question in questionBank without a language `lang: 'en'` (quiz languages,
- * docs/languages-design.md, 2026-11-30). Every question before then is English, and pool
- * queries now ask for a language, so run this before the functions that ask are deployed.
+ * Gives every question in questionBank without a language `lang: 'en'`: questions with no
+ * language are English, and pool queries filter on `lang` (docs/generation.md, Quiz languages).
  * Safe to run again: questions that have a language are left alone.
  *
  *   npx tsx scripts/backfill-bank-lang.ts --dry-run                       # emulator, count only

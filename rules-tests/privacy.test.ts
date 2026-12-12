@@ -19,7 +19,7 @@ import {
 import { afterAll, beforeAll, beforeEach, describe, it } from 'vitest';
 
 /**
- * M5 deletion and retention (spec §7, §8, §13). Deleting someone's data and the 30-day purge
+ * Deletion and retention (spec §7, §8, §13). Deleting someone's data and the 30-day purge
  * run in Cloud Functions (`deleteMyData`, `deleteAccount`, `daily`), which bypass the rules. These
  * tests pin down that a client cannot do the same work itself: a started team cannot erase its
  * answers or its trail, and nobody can fake a purge on a walk. Kept apart from firestore.test.ts

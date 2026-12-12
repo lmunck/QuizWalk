@@ -1,5 +1,5 @@
 /**
- * C3 Generating (spec §3 C3, m4-generation-design §11). Driven live by generationJobs/{walkId}:
+ * C3 Generating (spec §3 C3, docs/generation.md, Callable contracts). Driven live by generationJobs/{walkId}:
  * Naming stops, Picking questions and, when a Local place is new, Writing local questions. It
  * can be left; the work carries on and Home shows the draft as "Generating…". No question text
  * is shown, so *Play it myself* has no spoilers.

@@ -1,5 +1,5 @@
 /**
- * Question categories (spec §8 "Question bank", m4-generation-design §4). The creator picks
+ * Question categories (spec §8 "Question bank"; docs/generation.md, Choosing questions). The creator picks
  * Auto or one or more categories in C2's sheet; subcategories are never shown. They spread a
  * walk's questions, so History doesn't give eight questions about Vikings, and they split the
  * bank into pools of one subcategory and one difficulty.
@@ -229,7 +229,7 @@ export interface PoolRef {
   category: TriviaCategoryId;
   subcategory: string;
   difficulty: Difficulty;
-  /** Missing means English, as for every pool before languages. */
+  /** Missing means English. */
   lang?: QuizLang;
 }
 

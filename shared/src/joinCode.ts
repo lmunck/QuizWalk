@@ -1,4 +1,4 @@
-/** Join codes: 5 characters, alphabet without 0/O/1/I/L (docs/v1-spec.md §6). */
+/** Join codes: 5 characters, alphabet without 0/O/1/I/L (docs/spec.md §6). */
 
 export const JOIN_CODE_LENGTH = 5;
 export const JOIN_CODE_ALPHABET = '23456789ABCDEFGHJKMNPQRSTUVWXYZ';

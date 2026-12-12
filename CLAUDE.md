@@ -1,8 +1,8 @@
 # CLAUDE.md
 
 Orientation for AI agents (and humans) working on QuizWalk. Read `README.md` for
-what the app is, `docs/v1-spec.md` for what v1 must do, and
-`docs/store/checklist.md` for where the release stands today.
+what the app is, `docs/spec.md` for what it does, `docs/README.md` for the rest of
+the docs, and `docs/store/checklist.md` for where the release stands.
 
 ## What it is
 
@@ -21,10 +21,9 @@ stop, answer its question, and compete on a live leaderboard.
 
 ## Status
 
-Built through milestone M5. Backend live on `qualk-a173e`. The store work is the
-open front: `docs/store/checklist.md` is the one place that says what is done,
-under way and not confirmed for both stores, and it is kept current. Update it,
-not this file, when a release step moves. Nothing has been sent for review.
+The app is built and the backend is live on `qualk-a173e`. The store release is
+under way: `docs/store/checklist.md` is the one place that says where it stands on
+both stores. Update it, not this file, when a release step moves.
 
 ## Layout
 
@@ -38,7 +37,7 @@ not this file, when a release step moves. Nothing has been sent for review.
 | `content/question-bank/` | Seed questions.                                                                                                                                     |
 | `design/`                | The design reference (`*.dc.html` screens, `canvas.json`).                                                                                          |
 | `scripts/`               | Bank fill/review/import, screenshot framing, store graphics, seeding.                                                                               |
-| `docs/`                  | Spec, milestone designs and delivery notes, `docs/store/` for release.                                                                              |
+| `docs/`                  | Spec, architecture, generation, development and operations; `docs/store/` for release.                                                              |
 
 ## Commands
 
@@ -51,9 +50,15 @@ npm run test:rules && npm run test:functions   # Firestore emulator, needs Java 
 npm run validate:hosting
 ```
 
-Running the app against the emulators and on phones: `docs/user-testing.md`.
+Running the app against the emulators and on phones: `docs/development.md`.
+Deploying and running the live service: `docs/operations.md`.
 
 ## Rules
+
+- **Docs describe what is.** Present tense, no dates, milestones or "was/now"
+  history: that lives in git. Code comments cite docs by section
+  (`docs/spec.md §8`, `docs/architecture.md, Pocket mode`); keep those headings
+  stable or update the comments with them.
 
 - **CI is the gate.** `.github/workflows/ci.yml` runs format, typecheck, lint,
   tests, emulator tests and both app bundles on every PR. Work on a branch,
@@ -71,4 +76,4 @@ Running the app against the emulators and on phones: `docs/user-testing.md`.
   `docs/store/play/` are git-ignored.
 - **Store submission and console changes are the owner's.** Prepare, then say
   what to click.
-- Code and IDs say `qualk`; the store name is "QuizWalk". Light mode only in v1.
+- Code and IDs say `qualk`; the store name is "QuizWalk". Light mode only.

@@ -44,7 +44,7 @@ import { routeForView as routeForViewCore } from './routing/view';
 import type { Services } from './services';
 import { swapQuestion as swapQuestionCore } from './swap';
 
-// Firestore lives in europe-west1 and functions run next to it (docs/v1-spec.md §1).
+// Firestore lives in europe-west1 and functions run next to it (docs/spec.md §1).
 setGlobalOptions({ region: 'europe-west1', maxInstances: 10 });
 
 initializeApp();
@@ -52,7 +52,8 @@ const db = () => getFirestore();
 
 /**
  * App Check on every callable (spec §7, §8). On by default; functions/.env.local turns it off
- * for the emulator only. Dev builds pass with a debug token registered in the console (§18).
+ * for the emulator only. Dev builds pass with a debug token registered in the console
+ * (docs/development.md).
  */
 const enforceAppCheck = defineBoolean('ENFORCE_APP_CHECK', { default: true });
 
@@ -131,7 +132,7 @@ export const duplicateWalk = onCall(callable, (req) =>
   run(() => duplicateWalkCore(db(), creatorUid(req), req.data?.walkId)),
 );
 
-// ------------------------------------------------------------------ privacy (M5)
+// ------------------------------------------------------------------ privacy
 
 /** Any signed-in user, anonymous included: a participant deletes their data without an account. */
 function signedInUid(req: CallableRequest): string {
@@ -157,7 +158,7 @@ export const deleteAccount = onCall(callable, (req) =>
   ),
 );
 
-// ------------------------------------------------------------------ M4: generation
+// ------------------------------------------------------------------ generation
 
 /** C2's Refresh: a walking loop fitted to the view. Writes nothing. */
 export const routeForView = onCall({ ...callable, secrets: [orsKey] }, (req) =>
@@ -247,7 +248,7 @@ export const onStopWritten = onDocumentWrittenWithAuthContext(
 
 // ------------------------------------------------------------------ triggers
 
-/** Scores the answer and derives the team's totals from scratch (m1-design §5). */
+/** Scores the answer and derives the team's totals from scratch (architecture.md, Scoring). */
 export const onAnswerCreated = onDocumentCreated(
   'walks/{walkId}/teams/{teamUid}/answers/{stopId}',
   async (event) => {

@@ -1,16 +1,14 @@
 # Seed question bank
 
-Multiple-choice trivia for the shared question bank (spec §8 "Question bank",
-[`m4-generation-design.md`](../../docs/m4-generation-design.md) §5). A script imports these files
-into `questionBank`. Nothing here is read by the app directly.
+Multiple-choice trivia for the shared question bank ([`docs/generation.md`](../../docs/generation.md),
+The question bank). `scripts/import-question-bank.ts` loads these files into `questionBank`;
+the app never reads them directly.
 
-**Status:** four of the eleven trivia categories are written and reviewed: History, Geography,
-Science, and Nature (mammals only). 2,259 questions in all. Space, Sport, Music, Film & TV,
-Food & drink, Art & books, Words & language, and Nature's other five subcategories are not written
-yet. _Local_ has no seed questions: they are written per place on a walk's first visit.
+**What is here:** 2,259 English questions in four of the eleven trivia categories: History,
+Geography, Science, and Nature (mammals). The live bank's other English questions are written by
+Gemini with `scripts/fill-bank.ts`. _Local_ has no seed questions: they are written per place.
 
-**Danish** questions, written fresh in Danish from 2026-11-30, are in [`da/`](da/README.md), with
-the same categories and format plus `"lang": "da"`.
+**Danish** questions are in [`da/`](da/README.md), with the same format plus `"lang": "da"`.
 
 ## Files
 
@@ -57,8 +55,9 @@ One file per subcategory, at `<category>/<subcategory>.json`:
 | art-books | painting (Painters and paintings), architecture (Sculpture and architecture), childrens-books, classic-novels, myths (Myths and legends), fairy-tales                                                                                                         |
 | words     | word-origins, languages (Languages of the world), idioms (Idioms and sayings), writing-systems (Alphabets and writing), place-names (Names of places), synonyms (Opposites and synonyms)                                                                      |
 
-These ids are the ones the files use. If `shared/src/categories.ts` ends up with other ids, one of
-the two has to change before the import.
+These are the ids the files use. The import maps them onto the app's categories in
+`shared/src/categories.ts` (`functions/src/bank/importBank.ts`), so `middle-ages` becomes
+`medieval`, for example.
 
 ## Rules for every question
 
@@ -83,66 +82,31 @@ the two has to change before the import.
 chance, like a good pub-quiz question. _Expert_ is hard but fair for an enthusiast, with no
 obscure dates or facts that depend on the source.
 
-## How it was made
+## How it is made
 
-Claude Code sessions wrote the bank on 27–28 November 2026, one subcategory at a time, about nine
-in parallel.
+Claude Code sessions write the bank one subcategory at a time.
 
-1. **Writing.** A Sonnet 5.5 agent (`claude-sonnet-5-5`) wrote 40 questions per difficulty and a
-   reserve of 6 more per difficulty, following a brief with the rules above and a scope for each
-   subcategory that kept it away from its siblings.
-2. **Review.** A separate Opus 5.5 agent (`claude-opus-5-5`), with fresh context and told to be
-   strict, checked every question and every reserve: facts, a single right answer, difficulty,
-   the rules and the limits. It fixed what a small, certain change could fix and dropped the rest,
-   then refilled the pool from the checked reserves. It also compared each file with the reviewed
-   files of the same category and, from halfway through, with every reviewed file.
-3. **Refill.** Europe and World landmarks lost many questions that repeated other files. A second
-   Sonnet round wrote new ones, and Opus checked the ones that were kept.
-4. **Repeats across files.** A last pass compared every reviewed question with every other one
-   and dropped one question of each pair that tested the same fact (18 pairs, such as Eureka in
-   both History and Physics).
-5. **Check.** `check.mjs` checks the schema, the limits, the counts and repeats across all files.
+1. **Writing.** A Sonnet agent writes 40 questions per difficulty and a reserve of 6 more per
+   difficulty, from a brief with the rules above and a scope for each subcategory that keeps it
+   away from its siblings.
+2. **Review.** A separate Opus agent, with fresh context and told to be strict, checks every
+   question and every reserve: facts, a single right answer, difficulty, the rules and the limits.
+   It fixes what a small, certain change can fix and drops the rest, then refills the pool from
+   the checked reserves. It also compares each file with the reviewed files for repeated facts.
+3. **Repeats across files.** A last pass compares every question with every other one and drops
+   one of each pair that tests the same fact.
+4. **Check.** `check.mjs` checks the schema, the limits, the counts and repeats across all files.
 
-Questions that fail review are dropped, not rewritten from scratch, so a pool can end up with a
-few fewer than 40. The floor is 36.
+Questions that fail review are dropped, not rewritten, so a pool can have a few fewer than 40. The
+floor is 36. `writtenBy` and `checkedBy` record the models.
 
-| Category  | Written (with reserves) | Dropped | Drop rate | Fixed by review | In the bank |
-| --------- | ----------------------: | ------: | --------: | --------------: | ----------: |
-| History   |                     828 |      54 |      6.5% |             269 |         712 |
-| Geography |                     828 |      96 |     11.6% |             225 |         713 |
-| Science   |                     828 |      52 |      6.3% |             233 |         714 |
-| Nature    |                     138 |       9 |      6.5% |              46 |         120 |
-| **Total** |               **2,622** | **211** |  **8.0%** |         **773** |   **2,259** |
-
-"Dropped" counts questions dropped in review and in the pass for repeats across files. Unused
-reserves aren't in the bank. Geography's refill round wrote 52 more questions, and 30 of them were
-kept. The most common reasons for a drop were a fact that another file already asked, an answer
-given away by the question, a doubtful fact, and a question too easy for expert. Most fixes were to
-explanations with a wrong detail, wrong answers that could be argued right, and words like "today".
-
-### Counts per pool
-
-| File                         | Kids | Mixed | Expert |
-| ---------------------------- | ---: | ----: | -----: |
-| history/ancient-world        |   39 |    40 |     40 |
-| history/middle-ages          |   39 |    40 |     40 |
-| history/explorers-empires    |   40 |    40 |     40 |
-| history/industrial-age       |   39 |    38 |     40 |
-| history/twentieth-century    |   40 |    40 |     40 |
-| history/nordic-history       |   38 |    39 |     40 |
-| geography/countries-capitals |   40 |    40 |     40 |
-| geography/mountains-rivers   |   39 |    40 |     40 |
-| geography/oceans-islands     |   38 |    39 |     39 |
-| geography/world-landmarks    |   40 |    40 |     40 |
-| geography/europe             |   39 |    40 |     39 |
-| geography/flags-symbols      |   40 |    40 |     40 |
-| science/human-body           |   40 |    40 |     40 |
-| science/chemistry            |   40 |    39 |     40 |
-| science/physics              |   40 |    39 |     38 |
-| science/earth-weather        |   40 |    39 |     39 |
-| science/maths                |   40 |    40 |     40 |
-| science/technology           |   40 |    40 |     40 |
-| nature/mammals               |   40 |    40 |     40 |
+| Category  | Questions |
+| --------- | --------: |
+| History   |       712 |
+| Geography |       713 |
+| Science   |       714 |
+| Nature    |       120 |
+| **Total** | **2,259** |
 
 ## Checking
 
@@ -160,7 +124,8 @@ the question, a correct answer much longer than the wrong ones, and pools under 
 
 ## Known limits
 
-- Facts were checked from the reviewing model's own knowledge, without looking them up. The
-  in-app reports and the share of teams that answer correctly (spec §8) are the safety net.
-- Repeats of the same fact across files were found by comparing answers and words, so a few pairs
+- Facts are checked from the reviewing model's own knowledge, without looking them up. The
+  in-app reports and the share of teams that answer correctly are the safety net
+  ([`docs/generation.md`](../../docs/generation.md), Reports and blocking).
+- Repeats of the same fact across files are found by comparing answers and words, so a few pairs
   worded very differently may remain.

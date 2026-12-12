@@ -1,6 +1,6 @@
 /**
- * The one swappable routing interface (spec §1 Routing, §19). OpenRouteService implements it
- * today; a self-hosted or paid router would implement the same two methods.
+ * The one swappable routing interface (spec §1 Routing, §17). OpenRouteService implements it;
+ * a self-hosted or paid router would implement the same two methods.
  */
 import type { LatLng } from '@qualk/shared';
 

@@ -1,18 +1,17 @@
 # Google Play Console: QuizWalk listing
 
-2026-11-28, updated 2026-12-08 · for version 3.0.0 · package `com.lmunck.qualk` · personal developer account
+For version 3.0.0 · package `com.lmunck.qualk` · personal developer account
 
 Everything here is pasted into the [Play Console](https://play.google.com/console) by hand.
-The app was created on 2026-12-04. The listing, the App content cards and the location
-declaration are filled in, and 1.0.0 is on internal testing. Nothing has been sent for review.
-What is done and what is left: [`checklist.md`](checklist.md). Review texts: [`review-notes.md`](review-notes.md).
+The listing, the App content cards and the location declarations are filled in. The closed
+test has release 5 (3.0.0), with 15 changes waiting in Publishing overview to be sent for
+review. Nothing has been sent for review. What is done and what is left: [`checklist.md`](checklist.md). Review texts: [`review-notes.md`](review-notes.md).
 Screenshots: [`screenshots.md`](screenshots.md).
 
 **Spelling.** British, as in the app and the spec. Set the default language to **English
 (United Kingdom) – en-GB**. Play shows it in every country that has no translation of its own.
 
-**Every feature described here is in the app** (M1 to M5, checked against the code on
-`final-pass`, 2026-11-28), including *Generate for me*, *Local* questions, *Swap* and *Report
+**Every feature described here is in the app**, including *Generate for me*, *Local* questions, *Swap* and *Report
 question*. Play's metadata policy, like Apple's, refuses listings that promise features the app
 does not have, so check again if a later build drops one.
 
@@ -28,7 +27,7 @@ Play Console → **Home** → **Create app**.
 | Field | Value | Why |
 |---|---|---|
 | App name | **QuizWalk** | Spec §1. Play names need not be unique, so the fallback is unlikely to be needed. Use the same name as the App Store in the end |
-| Package name | `com.lmunck.qualk` | The Android package in `app/app.config.ts`. The form asks for it since 2026; *Check availability* said "Package name available" on 2026-12-04 |
+| Package name | `com.lmunck.qualk` | The Android package in `app/app.config.ts`. *Check availability* says "Package name available" |
 | Default language | English (United Kingdom) – en-GB | See "Spelling" |
 | App or game | **Game** | It is a quiz game; matches the App Store's Games category |
 | Free or paid | **Free** | No purchases in v1. Free cannot later become paid |
@@ -95,20 +94,14 @@ It differs from the App Store text in two places: Google sign-in only (Android s
 button, `sign-in.tsx`), and one line about the foreground-service notification, which Android
 users see and iPhone users do not. Length: 2,396 characters.
 
-**Saved as a draft 2026-12-04** in the default listing, English (United Kingdom): the name and
-both descriptions exactly as above. The last line used to read "QuizWalk is in English." It
-changed when walks got Danish questions (`languages-design.md`).
+The default listing, English (United Kingdom), has the name and both descriptions exactly as
+above. It also has the icon, the feature graphic, the eight phone screenshots (01 to 08) and the
+YouTube video. Saving the listing needs an **AI asset declaration** in its Review step: *Don't
+label assets*, or *Label assets as created or edited using AI*. The screenshots and videos are
+real captures of the app; the questions on them come from the app's question bank.
 
-**Images and video added 2026-12-07** in Chrome: the icon, the feature graphic, the eight phone
-screenshots (01 to 08) and the YouTube video. They are saved as a **draft**. Before the full
-**Save**, the listing's Review step asks for an **AI asset declaration**: *Don't label
-assets*, or *Label assets as created or edited using AI*. That is your call, so it was left
-open. The screenshots and videos are real captures of the app; the questions on them were
-written by the app's question generator. Choose one, then press **Save**. Saving puts the
-change in Publishing overview; nothing goes to review until you send it.
-
-**Saved 2026-12-08.** The default listing shows "Ready to send for review" and waits in
-Publishing overview with the other changes.
+The default listing shows "Ready to send for review" and waits in Publishing overview with the
+other changes. Nothing goes to review until you send it.
 
 ### Graphics
 
@@ -147,20 +140,18 @@ there.
 
 **No, my app does not contain ads.** Spec §13.
 
-### Sign-in details (was App access)
+### Sign-in details
 
 **Yes, part of the app is restricted.** Players need nothing, but making a walk needs a
 sign-in. Paste the text from [`review-notes.md`](review-notes.md) §2.1 and the review account's
-email and password ([`review-notes.md`](review-notes.md) §1). Since 2026-12-09 that is an
+email and password ([`review-notes.md`](review-notes.md) §1). That is an
 email-and-password account made in Firebase, not a Google account: Google's 2-step checks stop
 a reviewer signing in to a shared Google account, and Play asks for a login that works anywhere.
 
-**Saved 2026-12-04** as "Creating walks", with the full-access box ticked. The owner typed the
-review account's email and password; they are not in the repo. The instructions got the demo
-code on 2026-12-09, and then *Sign in with email* in place of *Continue with Google* and the
-email review account's address as the user name. That address had to be put in again on
-2026-12-09, evening, because it still read the old Google one; the page's **Save** and the
-review account's password are the owner's (checklist, "What is left").
+The instruction set is called "Creating walks", with the full-access box ticked. Its text has
+the demo code and says *Sign in with email*, and its user name is the review account's address.
+The owner types the review account's email and password; they are not in the repo. The page's
+**Save** and the review account's password are the owner's ([`checklist.md`](checklist.md)).
 
 ### Content rating (IARC questionnaire)
 
@@ -171,7 +162,7 @@ worded "Games" or ask about "All other app types"; QuizWalk is a game). Then:
 |---|---|---|
 | Violence of any kind | No | Some history questions name wars or battles as facts. Nothing is shown or described in detail |
 | Fear, horror | No | |
-| Sexuality, nudity | No | Blocked in the question bank (`m4-backend-delivery.md`) |
+| Sexuality, nudity | No | Blocked in the question bank ([`operations.md`](../operations.md), "The question bank") |
 | Gambling or simulated gambling | No | Points only, no stakes, no prizes |
 | Language (profanity, crude humour) | No | Ruled out in the bank. Creator-written text is covered by the user-interaction answer below |
 | Controlled substances: references to alcohol | **Yes, references only** | A few *Expert* questions are about drinks such as wine. Kids and Mixed have none. No use is shown and nothing encourages it |
@@ -191,7 +182,7 @@ worded "Games" or ask about "All other app types"; QuizWalk is a game). Then:
 Expect Play to show "Users interact" and "Shares location" on the listing. Those are accurate.
 Accept the ratings it computes for each region; the alcohol references may lift them a step.
 
-**Submitted 2026-12-04** with the answers above. Ratings: PEGI 3, USK all ages, ESRB Everyone
+**Submitted** with the answers above. Ratings: PEGI 3, USK all ages, ESRB Everyone
 (alcohol reference), ACB General, ClassInd all ages, IARC 3+; higher where alcohol counts more:
 GRAC 15+, DGSC PG 15, IGRS 13+, Gmedia 18.
 
@@ -203,9 +194,8 @@ GRAC 15+, DGSC PG 15, IGRS 13+, Gmedia 18.
 | Could the store listing unintentionally appeal to children? | **No** | The screenshots show adults' walks in a city, with no cartoon characters. *Kids* is a question difficulty that an adult picks for a walk they run for children |
 | Appeals to children (if Play asks again) | Explain: "QuizWalk is used by adults to run quiz walks for friends, families and classes. Children may join a team on an adult's phone but do not hold accounts." | Same reason |
 
-**Saved 2026-12-04.** With no age group under 13, Play asked only for the age groups. It skipped
-its App details, Ads and Store presence steps, so the two questions about appealing to children
-were never shown.
+With no age group under 13, Play asks only for the age groups. It skips its App details, Ads
+and Store presence steps, so the two questions about appealing to children are not shown.
 
 ### News apps, government apps, financial features, health
 
@@ -219,10 +209,10 @@ were never shown.
 
 ### Advertising ID
 
-**No.** QuizWalk has no ads and no analytics SDK, so nothing reads the advertising ID. Check
-after the first upload that no library added `com.google.android.gms.permission.AD_ID`
-(checklist step 9). If one did, add it to `blockedPermissions` in `app/app.config.ts` and build
-again.
+**No.** QuizWalk has no ads and no analytics SDK, so nothing reads the advertising ID. The
+bundle's manifest has no `com.google.android.gms.permission.AD_ID`; check it after an upload
+([`checklist.md`](checklist.md)). If a library ever adds it, add it to `blockedPermissions` in
+`app/app.config.ts` and build again.
 
 ### Data safety
 
@@ -230,8 +220,8 @@ See §4 below.
 
 ### Location permissions
 
-New in 2026: Play asks why an app needs precise location (`ACCESS_FINE_LOCATION`). See §5
-below. Saved as a draft on 2026-12-08.
+Play asks why an app needs precise location (`ACCESS_FINE_LOCATION`). See §5
+below. Saved as a draft.
 
 ### Foreground service permissions
 
@@ -239,7 +229,7 @@ See §5 below.
 
 ## 4. Data safety form
 
-Play Console → **App content → Data safety → Start**. Taken from the code on `m2-m5`, spec §6
+Play Console → **App content → Data safety → Start**. Taken from the code, spec §6
 and §13, the privacy page, and Google's own list of what Firebase collects.
 
 ### Step 1: Data collection and security
@@ -310,9 +300,8 @@ ephemerally?" are **Not shared** and **No**.
 The preview Play shows at the end should read: "No data shared with third parties", "Data is
 encrypted in transit", "You can request that data be deleted", and the types above.
 
-**Saved 2026-12-04** with the answers above. The preview matched: no data shared, data encrypted
-in transit, *Delete app account* and *Manage app data* both linking to `https://qualk.dk/privacy`,
-and the seven types.
+The preview matches the answers above: no data shared, data encrypted in transit, *Delete app
+account* and *Manage app data* both linking to `https://qualk.dk/privacy`, and the seven types.
 
 ## 5. Location permissions and the foreground service
 
@@ -329,16 +318,14 @@ From `app/app.config.ts` and expo-location 58.0.22's config plugin:
 | `CAMERA`, `RECORD_AUDIO` | Blocked | `blockedPermissions`; no in-app scanner (spec §16) |
 | `SYSTEM_ALERT_WINDOW`, `READ_EXTERNAL_STORAGE`, `WRITE_EXTERNAL_STORAGE` | Blocked from versionCode 5 | `blockedPermissions`; Expo's template adds them and nothing uses them. Share cards go through the app's cache and expo-sharing |
 
-**Checked 2026-12-05** in the first production bundle (1.0.0, versionCode 2, target SDK 36),
-read from its manifest before upload. There is no `ACCESS_BACKGROUND_LOCATION` and no `AD_ID`,
-and both location services have `foregroundServiceType` `location`. The libraries also add
+The production bundle's manifest, read before upload, has no `ACCESS_BACKGROUND_LOCATION` and
+no `AD_ID`, and both location services have `foregroundServiceType` `location`. The libraries also add
 ordinary permissions that need no declaration: network and Wi-Fi state, vibrate, wake lock,
 receive boot completed, biometric, Firebase messaging, the install referrer, and launcher badges.
 Expo's template adds three permissions the app doesn't use: `SYSTEM_ALERT_WINDOW` and read and
-write external storage (up to Android 12). They need no declaration. Since 2026-12-08 they are in
-`blockedPermissions` (the generated manifest removes all five), so builds after versionCode 4
-leave them out. versionCode 5, the 3.0.0 bundle for the closed test since 2026-12-09, is the first
-without them.
+write external storage (up to Android 12). They need no declaration. All five are in
+`blockedPermissions` (the generated manifest removes them), so bundles from versionCode 5, the
+3.0.0 bundle for the closed test, leave them out.
 
 ### Background location declaration: not needed
 
@@ -351,13 +338,13 @@ finishes or leaves, when the walk ends, or when QuizWalk is swiped away
 (`app/src/location/pocket.ts`, `killServiceOnDestroy: true`).
 
 If the Play Console still shows a **Background location** card after the upload, check the
-bundle's permissions (checklist step 9). If `ACCESS_BACKGROUND_LOCATION` is there, a library added
+bundle's permissions. If `ACCESS_BACKGROUND_LOCATION` is there, a library added
 it and it must be blocked, not declared.
 
 ### Location permissions declaration: precise location
 
-Play added this card in 2026 for every app that asks for `ACCESS_FINE_LOCATION`. It is not the
-background location declaration. **Saved as a draft 2026-12-08**, with four use cases ticked:
+Play asks for this card from every app that asks for `ACCESS_FINE_LOCATION`. It is not the
+background location declaration. Saved as a draft, with four use cases ticked:
 *Geofencing*, *Navigation*, *Live tracking* and *Location tagging by user*. The reason:
 
 ```text
@@ -385,22 +372,22 @@ Play Console → **App content → Foreground service permissions → Start**.
 | Impact if deferred or interrupted | Paste [`review-notes.md`](review-notes.md) §2.2 "Impact" |
 | Video link | An unlisted YouTube link to the recording described below |
 
-**Saved 2026-12-08** with *Navigation* and the video link <https://youtu.be/LAAg8yppfPA>. It
+Saved with *Navigation* and the video link <https://youtu.be/LAAg8yppfPA>. It
 waits in Publishing overview with the other changes.
 
-**As of 2026-12-08 the form only asks for the use case and the video link.** Ticking
+**The form only asks for the use case and the video link.** Ticking
 *Navigation* opens one field, *Video link*, and **Save** stays greyed out until it is filled.
 The description and impact texts are kept in `review-notes.md` in case Play asks for them again.
 
 ### The video
 
-**Recorded 2026-12-08 on the Android emulator:**
+**Recorded on the Android emulator:**
 [`videos/fgs-declaration.mp4`](videos/fgs-declaration.mp4) (1080 × 2400, 3:00, silent). It
 shows steps 1 to 5 below on demo walk 4C5A3 "Pocket mode demo" (one stop at Sankt Annæ Plads,
 the GPS moved with `adb emu geo fix`). It ends on the question with the bonus clock running,
 before step 6; the arrival and the question are what the service is for. The creator's name on
 the join screen and the emulator account's address in the notification shade are blurred.
-**Unlisted on YouTube, 2026-12-08:** <https://youtu.be/LAAg8yppfPA>, "QuizWalk: pocket mode
+**Unlisted on YouTube:** <https://youtu.be/LAAg8yppfPA>, "QuizWalk: pocket mode
 (Android foreground service)", *Not made for kids*.
 
 Google asks the video to show the steps a user takes to start the feature. For navigation, that
@@ -446,70 +433,68 @@ The same recording, made on the iPhone, can go into the App Review notes (see
 ## 6. Releases (for reference)
 
 - A personal developer account must run a **closed test with at least 12 testers for 14 days**
-  before it can apply for production access (spec §18). Production → **Apply for production
+  before it can apply for production access. Production → **Apply for production
   access** opens once that is done, and asks a few questions about the test.
 - Upload `.aab` files from the EAS `production` profile. Preview builds are APKs, which Play
-  does not take (`m2-m3-delivery.md`).
+  does not take.
 
-**Closed test track set up 2026-12-08** (Test and release → Testing → Closed testing →
-*Closed testing - Alpha*). Countries: all 178. Testers: the email list "Owner". Feedback
-address: `privacy@qualk.dk`. Both are saved as changes in Publishing overview. Left: add at
-least 11 more testers to a list (or a new list), *Create new release* with the 3.0.0 `.aab`, then
-**Send for review** in Publishing overview. The 14 days start when 12 testers have opted in.
-
-**Google Play Games on PC: opted out on 2026-12-09** (Test and release → Advanced settings →
-Form factors). Play switches it on by default for games; QuizWalk needs GPS and walking. The
-same place offers *Opt-in to Google Play Games on PC* if that ever changes.
 - Play App Signing is on by default. After the first upload, copy its SHA-1 and SHA-256: they go
   into Firebase (Google sign-in), App Check (Play Integrity) and `hosting/.well-known/assetlinks.json`
-  (spec §12, §18).
+  (spec §12; [`development.md`](../development.md), "Setting up a Firebase project").
 
-**First internal testing release, 2026-12-05.** Release `2 (1.0.0)`, published to Internal
-testing at 22:23 with the note "First test release of QuizWalk 1.0.0: turn any walk into a quiz."
-Its tester list is "Owner", with the owner's own address. The opt-in link is
-`https://play.google.com/apps/internaltest/4700775593905743093`. Until Play reviews the app,
-testers see it as "com.lmunck.qualk (unreviewed)". The uploaded bundle went into the library but
-not into the draft release, so it was added again with *Add from library*.
+**Closed test track** (Test and release → Testing → Closed testing → *Closed testing -
+Alpha*). Countries: all 178. Testers: the email list "Owner". Feedback address:
+`privacy@qualk.dk`. Still to do: add at least 11 more testers to a list (or a new list), then
+**Send for review** in Publishing overview, where 15 changes wait. The 14 days start when 12
+testers have opted in.
 
-**Installed and working, 2026-12-05.** For the first hour the opt-in page's download link gave
-"Item not found" on the phone. Switching the Play Store account and clearing its cache didn't
-help. After about an hour it installed. In that copy the maps load and Google sign-in works,
-which confirms the signing fingerprints below. Expect the same wait after a new app's first
-release.
+**Google Play Games on PC: opted out** (Test and release → Advanced settings →
+Form factors). Play switches it on by default for games; QuizWalk needs GPS and walking. The
+same place offers *Opt-in to Google Play Games on PC* if that ever changes.
 
-**3.0.0 release, 2026-12-09.** Bundles cannot be swapped in a release, so the owner made a new
-release, **5 (3.0.0)**, with `qualk-3.0.0-5.aab`; release 3.0.0-4 shows "Superseded by another
-release" and versionCode 4 is deactivated. The new release came without release notes; the old
-ones went back in: `<en-GB>QuizWalk 3.0.0: turn any walk into a quiz.</en-GB>`. Publishing
-overview's quick checks passed. Testers are asked for on the site's landing page
+**Internal testing.** The tester list is "Owner", with the owner's own address. The opt-in link
+is `https://play.google.com/apps/internaltest/4700775593905743093`. Until Play reviews the app,
+testers see it as "com.lmunck.qualk (unreviewed)". An uploaded bundle can land in the library
+without being in the draft release; add it with *Add from library*.
+
+**Installing from the opt-in page.** For about an hour after a new app's first release, the
+opt-in page's download link can say "Item not found" on the phone. Switching the Play Store
+account and clearing its cache don't help; the install works after the wait. In the installed
+copy the maps load and Google sign-in works, which confirms the signing fingerprints below.
+
+**3.0.0 release.** A release's bundle cannot be swapped, so the closed test has release **5
+(3.0.0)**, with `qualk-3.0.0-5.aab`. Release 3.0.0-4 shows "Superseded by another release" and
+versionCode 4 is deactivated. The release notes are
+`<en-GB>QuizWalk 3.0.0: turn any walk into a quiz.</en-GB>`. Publishing overview's quick checks
+pass. Testers are asked for on the site's landing page
 (https://qualk.dk/#test, `hosting/index.html`): they email the address of their phone's Google
 account, the owner adds it to the "Owner" list and replies, and they open the opt-in link.
 
-**Play's signing keys, read on 2026-12-05** (Test and release → App integrity → App signing).
+**Play's signing keys** (Test and release → App integrity → App signing).
 Play lists a current, "quantum-ready" key with a classical and a post-quantum certificate, and a
-previous key first used on 2026-12-04. Play's own Digital Asset Links snippet names the previous
+previous key. Play's own Digital Asset Links snippet names the previous
 key's SHA-256. Which certificate a phone reports isn't settled, so all of them are registered:
 
 | Certificate | SHA-1 | SHA-256 |
 |---|---|---|
 | Current, classical | `7E:77:44:C1:8C:60:46:AF:DE:F7:2A:9F:A1:17:5D:5A:5D:D1:9D:4C` | `FA:3D:EF:0B:F2:C6:69:A6:2C:40:EB:4C:BF:31:FA:B7:EB:E9:08:23:96:87:E0:B5:13:F8:6A:64:40:F8:8C:31` |
 | Current, post-quantum | `BF:AD:4A:16:52:5F:6C:91:12:E9:60:A4:F5:C4:52:F8:E3:C4:02:A5` | `76:AA:45:FF:0D:6E:33:AD:D3:0A:A2:85:0B:E4:2A:E4:DB:04:95:9C:B9:DD:0D:46:93:DA:EF:05:C5:1D:39:A9` |
-| Previous (2026-12-04) | `D2:D5:A8:FD:92:3C:F9:BF:CA:44:64:09:AE:F6:6D:16:7D:9C:58:01` | `54:14:AE:50:9E:3F:5E:78:53:1F:F0:BB:F1:CB:78:73:71:6F:85:B4:46:13:FD:A7:6F:0A:66:34:25:E9:2D:1B` |
+| Previous | `D2:D5:A8:FD:92:3C:F9:BF:CA:44:64:09:AE:F6:6D:16:7D:9C:58:01` | `54:14:AE:50:9E:3F:5E:78:53:1F:F0:BB:F1:CB:78:73:71:6F:85:B4:46:13:FD:A7:6F:0A:66:34:25:E9:2D:1B` |
 | Upload key (the EAS keystore) | `03:22:3F:9D:E7:91:28:C7:66:96:A6:BC:42:11:B0:F8:51:C3:01:43` | `03:26:18:46:32:F7:0C:69:7B:F1:F2:8C:47:9A:65:9E:69:04:D7:86:39:37:BC:ED:BE:41:8C:7A:88:09:9A:06` |
 
-- **Firebase** (2026-12-05): all six new fingerprints are on the Android app, beside the upload
-  key's SHA-1. Firebase made an Android sign-in client for each SHA-1, and
-  `app/google-services.json` was downloaded again. Sign-in needs no new build: the clients are
+- **Firebase:** all six Play fingerprints are on the Android app, beside the upload
+  key's SHA-1. Firebase has an Android sign-in client for each SHA-1, and
+  `app/google-services.json` is the downloaded copy. Sign-in needs no new build: the clients are
   checked on Google's side.
-- **`assetlinks.json`** (2026-12-05): the three new SHA-256s, beside the upload key's, deployed
+- **`assetlinks.json`:** the three Play SHA-256s, beside the upload key's, are deployed
   to `qualk.dk` and `qualk-a173e.web.app`.
-- **The Android API key** (2026-12-05): the three new SHA-1s were added to its Android
+- **The Android API key:** the three Play SHA-1s are in its Android
   restriction for `com.lmunck.qualk`, beside the upload key's. It is "Android key (auto created by
   Firebase)" in Google Cloud → APIs & Services → Credentials, and it serves both the maps (*Maps
-  SDK for Android* is among its 26 APIs) and the app's Firebase calls. Without the new SHA-1s,
-  the copy installed from Play would have been refused on both. Saving showed a "Potential
+  SDK for Android* is among its 26 APIs) and the app's Firebase calls. Without the Play SHA-1s,
+  the copy installed from Play is refused on both. Saving shows a "Potential
   breakage due to active usage" warning for Geocoding, Places, Static Maps, Pub/Sub and IAM.
-  None of them is in the key's API list, before or after, so it was confirmed with `UPDATE` and
-  the API list left as it was.
+  None of them is in the key's API list, so confirm with `UPDATE` and leave the API list as
+  it is.
 - App Check's Play Integrity provider, when it is turned on, uses the SHA-256s already in
   Firebase.

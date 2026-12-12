@@ -1,6 +1,6 @@
 /**
- * Importing the Claude-written seed bank (decided 2026-11-28): reviewed JSON files in
- * content/question-bank/<category>/<subcategory>.json, and the Danish bank (2026-11-30) in
+ * Importing the Claude-written seed bank: reviewed JSON files in
+ * content/question-bank/<category>/<subcategory>.json, and the Danish bank in
  * content/question-bank/da/, whose files say `"lang": "da"`. Run by
  * scripts/import-question-bank.ts.
  * The files use their own category and subcategory ids, mapped here onto the live taxonomy in

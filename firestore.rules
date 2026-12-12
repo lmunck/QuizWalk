@@ -1,6 +1,6 @@
 rules_version = '2';
 
-// Security rules from docs/v1-spec.md §7. Every bullet there has an allow and a deny test in
+// Security rules from docs/spec.md §7. Every bullet there has an allow and a deny test in
 // rules-tests/firestore.test.ts. Cloud Functions use the Admin SDK and bypass these rules, which
 // is how function-only fields (scores, join codes, status changes other than open → ended) are
 // written.
@@ -147,7 +147,7 @@ service cloud.firestore {
         // Generated walks: missing or empty categories mean Auto (spec §6).
         && (!('categories' in d) || (d.categories is list && d.categories.size() <= 12))
         && (!('difficulty' in d) || d.difficulty in ['kids', 'mixed', 'expert'])
-        // The quiz language (docs/languages-design.md). Missing means English.
+        // The quiz language (docs/generation.md, Quiz languages). Missing means English.
         && (!('lang' in d) || d.lang in ['en', 'da']);
     }
 
@@ -215,7 +215,7 @@ service cloud.firestore {
           && walkStatusIs(walkId, ['draft', 'ready'])
           && validStop(request.resource.data);
 
-        // Skip for everyone (M2): the only change to a stop while the walk is open.
+        // Skip for everyone: the only change to a stop while the walk is open.
         allow update: if isWalkOwner(walkId)
           && walkStatusIs(walkId, ['open'])
           && changed().hasOnly(['skippedForAll'])

@@ -177,7 +177,7 @@ function Editor({
   };
 
   /**
-   * What the stop's bank fields become on save (m4-generation-design §11). Saving also marks a
+   * What the stop's bank fields become on save (docs/generation.md, Callable contracts). Saving also marks a
    * Local question checked: the editor has just shown it with "Check the answer", so C4 stops
    * asking. Off path and on water stay, as they are about the pin.
    */

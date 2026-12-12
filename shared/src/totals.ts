@@ -1,5 +1,5 @@
 /**
- * Team totals and ranks, from docs/v1-spec.md §4. Pure functions: Cloud Functions derive a
+ * Team totals and ranks, from docs/spec.md §4. Pure functions: Cloud Functions derive a
  * team's totals from scratch on every answer, and both apps rank teams with the same code.
  */
 import { compareTeams, scoreAnswer, SPEED_BONUS_WINDOW_MS, type RankableTeam } from './rules';

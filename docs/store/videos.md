@@ -1,6 +1,6 @@
 # Store videos
 
-2026-12-07 · for version 3.0.0
+For version 3.0.0
 
 Two store videos, both silent and with the same captions as the screenshots
 ([`screenshots.md`](screenshots.md) §3), and one uncaptioned recording for Play's
@@ -8,7 +8,7 @@ foreground service declaration:
 
 | Store | File | Size, length | Where it is |
 |---|---|---|---|
-| App Store | [`videos/app-preview.mp4`](videos/app-preview.mp4) | 886 × 1920, 28.4 s, 30 fps | Uploaded to version 3.0.0, en-US, iPhone 6.9-inch, as a 10 Mbit/s copy (below). Poster frame 00:00:05:00 |
+| App Store | [`videos/app-preview.mp4`](videos/app-preview.mp4) | 886 × 1920, 28.4 s, 30 fps | On version 3.0.0, en-US, iPhone 6.9-inch, as a 10 Mbit/s copy (below). Poster frame 00:00:05:00 |
 | Google Play | [`videos/play-promo.mp4`](videos/play-promo.mp4) | 1920 × 1080, 30.5 s, 30 fps | Unlisted on YouTube: <https://youtu.be/PfOfA3YsR5I>, "Not made for kids". In the Play listing's *Video* field |
 | Google Play, foreground service declaration | [`videos/fgs-declaration.mp4`](videos/fgs-declaration.mp4) | 1080 × 2400, 3:00, 30 fps | Unlisted on YouTube: <https://youtu.be/LAAg8yppfPA>, "Not made for kids". In the foreground service declaration's *Video link*, not the listing ([`google-play.md`](google-play.md) §5) |
 
@@ -24,7 +24,7 @@ Both follow the screenshot order: walk to a stop, answer, see the result, the po
   for the walk and the question, a fresh recording for the answer), the creator's podium for
   99TTF, and *Generate for me* on Android.
 
-**Left out on purpose:** the join screen and the interim results screen, because both show
+**Left out:** the join screen and the interim results screen, because both show
 the creator's full Google name. The final podium only shows team names.
 
 ## Apple's rules, and how the file meets them
@@ -37,7 +37,7 @@ the creator's full Google name. The final podium only shows team names.
 - It must be footage of the app. Captions over it are allowed.
 
 The master in the repo is variable bitrate (about 1.2 Mbit/s, since the UI is mostly still).
-App Store Connect took a constant 10 Mbit/s copy:
+App Store Connect takes a constant 10 Mbit/s copy:
 
 ```bash
 ffmpeg -i docs/store/videos/app-preview.mp4 -c:v libx264 -profile:v high -level:v 4.0 -preset slow \
@@ -50,10 +50,10 @@ ffmpeg -i docs/store/videos/app-preview.mp4 -c:v libx264 -profile:v high -level:
 
 **Footage.**
 - **iPhone:** record with `xcrun simctl io <udid> recordVideo --codec=h264 --force hero.mov`,
-  then stop it with Ctrl-C (or `kill -INT`). The players moved with `xcrun simctl location`.
+  then stop it with Ctrl-C (or `kill -INT`). Move the players with `xcrun simctl location`.
 - **Android:** record with `adb shell screenrecord --bit-rate 12000000 /sdcard/r1.mp4`, then
   stop it with `adb shell pkill -INT screenrecord` and copy it with `adb pull`. Start it with
-  `nohup … &!` from zsh, or it dies with the shell. The players moved with
+  `nohup … &!` from zsh, or it dies with the shell. Move the players with
   `adb emu geo fix <lng> <lat>` in 10 m steps.
 
 Both recorders write a frame only when the screen changes. Convert to a steady 30 fps before

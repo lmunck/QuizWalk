@@ -1,8 +1,8 @@
 /**
  * Dragging pins in C4 (spec §3 C4) so the creator can see where a pin goes.
  *
- * - **Straight away.** Apple Maps drags only a selected pin, so right after *Generate for me*,
- *   when nothing has been tapped, a press-and-drag did nothing. Every pin is pre-selected.
+ * - **Straight away.** Apple Maps drags only a selected pin, so every pin is pre-selected: right
+ *   after *Generate for me* nothing has been tapped, and a press-and-drag would do nothing.
  * - **Above the finger.** Apple Maps keeps a dragged pin under the finger. On iPhone the pin is
  *   hidden while it moves and a copy is drawn PIN_LIFT_PT above the finger, with a short line
  *   down to it; the pin lands where the copy is (shared/pinDrag.ts). A press that barely moves

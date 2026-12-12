@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+<title id="title">QuizWalk architecture</title>
+<desc id="desc">The app reads and writes Firestore directly, which works offline. Cloud Functions handle callables and triggers and are the only code that calls the outside services: OpenRouteService, Overpass, Wikipedia and Wikidata, Gemini and Expo Push.</desc>
+<style>
+  .t { font-family: 'Space Grotesk', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-size: 20px; fill: #16211B; }
+  .h { font-family: 'Space Grotesk', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-size: 17px; fill: #16211B; }
+  .b { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 15px; fill: #4A5A50; }
+  .s { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 13px; fill: #4A5A50; }
+  .xs { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 12px; fill: #5F6E65; }
+  .cap { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 1.2px; fill: #5F6E65; }
+  .n { font-family: 'Space Grotesk', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-size: 15px; fill: #FFFFFF; }
+  .code { font-family: 'Space Grotesk', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-size: 26px; fill: #16211B; }
+</style>
+<rect width="1200" height="560" rx="20" fill="#F4F6F1"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1F6F4A"/></marker><marker id="ahs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0 L0 5 L10 10 Z" fill="#1F6F4A"/></marker></defs>
+<rect x="28" y="28" width="300" height="504" rx="20" fill="#FFFFFF" stroke="#C9D2C4" stroke-width="1"/>
+<text x="48" y="62" class="t">The app</text>
+<text x="48" y="84" class="s">Expo · React Native · iOS and Android</text>
+<rect x="44" y="108" width="268" height="54" rx="10" fill="#E9EFE6" stroke="#E9EFE6" stroke-width="1"/>
+<text x="58" y="131" class="h">Screens</text>
+<text x="58" y="150" class="s">Expo Router routes in src/app/</text>
+<rect x="44" y="174" width="268" height="54" rx="10" fill="#E9EFE6" stroke="#E9EFE6" stroke-width="1"/>
+<text x="58" y="197" class="h">data/</text>
+<text x="58" y="216" class="s">the only code that talks to Firebase</text>
+<rect x="44" y="240" width="268" height="54" rx="10" fill="#E9EFE6" stroke="#E9EFE6" stroke-width="1"/>
+<text x="58" y="263" class="h">location/</text>
+<text x="58" y="282" class="s">arrival, compass, pocket mode</text>
+<rect x="44" y="306" width="268" height="54" rx="10" fill="#E9EFE6" stroke="#E9EFE6" stroke-width="1"/>
+<text x="58" y="329" class="h">shared/</text>
+<text x="58" y="348" class="s">rules, scoring, geo, contracts</text>
+<text x="48" y="398" class="cap">ON THE PHONE</text>
+<text x="48" y="422" class="s">Apple Maps or Google Maps</text><text x="48" y="442" class="s">Firestore offline cache</text><text x="48" y="462" class="s">Apple Maps landmarks (iPhone)</text><text x="48" y="482" class="s">App Attest / Play Integrity</text>
+<text x="48" y="512" class="xs">shared/ is bundled into the functions too</text>
+<rect x="448" y="28" width="360" height="504" rx="20" fill="#FFFFFF" stroke="#C9D2C4" stroke-width="1"/>
+<text x="468" y="62" class="t">Firebase</text>
+<text x="468" y="84" class="s">qualk-a173e · europe-west1</text>
+<rect x="464" y="104" width="328" height="132" rx="12" fill="#E9EFE6" stroke="#1F6F4A" stroke-width="1.5"/>
+<text x="480" y="130" class="h">Firestore</text>
+<text x="480" y="152" class="s">walks, stops, teams, answers, positions</text><text x="480" y="171" class="s">live listeners on every screen</text><text x="480" y="190" class="s">security rules decide who writes what</text><text x="480" y="209" class="s">questionBank and places</text>
+<rect x="464" y="290" width="328" height="132" rx="12" fill="#E9EFE6" stroke="#1F6F4A" stroke-width="1.5"/>
+<text x="480" y="316" class="h">Cloud Functions</text>
+<text x="480" y="338" class="s">callables: publish, open, generate, reroute</text><text x="480" y="357" class="s">triggers: scores, reports, pushes, top-ups</text><text x="480" y="376" class="s">schedules: end walks, delete old data</text><text x="480" y="395" class="s">keys stay in Secret Manager</text>
+<rect x="464" y="442" width="160" height="74" rx="10" fill="#E9EFE6" stroke="#E9EFE6" stroke-width="1"/>
+<text x="478" y="470" class="h">Auth</text>
+<text x="478" y="492" class="xs">anonymous, Apple, Google</text>
+<rect x="632" y="442" width="160" height="74" rx="10" fill="#E9EFE6" stroke="#E9EFE6" stroke-width="1"/>
+<text x="646" y="470" class="h">Hosting</text>
+<text x="646" y="492" class="xs">qualk.dk, join links</text>
+<path d="M568 240 L568 284" fill="none" stroke="#1F6F4A" stroke-width="2.5" marker-end="url(#ah)"/>
+<path d="M688 286 L688 242" fill="none" stroke="#1F6F4A" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="580" y="268" class="xs">triggers</text>
+<text x="700" y="268" class="xs">writes</text>
+<rect x="928" y="28" width="244" height="504" rx="20" fill="#FFFFFF" stroke="#C9D2C4" stroke-width="1"/>
+<text x="948" y="62" class="t">Outside services</text>
+<text x="948" y="84" class="s">called only from functions</text>
+<rect x="944" y="104" width="212" height="66" rx="10" fill="#E9EFE6" stroke="#E9EFE6" stroke-width="1"/>
+<text x="958" y="131" class="h">OpenRouteService</text>
+<text x="958" y="152" class="s">walking routes</text>
+<rect x="944" y="186" width="212" height="66" rx="10" fill="#E9EFE6" stroke="#E9EFE6" stroke-width="1"/>
+<text x="958" y="213" class="h">Overpass</text>
+<text x="958" y="234" class="s">OpenStreetMap places</text>
+<rect x="944" y="268" width="212" height="66" rx="10" fill="#E9EFE6" stroke="#E9EFE6" stroke-width="1"/>
+<text x="958" y="295" class="h">Wikipedia, Wikidata</text>
+<text x="958" y="316" class="s">places and facts</text>
+<rect x="944" y="350" width="212" height="66" rx="10" fill="#E9EFE6" stroke="#E9EFE6" stroke-width="1"/>
+<text x="958" y="377" class="h">Gemini</text>
+<text x="958" y="398" class="s">writes and checks questions</text>
+<rect x="944" y="432" width="212" height="66" rx="10" fill="#E9EFE6" stroke="#E9EFE6" stroke-width="1"/>
+<text x="958" y="459" class="h">Expo Push</text>
+<text x="958" y="480" class="s">to APNs and FCM</text>
+<path d="M334 158 L440 158" fill="none" stroke="#1F6F4A" stroke-width="2.5" marker-end="url(#ah)" marker-start="url(#ahs)"/>
+<text x="388.0" y="140" text-anchor="middle" class="s">reads and writes</text>
+<text x="388.0" y="182" text-anchor="middle" class="xs">works offline</text>
+<path d="M334 344 L440 344" fill="none" stroke="#1F6F4A" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="388.0" y="328" text-anchor="middle" class="s">callables</text>
+<text x="388.0" y="368" text-anchor="middle" class="xs">online, checked</text>
+<path d="M814 344 L920 344" fill="none" stroke="#1F6F4A" stroke-width="2.5" marker-end="url(#ah)"/>
+<text x="868.0" y="328" text-anchor="middle" class="s">requests</text>
+<text x="868.0" y="368" text-anchor="middle" class="xs">with the secret keys</text>
+<path d="M1050.0 534 L1050.0 552" fill="none" stroke="#1F6F4A" stroke-width="2.5" stroke-dasharray="6 5" opacity="0"/>
+</svg>

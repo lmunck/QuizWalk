@@ -14,8 +14,8 @@ const toRad = (deg: number) => (deg * Math.PI) / 180;
  * A phone held in portrait has its left–right axis (device x) level and square to the way its
  * holder faces, whether it lies flat or stands upright to be read. So the heading is
  * world-up × device-x, which keeps working at any tilt. Android's own `getOrientation` uses the
- * top edge (device y) instead, which points at the sky when the phone is upright: that is what
- * made the old arrow swing. Returns undefined when the phone is on its side (device x near
+ * top edge (device y) instead, which points at the sky when the phone is upright, so the arrow
+ * would swing. Returns undefined when the phone is on its side (device x near
  * vertical), where no heading makes sense.
  */
 export function headingFromRotationMatrix(m: readonly number[]): number | undefined {
@@ -55,8 +55,8 @@ export const HEADING_SMOOTHING_MS = 300;
 /**
  * Android's smoothing. Its fused rotation vector is already steady, and a phone lying flat
  * needs the arrow to keep up: there every twist of the hand turns the phone, and the arrow must
- * turn back as fast to keep pointing at the stop. With the iPhone's 300 ms it lagged the hand
- * and swung. (Held upright, a twist of the hand changes no heading, which is why that was fine.)
+ * turn back as fast to keep pointing at the stop. The iPhone's 300 ms would lag the hand
+ * and swing. (Held upright, a twist of the hand changes no heading, so 300 ms is enough there.)
  */
 export const ANDROID_HEADING_SMOOTHING_MS = 60;
 

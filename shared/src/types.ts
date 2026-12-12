@@ -1,5 +1,5 @@
 /**
- * Firestore data model, from docs/v1-spec.md §6.
+ * Firestore data model, from docs/spec.md §6.
  *
  * Timestamps and locations use small structural types so this package does not depend on
  * either Firebase SDK. Both the Admin SDK and React Native Firebase types satisfy them.
@@ -168,17 +168,12 @@ export interface GenerationJobDoc {
   ownerUid: string;
   walkId: string;
   status: 'running' | 'done' | 'failed';
-  /** The steps C3 shows. `writing` is added only when a Local stop's place is new. */
+  /** The steps C3 shows: `naming` and `picking`. */
   steps: GenerationStep[];
   /** 0 before the first step; then 1-based, the step running now. Equal to steps.length when done. */
   step: number;
   /** One line per finished step: "8 stops named", "8 questions picked". */
   stepDetail: string[];
-  /**
-   * Not written: C3 must not show question text, so *Play it myself* has no spoilers. Kept in
-   * the type because the spec's data model lists it.
-   */
-  latestQuestion?: string;
   /** Set when `status` is `failed`: a sentence C3 can show. */
   error?: string;
   createdAt: TimestampLike;

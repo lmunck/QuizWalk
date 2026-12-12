@@ -68,7 +68,7 @@ export async function requestPushToken(): Promise<{ status: PushAsk; token?: str
     if (!asked.granted) return { status: 'denied' };
     return { status: 'granted', token: await expoPushToken() };
   } catch (err) {
-    // Simulators, and builds without push credentials (spec §18, M2), end up here.
+    // Simulators, and builds without push credentials (docs/development.md), end up here.
     console.warn('Push token unavailable', err);
     return { status: 'unavailable' };
   }

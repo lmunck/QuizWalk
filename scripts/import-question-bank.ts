@@ -1,6 +1,6 @@
 #!/usr/bin/env -S npx tsx
 /**
- * Imports the Claude-written seed bank (decided 2026-11-28) from
+ * Imports the Claude-written seed bank from
  * content/question-bank/<category>/<subcategory>.json into questionBank. The files' ids are
  * the document ids, so it can be run again: a re-import updates the text and keeps the stats,
  * `rand` and status. Duplicates of questions already in the bank are skipped. The mapping from

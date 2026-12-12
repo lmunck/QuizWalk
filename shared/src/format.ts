@@ -1,5 +1,5 @@
 /**
- * Words and numbers shown to people. English only in v1 (§1). Pure, so every screen and the
+ * Words and numbers shown to people. English only (spec §1). Pure, so every screen and the
  * server say the same thing the same way.
  */
 import { walkEndsAtMs, WALKING_SPEED_M_PER_MIN } from './rules';

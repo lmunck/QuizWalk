@@ -1,6 +1,6 @@
 /**
- * M4 functions against the Firestore emulator, with recorded OpenRouteService, Overpass,
- * Wikidata and Wikipedia answers and a fake writer. Run with `npm run test:functions`.
+ * Routing, generation, swap, reports, the bank and rate limits against the Firestore emulator,
+ * with recorded OpenRouteService, Overpass, Wikidata and Wikipedia answers and a fake writer. Run with `npm run test:functions`.
  */
 import {
   allPools,
@@ -930,7 +930,7 @@ describe('fillBank', () => {
   });
 });
 
-describe('duplicateWalk (M4)', () => {
+describe('duplicateWalk', () => {
   it('copies the categories, not the old topic', async () => {
     const walk = await makeWalk({ categories: ['space', 'local'], topic: 'Vikings' });
     const { walkId } = await duplicateWalk(db, OWNER, walk.id);

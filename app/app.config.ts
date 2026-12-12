@@ -4,13 +4,13 @@ import { join } from 'node:path';
 
 import type { ConfigContext, ExpoConfig } from 'expo/config';
 
-// Identity from docs/v1-spec.md §1. The bundle ID reuses the retired App Store record.
+// Identity from docs/spec.md §1.
 const IOS_BUNDLE_ID = 'com.lmunck.Qualk';
 const ANDROID_PACKAGE = 'com.lmunck.qualk';
 const LINK_HOST = 'qualk.dk';
 
 /**
- * Firebase config files. The real ones come from the Firebase console (spec §18) and live in
+ * Firebase config files. The real ones come from the Firebase console (docs/development.md) and live in
  * app/. Until both are there, or when QUALK_EMULATORS=1, the build uses the emulator-only demo
  * files in app/firebase/emulator/ and the app talks to the local Firebase emulators.
  */
@@ -36,7 +36,7 @@ function googleWebClientId(): string | undefined {
 }
 
 /**
- * Google Maps on Android needs a key (spec §18). Without one the map is replaced by a
+ * Google Maps on Android needs a key (docs/development.md). Without one the map is replaced by a
  * placeholder rather than crashing, so the rest of the app can still be tested.
  */
 const androidMapsKey = process.env.GOOGLE_MAPS_ANDROID_API_KEY ?? '';
@@ -44,9 +44,9 @@ const androidMapsKey = process.env.GOOGLE_MAPS_ANDROID_API_KEY ?? '';
 /**
  * Release builds run R8 (Expo's template turns it on). react-native-maps brings in WorkManager
  * 2.9 with Room 2.5, and Room creates WorkManager's generated database class by reflection. The
- * stricter R8 in AGP 9 removed that class's no-argument constructor, so the Android preview
- * build crashed at launch ("Failed to create an instance of …WorkDatabase", 2026-11-27).
- * WorkManager creates its input mergers by class name in the same way.
+ * stricter R8 in AGP 9 removes that class's no-argument constructor, which crashes the app at
+ * launch ("Failed to create an instance of …WorkDatabase"). WorkManager creates its input
+ * mergers by class name in the same way.
  */
 const EXTRA_PROGUARD_RULES = [
   '-keep class * extends androidx.room.RoomDatabase { <init>(); }',
@@ -66,7 +66,7 @@ const LOCATION_WHEN_IN_USE =
 
 export default ({ config }: ConfigContext): ExpoConfig => ({
   ...config,
-  // Store name is still open ("QuizWalk" preferred, "Qualk" fallback); code and IDs use qualk.
+  // The store name is QuizWalk; code and IDs use qualk.
   name: 'QuizWalk',
   slug: 'qualk',
   owner: 'lmunck',
@@ -74,7 +74,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
   version: '3.0.0',
   orientation: 'portrait',
   icon: './assets/icon.png',
-  // Light mode only in v1 (§16).
+  // Light mode only (spec §16).
   userInterfaceStyle: 'light',
   backgroundColor: '#F4F6F1',
   ios: {
@@ -102,7 +102,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
       monochromeImage: './assets/android-icon-monochrome.png',
     },
     predictiveBackGestureEnabled: false,
-    // Only the permissions the app uses. Camera is never asked for (no in-app scanner, §16).
+    // Only the permissions the app uses. Camera is never asked for (no in-app scanner, spec §16).
     // Expo's template adds the last three; nothing uses them. Share cards are written to the
     // app's cache and handed over by expo-sharing's FileProvider, which needs no storage access.
     blockedPermissions: [
@@ -122,7 +122,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
     ],
   },
   plugins: [
-    // React Native Firebase must come first (docs/m1-design.md §2).
+    // React Native Firebase must come first (docs/architecture.md, Native build).
     '@react-native-firebase/app',
     '@react-native-firebase/auth',
     '@react-native-firebase/app-check',
@@ -145,7 +145,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
       'expo-location',
       {
         locationWhenInUsePermission: LOCATION_WHEN_IN_USE,
-        // Pocket mode (M3, src/location/pocket.ts) keeps updates that started on screen running
+        // Pocket mode (src/location/pocket.ts) keeps updates that started on screen running
         // in the background: iOS's `location` background mode, Android's foreground service.
         // Both work on "When In Use". Always is never requested (spec §9), but iOS requires the
         // string to exist.

@@ -1,5 +1,5 @@
 /**
- * What the creator's phone found around the stops (m4-generation-design §13): landmarks from
+ * What the creator's phone found around the stops (docs/generation.md, Naming stops): landmarks from
  * Apple's map search on iPhone, and street names from the phone's geocoder on both platforms.
  * They take OpenStreetMap's place in naming stops. The phone sends them with generateWalk, so
  * they are checked like any other input: a creator can already name a stop anything in C5, so

@@ -1,5 +1,5 @@
 /**
- * Pocket mode (spec §9, M3): the walk goes on with the phone in a pocket. Location keeps coming
+ * Pocket mode (spec §9): the walk goes on with the phone in a pocket. Location keeps coming
  * in the background, the GPS works hard only within 300 m of the stop, and reaching the stop
  * buzzes with a notification that opens the question (P4).
  *
@@ -88,7 +88,7 @@ function serial<T>(fn: () => Promise<T>): Promise<T> {
 
 const targetKey = (t: PocketTarget) => `${t.walkId}/${t.stopId}`;
 
-/** Development builds log what pocket mode does, for field tests with a dev build. */
+/** Development builds log what pocket mode does, for testing. */
 const trace = (...args: unknown[]) => {
   if (__DEV__) console.log('[pocket]', ...args);
 };

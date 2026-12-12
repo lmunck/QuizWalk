@@ -1,5 +1,5 @@
 /**
- * Owns auth state: `{ user, isCreator, loading }` (m1-design §6). Everyone is signed in
+ * Owns auth state: `{ user, isCreator, loading }` (docs/architecture.md, Sign-in). Everyone is signed in
  * anonymously on first launch; creators link Apple or Google on top.
  */
 import { onIdTokenChanged, signInAnonymously, type User } from '@react-native-firebase/auth';

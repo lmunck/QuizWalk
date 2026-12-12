@@ -257,7 +257,7 @@ export function TeamMapMarker({
   );
 }
 
-/** Straight legs between pins, dashed: there is no routed path before M4 (m1-design §1). */
+/** A dashed line through the given points. */
 export function RouteLine({ points, color = colors.accent }: { points: LatLng[]; color?: string }) {
   if (points.length < 2) return null;
   return (

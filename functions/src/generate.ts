@@ -1,10 +1,10 @@
 /**
- * generateWalk: C2's Next (spec §8 "Generated walks", m4-generation-design §4). Names the
+ * generateWalk: C2's Next (spec §8 "Generated walks"; docs/generation.md, Naming stops). Names the
  * stops, picks questions from the bank, gives places no walk has used questions from Wikidata's
  * facts, titles the walk and writes its stops. Questions from the places' Wikipedia articles
- * are written in the background afterwards, for the next walk (§14). Progress goes to
+ * are written in the background afterwards, for the next walk. Progress goes to
  * generationJobs/{walkId} for C3. Everything a player reads is in the walk's quiz language
- * (docs/languages-design.md): its pools, its place questions and the places' names.
+ * (docs/generation.md, Quiz languages): its pools, its place questions and the places' names.
  */
 import {
   allPools,
@@ -353,7 +353,7 @@ export async function generateWalk(
       .filter((c): c is { s: NamedStop & { place: OsmFeature }; i: number } => !!c.s.place)
       .sort((a, b) => b.s.place.score - a.s.place.score);
     const places = candidates.map((c) => c.s.place);
-    // New places get questions from Wikidata's facts now, which costs nothing.
+    // New places get questions from Wikidata's facts, which cost nothing.
     const infos =
       localTarget > 0 ? await preparePlaces(svc, places, lang) : new Map<string, PlaceInfo>();
     const factUses = new Map<PlaceFact, number>();

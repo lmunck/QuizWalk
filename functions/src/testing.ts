@@ -1,9 +1,9 @@
 /**
  * Recorded responses for the tests, so CI never calls a live service. The fixtures in
- * src/fixtures/ were recorded on 2026-11-27 from OpenRouteService (a loop near Nyhavn, and a
- * point out in the Øresund), Overpass, Wikidata, Wikipedia and Gemini. wikidata-facts.json was
- * recorded on 2026-11-29: the fact statements of every place in the other fixtures, cut down to
- * the fields facts.ts reads, and the names of the architects and styles they point to.
+ * src/fixtures/ are recorded from OpenRouteService (a loop near Nyhavn, and a point out in the
+ * Øresund), Overpass, Wikidata, Wikipedia and Gemini. wikidata-facts.json holds the fact
+ * statements of every place in the other fixtures, cut down to the fields facts.ts reads, and
+ * the names of the architects and styles they point to.
  */
 import { readFileSync } from 'node:fs';
 

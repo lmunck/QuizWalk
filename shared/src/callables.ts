@@ -1,6 +1,6 @@
 /**
  * Request and response types for every callable Cloud Function (spec §8), so the app and the
- * functions are built against one contract. docs/m4-generation-design.md §11 explains each one.
+ * functions are built against one contract. docs/generation.md, Callable contracts explains each one.
  *
  * Errors arrive as Firebase `HttpsError`s: `code` is the callable error code, `message` can be
  * shown as it is, and `details` is a `CallableErrorDetails`.
@@ -46,7 +46,7 @@ export const RATE_LIMITS = {
 
 export type RateLimitedCallable = keyof typeof RATE_LIMITS;
 
-// ------------------------------------------------------------------ M1 and M2
+// ------------------------------------------------------------------ walk lifecycle
 
 export interface WalkIdRequest {
   walkId: string;
@@ -130,14 +130,14 @@ export interface GenerateWalkRequest {
   questionCount: number;
   /**
    * What the phone found around `namingPoints(route, questionCount)`. With it, generateWalk
-   * names the stops from these and Wikipedia and doesn't ask OpenStreetMap. Builds from before
-   * 2026-11-29 leave it out.
+   * names the stops from these and Wikipedia and doesn't ask OpenStreetMap. Older app builds
+   * leave it out.
    */
   nearby?: PhoneNearby;
 }
 
 /**
- * What the creator's phone found around the stops (m4-generation-design §13): landmarks from
+ * What the creator's phone found around the stops (docs/generation.md, Naming stops): landmarks from
  * Apple's map search on iPhone, and street names from the phone's geocoder on both platforms.
  */
 export interface PhoneNearby {
@@ -174,8 +174,8 @@ export interface GenerateWalkResponse {
 }
 
 /**
- * 'writing' is from builds before 2026-11-29, when Local questions for new places were written
- * during generation. They are now written in the background (m4-generation-design §14).
+ * generateWalk runs 'naming' and 'picking'. 'writing' only labels that step in older job
+ * documents: Local questions for new places are written in the background.
  */
 export type GenerationStep = 'naming' | 'picking' | 'writing';
 

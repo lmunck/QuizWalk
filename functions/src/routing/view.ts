@@ -1,5 +1,5 @@
 /**
- * routeForView: C2's Refresh (spec §8 "Generated walks", m4-generation-design §3). Four points
+ * routeForView: C2's Refresh (spec §8 "Generated walks"; docs/generation.md, How Refresh makes a route). Four points
  * → a walking loop that fits the view, with N stops spaced along it. Writes nothing and spends
  * no tokens: one or two routing calls, a few more only when a point has to be moved.
  */

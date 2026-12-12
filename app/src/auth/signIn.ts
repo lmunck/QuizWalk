@@ -1,5 +1,5 @@
 /**
- * Creator sign-in (spec §2, m1-design §6). Apple on iOS, Google on both, and email for accounts
+ * Creator sign-in (spec §2, docs/architecture.md, Sign-in). Apple on iOS, Google on both, and email for accounts
  * made in the Firebase console (the app review account). For Apple and Google the anonymous user
  * is linked, so anything joined on this phone survives; if the account already exists the phone
  * switches to it, unless a walk is in progress here.
@@ -56,7 +56,7 @@ function configureGoogle() {
   googleConfigured = true;
 }
 
-/** Whether this phone has a walk joined and not yet ended (m1-design §6). */
+/** Whether this phone has a walk joined and not yet ended. */
 export async function walkInProgress(uid: string): Promise<boolean> {
   const user = await readUserDoc(uid).catch(() => undefined);
   for (const walkId of user?.playing ?? []) {

@@ -1,7 +1,7 @@
 /**
  * P2 Lobby. Before the walk opens: "Waiting for Anders to open the walk" with Notify me. Once
- * open: Start walk. Reading every stop here puts the whole quiz in the offline cache (m1-design
- * §8). Nothing about the player's position is uploaded until Start walk (spec §3 P2).
+ * open: Start walk. Reading every stop here puts the whole quiz in the offline cache
+ * (docs/architecture.md, Offline). Nothing about the player's position is uploaded until Start walk (spec §3 P2).
  */
 import { distanceM, formatDistance, openUntilLabel, plural } from '@qualk/shared';
 import { Redirect, router, useLocalSearchParams } from 'expo-router';

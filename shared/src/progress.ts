@@ -1,5 +1,5 @@
 /**
- * Where a team is in a walk, derived from its answers and the stops (spec §4, m1-design §7).
+ * Where a team is in a walk, derived from its answers and the stops (spec §4; docs/architecture.md, Playing a walk).
  * P3 never keeps the current stop in local state: killing the app mid-walk loses nothing.
  */
 import { scoreAnswer } from './rules';

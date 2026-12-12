@@ -209,7 +209,7 @@ type StopEdit = Partial<
   location?: LatLng;
   /** Null removes it: a swapped-in question has none, or the creator's edit made it theirs. */
   source?: StopDoc['source'] | null;
-  /** Null removes it: the question is no longer the bank's (m4-generation-design §11). */
+  /** Null removes it: the question is no longer the bank's (docs/generation.md, Callable contracts). */
   bankQuestionId?: string | null;
 };
 
@@ -271,7 +271,7 @@ export async function endWalk(walkId: string): Promise<void> {
   });
 }
 
-/** Skip for everyone (M2). onStopUpdated recalculates every team. */
+/** Skip for everyone. onStopUpdated recalculates every team. */
 export function skipStopForEveryone(walkId: string, stopId: string): void {
   updateDoc(doc(stopsCol(walkId), stopId), { skippedForAll: true }).catch(
     failed('Could not skip the stop'),

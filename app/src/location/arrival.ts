@@ -1,5 +1,5 @@
 /**
- * useArrival (m1-design §9); the compass is in compass.ts. All distance and radius arithmetic
+ * useArrival (docs/architecture.md, Location); the compass is in compass.ts. All distance and radius arithmetic
  * comes from @qualk/shared; this file only feeds it fixes.
  */
 import {

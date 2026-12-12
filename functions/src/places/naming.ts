@@ -1,5 +1,5 @@
 /**
- * Naming stops (spec §8 Next, step 1; m4-generation-design §4). Each stop moves to a named
+ * Naming stops (spec §8 Next, step 1; docs/generation.md, Naming stops). Each stop moves to a named
  * feature within about 50 m of the path where there is one, otherwise it takes its street's
  * name. Stops stay on the route, so they can be reached on foot, and stay far enough apart
  * that their unlock circles don't overlap.

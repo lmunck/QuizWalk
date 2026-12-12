@@ -1,12 +1,20 @@
 # Design reference
 
-These are the screen designs (exported design canvas) that v1 is built from. Open any `*.dc.html` in a browser.
+The screen designs QuizWalk's screens are based on, exported from a design canvas, and the app
+icon's sources. Open any `*.dc.html` in a browser.
 
-- `canvas.json`: board layout, screen titles and the gap notes G1–G6.
-- `Flow.dc.html`: overall app flow.
-- Screen IDs used throughout `docs/v1-spec.md`: C1–C9 (creator), P1–P6 (participant), G1–G6 (gap proposals).
+- `canvas.json`: the board layout, screen titles and the gap notes G1–G6.
+- `Flow.dc.html`: the app's overall flow.
+- The screen IDs C1–C9 (creator), P1–P6 (participant) and G1–G6 are the ones
+  [`docs/spec.md`](../docs/spec.md) §3 uses.
+- `icon/`: the app icon, the Android adaptive-icon layers, the notification icon and the splash
+  screen as SVG, with `render.sh` to make the PNGs the app uses.
 
-Notes:
-- The export does not include `support.js`, so dynamic parts (`{{…}}`) and accent-coloured buttons don't render. The intended values are in each file's `<script>` block.
-- The mockups were not redrawn after the UX review of 2026-11-24. Its changes (the Arrived step before each question, answer rows in C5, Share vs Open walk in C6, the Welcome choice, the walk menu, colour and size fixes) are described per screen in `docs/v1-spec.md` §3 and §14.
-- The design predates the v1 decisions. Where the design and `docs/v1-spec.md` disagree, the spec wins: no App Clip or web play, no multi-phone teams, no countdown, etc.
+**The app is the reference where it and the mockups differ.** The mockups are not kept up to
+date: screens such as the Arrived step before each question, the answer rows in C5 and the walk
+menu are described in [`docs/spec.md`](../docs/spec.md) §3, and the colours, type and sizes in
+§14 and `app/src/theme/tokens.ts`. Some mockups show things the app doesn't do (an App Clip or
+web play, teams spread over several phones, a countdown).
+
+The export doesn't include `support.js`, so dynamic parts (`{{…}}`) and accent-coloured buttons
+don't render. The intended values are in each file's `<script>` block.

@@ -1,7 +1,7 @@
 /**
- * Account and data deletion, and the 30-day retention job (spec §6, §8, §13; M5 row 1). Written
+ * Account and data deletion, and the 30-day retention job (spec §6, §8, §13). Written
  * against a Firestore handle like core.ts, so the emulator tests run it without the Functions
- * runtime. The decisions behind it are in docs/m5-privacy-delivery.md.
+ * runtime (docs/architecture.md, Deleting data).
  *
  * What belongs to a person:
  * - as a creator: their walks (with stops, teams, answers, positions, alerts and join code),
